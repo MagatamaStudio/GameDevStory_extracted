@@ -1,0 +1,2 @@
+0020AB80  add      al, 0x8b
+0020AB82  lea      edx, [ebp + esi*8 + 0x24e8ffff]

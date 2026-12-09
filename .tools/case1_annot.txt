@@ -1,0 +1,382 @@
+0014B096  mov      ebx, dword ptr [ebp + 0x10]
+0014B099  push     0
+0014B09B  push     0
+0014B09D  push     ebx
+0014B09E  push     0
+0014B0A0  push     dword ptr [ebp + 8]
+0014B0A3  call     0x101421c0    ; GameForm::public int CallSyain(int TMode, int TIndex, int TSyurui) { }
+0014B0A8  add      esp, 0x14
+0014B0AB  test     eax, eax
+0014B0AD  js       0x101454ef
+0014B0B3  xor      edi, edi
+0014B0B5  xor      esi, esi
+0014B0B7  nop      word ptr [eax + eax]
+0014B0C0  mov      ecx, dword ptr [0x11096e90]
+0014B0C6  test     byte ptr [ecx + 0xbb], 2
+0014B0CD  je       0x1014b0e3
+0014B0CF  cmp      dword ptr [ecx + 0x74], edi
+0014B0D2  jne      0x1014b0e3
+0014B0D4  push     ecx
+0014B0D5  call     0x100ad560    ; [debug_check]
+0014B0DA  mov      ecx, dword ptr [0x11096e90]
+0014B0E0  add      esp, 4
+0014B0E3  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014B0E6  cmp      esi, dword ptr [eax + 0x4b4]    ; KaishaZisyaMax
+0014B0EC  jge      0x1014b132
+0014B0EE  test     byte ptr [ecx + 0xbb], 2
+0014B0F5  je       0x1014b10b
+0014B0F7  cmp      dword ptr [ecx + 0x74], edi
+0014B0FA  jne      0x1014b10b
+0014B0FC  push     ecx
+0014B0FD  call     0x100ad560    ; [debug_check]
+0014B102  mov      ecx, dword ptr [0x11096e90]
+0014B108  add      esp, 4
+0014B10B  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014B10E  mov      ecx, dword ptr [eax + 0x314]    ; DeskSyain
+0014B114  test     ecx, ecx
+0014B116  je       0x1014b5e0
+0014B11C  push     esi
+0014B11D  call     0x100021c0    ; [get]
+0014B122  cmp      eax, -1
+0014B125  je       0x1014b12a
+0014B127  inc      esi
+0014B128  jmp      0x1014b0c0
+0014B12A  mov      ecx, dword ptr [0x11096e90]
+0014B130  mov      edi, esi
+0014B132  test     byte ptr [ecx + 0xbb], 2
+0014B139  je       0x1014b150
+0014B13B  cmp      dword ptr [ecx + 0x74], 0
+0014B13F  jne      0x1014b150
+0014B141  push     ecx
+0014B142  call     0x100ad560    ; [debug_check]
+0014B147  mov      ecx, dword ptr [0x11096e90]
+0014B14D  add      esp, 4
+0014B150  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014B153  mov      ecx, dword ptr [eax + 0x314]    ; DeskSyain
+0014B159  test     ecx, ecx
+0014B15B  je       0x1014b5e0
+0014B161  push     ebx
+0014B162  push     edi
+0014B163  call     0x10002380    ; [set]  DeskSyain[idx]=val
+0014B168  mov      eax, dword ptr [0x11096e90]
+0014B16D  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014B170  mov      ecx, dword ptr [eax + 0x41c]    ; SyainMyDesk
+0014B176  test     ecx, ecx
+0014B178  je       0x1014b5e0
+0014B17E  push     edi
+0014B17F  push     ebx
+0014B180  call     0x10002380    ; [set]  SyainMyDesk[idx]=val
+0014B185  mov      eax, dword ptr [0x11096e90]
+0014B18A  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014B18D  mov      ecx, dword ptr [eax + 0x41c]    ; SyainMyDesk
+0014B193  mov      esi, dword ptr [eax + 0x924]    ; HumanGoalPoint
+0014B199  mov      edi, dword ptr [eax + 0x8cc]    ; HumanIndex
+0014B19F  test     ecx, ecx
+0014B1A1  je       0x1014b5e0
+0014B1A7  push     ebx
+0014B1A8  call     0x100021c0    ; [get]
+0014B1AD  test     esi, esi
+0014B1AF  je       0x1014b5e0
+0014B1B5  push     eax
+0014B1B6  push     edi
+0014B1B7  mov      ecx, esi
+0014B1B9  call     0x10002380    ; [set]
+0014B1BE  mov      eax, dword ptr [0x11096e90]
+0014B1C3  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014B1C6  mov      ecx, dword ptr [eax + 0x930]    ; HumanMeetMode
+0014B1CC  test     ecx, ecx
+0014B1CE  je       0x1014b5e0
+0014B1D4  push     1
+0014B1D6  push     dword ptr [eax + 0x8cc]    ; HumanIndex
+0014B1DC  call     0x10002380    ; [set]  HumanMeetMode[idx]=val
+0014B1E1  push     0
+0014B1E3  push     5
+0014B1E5  push     dword ptr [ebp + 8]
+0014B1E8  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0014B1ED  push     5
+0014B1EF  push     dword ptr [0x1109d4b0]
+0014B1F5  mov      edi, eax
+0014B1F7  call     0x100acab0    ; [newarr]
+0014B1FC  mov      esi, eax
+0014B1FE  add      esp, 0x14
+0014B201  test     esi, esi
+0014B203  je       0x1014b5e0
+0014B209  push     dword ptr [0x1109a254]
+0014B20F  push     esi
+0014B210  call     0x100020b0
+0014B215  add      esp, 8
+0014B218  mov      ecx, esi
+0014B21A  push     dword ptr [0x1109a254]
+0014B220  push     0
+0014B222  call     0x10002380    ; [set]
+0014B227  push     dword ptr [0x1109a248]
+0014B22D  push     esi
+0014B22E  call     0x100020b0
+0014B233  add      esp, 8
+0014B236  mov      ecx, esi
+0014B238  push     dword ptr [0x1109a248]
+0014B23E  push     1
+0014B240  call     0x10002380    ; [set]
+0014B245  push     dword ptr [0x1109a23c]
+0014B24B  push     esi
+0014B24C  call     0x100020b0
+0014B251  add      esp, 8
+0014B254  mov      ecx, esi
+0014B256  push     dword ptr [0x1109a23c]
+0014B25C  push     2
+0014B25E  call     0x10002380    ; [set]
+0014B263  push     dword ptr [0x1109a230]
+0014B269  push     esi
+0014B26A  call     0x100020b0
+0014B26F  add      esp, 8
+0014B272  mov      ecx, esi
+0014B274  push     dword ptr [0x1109a230]
+0014B27A  push     3
+0014B27C  call     0x10002380    ; [set]
+0014B281  push     dword ptr [0x1109a224]
+0014B287  push     esi
+0014B288  call     0x100020b0
+0014B28D  add      esp, 8
+0014B290  mov      ecx, esi
+0014B292  push     dword ptr [0x1109a224]
+0014B298  push     4
+0014B29A  call     0x10002380    ; [set]
+0014B29F  cmp      edi, 1
+0014B2A2  je       0x1014b2e1
+0014B2A4  cmp      edi, 4
+0014B2A7  je       0x1014b2e1
+0014B2A9  push     edi
+0014B2AA  mov      ecx, esi
+0014B2AC  call     0x100021c0    ; [get]
+0014B2B1  mov      ecx, dword ptr [0x11096e64]
+0014B2B7  mov      esi, eax
+0014B2B9  test     byte ptr [ecx + 0xbb], 2
+0014B2C0  je       0x1014b2d1
+0014B2C2  cmp      dword ptr [ecx + 0x74], 0
+0014B2C6  jne      0x1014b2d1
+0014B2C8  push     ecx
+0014B2C9  call     0x100ad560    ; [debug_check]
+0014B2CE  add      esp, 4
+0014B2D1  push     0
+0014B2D3  push     esi
+0014B2D4  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+0014B2D9  add      esp, 8
+0014B2DC  jmp      0x1014b34c
+0014B2E1  push     edi
+0014B2E2  mov      ecx, esi
+0014B2E4  call     0x100021c0    ; [get]
+0014B2E9  mov      ecx, dword ptr [0x11096e64]
+0014B2EF  mov      esi, eax
+0014B2F1  test     byte ptr [ecx + 0xbb], 2
+0014B2F8  je       0x1014b309
+0014B2FA  cmp      dword ptr [ecx + 0x74], 0
+0014B2FE  jne      0x1014b309
+0014B300  push     ecx
+0014B301  call     0x100ad560    ; [debug_check]
+0014B306  add      esp, 4
+0014B309  push     0
+0014B30B  push     esi
+0014B30C  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+0014B311  mov      esi, eax
+0014B313  add      esp, 8
+0014B316  mov      eax, dword ptr [0x11096e90]
+0014B31B  test     byte ptr [eax + 0xbb], 2
+0014B322  je       0x1014b338
+0014B324  cmp      dword ptr [eax + 0x74], 0
+0014B328  jne      0x1014b338
+0014B32A  push     eax
+0014B32B  call     0x100ad560    ; [debug_check]
+0014B330  mov      eax, dword ptr [0x11096e90]
+0014B335  add      esp, 4
+0014B338  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014B33B  push     0
+0014B33D  push     dword ptr [eax + 0x4b0]    ; KaishaName
+0014B343  push     esi
+0014B344  call     0x104d35d0    ; StringUtil::public static string Replace(string value, string args) { }
+0014B349  add      esp, 0xc
+0014B34C  mov      dword ptr [ebp - 4], eax
+0014B34F  mov      eax, dword ptr [0x11096e90]
+0014B354  test     byte ptr [eax + 0xbb], 2
+0014B35B  je       0x1014b371
+0014B35D  cmp      dword ptr [eax + 0x74], 0
+0014B361  jne      0x1014b371
+0014B363  push     eax
+0014B364  call     0x100ad560    ; [debug_check]
+0014B369  mov      eax, dword ptr [0x11096e90]
+0014B36E  add      esp, 4
+0014B371  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014B374  mov      ebx, dword ptr [eax + 0x35c]    ; KoyoListMax
+0014B37A  mov      eax, dword ptr [eax + 0x360]    ; KoyoList
+0014B380  mov      dword ptr [ebp - 0x58], ebx
+0014B383  test     eax, eax
+0014B385  je       0x1014b5e0
+0014B38B  push     dword ptr [eax + 0xc]
+0014B38E  push     dword ptr [0x1109d2e4]
+0014B394  call     0x100acab0    ; [newarr]
+0014B399  add      esp, 8
+0014B39C  xor      esi, esi
+0014B39E  mov      edi, eax
+0014B3A0  test     ebx, ebx
+0014B3A2  jle      0x1014b3ff
+0014B3A4  nop      dword ptr [eax]
+0014B3A8  nop      dword ptr [eax + eax]
+0014B3B0  mov      eax, dword ptr [0x11096e90]
+0014B3B5  test     byte ptr [eax + 0xbb], 2
+0014B3BC  je       0x1014b3d2
+0014B3BE  cmp      dword ptr [eax + 0x74], 0
+0014B3C2  jne      0x1014b3d2
+0014B3C4  push     eax
+0014B3C5  call     0x100ad560    ; [debug_check]
+0014B3CA  mov      eax, dword ptr [0x11096e90]
+0014B3CF  add      esp, 4
+0014B3D2  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014B3D5  mov      ecx, dword ptr [eax + 0x360]    ; KoyoList
+0014B3DB  test     ecx, ecx
+0014B3DD  je       0x1014b5e0
+0014B3E3  push     esi
+0014B3E4  call     0x100021c0    ; [get]
+0014B3E9  test     edi, edi
+0014B3EB  je       0x1014b5e0
+0014B3F1  push     eax
+0014B3F2  push     esi
+0014B3F3  mov      ecx, edi
+0014B3F5  call     0x10002380    ; [set]
+0014B3FA  inc      esi
+0014B3FB  cmp      esi, ebx
+0014B3FD  jl       0x1014b3b0
+0014B3FF  mov      eax, dword ptr [0x11096e90]
+0014B404  test     byte ptr [eax + 0xbb], 2
+0014B40B  je       0x1014b421
+0014B40D  cmp      dword ptr [eax + 0x74], 0
+0014B411  jne      0x1014b421
+0014B413  push     eax
+0014B414  call     0x100ad560    ; [debug_check]
+0014B419  mov      eax, dword ptr [0x11096e90]
+0014B41E  add      esp, 4
+0014B421  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014B424  xor      esi, esi
+0014B426  mov      dword ptr [eax + 0x35c], 0    ; KoyoListMax =
+0014B430  test     ebx, ebx
+0014B432  jle      0x1014b4ad
+0014B438  test     edi, edi
+0014B43A  je       0x1014b5e0
+0014B440  push     esi
+0014B441  mov      ecx, edi
+0014B443  call     0x100021c0    ; [get]
+0014B448  cmp      eax, dword ptr [ebp + 0x10]
+0014B44B  je       0x1014b4a8
+0014B44D  mov      ecx, dword ptr [0x11096e90]
+0014B453  test     byte ptr [ecx + 0xbb], 2
+0014B45A  je       0x1014b471
+0014B45C  cmp      dword ptr [ecx + 0x74], 0
+0014B460  jne      0x1014b471
+0014B462  push     ecx
+0014B463  call     0x100ad560    ; [debug_check]
+0014B468  mov      ecx, dword ptr [0x11096e90]
+0014B46E  add      esp, 4
+0014B471  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014B474  push     esi
+0014B475  mov      eax, dword ptr [ecx + 0x35c]    ; KoyoListMax
+0014B47B  mov      ebx, dword ptr [ecx + 0x360]    ; KoyoList
+0014B481  mov      dword ptr [ebp + 0xc], eax
+0014B484  inc      eax
+0014B485  mov      dword ptr [ecx + 0x35c], eax    ; KoyoListMax =
+0014B48B  mov      ecx, edi
+0014B48D  call     0x100021c0    ; [get]
+0014B492  test     ebx, ebx
+0014B494  je       0x1014b5e0
+0014B49A  push     eax
+0014B49B  push     dword ptr [ebp + 0xc]
+0014B49E  mov      ecx, ebx
+0014B4A0  call     0x10002380    ; [set]
+0014B4A5  mov      ebx, dword ptr [ebp - 0x58]
+0014B4A8  inc      esi
+0014B4A9  cmp      esi, ebx
+0014B4AB  jl       0x1014b438
+0014B4AD  mov      ecx, dword ptr [0x11096e90]
+0014B4B3  test     byte ptr [ecx + 0xbb], 2
+0014B4BA  je       0x1014b4d1
+0014B4BC  cmp      dword ptr [ecx + 0x74], 0
+0014B4C0  jne      0x1014b4d1
+0014B4C2  push     ecx
+0014B4C3  call     0x100ad560    ; [debug_check]
+0014B4C8  mov      ecx, dword ptr [0x11096e90]
+0014B4CE  add      esp, 4
+0014B4D1  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014B4D4  cmp      dword ptr [eax + 0x35c], 0    ; KoyoListMax
+0014B4DB  jg       0x1014b4e1
+0014B4DD  xor      esi, esi
+0014B4DF  jmp      0x1014b54d
+0014B4E1  test     byte ptr [ecx + 0xbb], 2
+0014B4E8  je       0x1014b4ff
+0014B4EA  cmp      dword ptr [ecx + 0x74], 0
+0014B4EE  jne      0x1014b4ff
+0014B4F0  push     ecx
+0014B4F1  call     0x100ad560    ; [debug_check]
+0014B4F6  mov      ecx, dword ptr [0x11096e90]
+0014B4FC  add      esp, 4
+0014B4FF  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014B502  mov      esi, 0x13
+0014B507  mov      dword ptr [eax + 0xa88], 0    ; StatusX =
+0014B511  mov      eax, dword ptr [0x11096e90]
+0014B516  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014B519  mov      dword ptr [eax + 0xa8c], 0    ; StatusY =
+0014B523  mov      eax, dword ptr [0x11096e90]
+0014B528  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014B52B  mov      dword ptr [eax + 0xb14], 0    ; FormY =
+0014B535  mov      eax, dword ptr [0x11096e90]
+0014B53A  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014B53D  mov      dword ptr [eax + 0xb0c], 2    ; FormPageNow =
+0014B547  mov      ecx, dword ptr [0x11096e90]
+0014B54D  test     byte ptr [ecx + 0xbb], 2
+0014B554  je       0x1014b56b
+0014B556  cmp      dword ptr [ecx + 0x74], 0
+0014B55A  jne      0x1014b56b
+0014B55C  push     ecx
+0014B55D  call     0x100ad560    ; [debug_check]
+0014B562  mov      ecx, dword ptr [0x11096e90]
+0014B568  add      esp, 4
+0014B56B  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014B56E  mov      ecx, dword ptr [eax + 0x3d8]    ; SyainName
+0014B574  test     ecx, ecx
+0014B576  je       0x1014b5e0
+0014B578  mov      ebx, dword ptr [ebp + 0x10]
+0014B57B  push     ebx
+0014B57C  call     0x100021c0    ; [get]
+0014B581  mov      ecx, dword ptr [0x11096e90]
+0014B587  mov      edi, eax
+0014B589  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014B58C  mov      ecx, dword ptr [ecx + 0x3f0]    ; SyainFaceG
+0014B592  test     ecx, ecx
+0014B594  je       0x1014b5e0
+0014B596  push     ebx
+0014B597  call     0x10002190    ; [getbyte]
+0014B59C  mov      ecx, dword ptr [0x11096e90]
+0014B5A2  mov      byte ptr [ebp + 0xf], al
+0014B5A5  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014B5A8  mov      ecx, dword ptr [ecx + 0x3f4]    ; SyainBodyG
+0014B5AE  test     ecx, ecx
+0014B5B0  je       0x1014b5e0
+0014B5B2  push     ebx
+0014B5B3  call     0x10002190    ; [getbyte]
+0014B5B8  push     0
+0014B5BA  movsx    eax, al
+0014B5BD  push     eax
+0014B5BE  movsx    eax, byte ptr [ebp + 0xf]
+0014B5C2  push     eax
+0014B5C3  push     edi
+0014B5C4  push     4
+0014B5C6  push     0xe
+0014B5C8  push     1
+0014B5CA  push     esi
+0014B5CB  push     dword ptr [ebp - 4]
+0014B5CE  push     dword ptr [ebp + 8]
+0014B5D1  call     0x1013a360    ; GameForm::public void AddKaiwa(string TK, int TModori, int TWindow, int TWidth, int THeight, string TName, int TFaceG, int TBodyG) { }
+0014B5D6  add      esp, 0x28
+0014B5D9  pop      edi
+0014B5DA  pop      esi
+0014B5DB  pop      ebx
+0014B5DC  mov      esp, ebp
+0014B5DE  pop      ebp
+0014B5DF  ret      
+0014B5E0  call     0x10108410

@@ -1,0 +1,492 @@
+001B5180  push     ebp
+001B5181  mov      ebp, esp
+001B5183  cmp      byte ptr [0x11011f06], 0
+001B518A  jne      0x101b51a1
+001B518C  push     dword ptr [0x10babe54]
+001B5192  call     0x101082a0
+001B5197  add      esp, 4
+001B519A  mov      byte ptr [0x11011f06], 1
+001B51A1  mov      ecx, dword ptr [0x11096e90]
+001B51A7  test     byte ptr [ecx + 0xbb], 2
+001B51AE  je       0x101b51bf
+001B51B0  cmp      dword ptr [ecx + 0x74], 0
+001B51B4  jne      0x101b51bf
+001B51B6  push     ecx
+001B51B7  call     0x100ad560    ; [debug_check]
+001B51BC  add      esp, 4
+001B51BF  mov      eax, dword ptr [0x11096e90]
+001B51C4  push     ebx
+001B51C5  push     esi
+001B51C6  push     edi
+001B51C7  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B51CA  mov      esi, dword ptr [eax + 0x924]    ; HumanGoalPoint
+001B51D0  test     esi, esi
+001B51D2  je       0x101b80fb
+001B51D8  mov      edi, dword ptr [ebp + 0xc]
+001B51DB  cmp      edi, dword ptr [esi + 0xc]
+001B51DE  jae      0x101b8100
+001B51E4  mov      eax, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B51EA  mov      esi, dword ptr [esi + edi*4 + 0x10]
+001B51EE  test     eax, eax
+001B51F0  je       0x101b80fb
+001B51F6  cmp      edi, dword ptr [eax + 0xc]
+001B51F9  jae      0x101b810d
+001B51FF  cmp      dword ptr [eax + edi*4 + 0x10], esi
+001B5203  mov      ebx, dword ptr [ebp + 8]
+001B5206  mov      ecx, dword ptr [0x11096e90]
+001B520C  je       0x101b7e46
+001B5212  test     byte ptr [ecx + 0xbb], 2
+001B5219  je       0x101b522a
+001B521B  cmp      dword ptr [ecx + 0x74], 0
+001B521F  jne      0x101b522a
+001B5221  push     ecx
+001B5222  call     0x100ad560    ; [debug_check]
+001B5227  add      esp, 4
+001B522A  mov      ecx, dword ptr [0x11096e90]
+001B5230  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+001B5233  cmp      dword ptr [eax + 0x4c0], 0    ; KaishaOffice
+001B523A  je       0x101b7367
+001B5240  test     byte ptr [ecx + 0xbb], 2
+001B5247  je       0x101b5258
+001B5249  cmp      dword ptr [ecx + 0x74], 0
+001B524D  jne      0x101b5258
+001B524F  push     ecx
+001B5250  call     0x100ad560    ; [debug_check]
+001B5255  add      esp, 4
+001B5258  mov      ecx, dword ptr [0x11096e90]
+001B525E  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+001B5261  cmp      dword ptr [eax + 0x4c0], 1    ; KaishaOffice
+001B5268  je       0x101b65b1
+001B526E  test     byte ptr [ecx + 0xbb], 2
+001B5275  je       0x101b5286
+001B5277  cmp      dword ptr [ecx + 0x74], 0
+001B527B  jne      0x101b5286
+001B527D  push     ecx
+001B527E  call     0x100ad560    ; [debug_check]
+001B5283  add      esp, 4
+001B5286  mov      ecx, dword ptr [0x11096e90]
+001B528C  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+001B528F  cmp      dword ptr [eax + 0x4c0], 2    ; KaishaOffice
+001B5296  jne      0x101b80ab
+001B529C  test     byte ptr [ecx + 0xbb], 2
+001B52A3  je       0x101b52b4
+001B52A5  cmp      dword ptr [ecx + 0x74], 0
+001B52A9  jne      0x101b52b4
+001B52AB  push     ecx
+001B52AC  call     0x100ad560    ; [debug_check]
+001B52B1  add      esp, 4
+001B52B4  mov      eax, dword ptr [0x11096e90]
+001B52B9  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B52BC  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B52C2  test     ecx, ecx
+001B52C4  je       0x101b80fb
+001B52CA  push     edi
+001B52CB  call     0x100021c0    ; [get]
+001B52D0  test     eax, eax
+001B52D2  mov      eax, dword ptr [0x11096e90]
+001B52D7  je       0x101b656e
+001B52DD  test     byte ptr [eax + 0xbb], 2
+001B52E4  je       0x101b52fa
+001B52E6  cmp      dword ptr [eax + 0x74], 0
+001B52EA  jne      0x101b52fa
+001B52EC  push     eax
+001B52ED  call     0x100ad560    ; [debug_check]
+001B52F2  mov      eax, dword ptr [0x11096e90]
+001B52F7  add      esp, 4
+001B52FA  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B52FD  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B5303  test     ecx, ecx
+001B5305  je       0x101b80fb
+001B530B  push     edi
+001B530C  call     0x100021c0    ; [get]
+001B5311  cmp      eax, 1
+001B5314  je       0x101b653c
+001B531A  mov      eax, dword ptr [0x11096e90]
+001B531F  test     byte ptr [eax + 0xbb], 2
+001B5326  je       0x101b533c
+001B5328  cmp      dword ptr [eax + 0x74], 0
+001B532C  jne      0x101b533c
+001B532E  push     eax
+001B532F  call     0x100ad560    ; [debug_check]
+001B5334  mov      eax, dword ptr [0x11096e90]
+001B5339  add      esp, 4
+001B533C  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B533F  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B5345  test     ecx, ecx
+001B5347  je       0x101b80fb
+001B534D  push     edi
+001B534E  call     0x100021c0    ; [get]
+001B5353  cmp      eax, 2
+001B5356  je       0x101b64ea
+001B535C  mov      eax, dword ptr [0x11096e90]
+001B5361  test     byte ptr [eax + 0xbb], 2
+001B5368  je       0x101b537e
+001B536A  cmp      dword ptr [eax + 0x74], 0
+001B536E  jne      0x101b537e
+001B5370  push     eax
+001B5371  call     0x100ad560    ; [debug_check]
+001B5376  mov      eax, dword ptr [0x11096e90]
+001B537B  add      esp, 4
+001B537E  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B5381  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B5387  test     ecx, ecx
+001B5389  je       0x101b80fb
+001B538F  push     edi
+001B5390  call     0x100021c0    ; [get]
+001B5395  cmp      eax, 3
+001B5398  je       0x101b6410
+001B539E  mov      eax, dword ptr [0x11096e90]
+001B53A3  test     byte ptr [eax + 0xbb], 2
+001B53AA  je       0x101b53c0
+001B53AC  cmp      dword ptr [eax + 0x74], 0
+001B53B0  jne      0x101b53c0
+001B53B2  push     eax
+001B53B3  call     0x100ad560    ; [debug_check]
+001B53B8  mov      eax, dword ptr [0x11096e90]
+001B53BD  add      esp, 4
+001B53C0  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B53C3  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B53C9  test     ecx, ecx
+001B53CB  je       0x101b80fb
+001B53D1  push     edi
+001B53D2  call     0x100021c0    ; [get]
+001B53D7  cmp      eax, 4
+001B53DA  je       0x101b6382
+001B53E0  mov      eax, dword ptr [0x11096e90]
+001B53E5  test     byte ptr [eax + 0xbb], 2
+001B53EC  je       0x101b5402
+001B53EE  cmp      dword ptr [eax + 0x74], 0
+001B53F2  jne      0x101b5402
+001B53F4  push     eax
+001B53F5  call     0x100ad560    ; [debug_check]
+001B53FA  mov      eax, dword ptr [0x11096e90]
+001B53FF  add      esp, 4
+001B5402  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B5405  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B540B  test     ecx, ecx
+001B540D  je       0x101b80fb
+001B5413  push     edi
+001B5414  call     0x100021c0    ; [get]
+001B5419  cmp      eax, 5
+001B541C  je       0x101b630e
+001B5422  mov      eax, dword ptr [0x11096e90]
+001B5427  test     byte ptr [eax + 0xbb], 2
+001B542E  je       0x101b5444
+001B5430  cmp      dword ptr [eax + 0x74], 0
+001B5434  jne      0x101b5444
+001B5436  push     eax
+001B5437  call     0x100ad560    ; [debug_check]
+001B543C  mov      eax, dword ptr [0x11096e90]
+001B5441  add      esp, 4
+001B5444  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B5447  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B544D  test     ecx, ecx
+001B544F  je       0x101b80fb
+001B5455  push     edi
+001B5456  call     0x100021c0    ; [get]
+001B545B  cmp      eax, 6
+001B545E  je       0x101b62aa
+001B5464  mov      eax, dword ptr [0x11096e90]
+001B5469  test     byte ptr [eax + 0xbb], 2
+001B5470  je       0x101b5486
+001B5472  cmp      dword ptr [eax + 0x74], 0
+001B5476  jne      0x101b5486
+001B5478  push     eax
+001B5479  call     0x100ad560    ; [debug_check]
+001B547E  mov      eax, dword ptr [0x11096e90]
+001B5483  add      esp, 4
+001B5486  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B5489  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B548F  test     ecx, ecx
+001B5491  je       0x101b80fb
+001B5497  push     edi
+001B5498  call     0x100021c0    ; [get]
+001B549D  cmp      eax, 7
+001B54A0  je       0x101b6254
+001B54A6  mov      eax, dword ptr [0x11096e90]
+001B54AB  test     byte ptr [eax + 0xbb], 2
+001B54B2  je       0x101b54c8
+001B54B4  cmp      dword ptr [eax + 0x74], 0
+001B54B8  jne      0x101b54c8
+001B54BA  push     eax
+001B54BB  call     0x100ad560    ; [debug_check]
+001B54C0  mov      eax, dword ptr [0x11096e90]
+001B54C5  add      esp, 4
+001B54C8  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B54CB  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B54D1  test     ecx, ecx
+001B54D3  je       0x101b80fb
+001B54D9  push     edi
+001B54DA  call     0x100021c0    ; [get]
+001B54DF  cmp      eax, 8
+001B54E2  je       0x101b6207
+001B54E8  mov      eax, dword ptr [0x11096e90]
+001B54ED  test     byte ptr [eax + 0xbb], 2
+001B54F4  je       0x101b550a
+001B54F6  cmp      dword ptr [eax + 0x74], 0
+001B54FA  jne      0x101b550a
+001B54FC  push     eax
+001B54FD  call     0x100ad560    ; [debug_check]
+001B5502  mov      eax, dword ptr [0x11096e90]
+001B5507  add      esp, 4
+001B550A  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B550D  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B5513  test     ecx, ecx
+001B5515  je       0x101b80fb
+001B551B  push     edi
+001B551C  call     0x100021c0    ; [get]
+001B5521  cmp      eax, 0xa
+001B5524  je       0x101b61e3
+001B552A  mov      eax, dword ptr [0x11096e90]
+001B552F  test     byte ptr [eax + 0xbb], 2
+001B5536  je       0x101b554c
+001B5538  cmp      dword ptr [eax + 0x74], 0
+001B553C  jne      0x101b554c
+001B553E  push     eax
+001B553F  call     0x100ad560    ; [debug_check]
+001B5544  mov      eax, dword ptr [0x11096e90]
+001B5549  add      esp, 4
+001B554C  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B554F  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B5555  test     ecx, ecx
+001B5557  je       0x101b80fb
+001B555D  push     edi
+001B555E  call     0x100021c0    ; [get]
+001B5563  cmp      eax, 0xb
+001B5566  je       0x101b6fb1
+001B556C  mov      eax, dword ptr [0x11096e90]
+001B5571  test     byte ptr [eax + 0xbb], 2
+001B5578  je       0x101b558e
+001B557A  cmp      dword ptr [eax + 0x74], 0
+001B557E  jne      0x101b558e
+001B5580  push     eax
+001B5581  call     0x100ad560    ; [debug_check]
+001B5586  mov      eax, dword ptr [0x11096e90]
+001B558B  add      esp, 4
+001B558E  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B5591  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B5597  test     ecx, ecx
+001B5599  je       0x101b80fb
+001B559F  push     edi
+001B55A0  call     0x100021c0    ; [get]
+001B55A5  cmp      eax, 0xc
+001B55A8  je       0x101b6fb1
+001B55AE  mov      eax, dword ptr [0x11096e90]
+001B55B3  test     byte ptr [eax + 0xbb], 2
+001B55BA  je       0x101b55d0
+001B55BC  cmp      dword ptr [eax + 0x74], 0
+001B55C0  jne      0x101b55d0
+001B55C2  push     eax
+001B55C3  call     0x100ad560    ; [debug_check]
+001B55C8  mov      eax, dword ptr [0x11096e90]
+001B55CD  add      esp, 4
+001B55D0  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B55D3  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B55D9  test     ecx, ecx
+001B55DB  je       0x101b80fb
+001B55E1  push     edi
+001B55E2  call     0x100021c0    ; [get]
+001B55E7  cmp      eax, 0xf
+001B55EA  mov      eax, dword ptr [0x11096e90]
+001B55EF  je       0x101b7b63
+001B55F5  test     byte ptr [eax + 0xbb], 2
+001B55FC  je       0x101b5612
+001B55FE  cmp      dword ptr [eax + 0x74], 0
+001B5602  jne      0x101b5612
+001B5604  push     eax
+001B5605  call     0x100ad560    ; [debug_check]
+001B560A  mov      eax, dword ptr [0x11096e90]
+001B560F  add      esp, 4
+001B5612  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B5615  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B561B  test     ecx, ecx
+001B561D  je       0x101b80fb
+001B5623  push     edi
+001B5624  call     0x100021c0    ; [get]
+001B5629  cmp      eax, 0x32
+001B562C  je       0x101b61aa
+001B5632  mov      eax, dword ptr [0x11096e90]
+001B5637  test     byte ptr [eax + 0xbb], 2
+001B563E  je       0x101b5654
+001B5640  cmp      dword ptr [eax + 0x74], 0
+001B5644  jne      0x101b5654
+001B5646  push     eax
+001B5647  call     0x100ad560    ; [debug_check]
+001B564C  mov      eax, dword ptr [0x11096e90]
+001B5651  add      esp, 4
+001B5654  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B5657  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B565D  test     ecx, ecx
+001B565F  je       0x101b80fb
+001B5665  push     edi
+001B5666  call     0x100021c0    ; [get]
+001B566B  cmp      eax, 0x33
+001B566E  je       0x101b612f
+001B5674  mov      eax, dword ptr [0x11096e90]
+001B5679  test     byte ptr [eax + 0xbb], 2
+001B5680  je       0x101b5696
+001B5682  cmp      dword ptr [eax + 0x74], 0
+001B5686  jne      0x101b5696
+001B5688  push     eax
+001B5689  call     0x100ad560    ; [debug_check]
+001B568E  mov      eax, dword ptr [0x11096e90]
+001B5693  add      esp, 4
+001B5696  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B5699  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B569F  test     ecx, ecx
+001B56A1  je       0x101b80fb
+001B56A7  push     edi
+001B56A8  call     0x100021c0    ; [get]
+001B56AD  cmp      eax, 0x34
+001B56B0  je       0x101b601e
+001B56B6  mov      eax, dword ptr [0x11096e90]
+001B56BB  test     byte ptr [eax + 0xbb], 2
+001B56C2  je       0x101b56d8
+001B56C4  cmp      dword ptr [eax + 0x74], 0
+001B56C8  jne      0x101b56d8
+001B56CA  push     eax
+001B56CB  call     0x100ad560    ; [debug_check]
+001B56D0  mov      eax, dword ptr [0x11096e90]
+001B56D5  add      esp, 4
+001B56D8  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B56DB  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B56E1  test     ecx, ecx
+001B56E3  je       0x101b80fb
+001B56E9  push     edi
+001B56EA  call     0x100021c0    ; [get]
+001B56EF  cmp      eax, 0x35
+001B56F2  je       0x101b5f8c
+001B56F8  mov      eax, dword ptr [0x11096e90]
+001B56FD  test     byte ptr [eax + 0xbb], 2
+001B5704  je       0x101b571a
+001B5706  cmp      dword ptr [eax + 0x74], 0
+001B570A  jne      0x101b571a
+001B570C  push     eax
+001B570D  call     0x100ad560    ; [debug_check]
+001B5712  mov      eax, dword ptr [0x11096e90]
+001B5717  add      esp, 4
+001B571A  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B571D  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B5723  test     ecx, ecx
+001B5725  je       0x101b80fb
+001B572B  push     edi
+001B572C  call     0x100021c0    ; [get]
+001B5731  cmp      eax, 0x36
+001B5734  je       0x101b5f36
+001B573A  mov      eax, dword ptr [0x11096e90]
+001B573F  test     byte ptr [eax + 0xbb], 2
+001B5746  je       0x101b575c
+001B5748  cmp      dword ptr [eax + 0x74], 0
+001B574C  jne      0x101b575c
+001B574E  push     eax
+001B574F  call     0x100ad560    ; [debug_check]
+001B5754  mov      eax, dword ptr [0x11096e90]
+001B5759  add      esp, 4
+001B575C  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B575F  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B5765  test     ecx, ecx
+001B5767  je       0x101b80fb
+001B576D  push     edi
+001B576E  call     0x100021c0    ; [get]
+001B5773  cmp      eax, 0x37
+001B5776  je       0x101b5e82
+001B577C  mov      eax, dword ptr [0x11096e90]
+001B5781  test     byte ptr [eax + 0xbb], 2
+001B5788  je       0x101b579e
+001B578A  cmp      dword ptr [eax + 0x74], 0
+001B578E  jne      0x101b579e
+001B5790  push     eax
+001B5791  call     0x100ad560    ; [debug_check]
+001B5796  mov      eax, dword ptr [0x11096e90]
+001B579B  add      esp, 4
+001B579E  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B57A1  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B57A7  test     ecx, ecx
+001B57A9  je       0x101b80fb
+001B57AF  push     edi
+001B57B0  call     0x100021c0    ; [get]
+001B57B5  cmp      eax, 0x38
+001B57B8  je       0x101b5e12
+001B57BE  mov      eax, dword ptr [0x11096e90]
+001B57C3  test     byte ptr [eax + 0xbb], 2
+001B57CA  je       0x101b57e0
+001B57CC  cmp      dword ptr [eax + 0x74], 0
+001B57D0  jne      0x101b57e0
+001B57D2  push     eax
+001B57D3  call     0x100ad560    ; [debug_check]
+001B57D8  mov      eax, dword ptr [0x11096e90]
+001B57DD  add      esp, 4
+001B57E0  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B57E3  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B57E9  test     ecx, ecx
+001B57EB  je       0x101b80fb
+001B57F1  push     edi
+001B57F2  call     0x100021c0    ; [get]
+001B57F7  cmp      eax, 0x39
+001B57FA  je       0x101b5dc1
+001B5800  mov      eax, dword ptr [0x11096e90]
+001B5805  test     byte ptr [eax + 0xbb], 2
+001B580C  je       0x101b5822
+001B580E  cmp      dword ptr [eax + 0x74], 0
+001B5812  jne      0x101b5822
+001B5814  push     eax
+001B5815  call     0x100ad560    ; [debug_check]
+001B581A  mov      eax, dword ptr [0x11096e90]
+001B581F  add      esp, 4
+001B5822  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B5825  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B582B  test     ecx, ecx
+001B582D  je       0x101b80fb
+001B5833  push     edi
+001B5834  call     0x100021c0    ; [get]
+001B5839  cmp      eax, 0x3a
+001B583C  je       0x101b5d9d
+001B5842  mov      eax, dword ptr [0x11096e90]
+001B5847  test     byte ptr [eax + 0xbb], 2
+001B584E  je       0x101b5864
+001B5850  cmp      dword ptr [eax + 0x74], 0
+001B5854  jne      0x101b5864
+001B5856  push     eax
+001B5857  call     0x100ad560    ; [debug_check]
+001B585C  mov      eax, dword ptr [0x11096e90]
+001B5861  add      esp, 4
+001B5864  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B5867  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B586D  test     ecx, ecx
+001B586F  je       0x101b80fb
+001B5875  push     edi
+001B5876  call     0x100021c0    ; [get]
+001B587B  cmp      eax, 0x3b
+001B587E  mov      eax, dword ptr [0x11096e90]
+001B5883  je       0x101b5d90
+001B5889  test     byte ptr [eax + 0xbb], 2
+001B5890  je       0x101b58a6
+001B5892  cmp      dword ptr [eax + 0x74], 0
+001B5896  jne      0x101b58a6
+001B5898  push     eax
+001B5899  call     0x100ad560    ; [debug_check]
+001B589E  mov      eax, dword ptr [0x11096e90]
+001B58A3  add      esp, 4
+001B58A6  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B58A9  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B58AF  test     ecx, ecx
+001B58B1  je       0x101b80fb
+001B58B7  push     edi
+001B58B8  call     0x100021c0    ; [get]
+001B58BD  cmp      eax, 0x3c
+001B58C0  je       0x101b5d36
+001B58C6  mov      eax, dword ptr [0x11096e90]
+001B58CB  test     byte ptr [eax + 0xbb], 2
+001B58D2  je       0x101b58e8
+001B58D4  cmp      dword ptr [eax + 0x74], 0
+001B58D8  jne      0x101b58e8
+001B58DA  push     eax
+001B58DB  call     0x100ad560    ; [debug_check]
+001B58E0  mov      eax, dword ptr [0x11096e90]
+001B58E5  add      esp, 4
+001B58E8  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001B58EB  mov      ecx, dword ptr [eax + 0x920]    ; HumanNowPoint
+001B58F1  test     ecx, ecx
+001B58F3  je       0x101b80fb
+001B58F9  push     edi
+001B58FA  call     0x100021c0    ; [get]

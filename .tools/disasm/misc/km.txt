@@ -1,0 +1,60 @@
+0023C7A0  mov      eax, dword ptr [ebp - 0x5ddc]
+0023C7A6  cdq      
+0023C7A7  push     edx
+0023C7A8  push     eax
+0023C7A9  mov      eax, dword ptr [ebp - 0x1960]
+0023C7AF  push     eax
+0023C7B0  call     0x1013ddc0    ; GameForm::public void Calcu(long TMoney, int TMode) { }
+0023C7B5  add      esp, 0x14
+0023C7B8  mov      ecx, dword ptr [0x11096e90]
+0023C7BE  push     ecx
+0023C7BF  call     0x10003d80    ; [static_fields]
+0023C7C4  add      esp, 4
+0023C7C7  mov      ecx, eax
+0023C7C9  call     0x10003c80    ; get_ZyuchuEnabled
+0023C7CE  mov      dword ptr [ebp - 0x1964], eax
+0023C7D4  mov      edx, dword ptr [0x11096e90]
+0023C7DA  push     edx
+0023C7DB  call     0x10003d80    ; [static_fields]
+0023C7E0  add      esp, 4
+0023C7E3  mov      ecx, eax
+0023C7E5  call     0x10003390    ; get_KikakuZyuchu
+0023C7EA  mov      dword ptr [ebp - 0x5de0], eax
+0023C7F0  mov      eax, dword ptr [ebp - 0x1964]
+0023C7F6  push     eax
+0023C7F7  call     0x10002340    ; [nullchk]
+0023C7FC  add      esp, 4
+0023C7FF  push     0
+0023C801  mov      ecx, dword ptr [ebp - 0x5de0]
+0023C807  push     ecx
+0023C808  mov      ecx, dword ptr [ebp - 0x1964]
+0023C80E  call     0x10002380    ; [set]  ZyuchuEnabled[idx]=val
+0023C813  push     0
+0023C815  mov      edx, dword ptr [0x11096e90]
+0023C81B  push     edx
+0023C81C  call     0x10003d80    ; [static_fields]
+0023C821  add      esp, 4
+0023C824  mov      ecx, eax
+0023C826  call     0x10004310    ; set_KikakuSigotoNow
+0023C82B  push     0
+0023C82D  mov      eax, dword ptr [0x11096e90]
+0023C832  push     eax
+0023C833  call     0x10003d80    ; [static_fields]
+0023C838  add      esp, 4
+0023C83B  mov      ecx, eax
+0023C83D  call     0x100042a0    ; set_KikakuMode
+0023C842  mov      ecx, dword ptr [0x11096e90]
+0023C848  push     ecx
+0023C849  call     0x10003d80    ; [static_fields]
+0023C84E  add      esp, 4
+0023C851  mov      ecx, eax
+0023C853  call     0x10002f60    ; get_InfoMode
+0023C858  mov      dword ptr [ebp - 0x1968], eax
+0023C85E  mov      edx, dword ptr [0x11096e90]
+0023C864  push     edx
+0023C865  call     0x10003d80    ; [static_fields]
+0023C86A  add      esp, 4
+0023C86D  mov      ecx, eax
+0023C86F  call     0x10002f30    ; get_InfoIndex
+0023C874  mov      dword ptr [ebp - 0x5de4], eax
+0023C87A  mov      eax, dword ptr [ebp - 0x1968]

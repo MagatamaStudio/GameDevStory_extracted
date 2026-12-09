@@ -1,0 +1,6 @@
+AddZyanru old=20 new=20
+  total diffs 0
+AddNaiyo old=81 new=81
+  total diffs 0
+AddHard old=26 new=26
+  total diffs 0

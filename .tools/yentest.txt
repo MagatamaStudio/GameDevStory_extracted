@@ -1,0 +1,81 @@
+001DCA50  push     ebp
+001DCA51  mov      ebp, esp
+001DCA53  cmp      byte ptr [0x11011f3c], 0
+001DCA5A  jne      0x101dca71
+001DCA5C  push     dword ptr [0x10b8edf0]
+001DCA62  call     0x101082a0
+001DCA67  add      esp, 4
+001DCA6A  mov      byte ptr [0x11011f3c], 1
+001DCA71  mov      eax, dword ptr [0x11096e64]
+001DCA76  test     byte ptr [eax + 0xbb], 2
+001DCA7D  je       0x101dca8e
+001DCA7F  cmp      dword ptr [eax + 0x74], 0
+001DCA83  jne      0x101dca8e
+001DCA85  push     eax
+001DCA86  call     0x100ad560    ; [debug_check]
+001DCA8B  add      esp, 4
+001DCA8E  push     0
+001DCA90  push     1
+001DCA92  push     dword ptr [ebp + 0x10]
+001DCA95  push     dword ptr [ebp + 0xc]
+001DCA98  push     dword ptr [ebp + 8]
+001DCA9B  call     0x101dcb10    ; MyFormBase::public static string YEN(string text, long value, bool comma) { }
+001DCAA0  add      esp, 0x14
+001DCAA3  pop      ebp
+001DCAA4  ret      
+001DCAB0  push     ebp
+001DCAB1  mov      ebp, esp
+001DCAB3  cmp      byte ptr [0x11011f3e], 0
+001DCABA  jne      0x101dcad1
+001DCABC  push     dword ptr [0x10b8edf4]
+001DCAC2  call     0x101082a0
+001DCAC7  add      esp, 4
+001DCACA  mov      byte ptr [0x11011f3e], 1
+001DCAD1  mov      eax, dword ptr [0x11096e64]
+001DCAD6  test     byte ptr [eax + 0xbb], 2
+001DCADD  je       0x101dcaee
+001DCADF  cmp      dword ptr [eax + 0x74], 0
+001DCAE3  jne      0x101dcaee
+001DCAE5  push     eax
+001DCAE6  call     0x100ad560    ; [debug_check]
+001DCAEB  add      esp, 4
+001DCAEE  push     0
+001DCAF0  push     1
+001DCAF2  push     dword ptr [ebp + 0xc]
+001DCAF5  push     dword ptr [ebp + 8]
+001DCAF8  push     dword ptr [0x1109e300]
+001DCAFE  call     0x101dcb10    ; MyFormBase::public static string YEN(string text, long value, bool comma) { }
+001DCB03  add      esp, 0x14
+001DCB06  pop      ebp
+001DCB07  ret      
+001DCB10  push     ebp
+001DCB11  mov      ebp, esp
+001DCB13  sub      esp, 0x18
+001DCB16  cmp      byte ptr [0x11011f3f], 0
+001DCB1D  jne      0x101dcb34
+001DCB1F  push     dword ptr [0x10b8edfc]
+001DCB25  call     0x101082a0
+001DCB2A  add      esp, 4
+001DCB2D  mov      byte ptr [0x11011f3f], 1
+001DCB34  mov      eax, dword ptr [0x110990f0]
+001DCB39  test     byte ptr [eax + 0xbb], 2
+001DCB40  je       0x101dcb51
+001DCB42  cmp      dword ptr [eax + 0x74], 0
+001DCB46  jne      0x101dcb51
+001DCB48  push     eax
+001DCB49  call     0x100ad560    ; [debug_check]
+001DCB4E  add      esp, 4
+001DCB51  push     ebx
+001DCB52  push     esi
+001DCB53  push     edi
+001DCB54  push     0
+001DCB56  call     0x10290840    ; Language::public static string GetLanguageCode() { }
+001DCB5B  push     0
+001DCB5D  push     dword ptr [0x11096e14]
+001DCB63  push     eax
+001DCB64  call     0x1052b380    ; String::public static bool op_Inequality(string a, string b) { }
+001DCB69  mov      esi, dword ptr [ebp + 8]
+001DCB6C  add      esp, 0x10
+001DCB6F  test     al, al
+001DCB71  je       0x101dcd84
+001DCB77  mov      eax, dword ptr [0x110990f0]

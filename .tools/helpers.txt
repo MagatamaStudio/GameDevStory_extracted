@@ -1,0 +1,171 @@
+== GetValue 0x21c0
+000021C0  push     ebp
+000021C1  mov      ebp, esp
+000021C3  mov      eax, dword ptr [ebp + 8]
+000021C6  cmp      eax, dword ptr [ecx + 0xc]
+000021C9  jae      0x100021d3
+000021CB  mov      eax, dword ptr [ecx + eax*4 + 0x10]
+000021CF  pop      ebp
+000021D0  ret      4
+000021D3  push     0
+000021D5  call     0x10108210
+000021DA  push     eax
+000021DB  call     0x101083e0
+000021E0  int3     
+000021E1  int3     
+000021E2  int3     
+000021E3  int3     
+000021E4  int3     
+000021E5  int3     
+000021E6  int3     
+000021E7  int3     
+000021E8  int3     
+000021E9  int3     
+000021EA  int3     
+000021EB  int3     
+000021EC  int3     
+000021ED  int3     
+000021EE  int3     
+000021EF  int3     
+000021F0  push     ebp
+000021F1  mov      ebp, esp
+000021F3  mov      eax, dword ptr [ebp + 8]
+000021F6  cmp      eax, dword ptr [ecx + 0xc]
+000021F9  jae      0x10002204
+000021FB  mov      ax, word ptr [ecx + eax*2 + 0x10]
+00002200  pop      ebp
+00002201  ret      4
+00002204  push     0
+00002206  call     0x10108210
+0000220B  push     eax
+== SetValue 0x2380
+00002380  push     ebp
+00002381  mov      ebp, esp
+00002383  mov      edx, dword ptr [ebp + 8]
+00002386  cmp      edx, dword ptr [ecx + 0xc]
+00002389  jae      0x10002396
+0000238B  mov      eax, dword ptr [ebp + 0xc]
+0000238E  mov      dword ptr [ecx + edx*4 + 0x10], eax
+00002392  pop      ebp
+00002393  ret      8
+00002396  push     0
+00002398  call     0x10108210
+0000239D  push     eax
+0000239E  call     0x101083e0
+000023A3  int3     
+000023A4  int3     
+000023A5  int3     
+000023A6  int3     
+000023A7  int3     
+000023A8  int3     
+000023A9  int3     
+000023AA  int3     
+000023AB  int3     
+000023AC  int3     
+000023AD  int3     
+000023AE  int3     
+000023AF  int3     
+000023B0  push     ebp
+000023B1  mov      ebp, esp
+000023B3  mov      edx, dword ptr [ebp + 8]
+000023B6  cmp      edx, dword ptr [ecx + 0xc]
+000023B9  jae      0x100023c8
+000023BB  mov      ax, word ptr [ebp + 0xc]
+000023BF  mov      word ptr [ecx + edx*2 + 0x10], ax
+000023C4  pop      ebp
+000023C5  ret      8
+000023C8  push     0
+000023CA  call     0x10108210
+000023CF  push     eax
+== GetAddr 0x2160
+00002160  push     ebp
+00002161  mov      ebp, esp
+00002163  mov      eax, dword ptr [ebp + 8]
+00002166  cmp      eax, dword ptr [ecx + 0xc]
+00002169  jae      0x10002175
+0000216B  add      eax, 4
+0000216E  lea      eax, [ecx + eax*4]
+00002171  pop      ebp
+00002172  ret      4
+00002175  push     0
+00002177  call     0x10108210
+0000217C  push     eax
+0000217D  call     0x101083e0
+00002182  int3     
+00002183  int3     
+00002184  int3     
+00002185  int3     
+00002186  int3     
+00002187  int3     
+00002188  int3     
+00002189  int3     
+0000218A  int3     
+0000218B  int3     
+0000218C  int3     
+0000218D  int3     
+0000218E  int3     
+0000218F  int3     
+00002190  push     ebp
+00002191  mov      ebp, esp
+00002193  mov      eax, dword ptr [ebp + 8]
+00002196  cmp      eax, dword ptr [ecx + 0xc]
+00002199  jae      0x100021a3
+0000219B  mov      al, byte ptr [eax + ecx + 0x10]
+0000219F  pop      ebp
+000021A0  ret      4
+000021A3  push     0
+000021A5  call     0x10108210
+000021AA  push     eax
+000021AB  call     0x101083e0
+000021B0  int3     
+000021B1  int3     
+000021B2  int3     
+000021B3  int3     
+000021B4  int3     
+000021B5  int3     
+000021B6  int3     
+000021B7  int3     
+000021B8  int3     
+000021B9  int3     
+000021BA  int3     
+000021BB  int3     
+000021BC  int3     
+000021BD  int3     
+000021BE  int3     
+000021BF  int3     
+== Rndm 0x1bab20
+001BAB20  push     ebp
+001BAB21  mov      ebp, esp
+001BAB23  cmp      byte ptr [0x11011edb], 0
+001BAB2A  jne      0x101bab41
+001BAB2C  push     dword ptr [0x10babea8]
+001BAB32  call     0x101082a0
+001BAB37  add      esp, 4
+001BAB3A  mov      byte ptr [0x11011edb], 1
+001BAB41  mov      eax, dword ptr [0x11096e90]
+001BAB46  test     byte ptr [eax + 0xbb], 2
+001BAB4D  je       0x101bab63
+001BAB4F  cmp      dword ptr [eax + 0x74], 0
+001BAB53  jne      0x101bab63
+001BAB55  push     eax
+001BAB56  call     0x100ad560
+001BAB5B  mov      eax, dword ptr [0x11096e90]
+001BAB60  add      esp, 4
+001BAB63  mov      eax, dword ptr [eax + 0x5c]
+001BAB66  mov      eax, dword ptr [eax + 0xa50]
+001BAB6C  test     eax, eax
+001BAB6E  je       0x101bab89
+001BAB70  push     0
+001BAB72  push     eax
+001BAB73  call     0x1036bb60
+001BAB78  cdq      
+001BAB79  idiv     dword ptr [ebp + 0xc]
+001BAB7C  push     0
+001BAB7E  push     edx
+001BAB7F  call     0x106245a0
+001BAB84  add      esp, 0x10
+001BAB87  pop      ebp
+001BAB88  ret      
+001BAB89  jmp      0x10108410
+001BAB8E  int3     
+001BAB8F  int3     

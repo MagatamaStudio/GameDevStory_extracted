@@ -1,0 +1,233 @@
+0014AAA4  mov      eax, dword ptr [0x11096e90]
+0014AAA9  test     byte ptr [eax + 0xbb], 2
+0014AAB0  je       0x1014aac6
+0014AAB2  cmp      dword ptr [eax + 0x74], 0
+0014AAB6  jne      0x1014aac6
+0014AAB8  push     eax
+0014AAB9  call     0x100ad560    ; [debug_check]
+0014AABE  mov      eax, dword ptr [0x11096e90]
+0014AAC3  add      esp, 4
+0014AAC6  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014AAC9  xor      esi, esi
+0014AACB  mov      dword ptr [eax + 0xa88], 0    ; StatusX =
+0014AAD5  mov      eax, dword ptr [0x11096e90]
+0014AADA  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014AADD  mov      dword ptr [eax + 0xa8c], 0    ; StatusY =
+0014AAE7  mov      eax, dword ptr [0x11096e90]
+0014AAEC  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014AAEF  mov      dword ptr [eax + 0xb10], 0    ; FormX =
+0014AAF9  mov      eax, dword ptr [0x11096e90]
+0014AAFE  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014AB01  mov      dword ptr [eax + 0xb14], 0    ; FormY =
+0014AB0B  mov      eax, dword ptr [0x11096e90]
+0014AB10  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014AB13  mov      dword ptr [eax + 0x870], 0    ; HardListMax =
+0014AB1D  nop      dword ptr [eax]    ; MaxExpansionLength
+0014AB20  mov      ecx, dword ptr [0x11096e90]
+0014AB26  test     byte ptr [ecx + 0xbb], 2
+0014AB2D  je       0x1014ab44
+0014AB2F  cmp      dword ptr [ecx + 0x74], 0
+0014AB33  jne      0x1014ab44
+0014AB35  push     ecx
+0014AB36  call     0x100ad560    ; [debug_check]
+0014AB3B  mov      ecx, dword ptr [0x11096e90]
+0014AB41  add      esp, 4
+0014AB44  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014AB47  cmp      esi, dword ptr [eax + 0x84c]    ; HardMax
+0014AB4D  jge      0x1014abdd
+0014AB53  test     byte ptr [ecx + 0xbb], 2
+0014AB5A  je       0x1014ab71
+0014AB5C  cmp      dword ptr [ecx + 0x74], 0
+0014AB60  jne      0x1014ab71
+0014AB62  push     ecx
+0014AB63  call     0x100ad560    ; [debug_check]
+0014AB68  mov      ecx, dword ptr [0x11096e90]
+0014AB6E  add      esp, 4
+0014AB71  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014AB74  mov      ecx, dword ptr [eax + 0x86c]    ; HardEnabled
+0014AB7A  test     ecx, ecx
+0014AB7C  je       0x1014b5e0
+0014AB82  push     esi
+0014AB83  call     0x100021c0    ; [get]
+0014AB88  cmp      eax, 2
+0014AB8B  jne      0x1014abd7
+0014AB8D  mov      edx, dword ptr [0x11096e90]
+0014AB93  test     byte ptr [edx + 0xbb], al
+0014AB99  je       0x1014abb0
+0014AB9B  cmp      dword ptr [edx + 0x74], 0
+0014AB9F  jne      0x1014abb0
+0014ABA1  push     edx
+0014ABA2  call     0x100ad560    ; [debug_check]
+0014ABA7  mov      edx, dword ptr [0x11096e90]
+0014ABAD  add      esp, 4
+0014ABB0  mov      edx, dword ptr [edx + 0x5c]    ; static_fields_base
+0014ABB3  mov      edi, dword ptr [edx + 0x870]    ; HardListMax
+0014ABB9  mov      ecx, dword ptr [edx + 0x874]    ; HardList
+0014ABBF  lea      eax, [edi + 1]
+0014ABC2  mov      dword ptr [edx + 0x870], eax    ; HardListMax =
+0014ABC8  test     ecx, ecx
+0014ABCA  je       0x1014b5e0
+0014ABD0  push     esi
+0014ABD1  push     edi
+0014ABD2  call     0x10002380    ; [set]  HardList[idx]=val
+0014ABD7  inc      esi
+0014ABD8  jmp      0x1014ab20
+0014ABDD  xor      ebx, ebx
+0014ABDF  mov      dword ptr [ebp + 0xc], ebx
+0014ABE2  test     byte ptr [ecx + 0xbb], 2
+0014ABE9  je       0x1014ac00
+0014ABEB  cmp      dword ptr [ecx + 0x74], 0
+0014ABEF  jne      0x1014ac00
+0014ABF1  push     ecx
+0014ABF2  call     0x100ad560    ; [debug_check]
+0014ABF7  mov      ecx, dword ptr [0x11096e90]
+0014ABFD  add      esp, 4
+0014AC00  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014AC03  cmp      ebx, dword ptr [eax + 0x870]    ; HardListMax
+0014AC09  jge      0x1014ad4f
+0014AC0F  mov      esi, ebx
+0014AC11  test     ebx, ebx
+0014AC13  jle      0x1014ad49
+0014AC19  nop      dword ptr [eax]    ; MaxExpansionLength
+0014AC20  test     byte ptr [ecx + 0xbb], 2
+0014AC27  je       0x1014ac3e
+0014AC29  cmp      dword ptr [ecx + 0x74], 0
+0014AC2D  jne      0x1014ac3e
+0014AC2F  push     ecx
+0014AC30  call     0x100ad560    ; [debug_check]
+0014AC35  mov      ecx, dword ptr [0x11096e90]
+0014AC3B  add      esp, 4
+0014AC3E  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014AC41  mov      ecx, dword ptr [eax + 0x874]    ; HardList
+0014AC47  mov      edi, dword ptr [eax + 0x894]    ; HardSyukka
+0014AC4D  test     ecx, ecx
+0014AC4F  je       0x1014b5e0
+0014AC55  push     esi
+0014AC56  call     0x100021c0    ; [get]
+0014AC5B  test     edi, edi
+0014AC5D  je       0x1014b5e0
+0014AC63  push     eax
+0014AC64  mov      ecx, edi
+0014AC66  call     0x100021c0    ; [get]
+0014AC6B  mov      ecx, dword ptr [0x11096e90]
+0014AC71  mov      dword ptr [ebp - 4], eax
+0014AC74  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014AC77  mov      ebx, dword ptr [ecx + 0x894]    ; HardSyukka
+0014AC7D  mov      ecx, dword ptr [ecx + 0x874]    ; HardList
+0014AC83  test     ecx, ecx
+0014AC85  je       0x1014b5e0
+0014AC8B  lea      edi, [esi - 1]
+0014AC8E  push     edi
+0014AC8F  call     0x100021c0    ; [get]
+0014AC94  test     ebx, ebx
+0014AC96  je       0x1014b5e0
+0014AC9C  push     eax
+0014AC9D  mov      ecx, ebx
+0014AC9F  call     0x100021c0    ; [get]
+0014ACA4  cmp      dword ptr [ebp - 4], eax
+0014ACA7  jle      0x1014ad40
+0014ACAD  mov      eax, dword ptr [0x11096e90]
+0014ACB2  test     byte ptr [eax + 0xbb], 2
+0014ACB9  je       0x1014accf
+0014ACBB  cmp      dword ptr [eax + 0x74], 0
+0014ACBF  jne      0x1014accf
+0014ACC1  push     eax
+0014ACC2  call     0x100ad560    ; [debug_check]
+0014ACC7  mov      eax, dword ptr [0x11096e90]
+0014ACCC  add      esp, 4
+0014ACCF  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014ACD2  mov      ecx, dword ptr [eax + 0x874]    ; HardList
+0014ACD8  test     ecx, ecx
+0014ACDA  je       0x1014b5e0
+0014ACE0  push     edi
+0014ACE1  call     0x100021c0    ; [get]
+0014ACE6  mov      ecx, dword ptr [0x11096e90]
+0014ACEC  mov      dword ptr [ebp - 4], eax
+0014ACEF  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014ACF2  mov      ebx, dword ptr [ecx + 0x874]    ; HardList
+0014ACF8  test     ebx, ebx
+0014ACFA  je       0x1014b5e0
+0014AD00  push     esi
+0014AD01  mov      ecx, ebx
+0014AD03  call     0x100021c0    ; [get]
+0014AD08  push     eax
+0014AD09  push     edi
+0014AD0A  mov      ecx, ebx
+0014AD0C  call     0x10002380    ; [set]
+0014AD11  mov      eax, dword ptr [0x11096e90]
+0014AD16  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014AD19  mov      ecx, dword ptr [eax + 0x874]    ; HardList
+0014AD1F  test     ecx, ecx
+0014AD21  je       0x1014b5e0
+0014AD27  push     dword ptr [ebp - 4]
+0014AD2A  push     esi
+0014AD2B  call     0x10002380    ; [set]  HardList[idx]=val
+0014AD30  dec      esi
+0014AD31  test     esi, esi
+0014AD33  jle      0x1014ad40
+0014AD35  mov      ecx, dword ptr [0x11096e90]
+0014AD3B  jmp      0x1014ac20
+0014AD40  mov      ecx, dword ptr [0x11096e90]
+0014AD46  mov      ebx, dword ptr [ebp + 0xc]
+0014AD49  inc      ebx
+0014AD4A  jmp      0x1014abdf
+0014AD4F  test     byte ptr [ecx + 0xbb], 2
+0014AD56  je       0x1014ad6d
+0014AD58  cmp      dword ptr [ecx + 0x74], 0
+0014AD5C  jne      0x1014ad6d
+0014AD5E  push     ecx
+0014AD5F  call     0x100ad560    ; [debug_check]
+0014AD64  mov      ecx, dword ptr [0x11096e90]
+0014AD6A  add      esp, 4
+0014AD6D  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014AD70  xor      esi, esi
+0014AD72  mov      dword ptr [eax + 0x500], 0    ; BestListMax =
+0014AD7C  nop      dword ptr [eax]    ; MaxExpansionLength
+0014AD80  mov      eax, dword ptr [0x11096e90]
+0014AD85  test     byte ptr [eax + 0xbb], 2
+0014AD8C  je       0x1014ada2
+0014AD8E  cmp      dword ptr [eax + 0x74], 0
+0014AD92  jne      0x1014ada2
+0014AD94  push     eax
+0014AD95  call     0x100ad560    ; [debug_check]
+0014AD9A  mov      eax, dword ptr [0x11096e90]
+0014AD9F  add      esp, 4
+0014ADA2  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014ADA5  mov      ecx, dword ptr [eax + 0x50c]    ; KaishaBestProject
+0014ADAB  test     ecx, ecx
+0014ADAD  je       0x1014b5e0
+0014ADB3  push     esi
+0014ADB4  call     0x100021c0    ; [get]
+0014ADB9  cmp      eax, -1
+0014ADBC  je       0x1014adef
+0014ADBE  mov      eax, dword ptr [0x11096e90]
+0014ADC3  test     byte ptr [eax + 0xbb], 2
+0014ADCA  je       0x1014ade0
+0014ADCC  cmp      dword ptr [eax + 0x74], 0
+0014ADD0  jne      0x1014ade0
+0014ADD2  push     eax
+0014ADD3  call     0x100ad560    ; [debug_check]
+0014ADD8  mov      eax, dword ptr [0x11096e90]
+0014ADDD  add      esp, 4
+0014ADE0  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014ADE3  inc      esi
+0014ADE4  inc      dword ptr [eax + 0x500]    ; BestListMax
+0014ADEA  cmp      esi, 0xa
+0014ADED  jl       0x1014ad80
+0014ADEF  mov      eax, dword ptr [0x11096e90]
+0014ADF4  test     byte ptr [eax + 0xbb], 2
+0014ADFB  je       0x1014ae11
+0014ADFD  cmp      dword ptr [eax + 0x74], 0
+0014AE01  jne      0x1014ae11
+0014AE03  push     eax
+0014AE04  call     0x100ad560    ; [debug_check]
+0014AE09  mov      eax, dword ptr [0x11096e90]
+0014AE0E  add      esp, 4
+0014AE11  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014AE14  pop      edi
+0014AE15  pop      esi
+0014AE16  pop      ebx
+0014AE17  mov      dword ptr [eax + 0xaf4], 0x20    ; ModeForm =
+0014AE21  mov      esp, ebp
+0014AE23  pop      ebp
+0014AE24  ret      

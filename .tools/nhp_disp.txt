@@ -1,0 +1,384 @@
+
+=== HIT MEM disp=5AC base=ecx @ 0013E472  mov     esi, dword ptr [ecx + 0x5ac]
+    at public void CallBallEnd(int t, int TMode) { } (+0x342)
+  | 0013E45F  push    eax
+  | 0013E460  mov     ecx, esi
+  | 0013E462  call    0x100021c0
+  | 0013E467  mov     ecx, dword ptr [0x11096e90]
+  | 0013E46D  mov     edi, eax
+  | 0013E46F  mov     ecx, dword ptr [ecx + 0x5c]
+  > 0013E472  mov     esi, dword ptr [ecx + 0x5ac]
+  + 0013E478  mov     ecx, dword ptr [ecx + 0x944]
+  + 0013E47E  test    ecx, ecx
+  + 0013E480  je      0x1013ea09
+  + 0013E486  push    ebx
+  + 0013E487  call    0x100021c0
+  + 0013E48C  test    esi, esi
+
+=== HIT MEM disp=5AC base=ecx @ 0013E4EE  mov     edi, dword ptr [ecx + 0x5ac]
+    at public void CallBallEnd(int t, int TMode) { } (+0x3be)
+  | 0013E4D7  je      0x1013ea09
+  | 0013E4DD  push    ebx
+  | 0013E4DE  call    0x100021c0
+  | 0013E4E3  mov     ecx, dword ptr [0x11096e90]
+  | 0013E4E9  mov     ebx, eax
+  | 0013E4EB  mov     ecx, dword ptr [ecx + 0x5c]
+  > 0013E4EE  mov     edi, dword ptr [ecx + 0x5ac]
+  + 0013E4F4  mov     ecx, dword ptr [ecx + 0x944]
+  + 0013E4FA  test    ecx, ecx
+  + 0013E4FC  je      0x1013ea09
+  + 0013E502  push    dword ptr [ebp + 0xc]
+  + 0013E505  call    0x100021c0
+  + 0013E50A  test    edi, edi
+
+=== HIT MEM disp=5AC base=eax @ 00144457  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0x787)
+  | 00144443  jne     0x10144454
+  | 00144445  push    ecx
+  | 00144446  call    0x100ad560
+  | 0014444B  mov     ecx, dword ptr [0x11096e90]
+  | 00144451  add     esp, 4
+  | 00144454  mov     eax, dword ptr [ecx + 0x5c]
+  > 00144457  mov     ecx, dword ptr [eax + 0x5ac]
+  + 0014445D  test    ecx, ecx
+  + 0014445F  je      0x1014b5e0
+  + 00144465  push    0
+  + 00144467  push    esi
+  + 00144468  call    0x10002380
+  + 0014446D  inc     esi
+
+=== HIT MEM disp=5AC base=eax @ 001444A6  mov     esi, dword ptr [eax + 0x5ac]
+    at public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0x7d6)
+  | 0014448F  push    eax
+  | 00144490  call    0x100ad560
+  | 00144495  mov     eax, dword ptr [0x11096e90]
+  | 0014449A  add     esp, 4
+  | 0014449D  mov     eax, dword ptr [eax + 0x5c]
+  | 001444A0  mov     ecx, dword ptr [eax + 0x534]
+  > 001444A6  mov     esi, dword ptr [eax + 0x5ac]
+  + 001444AC  test    ecx, ecx
+  + 001444AE  je      0x1014b5e0
+  + 001444B4  push    dword ptr [eax + 0x578]
+  + 001444BA  call    0x100021c0
+  + 001444BF  mov     ecx, dword ptr [0x11096e90]
+  + 001444C5  mov     ebx, eax
+
+=== HIT MEM disp=5AC base=eax @ 0014452B  mov     esi, dword ptr [eax + 0x5ac]
+    at public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0x85b)
+  | 00144515  push    eax
+  | 00144516  push    1
+  | 00144518  call    0x10002380
+  | 0014451D  mov     eax, dword ptr [0x11096e90]
+  | 00144522  mov     eax, dword ptr [eax + 0x5c]
+  | 00144525  mov     ecx, dword ptr [eax + 0x534]
+  > 0014452B  mov     esi, dword ptr [eax + 0x5ac]
+  + 00144531  test    ecx, ecx
+  + 00144533  je      0x1014b5e0
+  + 00144539  push    dword ptr [eax + 0x578]
+  + 0014453F  call    0x100021c0
+  + 00144544  mov     ecx, dword ptr [0x11096e90]
+  + 0014454A  mov     ebx, eax
+
+=== HIT MEM disp=5AC base=eax @ 00144798  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0xac8)
+  | 00144784  jne     0x10144795
+  | 00144786  push    ecx
+  | 00144787  call    0x100ad560
+  | 0014478C  mov     ecx, dword ptr [0x11096e90]
+  | 00144792  add     esp, 4
+  | 00144795  mov     eax, dword ptr [ecx + 0x5c]
+  > 00144798  mov     ecx, dword ptr [eax + 0x5ac]
+  + 0014479E  test    ecx, ecx
+  + 001447A0  je      0x1014b5e0
+  + 001447A6  push    0
+  + 001447A8  push    esi
+  + 001447A9  call    0x10002380
+  + 001447AE  inc     esi
+
+=== HIT MEM disp=5AC base=eax @ 001447E7  mov     esi, dword ptr [eax + 0x5ac]
+    at public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0xb17)
+  | 001447D0  push    eax
+  | 001447D1  call    0x100ad560
+  | 001447D6  mov     eax, dword ptr [0x11096e90]
+  | 001447DB  add     esp, 4
+  | 001447DE  mov     eax, dword ptr [eax + 0x5c]
+  | 001447E1  mov     ecx, dword ptr [eax + 0x534]
+  > 001447E7  mov     esi, dword ptr [eax + 0x5ac]
+  + 001447ED  test    ecx, ecx
+  + 001447EF  je      0x1014b5e0
+  + 001447F5  push    dword ptr [eax + 0x578]
+  + 001447FB  call    0x100021c0
+  + 00144800  mov     ecx, dword ptr [0x11096e90]
+  + 00144806  mov     ebx, eax
+
+=== HIT MEM disp=5AC base=eax @ 0014486C  mov     esi, dword ptr [eax + 0x5ac]
+    at public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0xb9c)
+  | 00144856  push    eax
+  | 00144857  push    0
+  | 00144859  call    0x10002380
+  | 0014485E  mov     eax, dword ptr [0x11096e90]
+  | 00144863  mov     eax, dword ptr [eax + 0x5c]
+  | 00144866  mov     ecx, dword ptr [eax + 0x534]
+  > 0014486C  mov     esi, dword ptr [eax + 0x5ac]
+  + 00144872  test    ecx, ecx
+  + 00144874  je      0x1014b5e0
+  + 0014487A  push    dword ptr [eax + 0x578]
+  + 00144880  call    0x100021c0
+  + 00144885  mov     ecx, dword ptr [0x11096e90]
+  + 0014488B  mov     ebx, eax
+
+=== HIT MEM disp=5AC base=eax @ 001502E5  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void DoEvent() { } (+0x49b5)
+  | 001502D2  jne     0x101502e2
+  | 001502D4  push    eax
+  | 001502D5  call    0x100ad560
+  | 001502DA  mov     eax, dword ptr [0x11096e90]
+  | 001502DF  add     esp, 4
+  | 001502E2  mov     eax, dword ptr [eax + 0x5c]
+  > 001502E5  mov     ecx, dword ptr [eax + 0x5ac]
+  + 001502EB  test    ecx, ecx
+  + 001502ED  je      0x1015cf67
+  + 001502F3  push    esi
+  + 001502F4  call    0x100021c0
+  + 001502F9  mov     edi, eax
+  + 001502FB  mov     eax, dword ptr [0x11096e90]
+
+=== HIT MEM disp=5AC base=eax @ 00166D37  mov     eax, dword ptr [eax + 0x5ac]
+    at public void LoadGameData(int id) { } (+0x1457)
+  | 00166D23  jne     0x10166d34
+  | 00166D25  push    ecx
+  | 00166D26  call    0x100ad560
+  | 00166D2B  mov     ecx, dword ptr [0x11096e90]
+  | 00166D31  add     esp, 4
+  | 00166D34  mov     eax, dword ptr [ecx + 0x5c]
+  > 00166D37  mov     eax, dword ptr [eax + 0x5ac]
+  + 00166D3D  test    eax, eax
+  + 00166D3F  je      0x101694c4
+  + 00166D45  cmp     edi, dword ptr [eax + 0xc]
+  + 00166D48  jge     0x10166d90
+  + 00166D4A  test    byte ptr [ecx + 0xbb], 2
+  + 00166D51  je      0x10166d68
+
+=== HIT MEM disp=5AC base=eax @ 00166D6E  mov     ebx, dword ptr [eax + 0x5ac]
+    at public void LoadGameData(int id) { } (+0x148e)
+  | 00166D5A  call    0x100ad560
+  | 00166D5F  mov     ecx, dword ptr [0x11096e90]
+  | 00166D65  add     esp, 4
+  | 00166D68  mov     eax, dword ptr [ecx + 0x5c]
+  | 00166D6B  push    0
+  | 00166D6D  push    esi
+  > 00166D6E  mov     ebx, dword ptr [eax + 0x5ac]
+  + 00166D74  call    0x106217c0
+  + 00166D79  add     esp, 8
+  + 00166D7C  test    ebx, ebx
+  + 00166D7E  je      0x101694c4
+  + 00166D84  push    eax
+  + 00166D85  push    edi
+
+=== HIT MEM disp=5AC base=eax @ 001BBE87  mov     eax, dword ptr [eax + 0x5ac]
+    at public void SaveGameData(int id) { } (+0x12f7)
+  | 001BBE73  jne     0x101bbe84
+  | 001BBE75  push    ecx
+  | 001BBE76  call    0x100ad560
+  | 001BBE7B  mov     ecx, dword ptr [0x11096e90]
+  | 001BBE81  add     esp, 4
+  | 001BBE84  mov     eax, dword ptr [ecx + 0x5c]
+  > 001BBE87  mov     eax, dword ptr [eax + 0x5ac]
+  + 001BBE8D  test    eax, eax
+  + 001BBE8F  je      0x101be383
+  + 001BBE95  cmp     edi, dword ptr [eax + 0xc]
+  + 001BBE98  jge     0x101bbede
+  + 001BBE9A  test    byte ptr [ecx + 0xbb], 2
+  + 001BBEA1  je      0x101bbeb8
+
+=== HIT MEM disp=5AC base=eax @ 001BBEBB  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void SaveGameData(int id) { } (+0x132b)
+  | 001BBEA7  jne     0x101bbeb8
+  | 001BBEA9  push    ecx
+  | 001BBEAA  call    0x100ad560
+  | 001BBEAF  mov     ecx, dword ptr [0x11096e90]
+  | 001BBEB5  add     esp, 4
+  | 001BBEB8  mov     eax, dword ptr [ecx + 0x5c]
+  > 001BBEBB  mov     ecx, dword ptr [eax + 0x5ac]
+  + 001BBEC1  test    ecx, ecx
+  + 001BBEC3  je      0x101be383
+  + 001BBEC9  push    edi
+  + 001BBECA  call    0x100021c0
+  + 001BBECF  push    0
+  + 001BBED1  push    eax
+
+=== HIT MEM disp=5AC base=ecx @ 001CA6AF  mov     dword ptr [ecx + 0x5ac], eax
+    at private static void .cctor() { } (+0x429f)
+  | 001CA68E  mov     eax, dword ptr [eax + 0x5c]
+  | 001CA691  mov     dword ptr [eax + 0x588], 1
+  | 001CA69B  push    dword ptr [0x1109d2e4]
+  | 001CA6A1  call    0x100acab0
+  | 001CA6A6  mov     ecx, dword ptr [0x11096e90]
+  | 001CA6AC  mov     ecx, dword ptr [ecx + 0x5c]
+  > 001CA6AF  mov     dword ptr [ecx + 0x5ac], eax
+  + 001CA6B5  push    0x14
+  + 001CA6B7  push    dword ptr [0x1109d2e4]
+  + 001CA6BD  call    0x100acab0
+  + 001CA6C2  mov     ecx, dword ptr [0x11096e90]
+  + 001CA6C8  push    0x14
+  + 001CA6CA  mov     ecx, dword ptr [ecx + 0x5c]
+
+=== HIT MEM disp=5AC base=eax @ 001D3E15  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void _draw(Graphics g) { } (+0x59e5)
+  | 001D3E02  jne     0x101d3e12
+  | 001D3E04  push    eax
+  | 001D3E05  call    0x100ad560
+  | 001D3E0A  mov     eax, dword ptr [0x11096e90]
+  | 001D3E0F  add     esp, 4
+  | 001D3E12  mov     eax, dword ptr [eax + 0x5c]
+  > 001D3E15  mov     ecx, dword ptr [eax + 0x5ac]
+  + 001D3E1B  test    ecx, ecx
+  + 001D3E1D  je      0x101d807e
+  + 001D3E23  push    esi
+  + 001D3E24  call    0x100021c0
+  + 001D3E29  test    eax, eax
+  + 001D3E2B  jle     0x101d4492
+
+=== HIT MEM disp=5AC base=eax @ 001D412B  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void _draw(Graphics g) { } (+0x5cfb)
+  | 001D4118  jne     0x101d4128
+  | 001D411A  push    eax
+  | 001D411B  call    0x100ad560
+  | 001D4120  mov     eax, dword ptr [0x11096e90]
+  | 001D4125  add     esp, 4
+  | 001D4128  mov     eax, dword ptr [eax + 0x5c]
+  > 001D412B  mov     ecx, dword ptr [eax + 0x5ac]
+  + 001D4131  test    ecx, ecx
+  + 001D4133  je      0x101d807e
+  + 001D4139  push    esi
+  + 001D413A  call    0x100021c0
+  + 001D413F  mov     dword ptr [ebp - 0x40], eax
+  + 001D4142  lea     eax, [ebp - 0x40]
+
+=== HIT MEM disp=5AC base=ecx @ 001D4176  mov     ecx, dword ptr [ecx + 0x5ac]
+    at public void _draw(Graphics g) { } (+0x5d46)
+  | 001D415C  call    0x103b61f0
+  | 001D4161  mov     ecx, dword ptr [0x11096e90]
+  | 001D4167  add     esp, 0x18
+  | 001D416A  mov     dword ptr [ebp - 0x14], eax
+  | 001D416D  mov     ecx, dword ptr [ecx + 0x5c]
+  | 001D4170  mov     eax, dword ptr [ecx + 0xac4]
+  > 001D4176  mov     ecx, dword ptr [ecx + 0x5ac]
+  + 001D417C  mov     dword ptr [ebp - 0x10], eax
+  + 001D417F  test    ecx, ecx
+  + 001D4181  je      0x101d807e
+  + 001D4187  push    esi
+  + 001D4188  call    0x100021c0
+  + 001D418D  mov     ecx, eax
+
+=== HIT MEM disp=5AC base=eax @ 001D41DA  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void _draw(Graphics g) { } (+0x5daa)
+  | 001D41C8  push    ebx
+  | 001D41C9  push    edi
+  | 001D41CA  call    0x1015ebf0
+  | 001D41CF  mov     eax, dword ptr [0x11096e90]
+  | 001D41D4  add     esp, 0x28
+  | 001D41D7  mov     eax, dword ptr [eax + 0x5c]
+  > 001D41DA  mov     ecx, dword ptr [eax + 0x5ac]
+  + 001D41E0  test    ecx, ecx
+  + 001D41E2  je      0x101d807e
+  + 001D41E8  push    esi
+  + 001D41E9  call    0x100021c0
+  + 001D41EE  cmp     eax, 0xa
+  + 001D41F1  jl      0x101d427f
+
+=== HIT MEM disp=5AC base=eax @ 001D4225  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void _draw(Graphics g) { } (+0x5df5)
+  | 001D420C  call    0x100ad560
+  | 001D4211  mov     eax, dword ptr [0x11096e90]
+  | 001D4216  add     esp, 4
+  | 001D4219  mov     eax, dword ptr [eax + 0x5c]
+  | 001D421C  mov     ecx, dword ptr [eax + 0xac4]
+  | 001D4222  mov     dword ptr [ebp - 0x10], ecx
+  > 001D4225  mov     ecx, dword ptr [eax + 0x5ac]
+  + 001D422B  test    ecx, ecx
+  + 001D422D  je      0x101d807e
+  + 001D4233  push    esi
+  + 001D4234  call    0x100021c0
+  + 001D4239  mov     ecx, eax
+  + 001D423B  mov     eax, 0x66666667
+
+=== HIT MEM disp=5AC base=eax @ 001D42A4  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void _draw(Graphics g) { } (+0x5e74)
+  | 001D4291  jne     0x101d42a1
+  | 001D4293  push    eax
+  | 001D4294  call    0x100ad560
+  | 001D4299  mov     eax, dword ptr [0x11096e90]
+  | 001D429E  add     esp, 4
+  | 001D42A1  mov     eax, dword ptr [eax + 0x5c]
+  > 001D42A4  mov     ecx, dword ptr [eax + 0x5ac]
+  + 001D42AA  test    ecx, ecx
+  + 001D42AC  je      0x101d807e
+  + 001D42B2  push    esi
+  + 001D42B3  call    0x100021c0
+  + 001D42B8  cmp     eax, 0x64
+  + 001D42BB  jl      0x101d4349
+
+=== HIT MEM disp=5AC base=eax @ 001D42EF  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void _draw(Graphics g) { } (+0x5ebf)
+  | 001D42D6  call    0x100ad560
+  | 001D42DB  mov     eax, dword ptr [0x11096e90]
+  | 001D42E0  add     esp, 4
+  | 001D42E3  mov     eax, dword ptr [eax + 0x5c]
+  | 001D42E6  mov     ecx, dword ptr [eax + 0xac4]
+  | 001D42EC  mov     dword ptr [ebp - 0x10], ecx
+  > 001D42EF  mov     ecx, dword ptr [eax + 0x5ac]
+  + 001D42F5  test    ecx, ecx
+  + 001D42F7  je      0x101d807e
+  + 001D42FD  push    esi
+  + 001D42FE  call    0x100021c0
+  + 001D4303  mov     ecx, eax
+  + 001D4305  mov     eax, 0x51eb851f
+
+=== HIT MEM disp=5AC base=ecx @ 001D43F8  mov     ecx, dword ptr [ecx + 0x5ac]
+    at public void _draw(Graphics g) { } (+0x5fc8)
+  | 001D43E0  je      0x101d807e
+  | 001D43E6  push    esi
+  | 001D43E7  call    0x100021c0
+  | 001D43EC  mov     ecx, dword ptr [0x11096e90]
+  | 001D43F2  mov     dword ptr [ebp - 0x10], eax
+  | 001D43F5  mov     ecx, dword ptr [ecx + 0x5c]
+  > 001D43F8  mov     ecx, dword ptr [ecx + 0x5ac]
+  + 001D43FE  test    ecx, ecx
+  + 001D4400  je      0x101d807e
+  + 001D4406  push    esi
+  + 001D4407  call    0x100021c0
+  + 001D440C  mov     ecx, dword ptr [0x11096e90]
+  + 001D4412  mov     esi, eax
+
+=== HIT MEM disp=5AC base=eax @ 001D62B5  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void _draw(Graphics g) { } (+0x7e85)
+  | 001D62A2  jne     0x101d62b2
+  | 001D62A4  push    eax
+  | 001D62A5  call    0x100ad560
+  | 001D62AA  mov     eax, dword ptr [0x11096e90]
+  | 001D62AF  add     esp, 4
+  | 001D62B2  mov     eax, dword ptr [eax + 0x5c]
+  > 001D62B5  mov     ecx, dword ptr [eax + 0x5ac]
+  + 001D62BB  test    ecx, ecx
+  + 001D62BD  je      0x101d807e
+  + 001D62C3  push    esi
+  + 001D62C4  call    0x100021c0
+  + 001D62C9  test    eax, eax
+  + 001D62CB  jle     0x101d632f
+
+=== HIT MEM disp=5AC base=eax @ 001D62F2  mov     ecx, dword ptr [eax + 0x5ac]
+    at public void _draw(Graphics g) { } (+0x7ec2)
+  | 001D62DF  jne     0x101d62ef
+  | 001D62E1  push    eax
+  | 001D62E2  call    0x100ad560
+  | 001D62E7  mov     eax, dword ptr [0x11096e90]
+  | 001D62EC  add     esp, 4
+  | 001D62EF  mov     eax, dword ptr [eax + 0x5c]
+  > 001D62F2  mov     ecx, dword ptr [eax + 0x5ac]
+  + 001D62F8  test    ecx, ecx
+  + 001D62FA  je      0x101d807e
+  + 001D6300  push    esi
+  + 001D6301  call    0x100021c0
+  + 001D6306  add     dword ptr [ebp - 0x18], eax
+  + 001D6309  mov     eax, dword ptr [0x11096e90]

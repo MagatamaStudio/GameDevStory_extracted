@@ -1,0 +1,184 @@
+001D8300  call     0xf8630c45
+001D8305  cmp      eax, 0x20
+001D8308  jl       0x101d82d0
+001D830A  mov      eax, dword ptr [0x110990f8]
+001D830F  test     byte ptr [eax + 0xbb], 2
+001D8316  je       0x101d832c
+001D8318  cmp      dword ptr [eax + 0x74], 0
+001D831C  jne      0x101d832c
+001D831E  push     eax
+001D831F  call     0x100ad560    ; [debug_check]
+001D8324  mov      eax, dword ptr [0x110990f8]
+001D8329  add      esp, 4
+001D832C  mov      eax, dword ptr [eax + 0x5c]
+001D832F  mov      al, byte ptr [eax + 0x10]
+001D8332  test     al, al
+001D8334  je       0x101d8353
+001D8336  push     0
+001D8338  push     0x10
+001D833A  push     dword ptr [ebp - 0x14]
+001D833D  call     0x103d6a50    ; Canvas::public bool CheckKeyState(int key) { }
+001D8342  add      esp, 0xc
+001D8345  test     al, al
+001D8347  je       0x101d8353
+001D8349  mov      dword ptr [edi + 0xb8], 0
+001D8353  mov      edx, 0x20
+001D8358  mov      esi, 1
+001D835D  mov      dword ptr [ebp - 0x18], edx
+001D8360  mov      ecx, esi
+001D8362  mov      eax, esi
+001D8364  and      eax, dword ptr [edi + 0xb8]
+001D836A  and      ecx, ebx
+001D836C  cmp      ecx, eax
+001D836E  je       0x101d838a
+001D8370  xor      eax, eax
+001D8372  test     ecx, ecx
+001D8374  push     0
+001D8376  setne    al
+001D8379  push     esi
+001D837A  add      eax, 2
+001D837D  push     eax
+001D837E  push     edi
+001D837F  call     0x101b95f0    ; GameForm::public void ProcessEvent(int type, int param) { }
+001D8384  mov      edx, dword ptr [ebp - 0x18]
+001D8387  add      esp, 0x10
+001D838A  rol      esi, 1
+001D838C  sub      edx, 1
+001D838F  mov      dword ptr [ebp - 0x18], edx
+001D8392  jne      0x101d8360
+001D8394  mov      dword ptr [edi + 0xb8], ebx
+001D839A  push     0
+001D839C  mov      dword ptr [ebp - 4], 0
+001D83A3  mov      dword ptr [edi + 0x8c], 0
+001D83AD  call     0x106249b0    ; JRuntime::public static JRuntime GetRuntime() { }
+001D83B2  mov      eax, dword ptr [ebp - 0x1c]
+001D83B5  add      esp, 4
+001D83B8  test     eax, eax
+001D83BA  je       0x101d8698
+001D83C0  push     0
+001D83C2  push     eax
+001D83C3  call     0x103e4770    ; Canvas::public void UpdateSoftLabel() { }
+001D83C8  mov      eax, dword ptr [edi + 0x6c]
+001D83CB  add      esp, 8
+001D83CE  mov      ebx, 1
+001D83D3  test     eax, eax
+001D83D5  je       0x101d8437
+001D83D7  cmp      eax, ebx
+001D83D9  je       0x101d83fc
+001D83DB  cmp      eax, 2
+001D83DE  jne      0x101d8556
+001D83E4  mov      eax, dword ptr [edi + 0x40]
+001D83E7  test     eax, eax
+001D83E9  je       0x101d8698
+001D83EF  push     0
+001D83F1  push     eax
+001D83F2  call     0x102d17c0    ; AppData::public void Capture() { }
+001D83F7  add      esp, 8
+001D83FA  jmp      0x101d8421
+001D83FC  cmp      byte ptr [edi + 0x170], 0
+001D8403  jne      0x101d8421
+001D8405  mov      dword ptr [edi + 0x74], 0
+001D840C  mov      dword ptr [edi + 0x70], 0
+001D8413  mov      dword ptr [edi + 0x6c], 2
+001D841A  mov      byte ptr [edi + 0xa1], 0
+001D8421  mov      al, bl
+001D8423  lea      esp, [ebp - 0x30]
+001D8426  mov      ecx, dword ptr [ebp - 0xc]
+001D8429  mov      dword ptr fs:[0], ecx
+001D8430  pop      edi
+001D8431  pop      esi
+001D8432  pop      ebx
+001D8433  mov      esp, ebp
+001D8435  pop      ebp
+001D8436  ret      
+001D8437  mov      ecx, dword ptr [0x11096ea8]
+001D843D  test     byte ptr [ecx + 0xbb], 2
+001D8444  je       0x101d845b
+001D8446  cmp      dword ptr [ecx + 0x74], 0
+001D844A  jne      0x101d845b
+001D844C  push     ecx
+001D844D  call     0x100ad560    ; [debug_check]
+001D8452  mov      ecx, dword ptr [0x11096ea8]
+001D8458  add      esp, 4
+001D845B  mov      eax, dword ptr [ecx + 0x5c]
+001D845E  mov      al, byte ptr [eax + 5]
+001D8461  test     al, al
+001D8463  je       0x101d84a8
+001D8465  test     byte ptr [ecx + 0xbb], 2
+001D846C  je       0x101d8483
+001D846E  cmp      dword ptr [ecx + 0x74], 0
+001D8472  jne      0x101d8483
+001D8474  push     ecx
+001D8475  call     0x100ad560    ; [debug_check]
+001D847A  mov      ecx, dword ptr [0x11096ea8]
+001D8480  add      esp, 4
+001D8483  mov      eax, dword ptr [ecx + 0x5c]
+001D8486  mov      eax, dword ptr [eax + 0x74]
+001D8489  test     eax, eax
+001D848B  je       0x101d8698
+001D8491  cmp      dword ptr [eax + 0xc], 8
+001D8495  jbe      0x101d869d
+001D849B  mov      al, byte ptr [eax + 0x18]
+001D849E  mov      edx, 2
+001D84A3  test     al, al
+001D84A5  cmovne   ebx, edx
+001D84A8  test     byte ptr [ecx + 0xbb], 2
+001D84AF  je       0x101d84c6
+001D84B1  cmp      dword ptr [ecx + 0x74], 0
+001D84B5  jne      0x101d84c6
+001D84B7  push     ecx
+001D84B8  call     0x100ad560    ; [debug_check]
+001D84BD  mov      ecx, dword ptr [0x11096ea8]
+001D84C3  add      esp, 4
+001D84C6  mov      eax, dword ptr [ecx + 0x5c]
+001D84C9  mov      al, byte ptr [eax + 5]
+001D84CC  test     al, al
+001D84CE  je       0x101d8519
+001D84D0  mov      eax, dword ptr [0x11096e90]
+001D84D5  test     byte ptr [eax + 0xbb], 2
+001D84DC  je       0x101d84f2
+001D84DE  cmp      dword ptr [eax + 0x74], 0
+001D84E2  jne      0x101d84f2
+001D84E4  push     eax
+001D84E5  call     0x100ad560    ; [debug_check]
+001D84EA  mov      eax, dword ptr [0x11096e90]
+001D84EF  add      esp, 4
+001D84F2  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001D84F5  mov      eax, dword ptr [eax + 0xa4c]    ; KeyDown
+001D84FB  test     eax, eax
+001D84FD  je       0x101d8698
+001D8503  cmp      dword ptr [eax + 0xc], 4
+001D8507  jbe      0x101d86aa
+001D850D  cmp      dword ptr [eax + 0x20], 1
+001D8511  mov      ecx, 0x10
+001D8516  cmove    ebx, ecx
+001D8519  xor      esi, esi
+001D851B  nop      dword ptr [eax + eax]
+001D8520  cmp      esi, ebx
+001D8522  jge      0x101d8532
+001D8524  push     0
+001D8526  push     edi
+001D8527  call     0x1016bbd0    ; GameForm::public void MainProcess() { }
+001D852C  add      esp, 8
+001D852F  inc      esi
+001D8530  jmp      0x101d8520
+001D8532  mov      eax, dword ptr [edi + 0x40]
+001D8535  test     eax, eax
+001D8537  je       0x101d8698
+001D853D  mov      byte ptr [eax + 0x81], 0
+001D8544  mov      eax, dword ptr [edi + 0x40]
+001D8547  test     eax, eax
+001D8549  je       0x101d8698
+001D854F  mov      byte ptr [eax + 0x82], 0
+001D8556  mov      dword ptr [ebp - 4], 0xffffffff
+001D855D  jmp      0x101d85de
+001D855F  mov      esi, dword ptr [ebp - 0x24]
+001D8562  mov      eax, dword ptr [esi]
+001D8564  mov      dword ptr [ebp - 0x1c], eax
+001D8567  push     dword ptr [eax]
+001D8569  push     dword ptr [0x1109bddc]
+001D856F  call     0x100acd30
+001D8574  add      esp, 8
+001D8577  test     al, al
+001D8579  je       0x101d858a
+001D857B  mov      eax, 0x101d8581

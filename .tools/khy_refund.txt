@@ -1,0 +1,45 @@
+00238FE0  or      dword ptr [ecx], edx
+00238FE2  push    eax
+00238FE3  call    0x100ad560
+00238FE8  add     esp, 4
+00238FEB  xor     ecx, ecx
+00238FED  jne     0x10238fba
+00238FEF  mov     edx, dword ptr [0x11096e90]
+00238FF5  push    edx
+00238FF6  call    0x10003d80
+00238FFB  add     esp, 4
+00238FFE  mov     ecx, eax
+00239000  call    0x10003810
+00239005  mov     dword ptr [ebp - 0x5abc], eax
+0023900B  mov     eax, dword ptr [0x11096e90]
+00239010  push    eax
+00239011  call    0x10003d80
+00239016  add     esp, 4
+00239019  mov     ecx, eax
+0023901B  call    0x10003260
+00239020  mov     dword ptr [ebp - 0x5ab8], eax
+00239026  mov     ecx, dword ptr [ebp - 0x5ab8]
+0023902C  push    ecx
+0023902D  mov     edx, dword ptr [ebp - 0x5abc]
+00239033  push    edx
+00239034  call    0x10002000
+00239039  add     esp, 8
+0023903C  push    eax
+0023903D  mov     eax, dword ptr [0x11096e90]
+00239042  push    eax
+00239043  call    0x10003d80
+00239048  add     esp, 4
+0023904B  mov     ecx, eax
+0023904D  call    0x10004520
+00239052  mov     ecx, dword ptr [0x11096e90]
+00239058  push    ecx
+00239059  call    0x10003d80
+0023905E  add     esp, 4
+00239061  mov     ecx, eax
+00239063  call    0x10003320
+00239068  mov     dword ptr [ebp - 0x5ac0], eax
+0023906E  cmp     dword ptr [ebp - 0x5ac0], -1
+00239075  je      0x10239079
+00239077  jmp     0x102390df
+00239079  mov     edx, dword ptr [0x11096e90]
+0023907F  .byte   0x8a

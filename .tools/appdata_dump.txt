@@ -1,0 +1,907 @@
+==== AppData.cctor RVA 0x2dbc70..0x2dc45c
+002DBC70  push     ebp
+002DBC71  mov      ebp, esp
+002DBC73  sub      esp, 0x10
+002DBC76  cmp      byte ptr [0x11012370], 0
+002DBC7D  jne      0x102dbc94
+002DBC7F  push     dword ptr [0x10b8d2a8]
+002DBC85  call     0x101082a0   ; -> 0x1082a0
+002DBC8A  add      esp, 4
+002DBC8D  mov      byte ptr [0x11012370], 1
+002DBC94  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DBC99  push     esi
+002DBC9A  push     6
+002DBC9C  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DBC9F  mov      dword ptr [eax], 0
+002DBCA5  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DBCAA  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DBCAD  mov      dword ptr [eax + 4], 0
+002DBCB4  push     dword ptr [0x1109d4b0]   ;   [string[]_TypeInfo]
+002DBCBA  call     0x100acab0   ; -> 0xacab0
+002DBCBF  mov      esi, eax
+002DBCC1  add      esp, 8
+002DBCC4  test     esi, esi
+002DBCC6  je       0x102dcb63
+002DBCCC  mov      eax, dword ptr [0x11095fa0]   ;   [STR "data1"]
+002DBCD1  test     eax, eax
+002DBCD3  je       0x102dbcf0
+002DBCD5  mov      ecx, dword ptr [esi]
+002DBCD7  push     dword ptr [ecx + 0x20]   ;   (AppData.resSound_)
+002DBCDA  push     eax
+002DBCDB  call     0x10108000   ; -> 0x108000
+002DBCE0  add      esp, 8
+002DBCE3  test     eax, eax
+002DBCE5  je       0x102dcb68
+002DBCEB  mov      eax, dword ptr [0x11095fa0]   ;   [STR "data1"]
+002DBCF0  cmp      dword ptr [esi + 0xc], 0   ;   (AppData.frmTitle_)
+002DBCF4  jbe      0x102dcb75
+002DBCFA  mov      dword ptr [esi + 0x10], eax   ;   (AppData.frmGame_)
+002DBCFD  mov      ecx, dword ptr [0x11095f94]   ;   [STR "data2"]
+002DBD03  test     ecx, ecx
+002DBD05  je       0x102dbd23
+002DBD07  mov      eax, dword ptr [esi]
+002DBD09  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBD0C  push     ecx
+002DBD0D  call     0x10108000   ; -> 0x108000
+002DBD12  add      esp, 8
+002DBD15  test     eax, eax
+002DBD17  je       0x102dcb82
+002DBD1D  mov      ecx, dword ptr [0x11095f94]   ;   [STR "data2"]
+002DBD23  cmp      dword ptr [esi + 0xc], 1   ;   (AppData.frmTitle_)
+002DBD27  jbe      0x102dcb8f
+002DBD2D  mov      dword ptr [esi + 0x14], ecx   ;   (AppData.addrSC_)
+002DBD30  mov      ecx, dword ptr [0x11095f88]   ;   [STR "data3"]
+002DBD36  test     ecx, ecx
+002DBD38  je       0x102dbd56
+002DBD3A  mov      eax, dword ptr [esi]
+002DBD3C  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBD3F  push     ecx
+002DBD40  call     0x10108000   ; -> 0x108000
+002DBD45  add      esp, 8
+002DBD48  test     eax, eax
+002DBD4A  je       0x102dcb9c
+002DBD50  mov      ecx, dword ptr [0x11095f88]   ;   [STR "data3"]
+002DBD56  cmp      dword ptr [esi + 0xc], 2   ;   (AppData.frmTitle_)
+002DBD5A  jbe      0x102dcba9
+002DBD60  mov      dword ptr [esi + 0x18], ecx   ;   (AppData.resCom_)
+002DBD63  mov      ecx, dword ptr [0x11095f7c]   ;   [STR "data4"]
+002DBD69  test     ecx, ecx
+002DBD6B  je       0x102dbd89
+002DBD6D  mov      eax, dword ptr [esi]
+002DBD6F  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBD72  push     ecx
+002DBD73  call     0x10108000   ; -> 0x108000
+002DBD78  add      esp, 8
+002DBD7B  test     eax, eax
+002DBD7D  je       0x102dcbb6
+002DBD83  mov      ecx, dword ptr [0x11095f7c]   ;   [STR "data4"]
+002DBD89  cmp      dword ptr [esi + 0xc], 3   ;   (AppData.frmTitle_)
+002DBD8D  jbe      0x102dcbc3
+002DBD93  mov      dword ptr [esi + 0x1c], ecx   ;   (AppData.resGame_)
+002DBD96  mov      ecx, dword ptr [0x11095f70]   ;   [STR "data5"]
+002DBD9C  test     ecx, ecx
+002DBD9E  je       0x102dbdbc
+002DBDA0  mov      eax, dword ptr [esi]
+002DBDA2  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBDA5  push     ecx
+002DBDA6  call     0x10108000   ; -> 0x108000
+002DBDAB  add      esp, 8
+002DBDAE  test     eax, eax
+002DBDB0  je       0x102dcbd0
+002DBDB6  mov      ecx, dword ptr [0x11095f70]   ;   [STR "data5"]
+002DBDBC  cmp      dword ptr [esi + 0xc], 4   ;   (AppData.frmTitle_)
+002DBDC0  jbe      0x102dcbdd
+002DBDC6  mov      dword ptr [esi + 0x20], ecx   ;   (AppData.resSound_)
+002DBDC9  mov      ecx, dword ptr [0x11095f60]   ;   [STR "data6"]
+002DBDCF  test     ecx, ecx
+002DBDD1  je       0x102dbdef
+002DBDD3  mov      eax, dword ptr [esi]
+002DBDD5  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBDD8  push     ecx
+002DBDD9  call     0x10108000   ; -> 0x108000
+002DBDDE  add      esp, 8
+002DBDE1  test     eax, eax
+002DBDE3  je       0x102dcbea
+002DBDE9  mov      ecx, dword ptr [0x11095f60]   ;   [STR "data6"]
+002DBDEF  cmp      dword ptr [esi + 0xc], 5   ;   (AppData.frmTitle_)
+002DBDF3  jbe      0x102dcbf7
+002DBDF9  mov      dword ptr [esi + 0x24], ecx   ;   (AppData.sysSave_)
+002DBDFC  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DBE01  push     2
+002DBE03  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DBE06  mov      dword ptr [eax + 8], esi   ;   (AppData.frmBoot_)
+002DBE09  push     dword ptr [0x1109d2e4]   ;   [int[]_TypeInfo]
+002DBE0F  call     0x100acab0   ; -> 0xacab0
+002DBE14  mov      ecx, eax
+002DBE16  add      esp, 8
+002DBE19  test     ecx, ecx
+002DBE1B  je       0x102dcb63
+002DBE21  cmp      dword ptr [ecx + 0xc], 1   ;   (AppData.frmTitle_)
+002DBE25  jbe      0x102dcc04
+002DBE2B  mov      dword ptr [ecx + 0x14], 1   ;   (AppData.addrSC_)
+002DBE32  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DBE37  push     edi
+002DBE38  push     2
+002DBE3A  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DBE3D  mov      dword ptr [eax + 0xc], ecx   ;   (AppData.frmTitle_)
+002DBE40  push     dword ptr [0x1109854c]   ;   [string[][]_TypeInfo]
+002DBE46  call     0x100acab0   ; -> 0xacab0
+002DBE4B  push     7
+002DBE4D  push     dword ptr [0x1109d4b0]   ;   [string[]_TypeInfo]
+002DBE53  mov      edi, eax
+002DBE55  call     0x100acab0   ; -> 0xacab0
+002DBE5A  mov      esi, eax
+002DBE5C  add      esp, 0x10
+002DBE5F  test     esi, esi
+002DBE61  je       0x102dcb63
+002DBE67  mov      eax, dword ptr [0x1109832c]   ;   [STR "system"]
+002DBE6C  test     eax, eax
+002DBE6E  je       0x102dbe8b
+002DBE70  mov      ecx, dword ptr [esi]
+002DBE72  push     dword ptr [ecx + 0x20]   ;   (AppData.resSound_)
+002DBE75  push     eax
+002DBE76  call     0x10108000   ; -> 0x108000
+002DBE7B  add      esp, 8
+002DBE7E  test     eax, eax
+002DBE80  je       0x102dcc11
+002DBE86  mov      eax, dword ptr [0x1109832c]   ;   [STR "system"]
+002DBE8B  cmp      dword ptr [esi + 0xc], 0   ;   (AppData.frmTitle_)
+002DBE8F  jbe      0x102dcc1e
+002DBE95  mov      dword ptr [esi + 0x10], eax   ;   (AppData.frmGame_)
+002DBE98  mov      ecx, dword ptr [0x11095f54]   ;   [STR "save1"]
+002DBE9E  test     ecx, ecx
+002DBEA0  je       0x102dbebe
+002DBEA2  mov      eax, dword ptr [esi]
+002DBEA4  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBEA7  push     ecx
+002DBEA8  call     0x10108000   ; -> 0x108000
+002DBEAD  add      esp, 8
+002DBEB0  test     eax, eax
+002DBEB2  je       0x102dcc2b
+002DBEB8  mov      ecx, dword ptr [0x11095f54]   ;   [STR "save1"]
+002DBEBE  cmp      dword ptr [esi + 0xc], 1   ;   (AppData.frmTitle_)
+002DBEC2  jbe      0x102dcc38
+002DBEC8  mov      dword ptr [esi + 0x14], ecx   ;   (AppData.addrSC_)
+002DBECB  mov      ecx, dword ptr [0x11095f48]   ;   [STR "auto1"]
+002DBED1  test     ecx, ecx
+002DBED3  je       0x102dbef1
+002DBED5  mov      eax, dword ptr [esi]
+002DBED7  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBEDA  push     ecx
+002DBEDB  call     0x10108000   ; -> 0x108000
+002DBEE0  add      esp, 8
+002DBEE3  test     eax, eax
+002DBEE5  je       0x102dcc45
+002DBEEB  mov      ecx, dword ptr [0x11095f48]   ;   [STR "auto1"]
+002DBEF1  cmp      dword ptr [esi + 0xc], 2   ;   (AppData.frmTitle_)
+002DBEF5  jbe      0x102dcc52
+002DBEFB  mov      dword ptr [esi + 0x18], ecx   ;   (AppData.resCom_)
+002DBEFE  mov      ecx, dword ptr [0x11095f3c]   ;   [STR "old_system"]
+002DBF04  test     ecx, ecx
+002DBF06  je       0x102dbf24
+002DBF08  mov      eax, dword ptr [esi]
+002DBF0A  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBF0D  push     ecx
+002DBF0E  call     0x10108000   ; -> 0x108000
+002DBF13  add      esp, 8
+002DBF16  test     eax, eax
+002DBF18  je       0x102dcc5f
+002DBF1E  mov      ecx, dword ptr [0x11095f3c]   ;   [STR "old_system"]
+002DBF24  cmp      dword ptr [esi + 0xc], 3   ;   (AppData.frmTitle_)
+002DBF28  jbe      0x102dcc6c
+002DBF2E  mov      dword ptr [esi + 0x1c], ecx   ;   (AppData.resGame_)
+002DBF31  mov      ecx, dword ptr [0x11095f30]   ;   [STR "old_save1"]
+002DBF37  test     ecx, ecx
+002DBF39  je       0x102dbf57
+002DBF3B  mov      eax, dword ptr [esi]
+002DBF3D  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBF40  push     ecx
+002DBF41  call     0x10108000   ; -> 0x108000
+002DBF46  add      esp, 8
+002DBF49  test     eax, eax
+002DBF4B  je       0x102dcc79
+002DBF51  mov      ecx, dword ptr [0x11095f30]   ;   [STR "old_save1"]
+002DBF57  cmp      dword ptr [esi + 0xc], 4   ;   (AppData.frmTitle_)
+002DBF5B  jbe      0x102dcc86
+002DBF61  mov      dword ptr [esi + 0x20], ecx   ;   (AppData.resSound_)
+002DBF64  mov      ecx, dword ptr [0x11095f20]   ;   [STR "old_auto1"]
+002DBF6A  test     ecx, ecx
+002DBF6C  je       0x102dbf8a
+002DBF6E  mov      eax, dword ptr [esi]
+002DBF70  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBF73  push     ecx
+002DBF74  call     0x10108000   ; -> 0x108000
+002DBF79  add      esp, 8
+002DBF7C  test     eax, eax
+002DBF7E  je       0x102dcc93
+002DBF84  mov      ecx, dword ptr [0x11095f20]   ;   [STR "old_auto1"]
+002DBF8A  cmp      dword ptr [esi + 0xc], 5   ;   (AppData.frmTitle_)
+002DBF8E  jbe      0x102dcca0
+002DBF94  mov      dword ptr [esi + 0x24], ecx   ;   (AppData.sysSave_)
+002DBF97  mov      ecx, dword ptr [0x11095f18]   ;   [STR "arcade_rank"]
+002DBF9D  test     ecx, ecx
+002DBF9F  je       0x102dbfbd
+002DBFA1  mov      eax, dword ptr [esi]
+002DBFA3  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBFA6  push     ecx
+002DBFA7  call     0x10108000   ; -> 0x108000
+002DBFAC  add      esp, 8
+002DBFAF  test     eax, eax
+002DBFB1  je       0x102dccad
+002DBFB7  mov      ecx, dword ptr [0x11095f18]   ;   [STR "arcade_rank"]
+002DBFBD  cmp      dword ptr [esi + 0xc], 6   ;   (AppData.frmTitle_)
+002DBFC1  jbe      0x102dccba
+002DBFC7  mov      dword ptr [esi + 0x28], ecx   ;   (AppData.save_)
+002DBFCA  test     edi, edi
+002DBFCC  je       0x102dcb63
+002DBFD2  mov      eax, dword ptr [edi]
+002DBFD4  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DBFD7  push     esi
+002DBFD8  call     0x10108000   ; -> 0x108000
+002DBFDD  add      esp, 8
+002DBFE0  test     eax, eax
+002DBFE2  je       0x102dccc7
+002DBFE8  cmp      dword ptr [edi + 0xc], 0   ;   (AppData.frmTitle_)
+002DBFEC  jbe      0x102dccd4
+002DBFF2  mov      dword ptr [edi + 0x10], esi   ;   (AppData.frmGame_)
+002DBFF5  push     4
+002DBFF7  push     dword ptr [0x1109d4b0]   ;   [string[]_TypeInfo]
+002DBFFD  call     0x100acab0   ; -> 0xacab0
+002DC002  mov      esi, eax
+002DC004  add      esp, 8
+002DC007  test     esi, esi
+002DC009  je       0x102dcb63
+002DC00F  mov      eax, dword ptr [0x11095f08]   ;   [STR "xls"]
+002DC014  test     eax, eax
+002DC016  je       0x102dc033
+002DC018  mov      ecx, dword ptr [esi]
+002DC01A  push     dword ptr [ecx + 0x20]   ;   (AppData.resSound_)
+002DC01D  push     eax
+002DC01E  call     0x10108000   ; -> 0x108000
+002DC023  add      esp, 8
+002DC026  test     eax, eax
+002DC028  je       0x102dcce1
+002DC02E  mov      eax, dword ptr [0x11095f08]   ;   [STR "xls"]
+002DC033  cmp      dword ptr [esi + 0xc], 0   ;   (AppData.frmTitle_)
+002DC037  jbe      0x102dccee
+002DC03D  mov      dword ptr [esi + 0x10], eax   ;   (AppData.frmGame_)
+002DC040  mov      ecx, dword ptr [0x11095efc]   ;   [STR "com"]
+002DC046  test     ecx, ecx
+002DC048  je       0x102dc066
+002DC04A  mov      eax, dword ptr [esi]
+002DC04C  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DC04F  push     ecx
+002DC050  call     0x10108000   ; -> 0x108000
+002DC055  add      esp, 8
+002DC058  test     eax, eax
+002DC05A  je       0x102dccfb
+002DC060  mov      ecx, dword ptr [0x11095efc]   ;   [STR "com"]
+002DC066  cmp      dword ptr [esi + 0xc], 1   ;   (AppData.frmTitle_)
+002DC06A  jbe      0x102dcd08
+002DC070  mov      dword ptr [esi + 0x14], ecx   ;   (AppData.addrSC_)
+002DC073  mov      ecx, dword ptr [0x11095ef0]   ;   [STR "game"]
+002DC079  test     ecx, ecx
+002DC07B  je       0x102dc099
+002DC07D  mov      eax, dword ptr [esi]
+002DC07F  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DC082  push     ecx
+002DC083  call     0x10108000   ; -> 0x108000
+002DC088  add      esp, 8
+002DC08B  test     eax, eax
+002DC08D  je       0x102dcd15
+002DC093  mov      ecx, dword ptr [0x11095ef0]   ;   [STR "game"]
+002DC099  cmp      dword ptr [esi + 0xc], 2   ;   (AppData.frmTitle_)
+002DC09D  jbe      0x102dcd22
+002DC0A3  mov      dword ptr [esi + 0x18], ecx   ;   (AppData.resCom_)
+002DC0A6  mov      ecx, dword ptr [0x11095eec]   ;   [STR "sound"]
+002DC0AC  test     ecx, ecx
+002DC0AE  je       0x102dc0cc
+002DC0B0  mov      eax, dword ptr [esi]
+002DC0B2  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DC0B5  push     ecx
+002DC0B6  call     0x10108000   ; -> 0x108000
+002DC0BB  add      esp, 8
+002DC0BE  test     eax, eax
+002DC0C0  je       0x102dcd2f
+002DC0C6  mov      ecx, dword ptr [0x11095eec]   ;   [STR "sound"]
+002DC0CC  cmp      dword ptr [esi + 0xc], 3   ;   (AppData.frmTitle_)
+002DC0D0  jbe      0x102dcd3c
+002DC0D6  mov      dword ptr [esi + 0x1c], ecx   ;   (AppData.resGame_)
+002DC0D9  mov      eax, dword ptr [edi]
+002DC0DB  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DC0DE  push     esi
+002DC0DF  call     0x10108000   ; -> 0x108000
+002DC0E4  add      esp, 8
+002DC0E7  test     eax, eax
+002DC0E9  je       0x102dcd49
+002DC0EF  cmp      dword ptr [edi + 0xc], 1   ;   (AppData.frmTitle_)
+002DC0F3  jbe      0x102dcd56
+002DC0F9  mov      dword ptr [edi + 0x14], esi   ;   (AppData.addrSC_)
+002DC0FC  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DC101  push     4
+002DC103  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DC106  mov      dword ptr [eax + 0x10], edi   ;   (AppData.frmGame_)
+002DC109  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DC10E  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DC111  mov      dword ptr [eax + 0x14], 0   ;   (AppData.addrSC_)
+002DC118  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DC11D  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DC120  mov      dword ptr [eax + 0x18], 0   ;   (AppData.resCom_)
+002DC127  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DC12C  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DC12F  mov      dword ptr [eax + 0x1c], 0   ;   (AppData.resGame_)
+002DC136  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DC13B  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DC13E  mov      dword ptr [eax + 0x20], 0   ;   (AppData.resSound_)
+002DC145  push     dword ptr [0x1109d4b0]   ;   [string[]_TypeInfo]
+002DC14B  call     0x100acab0   ; -> 0xacab0
+002DC150  mov      esi, eax
+002DC152  mov      dword ptr [ebp - 4], 0xfe
+002DC159  lea      eax, [ebp - 4]
+002DC15C  push     eax
+002DC15D  push     dword ptr [0x1109d518]   ;   [int_TypeInfo]
+002DC163  call     0x100add10   ; -> 0xadd10
+002DC168  push     0
+002DC16A  push     eax
+002DC16B  push     dword ptr [0x11095edc]   ;   [STR "regist.php?uid=NULLGWDOCOMO&pid=19&ver="]
+002DC171  call     0x10524a30   ; -> String::public static string Concat(object arg0, object arg1) { }
+002DC176  add      esp, 0x1c
+002DC179  mov      edi, eax
+002DC17B  test     esi, esi
+002DC17D  je       0x102dcb63
+002DC183  test     edi, edi
+002DC185  je       0x102dc19d
+002DC187  mov      ecx, dword ptr [esi]
+002DC189  push     dword ptr [ecx + 0x20]   ;   (AppData.resSound_)
+002DC18C  push     edi
+002DC18D  call     0x10108000   ; -> 0x108000
+002DC192  add      esp, 8
+002DC195  test     eax, eax
+002DC197  je       0x102dcd63
+002DC19D  cmp      dword ptr [esi + 0xc], 0   ;   (AppData.frmTitle_)
+002DC1A1  jbe      0x102dcd70
+002DC1A7  lea      eax, [ebp - 8]
+002DC1AA  mov      dword ptr [esi + 0x10], edi   ;   (AppData.frmGame_)
+002DC1AD  push     eax
+002DC1AE  push     dword ptr [0x1109d518]   ;   [int_TypeInfo]
+002DC1B4  mov      dword ptr [ebp - 8], 0xfe
+002DC1BB  call     0x100add10   ; -> 0xadd10
+002DC1C0  push     0
+002DC1C2  push     eax
+002DC1C3  push     dword ptr [0x11095ecc]   ;   [STR "ranking.php?uid=NULLGWDOCOMO&pid=19&ver="]
+002DC1C9  call     0x10524a30   ; -> String::public static string Concat(object arg0, object arg1) { }
+002DC1CE  mov      edi, eax
+002DC1D0  add      esp, 0x14
+002DC1D3  test     edi, edi
+002DC1D5  je       0x102dc1ed
+002DC1D7  mov      ecx, dword ptr [esi]
+002DC1D9  push     dword ptr [ecx + 0x20]   ;   (AppData.resSound_)
+002DC1DC  push     edi
+002DC1DD  call     0x10108000   ; -> 0x108000
+002DC1E2  add      esp, 8
+002DC1E5  test     eax, eax
+002DC1E7  je       0x102dcd7d
+002DC1ED  cmp      dword ptr [esi + 0xc], 1   ;   (AppData.frmTitle_)
+002DC1F1  jbe      0x102dcd8a
+002DC1F7  lea      eax, [ebp - 0xc]
+002DC1FA  mov      dword ptr [esi + 0x14], edi   ;   (AppData.addrSC_)
+002DC1FD  push     eax
+002DC1FE  push     dword ptr [0x1109d518]   ;   [int_TypeInfo]
+002DC204  mov      dword ptr [ebp - 0xc], 0xfe
+002DC20B  call     0x100add10   ; -> 0xadd10
+002DC210  push     0
+002DC212  push     eax
+002DC213  push     dword ptr [0x11095ec0]   ;   [STR "regist_score.php?uid=NULLGWDOCOMO&pid=19&ver="]
+002DC219  call     0x10524a30   ; -> String::public static string Concat(object arg0, object arg1) { }
+002DC21E  mov      edi, eax
+002DC220  add      esp, 0x14
+002DC223  test     edi, edi
+002DC225  je       0x102dc23d
+002DC227  mov      ecx, dword ptr [esi]
+002DC229  push     dword ptr [ecx + 0x20]   ;   (AppData.resSound_)
+002DC22C  push     edi
+002DC22D  call     0x10108000   ; -> 0x108000
+002DC232  add      esp, 8
+002DC235  test     eax, eax
+002DC237  je       0x102dcd97
+002DC23D  cmp      dword ptr [esi + 0xc], 2   ;   (AppData.frmTitle_)
+002DC241  jbe      0x102dcda4
+002DC247  lea      eax, [ebp - 0x10]
+002DC24A  mov      dword ptr [esi + 0x18], edi   ;   (AppData.resCom_)
+002DC24D  push     eax
+002DC24E  push     dword ptr [0x1109d518]   ;   [int_TypeInfo]
+002DC254  mov      dword ptr [ebp - 0x10], 0xfe
+002DC25B  call     0x100add10   ; -> 0xadd10
+002DC260  push     0
+002DC262  push     eax
+002DC263  push     dword ptr [0x11095ebc]   ;   [STR "get_score.php?uid=NULLGWDOCOMO&pid=19&ver="]
+002DC269  call     0x10524a30   ; -> String::public static string Concat(object arg0, object arg1) { }
+002DC26E  mov      edi, eax
+002DC270  add      esp, 0x14
+002DC273  test     edi, edi
+002DC275  je       0x102dc28d
+002DC277  mov      ecx, dword ptr [esi]
+002DC279  push     dword ptr [ecx + 0x20]   ;   (AppData.resSound_)
+002DC27C  push     edi
+002DC27D  call     0x10108000   ; -> 0x108000
+002DC282  add      esp, 8
+002DC285  test     eax, eax
+002DC287  je       0x102dcdb1
+002DC28D  cmp      dword ptr [esi + 0xc], 3   ;   (AppData.frmTitle_)
+002DC291  jbe      0x102dcdbe
+002DC297  mov      dword ptr [esi + 0x1c], edi   ;   (AppData.resGame_)
+002DC29A  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DC29F  push     7
+002DC2A1  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DC2A4  mov      dword ptr [eax + 0x24], esi   ;   (AppData.sysSave_)
+002DC2A7  push     dword ptr [0x1109d2e4]   ;   [int[]_TypeInfo]
+002DC2AD  call     0x100acab0   ; -> 0xacab0
+002DC2B2  push     0
+002DC2B4  push     dword ptr [0x11099c10]   ;   [50567A6578C37E24118E2B7EE8F5C7930666F62F]
+002DC2BA  mov      esi, eax
+002DC2BC  push     esi
+002DC2BD  call     0x1061e8a0   ; -> RuntimeHelpers::public static void InitializeArray(Array array, RuntimeFieldHandle fldHandle) { }
+002DC2C2  mov      ecx, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DC2C8  push     0xa
+002DC2CA  mov      ecx, dword ptr [ecx + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DC2CD  mov      dword ptr [ecx + 0x28], esi   ;   (AppData.save_)
+002DC2D0  push     dword ptr [0x1109d2e4]   ;   [int[]_TypeInfo]
+002DC2D6  call     0x100acab0   ; -> 0xacab0
+002DC2DB  push     0
+002DC2DD  push     dword ptr [0x1109979c]   ;   [94E7CBE1D5DEDD548865435F6D4516A666FB6774]
+002DC2E3  mov      esi, eax
+002DC2E5  push     esi
+002DC2E6  call     0x1061e8a0   ; -> RuntimeHelpers::public static void InitializeArray(Array array, RuntimeFieldHandle fldHandle) { }
+002DC2EB  mov      ecx, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002DC2F1  push     0x13
+002DC2F3  mov      ecx, dword ptr [ecx + 0x5c]   ;   (AppData.drawCommand_tmp)
+002DC2F6  mov      dword ptr [ecx + 0x2c], esi   ;   (AppData.platform_)
+002DC2F9  push     dword ptr [0x1109d4b0]   ;   [string[]_TypeInfo]
+002DC2FF  call     0x100acab0   ; -> 0xacab0
+002DC304  mov      esi, eax
+002DC306  add      esp, 0x30
+002DC309  test     esi, esi
+002DC30B  je       0x102dcb63
+002DC311  mov      eax, dword ptr [0x110981cc]   ;   [STR ""]
+002DC316  test     eax, eax
+002DC318  je       0x102dc335
+002DC31A  mov      ecx, dword ptr [esi]
+002DC31C  push     dword ptr [ecx + 0x20]   ;   (AppData.resSound_)
+002DC31F  push     eax
+002DC320  call     0x10108000   ; -> 0x108000
+002DC325  add      esp, 8
+002DC328  test     eax, eax
+002DC32A  je       0x102dcdcb
+002DC330  mov      eax, dword ptr [0x110981cc]   ;   [STR ""]
+002DC335  cmp      dword ptr [esi + 0xc], 0   ;   (AppData.frmTitle_)
+002DC339  jbe      0x102dcdd8
+002DC33F  mov      dword ptr [esi + 0x10], eax   ;   (AppData.frmGame_)
+002DC342  mov      ecx, dword ptr [0x1109e064]   ;   [STR "決定"]
+002DC348  test     ecx, ecx
+002DC34A  je       0x102dc368
+002DC34C  mov      eax, dword ptr [esi]
+002DC34E  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DC351  push     ecx
+002DC352  call     0x10108000   ; -> 0x108000
+002DC357  add      esp, 8
+002DC35A  test     eax, eax
+002DC35C  je       0x102dcde5
+002DC362  mov      ecx, dword ptr [0x1109e064]   ;   [STR "決定"]
+002DC368  cmp      dword ptr [esi + 0xc], 1   ;   (AppData.frmTitle_)
+002DC36C  jbe      0x102dcdf2
+002DC372  mov      dword ptr [esi + 0x14], ecx   ;   (AppData.addrSC_)
+002DC375  mov      ecx, dword ptr [0x1109de4c]   ;   [STR "終了"]
+002DC37B  test     ecx, ecx
+002DC37D  je       0x102dc39b
+002DC37F  mov      eax, dword ptr [esi]
+002DC381  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DC384  push     ecx
+002DC385  call     0x10108000   ; -> 0x108000
+002DC38A  add      esp, 8
+002DC38D  test     eax, eax
+002DC38F  je       0x102dcdff
+002DC395  mov      ecx, dword ptr [0x1109de4c]   ;   [STR "終了"]
+002DC39B  cmp      dword ptr [esi + 0xc], 2   ;   (AppData.frmTitle_)
+002DC39F  jbe      0x102dce0c
+002DC3A5  mov      dword ptr [esi + 0x18], ecx   ;   (AppData.resCom_)
+002DC3A8  mov      ecx, dword ptr [0x110a12c0]   ;   [STR "戻る"]
+002DC3AE  test     ecx, ecx
+002DC3B0  je       0x102dc3ce
+002DC3B2  mov      eax, dword ptr [esi]
+002DC3B4  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DC3B7  push     ecx
+002DC3B8  call     0x10108000   ; -> 0x108000
+002DC3BD  add      esp, 8
+002DC3C0  test     eax, eax
+002DC3C2  je       0x102dce19
+002DC3C8  mov      ecx, dword ptr [0x110a12c0]   ;   [STR "戻る"]
+002DC3CE  cmp      dword ptr [esi + 0xc], 3   ;   (AppData.frmTitle_)
+002DC3D2  jbe      0x102dce26
+002DC3D8  mov      dword ptr [esi + 0x1c], ecx   ;   (AppData.resGame_)
+002DC3DB  mov      ecx, dword ptr [0x110a129c]   ;   [STR "はい"]
+002DC3E1  test     ecx, ecx
+002DC3E3  je       0x102dc401
+002DC3E5  mov      eax, dword ptr [esi]
+002DC3E7  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DC3EA  push     ecx
+002DC3EB  call     0x10108000   ; -> 0x108000
+002DC3F0  add      esp, 8
+002DC3F3  test     eax, eax
+002DC3F5  je       0x102dce33
+002DC3FB  mov      ecx, dword ptr [0x110a129c]   ;   [STR "はい"]
+002DC401  cmp      dword ptr [esi + 0xc], 4   ;   (AppData.frmTitle_)
+002DC405  jbe      0x102dce40
+002DC40B  mov      dword ptr [esi + 0x20], ecx   ;   (AppData.resSound_)
+002DC40E  mov      ecx, dword ptr [0x110a1298]   ;   [STR "いいえ"]
+002DC414  test     ecx, ecx
+002DC416  je       0x102dc434
+002DC418  mov      eax, dword ptr [esi]
+002DC41A  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DC41D  push     ecx
+002DC41E  call     0x10108000   ; -> 0x108000
+002DC423  add      esp, 8
+002DC426  test     eax, eax
+002DC428  je       0x102dce4d
+002DC42E  mov      ecx, dword ptr [0x110a1298]   ;   [STR "いいえ"]
+002DC434  cmp      dword ptr [esi + 0xc], 5   ;   (AppData.frmTitle_)
+002DC438  jbe      0x102dce5a
+002DC43E  mov      dword ptr [esi + 0x24], ecx   ;   (AppData.sysSave_)
+002DC441  mov      ecx, dword ptr [0x110a1248]   ;   [STR "確認"]
+002DC447  test     ecx, ecx
+002DC449  je       0x102dc467
+002DC44B  mov      eax, dword ptr [esi]
+002DC44D  push     dword ptr [eax + 0x20]   ;   (AppData.resSound_)
+002DC450  push     ecx
+002DC451  call     0x10108000   ; -> 0x108000
+002DC456  add      esp, 8
+002DC459  test     eax, eax
+
+==== AppData.Init RVA 0x2d79e0..0x2d7ea0
+002D79E0  push     ebp
+002D79E1  mov      ebp, esp
+002D79E3  push     -1
+002D79E5  push     0x10888310
+002D79EA  mov      eax, dword ptr fs:[0]
+002D79F0  push     eax
+002D79F1  mov      dword ptr fs:[0], esp
+002D79F8  sub      esp, 0x28
+002D79FB  cmp      byte ptr [0x11012333], 0
+002D7A02  push     ebx
+002D7A03  push     esi
+002D7A04  push     edi
+002D7A05  mov      dword ptr [ebp - 0x10], esp
+002D7A08  jne      0x102d7a1f
+002D7A0A  push     dword ptr [0x10b8d1e8]
+002D7A10  call     0x101082a0   ; -> 0x1082a0
+002D7A15  add      esp, 4
+002D7A18  mov      byte ptr [0x11012333], 1
+002D7A1F  mov      eax, 0x14
+002D7A24  mov      dword ptr [ebp - 0x1c], 0
+002D7A2B  call     0x10108646   ; -> 0x108646
+002D7A30  mov      dword ptr [ebp - 0x10], esp
+002D7A33  mov      eax, dword ptr [0x110990c8]   ;   [Canvas_TypeInfo]
+002D7A38  mov      dword ptr [ebp - 0x20], esp
+002D7A3B  test     byte ptr [eax + 0xbb], 2
+002D7A42  je       0x102d7a53
+002D7A44  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7A48  jne      0x102d7a53
+002D7A4A  push     eax
+002D7A4B  call     0x100ad560   ; -> 0xad560
+002D7A50  add      esp, 4
+002D7A53  push     0
+002D7A55  call     0x103d9300   ; -> Canvas::public static Canvas GetInstance() { }
+002D7A5A  mov      esi, eax
+002D7A5C  add      esp, 4
+002D7A5F  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002D7A64  test     byte ptr [eax + 0xbb], 2
+002D7A6B  je       0x102d7a81
+002D7A6D  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7A71  jne      0x102d7a81
+002D7A73  push     eax
+002D7A74  call     0x100ad560   ; -> 0xad560
+002D7A79  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002D7A7E  add      esp, 4
+002D7A81  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002D7A84  mov      dword ptr [eax + 4], esi
+002D7A87  mov      eax, dword ptr [0x110990f8]   ;   [Config_TypeInfo]
+002D7A8C  test     byte ptr [eax + 0xbb], 2
+002D7A93  je       0x102d7aa4
+002D7A95  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7A99  jne      0x102d7aa4
+002D7A9B  push     eax
+002D7A9C  call     0x100ad560   ; -> 0xad560
+002D7AA1  add      esp, 4
+002D7AA4  push     0
+002D7AA6  call     0x1035bf90   ; -> Config::public static string GetPlatform() { }
+002D7AAB  mov      ecx, dword ptr [ebp + 8]   ;   (AppData.frmBoot_)
+002D7AAE  add      esp, 4
+002D7AB1  mov      dword ptr [ecx + 0x2c], eax   ;   (AppData.platform_)
+002D7AB4  mov      eax, dword ptr [0x110990dc]   ;   [IApplication_TypeInfo]
+002D7AB9  test     byte ptr [eax + 0xbb], 2
+002D7AC0  je       0x102d7ad1
+002D7AC2  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7AC6  jne      0x102d7ad1
+002D7AC8  push     eax
+002D7AC9  call     0x100ad560   ; -> 0xad560
+002D7ACE  add      esp, 4
+002D7AD1  push     0
+002D7AD3  push     dword ptr [0x1109609c]   ;   [STR "MIDlet-Jar-URL"]
+002D7AD9  call     0x1030a370   ; -> IApplication::public static string GetProperty(string key) { }
+002D7ADE  push     0
+002D7AE0  push     eax
+002D7AE1  call     0x1035c080   ; -> Config::public static void Init(string sourceUrl) { }
+002D7AE6  push     0
+002D7AE8  push     dword ptr [0x1109609c]   ;   [STR "MIDlet-Jar-URL"]
+002D7AEE  call     0x1030a370   ; -> IApplication::public static string GetProperty(string key) { }
+002D7AF3  push     0
+002D7AF5  push     eax
+002D7AF6  call     0x1035c080   ; -> Config::public static void Init(string sourceUrl) { }
+002D7AFB  push     0
+002D7AFD  mov      dword ptr [ebp - 4], 0
+002D7B04  call     0x104f4b00   ; -> RecordStore::public static bool Setup() { }
+002D7B09  add      esp, 0x24
+002D7B0C  test     al, al
+002D7B0E  jne      0x102d7b1a
+002D7B10  push     0
+002D7B12  call     0x104f2d70   ; -> RecordStore::public static void CreateRecordStore() { }
+002D7B17  add      esp, 4
+002D7B1A  mov      dword ptr [ebp - 4], 0xffffffff
+002D7B21  jmp      0x102d7b7a
+002D7B23  mov      esi, dword ptr [ebp - 0x2c]
+002D7B26  mov      eax, dword ptr [esi]
+002D7B28  mov      dword ptr [ebp - 0x14], eax
+002D7B2B  push     dword ptr [eax]
+002D7B2D  push     dword ptr [0x1109d538]   ;   [Exception_TypeInfo]
+002D7B33  call     0x100acd30   ; -> 0xacd30
+002D7B38  add      esp, 8
+002D7B3B  test     al, al
+002D7B3D  je       0x102d818c
+002D7B43  mov      eax, 0x102d7b49
+002D7B48  ret      
+002D7B49  mov      dword ptr [ebp - 4], 0xffffffff
+002D7B50  mov      eax, dword ptr [0x11098b14]   ;   [Log_TypeInfo]
+002D7B55  test     byte ptr [eax + 0xbb], 2
+002D7B5C  je       0x102d7b6d
+002D7B5E  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7B62  jne      0x102d7b6d
+002D7B64  push     eax
+002D7B65  call     0x100ad560   ; -> 0xad560
+002D7B6A  add      esp, 4
+002D7B6D  push     0
+002D7B6F  push     dword ptr [ebp - 0x14]
+002D7B72  call     0x104bc3e0   ; -> Log::public static string Info(Exception t) { }
+002D7B77  add      esp, 8
+002D7B7A  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002D7B7F  test     byte ptr [eax + 0xbb], 2
+002D7B86  je       0x102d7b9c
+002D7B88  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7B8C  jne      0x102d7b9c
+002D7B8E  push     eax
+002D7B8F  call     0x100ad560   ; -> 0xad560
+002D7B94  mov      eax, dword ptr [0x11096e9c]   ;   [AppData_TypeInfo]
+002D7B99  add      esp, 4
+002D7B9C  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002D7B9F  mov      eax, dword ptr [eax + 0x10]   ;   (AppData.frmGame_)
+002D7BA2  test     eax, eax
+002D7BA4  je       0x102d81ac
+002D7BAA  cmp      dword ptr [eax + 0xc], 1   ;   (AppData.frmTitle_)
+002D7BAE  jbe      0x102d819f
+002D7BB4  cmp      byte ptr [0x110123a6], 0
+002D7BBB  mov      esi, dword ptr [eax + 0x14]   ;   (AppData.addrSC_)
+002D7BBE  jne      0x102d7bd5
+002D7BC0  push     dword ptr [0x10b91070]
+002D7BC6  call     0x101082a0   ; -> 0x1082a0
+002D7BCB  add      esp, 4
+002D7BCE  mov      byte ptr [0x110123a6], 1
+002D7BD5  mov      eax, dword ptr [0x110984ec]   ;   [RecordStore_TypeInfo]
+002D7BDA  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002D7BDD  mov      dword ptr [eax + 8], esi   ;   (AppData.frmBoot_)
+002D7BE0  mov      eax, dword ptr [0x11098644]   ;   [Storage_TypeInfo]
+002D7BE5  test     byte ptr [eax + 0xbb], 2
+002D7BEC  je       0x102d7bfd
+002D7BEE  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7BF2  jne      0x102d7bfd
+002D7BF4  push     eax
+002D7BF5  call     0x100ad560   ; -> 0xad560
+002D7BFA  add      esp, 4
+002D7BFD  push     0
+002D7BFF  push     dword ptr [0x1109608c]   ;   [STR "kairosoft/gamedev3"]
+002D7C05  push     8
+002D7C07  push     2
+002D7C09  call     0x104f6f40   ; -> Storage::public static void Setup(int access, int share, string root) { }
+002D7C0E  push     4
+002D7C10  push     dword ptr [0x1109d2e4]   ;   [int[]_TypeInfo]
+002D7C16  call     0x100acab0   ; -> 0xacab0
+002D7C1B  push     0
+002D7C1D  push     dword ptr [0x1109a154]   ;   [739E0E8490EACBCB2EA11D4A5DBEFBAE888B092E]
+002D7C23  mov      ebx, eax
+002D7C25  push     ebx
+002D7C26  call     0x1061e8a0   ; -> RuntimeHelpers::public static void InitializeArray(Array array, RuntimeFieldHandle fldHandle) { }
+002D7C2B  add      esp, 0x24
+002D7C2E  test     ebx, ebx
+002D7C30  je       0x102d81ac
+002D7C36  mov      eax, dword ptr [ebx + 0xc]   ;   (AppData.frmTitle_)
+002D7C39  shl      eax, 2
+002D7C3C  push     eax
+002D7C3D  push     dword ptr [0x1109d478]   ;   [byte[]_TypeInfo]
+002D7C43  call     0x100acab0   ; -> 0xacab0
+002D7C48  mov      edi, eax
+002D7C4A  add      esp, 8
+002D7C4D  xor      esi, esi
+002D7C4F  xor      eax, eax
+002D7C51  test     edi, edi
+002D7C53  je       0x102d81ac
+002D7C59  nop      dword ptr [eax]
+002D7C60  mov      ecx, dword ptr [edi + 0xc]   ;   (AppData.frmTitle_)
+002D7C63  cmp      eax, ecx
+002D7C65  jge      0x102d7ca7
+002D7C67  mov      eax, esi
+002D7C69  cdq      
+002D7C6A  and      edx, 3
+002D7C6D  add      eax, edx
+002D7C6F  sar      eax, 2
+002D7C72  cmp      eax, dword ptr [ebx + 0xc]   ;   (AppData.frmTitle_)
+002D7C75  jae      0x102d819f
+002D7C7B  cmp      esi, ecx
+002D7C7D  jae      0x102d819f
+002D7C83  mov      ecx, esi
+002D7C85  and      ecx, 0x80000003
+002D7C8B  jns      0x102d7c92
+002D7C8D  dec      ecx
+002D7C8E  or       ecx, 0xfffffffc
+002D7C91  inc      ecx
+002D7C92  mov      eax, dword ptr [ebx + eax*4 + 0x10]   ;   (AppData.frmGame_)
+002D7C96  shl      ecx, 3
+002D7C99  and      ecx, 0x1f
+002D7C9C  sar      eax, cl
+002D7C9E  mov      byte ptr [esi + edi + 0x10], al   ;   (AppData.frmGame_)
+002D7CA2  inc      esi
+002D7CA3  mov      eax, esi
+002D7CA5  jmp      0x102d7c60
+002D7CA7  mov      eax, dword ptr [0x110985bc]   ;   [Encrypter_TypeInfo]
+002D7CAC  test     byte ptr [eax + 0xbb], 2
+002D7CB3  je       0x102d7cc4
+002D7CB5  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7CB9  jne      0x102d7cc4
+002D7CBB  push     eax
+002D7CBC  call     0x100ad560   ; -> 0xad560
+002D7CC1  add      esp, 4
+002D7CC4  push     0
+002D7CC6  push     edi
+002D7CC7  call     0x1028bee0   ; -> Encrypter::public static void SetEncryptionKey(byte[] key) { }
+002D7CCC  mov      ecx, dword ptr [0x110990f8]   ;   [Config_TypeInfo]
+002D7CD2  add      esp, 8
+002D7CD5  test     byte ptr [ecx + 0xbb], 2
+002D7CDC  je       0x102d7cf3
+002D7CDE  cmp      dword ptr [ecx + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7CE2  jne      0x102d7cf3
+002D7CE4  push     ecx
+002D7CE5  call     0x100ad560   ; -> 0xad560
+002D7CEA  mov      ecx, dword ptr [0x110990f8]   ;   [Config_TypeInfo]
+002D7CF0  add      esp, 4
+002D7CF3  mov      eax, dword ptr [ecx + 0x5c]   ;   (AppData.drawCommand_tmp)
+002D7CF6  mov      al, byte ptr [eax + 0x10]   ;   (AppData.frmGame_)
+002D7CF9  test     al, al
+002D7CFB  je       0x102d7d4a
+002D7CFD  test     byte ptr [ecx + 0xbb], 2
+002D7D04  je       0x102d7d1b
+002D7D06  cmp      dword ptr [ecx + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7D0A  jne      0x102d7d1b
+002D7D0C  push     ecx
+002D7D0D  call     0x100ad560   ; -> 0xad560
+002D7D12  mov      ecx, dword ptr [0x110990f8]   ;   [Config_TypeInfo]
+002D7D18  add      esp, 4
+002D7D1B  mov      eax, dword ptr [ecx + 0x5c]   ;   (AppData.drawCommand_tmp)
+002D7D1E  mov      al, byte ptr [eax + 0x11]
+002D7D21  test     al, al
+002D7D23  jne      0x102d7d4a
+002D7D25  mov      eax, dword ptr [0x1109860c]   ;   [AssetReader_TypeInfo]
+002D7D2A  test     byte ptr [eax + 0xbb], 2
+002D7D31  je       0x102d7d42
+002D7D33  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7D37  jne      0x102d7d42
+002D7D39  push     eax
+002D7D3A  call     0x100ad560   ; -> 0xad560
+002D7D3F  add      esp, 4
+002D7D42  push     0
+002D7D44  push     1
+002D7D46  push     0
+002D7D48  jmp      0x102d7d8d
+002D7D4A  push     0xa
+002D7D4C  push     dword ptr [0x1109b71c]   ;   [long[]_TypeInfo]
+002D7D52  call     0x100acab0   ; -> 0xacab0
+002D7D57  push     0
+002D7D59  push     dword ptr [0x11099434]   ;   [66B1C3066D06C923452E8E31E8D2BC32DAB28ED3]
+002D7D5F  mov      esi, eax
+002D7D61  push     esi
+002D7D62  call     0x1061e8a0   ; -> RuntimeHelpers::public static void InitializeArray(Array array, RuntimeFieldHandle fldHandle) { }
+002D7D67  mov      ecx, dword ptr [0x1109860c]   ;   [AssetReader_TypeInfo]
+002D7D6D  add      esp, 0x14
+002D7D70  test     byte ptr [ecx + 0xbb], 2
+002D7D77  je       0x102d7d88
+002D7D79  cmp      dword ptr [ecx + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7D7D  jne      0x102d7d88
+002D7D7F  push     ecx
+002D7D80  call     0x100ad560   ; -> 0xad560
+002D7D85  add      esp, 4
+002D7D88  push     0
+002D7D8A  push     1
+002D7D8C  push     esi
+002D7D8D  call     0x10392a90   ; -> AssetReader::public static void SetSecurity(long[] crcTable, bool encrypt) { }
+002D7D92  add      esp, 0xc
+002D7D95  push     0
+002D7D97  call     0x1041d840   ; -> SurfaceManager::public static void Setup() { }
+002D7D9C  push     0
+002D7D9E  mov      dword ptr [ebp - 4], 2
+002D7DA5  call     0x104f4b00   ; -> RecordStore::public static bool Setup() { }
+002D7DAA  add      esp, 8
+002D7DAD  test     al, al
+002D7DAF  jne      0x102d7dbb
+002D7DB1  push     0
+002D7DB3  call     0x104f2d70   ; -> RecordStore::public static void CreateRecordStore() { }
+002D7DB8  add      esp, 4
+002D7DBB  push     0
+002D7DBD  push     1
+002D7DBF  call     0x104f4a90   ; -> RecordStore::public static void SetPreferenceMode(bool use) { }
+002D7DC4  jmp      0x102d7e49
+002D7DC9  mov      esi, dword ptr [ebp - 0x30]
+002D7DCC  mov      eax, dword ptr [esi]
+002D7DCE  mov      dword ptr [ebp - 0x14], eax
+002D7DD1  push     dword ptr [eax]
+002D7DD3  push     dword ptr [0x1109d538]   ;   [Exception_TypeInfo]
+002D7DD9  call     0x100acd30   ; -> 0xacd30
+002D7DDE  add      esp, 8
+002D7DE1  test     al, al
+002D7DE3  je       0x102d81ed
+002D7DE9  mov      eax, 0x102d7def
+002D7DEE  ret      
+002D7DEF  mov      dword ptr [ebp - 4], 0xffffffff
+002D7DF6  mov      eax, dword ptr [0x110990f8]   ;   [Config_TypeInfo]
+002D7DFB  test     byte ptr [eax + 0xbb], 2
+002D7E02  je       0x102d7e18
+002D7E04  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7E08  jne      0x102d7e18
+002D7E0A  push     eax
+002D7E0B  call     0x100ad560   ; -> 0xad560
+002D7E10  mov      eax, dword ptr [0x110990f8]   ;   [Config_TypeInfo]
+002D7E15  add      esp, 4
+002D7E18  mov      eax, dword ptr [eax + 0x5c]   ;   (AppData.drawCommand_tmp)
+002D7E1B  mov      al, byte ptr [eax + 0x17]
+002D7E1E  test     al, al
+002D7E20  je       0x102d7e4c
+002D7E22  mov      eax, dword ptr [0x11098b14]   ;   [Log_TypeInfo]
+002D7E27  test     byte ptr [eax + 0xbb], 2
+002D7E2E  je       0x102d7e3f
+002D7E30  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7E34  jne      0x102d7e3f
+002D7E36  push     eax
+002D7E37  call     0x100ad560   ; -> 0xad560
+002D7E3C  add      esp, 4
+002D7E3F  push     0
+002D7E41  push     dword ptr [ebp - 0x14]
+002D7E44  call     0x104bc3e0   ; -> Log::public static string Info(Exception t) { }
+002D7E49  add      esp, 8
+002D7E4C  mov      dword ptr [ebp - 0x14], 0
+002D7E53  mov      dword ptr [ebp - 0x18], 0
+002D7E5A  mov      eax, dword ptr [0x11098964]   ;   [Image_TypeInfo]
+002D7E5F  mov      dword ptr [ebp - 4], 4
+002D7E66  test     byte ptr [eax + 0xbb], 2
+002D7E6D  je       0x102d7e7e
+002D7E6F  cmp      dword ptr [eax + 0x74], 0   ;   (AppData.qualityBackup_)
+002D7E73  jne      0x102d7e7e
+002D7E75  push     eax
+002D7E76  call     0x100ad560   ; -> 0xad560
+002D7E7B  add      esp, 4
+002D7E7E  push     0
+002D7E80  push     -1
+002D7E82  push     3
+002D7E84  push     4
+002D7E86  push     4
+002D7E88  call     0x10315ac0   ; -> Image::public static Image CreateImage(int width, int height, Image.Format format = 3, Image.Filter filterMode
+002D7E8D  mov      edi, eax
+002D7E8F  add      esp, 0x14
+002D7E92  mov      dword ptr [ebp - 0x14], edi
+002D7E95  test     edi, edi
+002D7E97  je       0x102d81ac
+002D7E9D  push     0
+002D7E9F  push     edi

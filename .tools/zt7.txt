@@ -1,0 +1,49 @@
+00193B80  dec     dword ptr [ebx + 0x96e9015]
+00193B86  adc     dword ptr [edx + 0xbb82], ecx
+00193B8C  add     al, dl
+00193B8E  call    0xc6283cb7
+00193B93  enter   -0x367b, 0x74
+00193B97  sbb     cl, byte ptr [ebx + 0x96e9015]
+00193B9D  adc     dword ptr [ebx + 0x7500747a], eax
+00193BA3  push    cs
+00193BA4  mov     eax, dword ptr [0x11096e90]
+00193BA9  push    eax
+00193BAA  call    0x100ad560
+00193BAF  add     esp, 4
+00193BB2  xor     ecx, ecx
+00193BB4  jne     0x10193b81
+00193BB6  mov     edx, dword ptr [0x11096e90]
+00193BBC  push    edx
+00193BBD  call    0x10003d80
+00193BC2  add     esp, 4
+00193BC5  mov     ecx, eax
+00193BC7  call    0x10003370
+00193BCC  mov     dword ptr [ebp - 0x12b8], eax
+00193BD2  mov     eax, dword ptr [ebp - 0x12b8]
+00193BD8  push    eax
+00193BD9  call    0x10002340
+00193BDE  add     esp, 4
+00193BE1  mov     dword ptr [ebp - 0x4764], 1
+00193BEB  mov     ecx, dword ptr [ebp - 0x4764]
+00193BF1  push    ecx
+00193BF2  mov     ecx, dword ptr [ebp - 0x12b8]
+00193BF8  call    0x100021c0
+00193BFD  mov     dword ptr [ebp - 0x4768], eax
+00193C03  cmp     dword ptr [ebp - 0x4768], 0x190
+00193C0D  jl      0x10193c19
+00193C0F  jmp     0x10193d07
+00193C14  jmp     0x10193d07
+00193C19  mov     edx, dword ptr [0x11096e90]
+00193C1F  mov     al, byte ptr [edx + 0xbb]
+00193C25  shr     al, 1
+00193C27  and     al, 1
+00193C29  movzx   ecx, al
+00193C2C  test    ecx, ecx
+00193C2E  je      0x10193c4a
+00193C30  mov     edx, dword ptr [0x11096e90]
+00193C36  cmp     dword ptr [edx + 0x74], 0
+00193C3A  jne     0x10193c4a
+00193C3C  .byte   0xa1
+00193C3D  nop     
+00193C3E  outsb   dx, byte ptr [esi]
+00193C3F  .byte   0x09

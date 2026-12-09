@@ -1,0 +1,28 @@
+AddZyanru (20)
+{"site": "0x1b3527", "TPoint": 0, "TEnabled": 1, "TName": "RPG", "TName_en": "RPG", "THiyou": 1300, "TNinki": 40, "TSigoto": 30, "TJobIndex": 1, "TJobLevel": 5, "THoukou0": 3, "THoukou1": 4, "THoukou2": 2}
+{"site": "0x1b3557", "TPoint": 1, "TEnabled": 1, "TName": "ｼﾐｭﾚｰｼｮﾝ", "TName_en": "Simulation", "THiyou": 1000, "TNinki": 45, "TSigoto": 35, "TJobIndex": 0, "TJobLevel": 4, "THoukou0": 5, "THoukou1": 6, "THoukou2": 7}
+{"site": "0x1b3584", "TPoint": 18, "TEnabled": 1, "TName": "ｼﾐｭﾚｰｼｮﾝRPG", "TName_en": "Sim RPG", "THiyou": 1500, "TNinki": 45, "TSigoto": 35, "TJobIndex": 4, "TJobLevel": 1, "THoukou0": 3, "THoukou1": 6, "THoukou2": 2}
+
+AddHard (26)
+{"site": "0x1b23e4", "TPoint": 3, "TEnabled": 1, "TName": "ﾌｧﾐｵﾝ", "TName_en": "IES", "TMaker": 1, "TGraph": 3, "TYear": 3, "TMonth": 2, "TEndYear": 7, "TEndMonth": 7, "TNinki": 30, "TSigoto": 63, "TSyukka": 1800000, "TLicenseNedan": 8000, "TKaihatuhi": 3000, "THiyouKeisu": 200, "TLSaiko": 0, "TLHatubai": 0, "TLShikin": 0}
+{"site": "0x1b242b", "TPoint": 4, "TEnabled": 1, "TName": "ｽｰﾊﾟｰﾌｧﾐｵﾝ", "TName_en": "Super IES", "TMaker": 1, "TGraph": 4, "TYear": 7, "TMonth": 8, "TEndYear": 11, "TEndMonth": 7, "TNinki": 30, "TSigoto": 64, "TSyukka": 4000000, "TLicenseNedan": 50000, "TKaihatuhi": 6000, "THiyouKeisu": 400, "TLSaiko": 0, "TLHatubai": 0, "TLShikin": 0}
+
+AddJobType (8)
+{"site": "0x1ae6f9", "TPoint": 0, "TEnabled": 1, "TName": "ﾌﾟﾛｸﾞﾗﾏ", "TName_en": "Coder", "TLevel0": 0, "TLevel1": 15, "TLevel2": 25, "TLevel3": 40, "TLevel4": 55, "TLevel5": 200, "TPer0": 120, "TPer1": 100, "TPer2": 70, "TPer3": 60}
+{"site": "0x1ae72d", "TPoint": 1, "TEnabled": 1, "TName": "ｼﾅﾘｵﾗｲﾀｰ", "TName_en": "Writer", "TLevel0": 0, "TLevel1": 15, "TLevel2": 20, "TLevel3": 30, "TLevel4": 50, "TLevel5": 200, "TPer0": 100, "TPer1": 120, "TPer2": 77, "TPer3": 60}
+{"site": "0x1ae761", "TPoint": 2, "TEnabled": 1, "TName": "ﾃﾞｻﾞｲﾅｰ", "TName_en": "Designer", "TLevel0": 0, "TLevel1": 15, "TLevel2": 25, "TLevel3": 28, "TLevel4": 45, "TLevel5": 200, "TPer0": 70, "TPer1": 80, "TPer2": 120, "TPer3": 100}
+
+AddSenden (12)
+{"site": "0x1b2fc0", "TPoint": 0, "TEnabled": 0, "TName": "雑誌に広告", "TName_en": "Magazine Ads", "THiyou": 300, "TBonusUpPer": 5, "TKikakuTimeiUp": 6, "TKikakuTimeiMax": 20}
+{"site": "0x1b2fe5", "TPoint": 1, "TEnabled": 0, "TName": "ネット広告", "TName_en": "Online Ads", "THiyou": 500, "TBonusUpPer": 5, "TKikakuTimeiUp": 6, "TKikakuTimeiMax": 25}
+{"site": "0x1b300d", "TPoint": 2, "TEnabled": 0, "TName": "ラジオ広告", "TName_en": "Radio Ads", "THiyou": 800, "TBonusUpPer": 5, "TKikakuTimeiUp": 7, "TKikakuTimeiMax": 30}
+
+AddEdu (16)
+{"site": "0x1b2c23", "TPoint": 0, "TEnabled": 0, "TName": "散歩", "TName_en": "Stroll", "TGraph": 2, "THiyou": 300, "TSuperRnd": 10, "TPlus0": 0, "TPMax0": 30, "TPlus1": 3, "TPMax1": 30, "TPlus2": 3, "TPMax2": 30, "TPlus3": 0, "TPMax3": 50, "TPlus4": 20, "TPMax4": 50}
+{"site": "0x1b2c5d", "TPoint": 1, "TEnabled": 0, "TName": "読書", "TName_en": "Reading", "TGraph": 1, "THiyou": 300, "TSuperRnd": 6, "TPlus0": 4, "TPMax0": 30, "TPlus1": 3, "TPMax1": 50, "TPlus2": 0, "TPMax2": 30, "TPlus3": 0, "TPMax3": 50, "TPlus4": 20, "TPMax4": 50}
+{"site": "0x1b2c97", "TPoint": 2, "TEnabled": 0, "TName": "映画鑑賞", "TName_en": "Movie", "TGraph": 0, "THiyou": 500, "TSuperRnd": 8, "TPlus0": 0, "TPMax0": 60, "TPlus1": 0, "TPMax1": 50, "TPlus2": 4, "TPMax2": 45, "TPlus3": 4, "TPMax3": 50, "TPlus4": 20, "TPMax4": 50}
+
+AddItem (8)
+{"site": "0x1b2a2e", "TPoint": 0, "TDevMode": 1, "THeruka": 0, "THiyou": 2000, "TData": 30, "TName": "おもしろﾃｸﾉﾛｼﾞｰ", "TName_en": "Fun Boost", "TMemo": "研究ﾃﾞｰﾀを消費して|おもしろさをｱｯﾌﾟ", "TMemo_en": "Use Research Data|to boost Fun."}
+{"site": "0x1b2a64", "TPoint": 1, "TDevMode": 1, "THeruka": 0, "THiyou": 2000, "TData": 30, "TName": "独創性ﾃｸﾉﾛｼﾞｰ", "TName_en": "Creativity Boost", "TMemo": "研究ﾃﾞｰﾀを消費して|独創性をｱｯﾌﾟする", "TMemo_en": "Use Research Data|to boost Creativity."}
+{"site": "0x1b2a97", "TPoint": 2, "TDevMode": 1, "THeruka": 0, "THiyou": 2000, "TData": 30, "TName": "ｸﾞﾗﾌｨｯｸﾃｸﾉﾛｼﾞｰ", "TName_en": "Graphics Boost", "TMemo": "研究ﾃﾞｰﾀを消費して|ｸﾞﾗﾌｨｯｸをｱｯﾌﾟする", "TMemo_en": "Use Research Data|to boost Graphics."}

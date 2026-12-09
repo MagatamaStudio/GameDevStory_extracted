@@ -1,0 +1,42 @@
+00002000  push     ebp
+00002001  mov      ebp, esp
+00002003  mov      eax, dword ptr [ebp + 8]
+00002006  add      eax, dword ptr [ebp + 0xc]
+00002009  pop      ebp
+0000200A  ret      
+00002010  push     ebp
+00002011  mov      ebp, esp
+00002013  mov      eax, dword ptr [ebp + 8]
+00002016  add      eax, dword ptr [ebp + 0x10]
+00002019  mov      edx, dword ptr [ebp + 0xc]
+0000201C  adc      edx, dword ptr [ebp + 0x14]
+0000201F  pop      ebp
+00002020  ret      
+00002030  push     ebp
+00002031  mov      ebp, esp
+00002033  mov      eax, dword ptr [ebp + 8]
+00002036  imul     eax, dword ptr [ebp + 0xc]
+0000203A  pop      ebp
+0000203B  ret      
+00002040  push     ebp
+00002041  mov      ebp, esp
+00002043  push     dword ptr [ebp + 0x14]
+00002046  push     dword ptr [ebp + 0x10]
+00002049  push     dword ptr [ebp + 0xc]
+0000204C  push     dword ptr [ebp + 8]
+0000204F  call     0x101085a0
+00002054  pop      ebp
+00002055  ret      
+00002060  push     ebp
+00002061  mov      ebp, esp
+00002063  mov      eax, dword ptr [ebp + 8]
+00002066  sub      eax, dword ptr [ebp + 0xc]
+00002069  pop      ebp
+0000206A  ret      
+00002070  push     ebp
+00002071  mov      ebp, esp
+00002073  mov      eax, dword ptr [ebp + 8]
+00002076  sub      eax, dword ptr [ebp + 0x10]
+00002079  mov      edx, dword ptr [ebp + 0xc]
+0000207C  sbb      edx, dword ptr [ebp + 0x14]
+0000207F  pop      ebp

@@ -1,0 +1,45 @@
+001ACDC0 push dword ptr [eax + 0x4c0]
+001ACDC6 call 0x100021c0
+001ACDCB test eax, eax
+001ACDCD je 0x101b513d
+001ACDD3 push 1
+001ACDD5 mov ecx, eax
+001ACDD7 call 0x100021c0
+001ACDDC test eax, eax
+001ACDDE je 0x101b513d
+001ACDE4 push 0
+001ACDE6 mov ecx, eax
+001ACDE8 call 0x100021c0
+001ACDED mov ecx, dword ptr [0x11096e90]
+001ACDF3 mov edi, eax
+001ACDF5 mov edx, dword ptr [ecx + 0x5c]
+001ACDF8 mov ecx, dword ptr [edx + 0x328]
+001ACDFE test ecx, ecx
+001ACE00 je 0x101b513d
+001ACE06 push dword ptr [edx + 0x4c0]
+001ACE0C call 0x100021c0
+001ACE11 test eax, eax
+001ACE13 je 0x101b513d
+001ACE19 push 1
+001ACE1B mov ecx, eax
+001ACE1D call 0x100021c0
+001ACE22 test eax, eax
+001ACE24 je 0x101b513d
+001ACE2A push 1
+001ACE2C mov ecx, eax
+001ACE2E call 0x100021c0
+001ACE33 push 0
+001ACE35 push 0x19
+001ACE37 push 0x28
+001ACE39 push 0x32
+001ACE3B push 0
+001ACE3D push 0x78
+001ACE3F push eax
+001ACE40 push edi
+001ACE41 push 2
+001ACE43 push ebx
+001ACE44 call 0x1013b6a0
+001ACE49 add esp, 0x28
+001ACE4C test esi, esi
+001ACE4E je 0x101b513d
+001ACE54 push eax

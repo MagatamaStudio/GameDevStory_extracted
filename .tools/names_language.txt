@@ -1,0 +1,12 @@
+GameDevStory_de.csv
+GameDevStory_es.csv
+GameDevStory_fr.csv
+GameDevStory_hi.csv
+GameDevStory_it.csv
+GameDevStory_ko.csv
+GameDevStory_pt.csv
+GameDevStory_ru.csv
+GameDevStory_SC.csv
+GameDevStory_TC.csv
+GameDevStory_TH.csv
+GameDevStory_tr.csv

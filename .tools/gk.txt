@@ -1,0 +1,75 @@
+00146F20  or       dword ptr [ecx], edx
+00146F22  add      esp, 4
+00146F25  mov      eax, dword ptr [eax + 0x5c]
+00146F28  mov      ecx, dword ptr [eax + 0x7e8]
+00146F2E  test     ecx, ecx
+00146F30  je       0x1014b5e0
+00146F36  push     dword ptr [eax + 0x570]
+00146F3C  call     0x100021c0    ; [get]
+00146F41  imul     ecx, eax, 0x32
+00146F44  mov      eax, 0x51eb851f
+00146F49  imul     ecx
+00146F4B  mov      eax, dword ptr [0x11096e90]
+00146F50  sar      edx, 4
+00146F53  mov      esi, edx
+00146F55  shr      esi, 0x1f
+00146F58  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+00146F5B  add      esi, edx
+00146F5D  mov      ecx, dword ptr [eax + 0x828]    ; NaiyoNinkiNow
+00146F63  test     ecx, ecx
+00146F65  je       0x1014b5e0
+00146F6B  push     dword ptr [eax + 0x574]    ; KikakuNaiyo
+00146F71  call     0x100021c0    ; [get]
+00146F76  imul     ecx, eax, 0x32
+00146F79  mov      eax, 0x51eb851f
+00146F7E  imul     ecx
+00146F80  sar      edx, 4
+00146F83  mov      eax, edx
+00146F85  shr      eax, 0x1f
+00146F88  add      eax, edx
+00146F8A  add      esi, eax
+00146F8C  mov      eax, dword ptr [0x11096e90]
+00146F91  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+00146F94  mov      ecx, dword ptr [eax + 0x7f0]    ; ZyanruLevel
+00146F9A  test     ecx, ecx
+00146F9C  je       0x1014b5e0
+00146FA2  push     dword ptr [eax + 0x570]    ; KikakuZyanru
+00146FA8  call     0x100021c0    ; [get]
+00146FAD  mov      ecx, eax
+00146FAF  shl      ecx, 4
+00146FB2  sub      ecx, eax
+00146FB4  mov      eax, 0x51eb851f
+00146FB9  add      ecx, ecx
+00146FBB  imul     ecx
+00146FBD  sar      edx, 4
+00146FC0  mov      eax, edx
+00146FC2  shr      eax, 0x1f
+00146FC5  add      eax, edx
+00146FC7  add      esi, eax
+00146FC9  mov      eax, dword ptr [0x11096e90]
+00146FCE  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+00146FD1  mov      ecx, dword ptr [eax + 0x83c]    ; NaiyoLevel
+00146FD7  test     ecx, ecx
+00146FD9  je       0x1014b5e0
+00146FDF  push     dword ptr [eax + 0x574]    ; KikakuNaiyo
+00146FE5  call     0x100021c0    ; [get]
+00146FEA  mov      ecx, eax
+00146FEC  shl      ecx, 4
+00146FEF  sub      ecx, eax
+00146FF1  mov      eax, 0x51eb851f
+00146FF6  add      ecx, ecx
+00146FF8  imul     ecx
+00146FFA  sar      edx, 4
+00146FFD  mov      eax, edx
+00146FFF  shr      eax, 0x1f
+00147002  add      eax, edx
+00147004  add      esi, eax
+00147006  mov      eax, dword ptr [0x11096e90]
+0014700B  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014700E  mov      ecx, dword ptr [eax + 0x750]    ; GameNinki
+00147014  test     ecx, ecx
+00147016  je       0x1014b5e0
+0014701C  push     dword ptr [eax + 0x728]    ; GameIndex
+00147022  call     0x10002160    ; [elemaddr]
+00147027  add      dword ptr [eax], esi
+00147029  mov      eax, dword ptr [0x11096ea8]

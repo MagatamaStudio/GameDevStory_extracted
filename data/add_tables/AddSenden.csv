@@ -1,0 +1,13 @@
+﻿site,TPoint,TEnabled,TName,TName_en,THiyou,TBonusUpPer,TKikakuTimeiUp,TKikakuTimeiMax
+0x1b2fc0,0,0,雑誌に広告,Magazine Ads,300,5,6,20
+0x1b2fe5,1,0,ネット広告,Online Ads,500,5,6,25
+0x1b300d,2,0,ラジオ広告,Radio Ads,800,5,7,30
+0x1b3032,3,0,体験版を配布,Demo Distribution,1500,5,7,30
+0x1b305a,4,0,ちんどん屋,Marching Band,2500,7,7,40
+0x1b307f,5,1,テレビＣＭ,TV Ads,3500,10,8,50
+0x1b30a7,6,1,着ぐるみショウ,Animal Costumes,5000,8,8,50
+0x1b30cc,7,1,ﾃﾚﾋﾞ番組ｽﾎﾟﾝｻｰ,TV Sponsorship,6500,6,8,60
+0x1b30f4,8,1,ｷｬﾗﾊﾞﾝｶｰが走る,Racecar Sponsorship,12000,12,9,60
+0x1b3119,9,2,ｶｰﾄﾞｹﾞｰﾑ大会,Card Game Contest,33000,10,15,55
+0x1b3141,10,2,飛行船を飛ばす,Blimp Sponsorship,55000,14,12,70
+0x1b3166,11,2,月面広告,Lunar Writing,99000,20,20,80

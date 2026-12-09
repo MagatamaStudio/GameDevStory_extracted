@@ -1,0 +1,2297 @@
+[
+ {
+  "method": "SaveGameData",
+  "writes": [
+   {
+    "seq": 0,
+    "rva": "0x1bac6a",
+    "op": "write",
+    "type": "int",
+    "field": "SaveVersion",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "SaveVersion[int]"
+   },
+   {
+    "seq": 1,
+    "rva": "0x1bac83",
+    "op": "write",
+    "type": "int",
+    "field": "GameSpeed",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "GameSpeed[int]"
+   },
+   {
+    "seq": 2,
+    "rva": "0x1bac9c",
+    "op": "write",
+    "type": "int",
+    "field": "TimeDay",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "TimeDay[int]"
+   },
+   {
+    "seq": 3,
+    "rva": "0x1bacb5",
+    "op": "write",
+    "type": "int",
+    "field": "TimeHour",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "TimeHour[int]"
+   },
+   {
+    "seq": 4,
+    "rva": "0x1bacce",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "ObjecMax[int]"
+   },
+   {
+    "seq": 5,
+    "rva": "0x1bad4c",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecEnabled",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecEnabled[int[]][i]"
+   },
+   {
+    "seq": 6,
+    "rva": "0x1badb5",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecX",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecX[int[]][i]"
+   },
+   {
+    "seq": 7,
+    "rva": "0x1baddd",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecY",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecY[int[]][i]"
+   },
+   {
+    "seq": 8,
+    "rva": "0x1bae05",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecCX",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecCX[int[]][i]"
+   },
+   {
+    "seq": 9,
+    "rva": "0x1bae2d",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecCY",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecCY[int[]][i]"
+   },
+   {
+    "seq": 10,
+    "rva": "0x1bae55",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecWX",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecWX[int[]][i]"
+   },
+   {
+    "seq": 11,
+    "rva": "0x1bae7d",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecWY",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecWY[int[]][i]"
+   },
+   {
+    "seq": 12,
+    "rva": "0x1baea5",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecZX",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecZX[int[]][i]"
+   },
+   {
+    "seq": 13,
+    "rva": "0x1baecd",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecZY",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecZY[int[]][i]"
+   },
+   {
+    "seq": 14,
+    "rva": "0x1baef5",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecSY",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecSY[int[]][i]"
+   },
+   {
+    "seq": 15,
+    "rva": "0x1baf1d",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecEnabled",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecEnabled[int[]][i]"
+   },
+   {
+    "seq": 16,
+    "rva": "0x1baf45",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecVisible",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecVisible[int[]][i]"
+   },
+   {
+    "seq": 17,
+    "rva": "0x1baf6d",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecUpDown",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecUpDown[int[]][i]"
+   },
+   {
+    "seq": 18,
+    "rva": "0x1baf95",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecSyurui",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecSyurui[int[]][i]"
+   },
+   {
+    "seq": 19,
+    "rva": "0x1bafbd",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecAnime",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecAnime[int[]][i]"
+   },
+   {
+    "seq": 20,
+    "rva": "0x1bafe5",
+    "op": "write",
+    "type": "int",
+    "field": "ObjecPoint",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ObjecPoint[int[]][i]"
+   },
+   {
+    "seq": 21,
+    "rva": "0x1bb01d",
+    "op": "write",
+    "type": "int",
+    "field": "OfficeObjecMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "OfficeObjecMax[int]"
+   },
+   {
+    "seq": 22,
+    "rva": "0x1bb098",
+    "op": "write",
+    "type": "int",
+    "field": "OfficeObjecList",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "OfficeObjecList[int[]][i]"
+   },
+   {
+    "seq": 23,
+    "rva": "0x1bb0cd",
+    "op": "write",
+    "type": "int",
+    "field": "HoukouPointMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "HoukouPointMax[int]"
+   },
+   {
+    "seq": 24,
+    "rva": "0x1bb153",
+    "op": "write",
+    "type": "int",
+    "field": "HoukouPoint",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HoukouPoint[int[]][i]"
+   },
+   {
+    "seq": 25,
+    "rva": "0x1bb1d1",
+    "op": "write",
+    "type": "int",
+    "field": "DeskSyain",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "DeskSyain[int[]][i]"
+   },
+   {
+    "seq": 26,
+    "rva": "0x1bb1f9",
+    "op": "write",
+    "type": "int",
+    "field": "DeskObjec",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "DeskObjec[int[]][i]"
+   },
+   {
+    "seq": 27,
+    "rva": "0x1bb221",
+    "op": "write",
+    "type": "int",
+    "field": "ChairMainObjec",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ChairMainObjec[int[]][i]"
+   },
+   {
+    "seq": 28,
+    "rva": "0x1bb249",
+    "op": "write",
+    "type": "int",
+    "field": "ChairSubObjec",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ChairSubObjec[int[]][i]"
+   },
+   {
+    "seq": 29,
+    "rva": "0x1bb271",
+    "op": "write",
+    "type": "int",
+    "field": "PCObjec",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "PCObjec[int[]][i]"
+   },
+   {
+    "seq": 30,
+    "rva": "0x1bb2af",
+    "op": "write",
+    "type": "int",
+    "field": "GameDexHuman",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "GameDexHuman[int]"
+   },
+   {
+    "seq": 31,
+    "rva": "0x1bb2c8",
+    "op": "write",
+    "type": "int",
+    "field": "GameDexSaiko",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "GameDexSaiko[int]"
+   },
+   {
+    "seq": 32,
+    "rva": "0x1bb2e1",
+    "op": "write",
+    "type": "int",
+    "field": "InfoIndex",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "InfoIndex[int]"
+   },
+   {
+    "seq": 33,
+    "rva": "0x1bb2fa",
+    "op": "write",
+    "type": "int",
+    "field": "BosyuMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "BosyuMax[int]"
+   },
+   {
+    "seq": 34,
+    "rva": "0x1bb313",
+    "op": "write",
+    "type": "int",
+    "field": "BosyuKetteiIndex",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "BosyuKetteiIndex[int]"
+   },
+   {
+    "seq": 35,
+    "rva": "0x1bb32c",
+    "op": "write",
+    "type": "int",
+    "field": "BosyuKetteiDay",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "BosyuKetteiDay[int]"
+   },
+   {
+    "seq": 36,
+    "rva": "0x1bb345",
+    "op": "write",
+    "type": "int",
+    "field": "SyainMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "SyainMax[int]"
+   },
+   {
+    "seq": 37,
+    "rva": "0x1bb406",
+    "op": "write",
+    "type": "int",
+    "field": "SyainEnabled",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "SyainEnabled[int[]][i]"
+   },
+   {
+    "seq": 38,
+    "rva": "0x1bb42e",
+    "op": "write",
+    "type": "int",
+    "field": "SyainZisya",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "SyainZisya[int[]][i]"
+   },
+   {
+    "seq": 39,
+    "rva": "0x1bb456",
+    "op": "write",
+    "type": "int",
+    "field": "SyainKyuryo",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "SyainKyuryo[int[]][i]"
+   },
+   {
+    "seq": 40,
+    "rva": "0x1bb47e",
+    "op": "write",
+    "type": "int",
+    "field": "SyainSuperMax",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "SyainSuperMax[int[]][i]"
+   },
+   {
+    "seq": 41,
+    "rva": "0x1bb4a6",
+    "op": "write",
+    "type": "int",
+    "field": "SyainJobType",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "SyainJobType[int[]][i]"
+   },
+   {
+    "seq": 42,
+    "rva": "0x1bb4ce",
+    "op": "write",
+    "type": "int",
+    "field": "SyainHuman",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "SyainHuman[int[]][i]"
+   },
+   {
+    "seq": 43,
+    "rva": "0x1bb4f6",
+    "op": "write",
+    "type": "int",
+    "field": "SyainMyDesk",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "SyainMyDesk[int[]][i]"
+   },
+   {
+    "seq": 44,
+    "rva": "0x1bb593",
+    "op": "write",
+    "type": "int",
+    "field": "SyainJobLevel",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "SyainJobLevel[int[][]][i][i]"
+   },
+   {
+    "seq": 45,
+    "rva": "0x1bb5d9",
+    "op": "write",
+    "type": "int",
+    "field": "SyainGoalHome",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "SyainGoalHome[int[]][i]"
+   },
+   {
+    "seq": 46,
+    "rva": "0x1bb687",
+    "op": "write",
+    "type": "int",
+    "field": "SyainPara",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "SyainPara[int[][]][i][i]"
+   },
+   {
+    "seq": 47,
+    "rva": "0x1bb6bf",
+    "op": "write",
+    "type": "int",
+    "field": "SyainEduPara",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "SyainEduPara[int[][]][i][i]"
+   },
+   {
+    "seq": 48,
+    "rva": "0x1bb74a",
+    "op": "write",
+    "type": "int",
+    "field": "ZisyaSyain",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZisyaSyain[int[]][i]"
+   },
+   {
+    "seq": 49,
+    "rva": "0x1bb772",
+    "op": "write",
+    "type": "int",
+    "field": "ZisyaYoyakuHonou",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZisyaYoyakuHonou[int[]][i]"
+   },
+   {
+    "seq": 50,
+    "rva": "0x1bb7da",
+    "op": "write",
+    "type": "int",
+    "field": "VisitorHuman",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "VisitorHuman[int[]][i]"
+   },
+   {
+    "seq": 51,
+    "rva": "0x1bb802",
+    "op": "write",
+    "type": "int",
+    "field": "VisitorMode",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "VisitorMode[int[]][i]"
+   },
+   {
+    "seq": 52,
+    "rva": "0x1bb82a",
+    "op": "write",
+    "type": "int",
+    "field": "VisitorTime",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "VisitorTime[int[]][i]"
+   },
+   {
+    "seq": 53,
+    "rva": "0x1bb872",
+    "op": "write",
+    "type": "int",
+    "field": "GameKakoZinko",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "GameKakoZinko[int]"
+   },
+   {
+    "seq": 54,
+    "rva": "0x1bb8fb",
+    "op": "write",
+    "type": "int",
+    "field": "GameZinko",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "GameZinko[int[][]][i][i]"
+   },
+   {
+    "seq": 55,
+    "rva": "0x1bb936",
+    "op": "write",
+    "type": "string",
+    "field": "KaishaName",
+    "field_type": "string",
+    "depth": 0,
+    "value_raw": "KaishaName[string]"
+   },
+   {
+    "seq": 56,
+    "rva": "0x1bb94f",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaZisyaMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaZisyaMax[int]"
+   },
+   {
+    "seq": 57,
+    "rva": "0x1bb968",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaProjectMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaProjectMax[int]"
+   },
+   {
+    "seq": 58,
+    "rva": "0x1bb981",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaNinki",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaNinki[int]"
+   },
+   {
+    "seq": 59,
+    "rva": "0x1bb99a",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaOffice",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaOffice[int]"
+   },
+   {
+    "seq": 60,
+    "rva": "0x1bb9b3",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaPC",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaPC[int]"
+   },
+   {
+    "seq": 61,
+    "rva": "0x1bb9cc",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaDesk",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaDesk[int]"
+   },
+   {
+    "seq": 62,
+    "rva": "0x1bb9e5",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaChair",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaChair[int]"
+   },
+   {
+    "seq": 63,
+    "rva": "0x1bb9fe",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaData",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaData[int]"
+   },
+   {
+    "seq": 64,
+    "rva": "0x1bba17",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaHardMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaHardMax[int]"
+   },
+   {
+    "seq": 65,
+    "rva": "0x1bba36",
+    "op": "write",
+    "type": "long",
+    "field": "KaishaUriage",
+    "field_type": "long",
+    "depth": 0,
+    "value_raw": "KaishaUriage[long]"
+   },
+   {
+    "seq": 66,
+    "rva": "0x1bbab3",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaHoukouData",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "KaishaHoukouData[int[]][i]"
+   },
+   {
+    "seq": 67,
+    "rva": "0x1bbae8",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaHatubai",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaHatubai[int]"
+   },
+   {
+    "seq": 68,
+    "rva": "0x1bbb01",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaDendou",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaDendou[int]"
+   },
+   {
+    "seq": 69,
+    "rva": "0x1bbb1a",
+    "op": "write",
+    "type": "string",
+    "field": "KaishaBestGameName",
+    "field_type": "string",
+    "depth": 0,
+    "value_raw": "KaishaBestGameName[string]"
+   },
+   {
+    "seq": 70,
+    "rva": "0x1bbb33",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaBestGameHonsu",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KaishaBestGameHonsu[int]"
+   },
+   {
+    "seq": 71,
+    "rva": "0x1bbbb7",
+    "op": "write",
+    "type": "string",
+    "field": "KaishaBestName",
+    "field_type": "string[]",
+    "depth": 1,
+    "value_raw": "KaishaBestName[string[]][i]"
+   },
+   {
+    "seq": 72,
+    "rva": "0x1bbbdf",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaBestHonsu",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "KaishaBestHonsu[int[]][i]"
+   },
+   {
+    "seq": 73,
+    "rva": "0x1bbc07",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaBestProject",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "KaishaBestProject[int[]][i]"
+   },
+   {
+    "seq": 74,
+    "rva": "0x1bbc84",
+    "op": "write",
+    "type": "int",
+    "field": "KaishaParaBest",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "KaishaParaBest[int[]][i]"
+   },
+   {
+    "seq": 75,
+    "rva": "0x1bbcbf",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuHiyou",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuHiyou[int]"
+   },
+   {
+    "seq": 76,
+    "rva": "0x1bbcd8",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuHard",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuHard[int]"
+   },
+   {
+    "seq": 77,
+    "rva": "0x1bbcf1",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuZyanru",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuZyanru[int]"
+   },
+   {
+    "seq": 78,
+    "rva": "0x1bbd0a",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuNaiyo",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuNaiyo[int]"
+   },
+   {
+    "seq": 79,
+    "rva": "0x1bbd23",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuCPU",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuCPU[int]"
+   },
+   {
+    "seq": 80,
+    "rva": "0x1bbd3c",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuMedia",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuMedia[int]"
+   },
+   {
+    "seq": 81,
+    "rva": "0x1bbd55",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuKeitai",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuKeitai[int]"
+   },
+   {
+    "seq": 82,
+    "rva": "0x1bbd6e",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuSigotoNow",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuSigotoNow[int]"
+   },
+   {
+    "seq": 83,
+    "rva": "0x1bbd87",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuSigotoMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuSigotoMax[int]"
+   },
+   {
+    "seq": 84,
+    "rva": "0x1bbda0",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuProject",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuProject[int]"
+   },
+   {
+    "seq": 85,
+    "rva": "0x1bbdb9",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuStartDay",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuStartDay[int]"
+   },
+   {
+    "seq": 86,
+    "rva": "0x1bbdd2",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuMode",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuMode[int]"
+   },
+   {
+    "seq": 87,
+    "rva": "0x1bbdeb",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuSeries",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuSeries[int]"
+   },
+   {
+    "seq": 88,
+    "rva": "0x1bbe04",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuZyuchu",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuZyuchu[int]"
+   },
+   {
+    "seq": 89,
+    "rva": "0x1bbe1d",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuNobitaZyuchu",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuNobitaZyuchu[int]"
+   },
+   {
+    "seq": 90,
+    "rva": "0x1bbe36",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuHousin",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuHousin[int]"
+   },
+   {
+    "seq": 91,
+    "rva": "0x1bbe4f",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuStopTime",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuStopTime[int]"
+   },
+   {
+    "seq": 92,
+    "rva": "0x1bbed3",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuNewHardPara",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "KikakuNewHardPara[int[]][i]"
+   },
+   {
+    "seq": 93,
+    "rva": "0x1bbf4d",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuEventTime",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "KikakuEventTime[int[]][i]"
+   },
+   {
+    "seq": 94,
+    "rva": "0x1bbfcd",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuZenkaiTime",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "KikakuZenkaiTime[int[]][i]"
+   },
+   {
+    "seq": 95,
+    "rva": "0x1bc04d",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuPara",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "KikakuPara[int[]][i]"
+   },
+   {
+    "seq": 96,
+    "rva": "0x1bc0e2",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuDevSyain",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "KikakuDevSyain[int[][]][i][i]"
+   },
+   {
+    "seq": 97,
+    "rva": "0x1bc11b",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuDevSyain",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "KikakuDevSyain[int[][]][i][i]"
+   },
+   {
+    "seq": 98,
+    "rva": "0x1bc154",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuDevSyain",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "KikakuDevSyain[int[][]][i][i]"
+   },
+   {
+    "seq": 99,
+    "rva": "0x1bc192",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuRenzokuZyanru",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuRenzokuZyanru[int]"
+   },
+   {
+    "seq": 100,
+    "rva": "0x1bc1ab",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuRenzokuNaiyo",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "KikakuRenzokuNaiyo[int]"
+   },
+   {
+    "seq": 101,
+    "rva": "0x1bc233",
+    "op": "write",
+    "type": "int",
+    "field": "KikakuItemTimeP",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "KikakuItemTimeP[int[]][i]"
+   },
+   {
+    "seq": 102,
+    "rva": "0x1bc268",
+    "op": "write",
+    "type": "int",
+    "field": "AnkenMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "AnkenMax[int]"
+   },
+   {
+    "seq": 103,
+    "rva": "0x1bc2e8",
+    "op": "write",
+    "type": "int",
+    "field": "AnkenKaisu",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "AnkenKaisu[int[]][i]"
+   },
+   {
+    "seq": 104,
+    "rva": "0x1bc31d",
+    "op": "write",
+    "type": "int",
+    "field": "ItemMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "ItemMax[int]"
+   },
+   {
+    "seq": 105,
+    "rva": "0x1bc398",
+    "op": "write",
+    "type": "int",
+    "field": "ItemHave",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ItemHave[int[]][i]"
+   },
+   {
+    "seq": 106,
+    "rva": "0x1bc3cd",
+    "op": "write",
+    "type": "int",
+    "field": "ZyuchuMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "ZyuchuMax[int]"
+   },
+   {
+    "seq": 107,
+    "rva": "0x1bc457",
+    "op": "write",
+    "type": "int",
+    "field": "ZyuchuEnabled",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyuchuEnabled[int[]][i]"
+   },
+   {
+    "seq": 108,
+    "rva": "0x1bc4c0",
+    "op": "write",
+    "type": "int",
+    "field": "ZyuchuAnken",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyuchuAnken[int[]][i]"
+   },
+   {
+    "seq": 109,
+    "rva": "0x1bc4e8",
+    "op": "write",
+    "type": "int",
+    "field": "ZyuchuHousyu",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyuchuHousyu[int[]][i]"
+   },
+   {
+    "seq": 110,
+    "rva": "0x1bc510",
+    "op": "write",
+    "type": "int",
+    "field": "ZyuchuSimekiri",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyuchuSimekiri[int[]][i]"
+   },
+   {
+    "seq": 111,
+    "rva": "0x1bc538",
+    "op": "write",
+    "type": "int",
+    "field": "ZyuchuSimeNobi",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyuchuSimeNobi[int[]][i]"
+   },
+   {
+    "seq": 112,
+    "rva": "0x1bc560",
+    "op": "write",
+    "type": "int",
+    "field": "ZyuchuNokoriDay",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyuchuNokoriDay[int[]][i]"
+   },
+   {
+    "seq": 113,
+    "rva": "0x1bc607",
+    "op": "write",
+    "type": "int",
+    "field": "ZyuchuPara",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "ZyuchuPara[int[][]][i][i]"
+   },
+   {
+    "seq": 114,
+    "rva": "0x1bc682",
+    "op": "write",
+    "type": "string",
+    "field": "TaisyoZyusyoName",
+    "field_type": "string[][]",
+    "depth": 2,
+    "value_raw": "TaisyoZyusyoName[string[][]][i][i]"
+   },
+   {
+    "seq": 115,
+    "rva": "0x1bc6ba",
+    "op": "write",
+    "type": "int",
+    "field": "TaisyoZyusyoYear",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "TaisyoZyusyoYear[int[][]][i][i]"
+   },
+   {
+    "seq": 116,
+    "rva": "0x1bc709",
+    "op": "write",
+    "type": "int",
+    "field": "TaisyoZyusyoMax",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "TaisyoZyusyoMax[int[]][i]"
+   },
+   {
+    "seq": 117,
+    "rva": "0x1bc749",
+    "op": "write",
+    "type": "int",
+    "field": "MyHardEnabled",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "MyHardEnabled[int]"
+   },
+   {
+    "seq": 118,
+    "rva": "0x1bc762",
+    "op": "write",
+    "type": "int",
+    "field": "MyHardHanbai",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "MyHardHanbai[int]"
+   },
+   {
+    "seq": 119,
+    "rva": "0x1bc77b",
+    "op": "write",
+    "type": "int",
+    "field": "MyHardNinkiLong",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "MyHardNinkiLong[int]"
+   },
+   {
+    "seq": 120,
+    "rva": "0x1bc794",
+    "op": "write",
+    "type": "int",
+    "field": "MyHardBonus",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "MyHardBonus[int]"
+   },
+   {
+    "seq": 121,
+    "rva": "0x1bc7ad",
+    "op": "write",
+    "type": "int",
+    "field": "MyHardNinki",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "MyHardNinki[int]"
+   },
+   {
+    "seq": 122,
+    "rva": "0x1bc7c6",
+    "op": "write",
+    "type": "int",
+    "field": "MyHardLong",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "MyHardLong[int]"
+   },
+   {
+    "seq": 123,
+    "rva": "0x1bc7df",
+    "op": "write",
+    "type": "int",
+    "field": "MyHardKingaku",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "MyHardKingaku[int]"
+   },
+   {
+    "seq": 124,
+    "rva": "0x1bc7f8",
+    "op": "write",
+    "type": "int",
+    "field": "MyHardMaxSyukka",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "MyHardMaxSyukka[int]"
+   },
+   {
+    "seq": 125,
+    "rva": "0x1bc811",
+    "op": "write",
+    "type": "int",
+    "field": "GameMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "GameMax[int]"
+   },
+   {
+    "seq": 126,
+    "rva": "0x1bc897",
+    "op": "write",
+    "type": "int",
+    "field": "GameEnabled",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameEnabled[int[]][i]"
+   },
+   {
+    "seq": 127,
+    "rva": "0x1bc900",
+    "op": "write",
+    "type": "string",
+    "field": "GameTitle",
+    "field_type": "string[]",
+    "depth": 1,
+    "value_raw": "GameTitle[string[]][i]"
+   },
+   {
+    "seq": 128,
+    "rva": "0x1bc928",
+    "op": "write",
+    "type": "int",
+    "field": "GameSyukka",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameSyukka[int[]][i]"
+   },
+   {
+    "seq": 129,
+    "rva": "0x1bc950",
+    "op": "write",
+    "type": "int",
+    "field": "GameSeisaku",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameSeisaku[int[]][i]"
+   },
+   {
+    "seq": 130,
+    "rva": "0x1bc978",
+    "op": "write",
+    "type": "int",
+    "field": "GameUriage",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameUriage[int[]][i]"
+   },
+   {
+    "seq": 131,
+    "rva": "0x1bc9a0",
+    "op": "write",
+    "type": "int",
+    "field": "GameHanbai",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameHanbai[int[]][i]"
+   },
+   {
+    "seq": 132,
+    "rva": "0x1bc9c8",
+    "op": "write",
+    "type": "int",
+    "field": "GameCrossTen",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameCrossTen[int[]][i]"
+   },
+   {
+    "seq": 133,
+    "rva": "0x1bc9f0",
+    "op": "write",
+    "type": "int",
+    "field": "GameNinki",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameNinki[int[]][i]"
+   },
+   {
+    "seq": 134,
+    "rva": "0x1bca18",
+    "op": "write",
+    "type": "int",
+    "field": "GameHard",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameHard[int[]][i]"
+   },
+   {
+    "seq": 135,
+    "rva": "0x1bca40",
+    "op": "write",
+    "type": "int",
+    "field": "GameZyanru",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameZyanru[int[]][i]"
+   },
+   {
+    "seq": 136,
+    "rva": "0x1bca68",
+    "op": "write",
+    "type": "int",
+    "field": "GameNaiyo",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameNaiyo[int[]][i]"
+   },
+   {
+    "seq": 137,
+    "rva": "0x1bca90",
+    "op": "write",
+    "type": "string",
+    "field": "GameHardName",
+    "field_type": "string[]",
+    "depth": 1,
+    "value_raw": "GameHardName[string[]][i]"
+   },
+   {
+    "seq": 138,
+    "rva": "0x1bcab8",
+    "op": "write",
+    "type": "int",
+    "field": "GameHardGraph",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameHardGraph[int[]][i]"
+   },
+   {
+    "seq": 139,
+    "rva": "0x1bcae0",
+    "op": "write",
+    "type": "int",
+    "field": "GameDay",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameDay[int[]][i]"
+   },
+   {
+    "seq": 140,
+    "rva": "0x1bcb08",
+    "op": "write",
+    "type": "int",
+    "field": "GameTopChart",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameTopChart[int[]][i]"
+   },
+   {
+    "seq": 141,
+    "rva": "0x1bcb30",
+    "op": "write",
+    "type": "int",
+    "field": "GameSeriesTime",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameSeriesTime[int[]][i]"
+   },
+   {
+    "seq": 142,
+    "rva": "0x1bcb58",
+    "op": "write",
+    "type": "string",
+    "field": "GameSeriesMoto",
+    "field_type": "string[]",
+    "depth": 1,
+    "value_raw": "GameSeriesMoto[string[]][i]"
+   },
+   {
+    "seq": 143,
+    "rva": "0x1bcb80",
+    "op": "write",
+    "type": "int",
+    "field": "GameSeriesGame",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameSeriesGame[int[]][i]"
+   },
+   {
+    "seq": 144,
+    "rva": "0x1bcba8",
+    "op": "write",
+    "type": "int",
+    "field": "GameSeriesEnd",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameSeriesEnd[int[]][i]"
+   },
+   {
+    "seq": 145,
+    "rva": "0x1bcbd0",
+    "op": "write",
+    "type": "int",
+    "field": "GameProject",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "GameProject[int[]][i]"
+   },
+   {
+    "seq": 146,
+    "rva": "0x1bcc73",
+    "op": "write",
+    "type": "int",
+    "field": "GamePara",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "GamePara[int[][]][i][i]"
+   },
+   {
+    "seq": 147,
+    "rva": "0x1bcd01",
+    "op": "write",
+    "type": "int",
+    "field": "HanbaiGame",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HanbaiGame[int[]][i]"
+   },
+   {
+    "seq": 148,
+    "rva": "0x1bcd6a",
+    "op": "write",
+    "type": "int",
+    "field": "HanbaiTime",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HanbaiTime[int[]][i]"
+   },
+   {
+    "seq": 149,
+    "rva": "0x1bcd92",
+    "op": "write",
+    "type": "int",
+    "field": "HanbaiBonus",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HanbaiBonus[int[]][i]"
+   },
+   {
+    "seq": 150,
+    "rva": "0x1bcdba",
+    "op": "write",
+    "type": "int",
+    "field": "HanbaiLong",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HanbaiLong[int[]][i]"
+   },
+   {
+    "seq": 151,
+    "rva": "0x1bcde2",
+    "op": "write",
+    "type": "int",
+    "field": "HanbaiMaxLong",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HanbaiMaxLong[int[]][i]"
+   },
+   {
+    "seq": 152,
+    "rva": "0x1bce0a",
+    "op": "write",
+    "type": "int",
+    "field": "HanbaiNinkiLong",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HanbaiNinkiLong[int[]][i]"
+   },
+   {
+    "seq": 153,
+    "rva": "0x1bceb7",
+    "op": "write",
+    "type": "int",
+    "field": "HanbaiWeekly",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "HanbaiWeekly[int[][]][i][i]"
+   },
+   {
+    "seq": 154,
+    "rva": "0x1bceef",
+    "op": "write",
+    "type": "int",
+    "field": "HanbaiChart",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "HanbaiChart[int[][]][i][i]"
+   },
+   {
+    "seq": 155,
+    "rva": "0x1bcf27",
+    "op": "write",
+    "type": "int",
+    "field": "HanbaiEvent",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "HanbaiEvent[int[][]][i][i]"
+   },
+   {
+    "seq": 156,
+    "rva": "0x1bcff3",
+    "op": "write",
+    "type": "byte",
+    "field": null,
+    "field_type": null,
+    "depth": null,
+    "value_raw": "('reg', 'al')"
+   },
+   {
+    "seq": 157,
+    "rva": "0x1bd089",
+    "op": "write",
+    "type": "int",
+    "field": "ZyanruEnabled",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyanruEnabled[int[]][i]"
+   },
+   {
+    "seq": 158,
+    "rva": "0x1bd0b1",
+    "op": "write",
+    "type": "int",
+    "field": "ZyanruLevel",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyanruLevel[int[]][i]"
+   },
+   {
+    "seq": 159,
+    "rva": "0x1bd0d9",
+    "op": "write",
+    "type": "int",
+    "field": "ZyanruHaveHoukou",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyanruHaveHoukou[int[]][i]"
+   },
+   {
+    "seq": 160,
+    "rva": "0x1bd101",
+    "op": "write",
+    "type": "int",
+    "field": "ZyanruNinkiNow",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyanruNinkiNow[int[]][i]"
+   },
+   {
+    "seq": 161,
+    "rva": "0x1bd190",
+    "op": "write",
+    "type": "int",
+    "field": "NaiyoEnabled",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "NaiyoEnabled[int[]][i]"
+   },
+   {
+    "seq": 162,
+    "rva": "0x1bd1b8",
+    "op": "write",
+    "type": "int",
+    "field": "NaiyoLevel",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "NaiyoLevel[int[]][i]"
+   },
+   {
+    "seq": 163,
+    "rva": "0x1bd1e0",
+    "op": "write",
+    "type": "int",
+    "field": "NaiyoHaveHoukou",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "NaiyoHaveHoukou[int[]][i]"
+   },
+   {
+    "seq": 164,
+    "rva": "0x1bd208",
+    "op": "write",
+    "type": "int",
+    "field": "NaiyoNinkiNow",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "NaiyoNinkiNow[int[]][i]"
+   },
+   {
+    "seq": 165,
+    "rva": "0x1bd299",
+    "op": "write",
+    "type": "int",
+    "field": "ZyanruListNinki",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "ZyanruListNinki[int[]][i]"
+   },
+   {
+    "seq": 166,
+    "rva": "0x1bd2c1",
+    "op": "write",
+    "type": "int",
+    "field": "NaiyoListNinki",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "NaiyoListNinki[int[]][i]"
+   },
+   {
+    "seq": 167,
+    "rva": "0x1bd350",
+    "op": "write",
+    "type": "int",
+    "field": "HardEnabled",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HardEnabled[int[]][i]"
+   },
+   {
+    "seq": 168,
+    "rva": "0x1bd378",
+    "op": "write",
+    "type": "int",
+    "field": "HardLicenseHave",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HardLicenseHave[int[]][i]"
+   },
+   {
+    "seq": 169,
+    "rva": "0x1bd3a0",
+    "op": "write",
+    "type": "int",
+    "field": "HardSyukka",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HardSyukka[int[]][i]"
+   },
+   {
+    "seq": 170,
+    "rva": "0x1bd3c8",
+    "op": "write",
+    "type": "int",
+    "field": "HardNinki",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HardNinki[int[]][i]"
+   },
+   {
+    "seq": 171,
+    "rva": "0x1bd3f0",
+    "op": "write",
+    "type": "int",
+    "field": "HardUpNinki",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HardUpNinki[int[]][i]"
+   },
+   {
+    "seq": 172,
+    "rva": "0x1bd418",
+    "op": "write",
+    "type": "int",
+    "field": "HardDevelop",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HardDevelop[int[]][i]"
+   },
+   {
+    "seq": 173,
+    "rva": "0x1bd440",
+    "op": "write",
+    "type": "int",
+    "field": "HardDay",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HardDay[int[]][i]"
+   },
+   {
+    "seq": 174,
+    "rva": "0x1bd4b0",
+    "op": "write",
+    "type": "string",
+    "field": "HardName",
+    "field_type": "string[]",
+    "depth": 1,
+    "value_raw": "HardName[string[]][i]"
+   },
+   {
+    "seq": 175,
+    "rva": "0x1bd4f3",
+    "op": "write",
+    "type": "int",
+    "field": "HardGraph",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HardGraph[int[]][i]"
+   },
+   {
+    "seq": 176,
+    "rva": "0x1bd50c",
+    "op": "write",
+    "type": "int",
+    "field": "HumanMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "HumanMax[int]"
+   },
+   {
+    "seq": 177,
+    "rva": "0x1bd525",
+    "op": "write",
+    "type": "int",
+    "field": "HumanKaburanai",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "HumanKaburanai[int]"
+   },
+   {
+    "seq": 178,
+    "rva": "0x1bd5a7",
+    "op": "write",
+    "type": "int",
+    "field": "HumanEnabled",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanEnabled[int[]][i]"
+   },
+   {
+    "seq": 179,
+    "rva": "0x1bd610",
+    "op": "write",
+    "type": "int",
+    "field": "HumanDegree",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanDegree[int[]][i]"
+   },
+   {
+    "seq": 180,
+    "rva": "0x1bd638",
+    "op": "write",
+    "type": "int",
+    "field": "HumanObjec",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanObjec[int[]][i]"
+   },
+   {
+    "seq": 181,
+    "rva": "0x1bd660",
+    "op": "write",
+    "type": "int",
+    "field": "HumanZisya",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanZisya[int[]][i]"
+   },
+   {
+    "seq": 182,
+    "rva": "0x1bd688",
+    "op": "write",
+    "type": "int",
+    "field": "HumanSyain",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanSyain[int[]][i]"
+   },
+   {
+    "seq": 183,
+    "rva": "0x1bd6b0",
+    "op": "write",
+    "type": "int",
+    "field": "HumanSyurui",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanSyurui[int[]][i]"
+   },
+   {
+    "seq": 184,
+    "rva": "0x1bd6d8",
+    "op": "write",
+    "type": "int",
+    "field": "HumanVisitor",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanVisitor[int[]][i]"
+   },
+   {
+    "seq": 185,
+    "rva": "0x1bd700",
+    "op": "write",
+    "type": "int",
+    "field": "HumanFukiTime",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanFukiTime[int[]][i]"
+   },
+   {
+    "seq": 186,
+    "rva": "0x1bd728",
+    "op": "write",
+    "type": "int",
+    "field": "HumanFukiIndex",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanFukiIndex[int[]][i]"
+   },
+   {
+    "seq": 187,
+    "rva": "0x1bd750",
+    "op": "write",
+    "type": "int",
+    "field": "HumanMode",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanMode[int[]][i]"
+   },
+   {
+    "seq": 188,
+    "rva": "0x1bd778",
+    "op": "write",
+    "type": "int",
+    "field": "HumanTime",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanTime[int[]][i]"
+   },
+   {
+    "seq": 189,
+    "rva": "0x1bd7a0",
+    "op": "write",
+    "type": "int",
+    "field": "HumanStop",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanStop[int[]][i]"
+   },
+   {
+    "seq": 190,
+    "rva": "0x1bd7c8",
+    "op": "write",
+    "type": "int",
+    "field": "HumanWalkLong",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanWalkLong[int[]][i]"
+   },
+   {
+    "seq": 191,
+    "rva": "0x1bd7f0",
+    "op": "write",
+    "type": "int",
+    "field": "HumanSitChair",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanSitChair[int[]][i]"
+   },
+   {
+    "seq": 192,
+    "rva": "0x1bd818",
+    "op": "write",
+    "type": "int",
+    "field": "HumanReaction",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanReaction[int[]][i]"
+   },
+   {
+    "seq": 193,
+    "rva": "0x1bd840",
+    "op": "write",
+    "type": "int",
+    "field": "HumanWait",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanWait[int[]][i]"
+   },
+   {
+    "seq": 194,
+    "rva": "0x1bd868",
+    "op": "write",
+    "type": "int",
+    "field": "HumanNowPoint",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanNowPoint[int[]][i]"
+   },
+   {
+    "seq": 195,
+    "rva": "0x1bd890",
+    "op": "write",
+    "type": "int",
+    "field": "HumanGoalPoint",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanGoalPoint[int[]][i]"
+   },
+   {
+    "seq": 196,
+    "rva": "0x1bd8b8",
+    "op": "write",
+    "type": "int",
+    "field": "HumanTairyoku",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanTairyoku[int[]][i]"
+   },
+   {
+    "seq": 197,
+    "rva": "0x1bd8e0",
+    "op": "write",
+    "type": "int",
+    "field": "HumanGoHome",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanGoHome[int[]][i]"
+   },
+   {
+    "seq": 198,
+    "rva": "0x1bd908",
+    "op": "write",
+    "type": "int",
+    "field": "HumanMeetMode",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanMeetMode[int[]][i]"
+   },
+   {
+    "seq": 199,
+    "rva": "0x1bd930",
+    "op": "write",
+    "type": "int",
+    "field": "HumanRequestMax",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanRequestMax[int[]][i]"
+   },
+   {
+    "seq": 200,
+    "rva": "0x1bd958",
+    "op": "write",
+    "type": "int",
+    "field": "HumanMeetSyain",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanMeetSyain[int[]][i]"
+   },
+   {
+    "seq": 201,
+    "rva": "0x1bd980",
+    "op": "write",
+    "type": "int",
+    "field": "HumanBallTime",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanBallTime[int[]][i]"
+   },
+   {
+    "seq": 202,
+    "rva": "0x1bd9a8",
+    "op": "write",
+    "type": "int",
+    "field": "HumanBallMode",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanBallMode[int[]][i]"
+   },
+   {
+    "seq": 203,
+    "rva": "0x1bd9d0",
+    "op": "write",
+    "type": "int",
+    "field": "HumanBallIndex",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanBallIndex[int[]][i]"
+   },
+   {
+    "seq": 204,
+    "rva": "0x1bd9f8",
+    "op": "write",
+    "type": "int",
+    "field": "HumanBallNumber",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanBallNumber[int[]][i]"
+   },
+   {
+    "seq": 205,
+    "rva": "0x1bda20",
+    "op": "write",
+    "type": "int",
+    "field": "HumanDevProcess",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanDevProcess[int[]][i]"
+   },
+   {
+    "seq": 206,
+    "rva": "0x1bda48",
+    "op": "write",
+    "type": "int",
+    "field": "HumanX",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanX[int[]][i]"
+   },
+   {
+    "seq": 207,
+    "rva": "0x1bda70",
+    "op": "write",
+    "type": "int",
+    "field": "HumanY",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanY[int[]][i]"
+   },
+   {
+    "seq": 208,
+    "rva": "0x1bda98",
+    "op": "write",
+    "type": "int",
+    "field": "HumanPX",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanPX[int[]][i]"
+   },
+   {
+    "seq": 209,
+    "rva": "0x1bdac0",
+    "op": "write",
+    "type": "int",
+    "field": "HumanPY",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanPY[int[]][i]"
+   },
+   {
+    "seq": 210,
+    "rva": "0x1bdae8",
+    "op": "write",
+    "type": "int",
+    "field": "HumanFaceG",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanFaceG[int[]][i]"
+   },
+   {
+    "seq": 211,
+    "rva": "0x1bdb10",
+    "op": "write",
+    "type": "int",
+    "field": "HumanBodyG",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanBodyG[int[]][i]"
+   },
+   {
+    "seq": 212,
+    "rva": "0x1bdb38",
+    "op": "write",
+    "type": "int",
+    "field": "HumanAnime",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanAnime[int[]][i]"
+   },
+   {
+    "seq": 213,
+    "rva": "0x1bdb60",
+    "op": "write",
+    "type": "int",
+    "field": "HumanState",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "HumanState[int[]][i]"
+   },
+   {
+    "seq": 214,
+    "rva": "0x1bdc07",
+    "op": "write",
+    "type": "int",
+    "field": "HumanAverageX",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "HumanAverageX[int[][]][i][i]"
+   },
+   {
+    "seq": 215,
+    "rva": "0x1bdc3f",
+    "op": "write",
+    "type": "int",
+    "field": "HumanAverageY",
+    "field_type": "int[][]",
+    "depth": 2,
+    "value_raw": "HumanAverageY[int[][]][i][i]"
+   },
+   {
+    "seq": 216,
+    "rva": "0x1bdcc6",
+    "op": "write",
+    "type": "short",
+    "field": null,
+    "field_type": null,
+    "depth": null,
+    "value_raw": "('reg', 'ax')"
+   },
+   {
+    "seq": 217,
+    "rva": "0x1bdd51",
+    "op": "write",
+    "type": "short",
+    "field": null,
+    "field_type": null,
+    "depth": null,
+    "value_raw": "('reg', 'ax')"
+   },
+   {
+    "seq": 218,
+    "rva": "0x1bddd4",
+    "op": "write",
+    "type": "int",
+    "field": "EventCall",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "EventCall[int[]][i]"
+   },
+   {
+    "seq": 219,
+    "rva": "0x1bde0f",
+    "op": "write",
+    "type": "int",
+    "field": "EventMax",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "EventMax[int]"
+   },
+   {
+    "seq": 220,
+    "rva": "0x1bde97",
+    "op": "write",
+    "type": "int",
+    "field": "EventMode",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "EventMode[int[]][i]"
+   },
+   {
+    "seq": 221,
+    "rva": "0x1bdebf",
+    "op": "write",
+    "type": "int",
+    "field": "EventTemp",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "EventTemp[int[]][i]"
+   },
+   {
+    "seq": 222,
+    "rva": "0x1bdee7",
+    "op": "write",
+    "type": "int",
+    "field": "EventTemp2",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "EventTemp2[int[]][i]"
+   },
+   {
+    "seq": 223,
+    "rva": "0x1bdf1f",
+    "op": "write",
+    "type": "int",
+    "field": "Shikin",
+    "field_type": "int",
+    "depth": 0,
+    "value_raw": "Shikin[int]"
+   },
+   {
+    "seq": 224,
+    "rva": "0x1be083",
+    "op": "write",
+    "type": "int",
+    "field": "SyusiList",
+    "field_type": "int[][][]",
+    "depth": 3,
+    "value_raw": "SyusiList[int[][][]][i][i][i]"
+   },
+   {
+    "seq": 225,
+    "rva": "0x1be129",
+    "op": "write",
+    "type": "int",
+    "field": "SyukkaList",
+    "field_type": "int[]",
+    "depth": 1,
+    "value_raw": "SyukkaList[int[]][i]"
+   },
+   {
+    "seq": 226,
+    "rva": "0x1be1bf",
+    "op": "write",
+    "type": "string",
+    "field": null,
+    "field_type": null,
+    "depth": null,
+    "value_raw": "('mem', 'eax, dword ptr [ebp - 0x14]')[i]"
+   },
+   {
+    "seq": 227,
+    "rva": "0x1be21e",
+    "op": "write",
+    "type": "byte",
+    "field": null,
+    "field_type": null,
+    "depth": null,
+    "value_raw": "('reg', 'al')"
+   },
+   {
+    "seq": 228,
+    "rva": "0x1be27d",
+    "op": "write",
+    "type": "byte",
+    "field": null,
+    "field_type": null,
+    "depth": null,
+    "value_raw": "('reg', 'al')"
+   }
+  ]
+ }
+]

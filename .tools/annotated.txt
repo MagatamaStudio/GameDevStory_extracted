@@ -1,0 +1,62 @@
+==== ConfigConvExt RVA 0x35b930..0x35ba00 (61 insns)
+0035B930  push     ebp
+0035B931  mov      ebp, esp
+0035B933  cmp      byte ptr [0x1101276b], 0    ;    [0x101276b: slot_101276B]
+0035B93A  jne      0x1035b951
+0035B93C  push     dword ptr [0x10b92afc]    ;    [0xb92afc: slot_B92AFC]
+0035B942  call     0x101082a0    ; -> 0x1082a0
+0035B947  add      esp, 4
+0035B94A  mov      byte ptr [0x1101276b], 1    ;    [0x101276b: slot_101276B]
+0035B951  mov      ecx, dword ptr [0x110990f8]    ;    [0x10990f8: Config_TypeInfo]
+0035B957  test     byte ptr [ecx + 0xbb], 2
+0035B95E  je       0x1035b975
+0035B960  cmp      dword ptr [ecx + 0x74], 0
+0035B964  jne      0x1035b975
+0035B966  push     ecx
+0035B967  call     0x100ad560    ; -> 0xad560
+0035B96C  mov      ecx, dword ptr [0x110990f8]    ;    [0x10990f8: Config_TypeInfo]
+0035B972  add      esp, 4
+0035B975  mov      eax, dword ptr [ecx + 0x5c]
+0035B978  cmp      dword ptr [eax], 2
+0035B97B  je       0x1035b9ce
+0035B97D  test     byte ptr [ecx + 0xbb], 2
+0035B984  je       0x1035b99b
+0035B986  cmp      dword ptr [ecx + 0x74], 0
+0035B98A  jne      0x1035b99b
+0035B98C  push     ecx
+0035B98D  call     0x100ad560    ; -> 0xad560
+0035B992  mov      ecx, dword ptr [0x110990f8]    ;    [0x10990f8: Config_TypeInfo]
+0035B998  add      esp, 4
+0035B99B  mov      eax, dword ptr [ecx + 0x5c]
+0035B99E  cmp      dword ptr [eax], 3
+0035B9A1  je       0x1035b9ce
+0035B9A3  test     byte ptr [ecx + 0xbb], 2
+0035B9AA  je       0x1035b9c1
+0035B9AC  cmp      dword ptr [ecx + 0x74], 0
+0035B9B0  jne      0x1035b9c1
+0035B9B2  push     ecx
+0035B9B3  call     0x100ad560    ; -> 0xad560
+0035B9B8  mov      ecx, dword ptr [0x110990f8]    ;    [0x10990f8: Config_TypeInfo]
+0035B9BE  add      esp, 4
+0035B9C1  mov      eax, dword ptr [ecx + 0x5c]
+0035B9C4  cmp      dword ptr [eax], 4
+0035B9C7  je       0x1035b9ce
+0035B9C9  mov      eax, dword ptr [ebp + 8]
+0035B9CC  pop      ebp
+0035B9CD  ret      
+0035B9CE  push     0
+0035B9D0  push     dword ptr [0x110a145c]    ;    [0x10a145c: STR ".png"]
+0035B9D6  push     dword ptr [0x110a1464]    ;    [0x10a1464: STR ".gif"]
+0035B9DC  push     dword ptr [ebp + 8]
+0035B9DF  call     0x104d3540    ; -> StringUtil::public static string Replace(string value, string oldStr, string newStr) { }
+0035B9E4  push     0
+0035B9E6  push     dword ptr [0x110a1450]    ;    [0x10a1450: STR ".ogg"]
+0035B9EC  push     dword ptr [0x110a1458]    ;    [0x10a1458: STR ".mld"]
+0035B9F2  push     eax
+0035B9F3  call     0x104d3540    ; -> StringUtil::public static string Replace(string value, string oldStr, string newStr) { }
+0035B9F8  add      esp, 0x20
+0035B9FB  pop      ebp
+0035B9FC  ret      
+0035B9FD  int3     
+0035B9FE  int3     
+0035B9FF  int3     

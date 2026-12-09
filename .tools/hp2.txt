@@ -1,0 +1,95 @@
+00214130  .byte   0xff
+00214131  dec     dword ptr [ecx - 0x3b8b73]
+00214137  dec     dword ptr [ebx - 0x3b8b6b]
+0021413D  call    dword ptr [edx - 0x75]
+00214140  lea     edx, [eax]
+00214142  .byte   0xf3
+00214143  .byte   0xff
+00214144  .byte   0xff
+00214145  call    0x100021c0
+0021414A  mov     dword ptr [ebp - 0x3b9c], eax
+00214150  mov     eax, dword ptr [0x11096e90]
+00214155  push    eax
+00214156  call    0x10003d80
+0021415B  add     esp, 4
+0021415E  mov     ecx, eax
+00214160  call    0x10004840
+00214165  mov     dword ptr [ebp - 0x3b98], eax
+0021416B  mov     ecx, dword ptr [0x11096e90]
+00214171  push    ecx
+00214172  call    0x10003d80
+00214177  add     esp, 4
+0021417A  mov     ecx, eax
+0021417C  call    0x100032d0
+00214181  mov     dword ptr [ebp - 0xcf4], eax
+00214187  mov     edx, dword ptr [0x11096e90]
+0021418D  push    edx
+0021418E  call    0x10003d80
+00214193  add     esp, 4
+00214196  mov     ecx, eax
+00214198  call    0x100024e0
+0021419D  mov     dword ptr [ebp - 0x3b90], eax
+002141A3  mov     eax, dword ptr [ebp - 0xcf4]
+002141A9  push    eax
+002141AA  call    0x10002340
+002141AF  add     esp, 4
+002141B2  mov     ecx, dword ptr [ebp - 0x3b90]
+002141B8  mov     dword ptr [ebp - 0x3b94], ecx
+002141BE  mov     edx, dword ptr [ebp - 0x3b94]
+002141C4  push    edx
+002141C5  mov     ecx, dword ptr [ebp - 0xcf4]
+002141CB  call    0x100021c0
+002141D0  mov     dword ptr [ebp - 0x3ba0], eax
+002141D6  mov     eax, dword ptr [ebp - 0x3b98]
+002141DC  push    eax
+002141DD  mov     ecx, dword ptr [ebp - 0x3b9c]
+002141E3  push    ecx
+002141E4  call    0x10002000
+002141E9  add     esp, 8
+002141EC  cmp     eax, dword ptr [ebp - 0x3ba0]
+002141F2  jg      0x102141f9
+002141F4  jmp     0x1021c707
+002141F9  mov     edx, dword ptr [0x11096e90]
+002141FF  mov     al, byte ptr [edx + 0xbb]
+00214205  shr     al, 1
+00214207  and     al, 1
+00214209  movzx   ecx, al
+0021420C  test    ecx, ecx
+0021420E  je      0x1021422a
+00214210  mov     edx, dword ptr [0x11096e90]
+00214216  cmp     dword ptr [edx + 0x74], 0
+0021421A  jne     0x1021422a
+0021421C  mov     eax, dword ptr [0x11096e90]
+00214221  push    eax
+00214222  call    0x100ad560
+00214227  add     esp, 4
+0021422A  xor     ecx, ecx
+0021422C  jne     0x102141f9
+0021422E  mov     edx, dword ptr [0x11096e90]
+00214234  push    edx
+00214235  call    0x10003d80
+0021423A  add     esp, 4
+0021423D  mov     ecx, eax
+0021423F  call    0x100032d0
+00214244  mov     dword ptr [ebp - 0xcf8], eax
+0021424A  mov     eax, dword ptr [0x11096e90]
+0021424F  push    eax
+00214250  call    0x10003d80
+00214255  add     esp, 4
+00214258  mov     ecx, eax
+0021425A  call    0x100024e0
+0021425F  mov     dword ptr [ebp - 0x3ba4], eax
+00214265  mov     ecx, dword ptr [ebp - 0xcf8]
+0021426B  push    ecx
+0021426C  call    0x10002340
+00214271  add     esp, 4
+00214274  mov     edx, dword ptr [ebp - 0x3ba4]
+0021427A  mov     dword ptr [ebp - 0x3ba8], edx
+00214280  mov     eax, dword ptr [ebp - 0x3ba8]
+00214286  push    eax
+00214287  mov     ecx, dword ptr [ebp - 0xcf8]
+0021428D  call    0x100021c0
+00214292  mov     dword ptr [ebp - 0x3bb8], eax
+00214298  mov     ecx, dword ptr [0x11096e90]
+0021429E  push    ecx
+0021429F  .byte   0xe8

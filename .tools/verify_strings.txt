@@ -1,0 +1,50 @@
+AddAnken: rows=16 string_params=['TName', 'TMemo'] rows_without_any_en=0
+AddBodyFace: rows=42 (no strings)
+AddBosyu: rows=6 string_params=['TName', 'TMemo'] rows_without_any_en=0
+AddCPU: rows=4 string_params=['TName'] rows_without_any_en=0
+AddEdu: rows=16 string_params=['TName'] rows_without_any_en=0
+AddFuki: rows=45 (no strings)
+AddGaichu: rows=18 string_params=['TName', 'TMemo'] rows_without_any_en=0
+AddHard: rows=26 string_params=['TName'] rows_without_any_en=0
+AddHousin: rows=5 string_params=['TName', 'TMemo'] rows_without_any_en=0
+AddItem: rows=8 string_params=['TName', 'TMemo'] rows_without_any_en=0
+AddJobLevel: rows=32 (no strings)
+AddJobType: rows=8 string_params=['TName'] rows_without_any_en=0
+AddKeitai: rows=2 string_params=['TName'] rows_without_any_en=0
+AddMaker: rows=7 string_params=['TName'] rows_without_any_en=0
+AddMedia: rows=5 string_params=['TName'] rows_without_any_en=0
+AddNaiyo: rows=81 string_params=['TName'] rows_without_any_en=0
+AddObjec: rows=29 (no strings)
+AddSdKouka: rows=12 (no strings)
+AddSenden: rows=12 string_params=['TName'] rows_without_any_en=0
+AddSyain: rows=66 string_params=['TName', 'TMiniName', 'TMemo'] rows_without_any_en=3
+AddTaisyoCorp: rows=54 string_params=['TName', 'TMaker'] rows_without_any_en=0
+AddTarget: rows=17 (no strings)
+AddZyanru: rows=20 string_params=['TName'] rows_without_any_en=0
+
+AddAnken.csv 4525B
+AddBodyFace.csv 1998B
+AddBosyu.csv 809B
+AddCPU.csv 277B
+AddEdu.csv 1306B
+AddFuki.csv 880B
+AddGaichu.csv 2441B
+AddHard.csv 2741B
+AddHousin.csv 808B
+AddItem.csv 1417B
+AddJobLevel.csv 645B
+AddJobType.csv 762B
+AddKeitai.csv 124B
+AddMaker.csv 278B
+AddMedia.csv 277B
+AddNaiyo.csv 4765B
+AddObjec.csv 1553B
+AddSdKouka.csv 1021B
+AddSenden.csv 845B
+AddSyain.csv 11226B
+AddTaisyoCorp.csv 4292B
+AddTarget.csv 406B
+AddZyanru.csv 1367B
+add_tables.json 213816B
+literal_arrays.json 15420B
+literal_arrays.csv 4769B

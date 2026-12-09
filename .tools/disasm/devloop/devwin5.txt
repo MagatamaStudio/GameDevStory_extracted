@@ -1,0 +1,102 @@
+001A5E60  add      al, byte ptr [eax]
+001A5E62  add      byte ptr [ebx + 0x96e900d], cl
+001A5E68  adc      dword ptr [edx + 0xbb91], ecx
+001A5E6E  add      al, dl
+001A5E70  ljmp     0xc2b6:0xf01e280
+001A5E77  test     eax, eax
+001A5E79  je       0x101a5e96
+001A5E7B  mov      ecx, dword ptr [0x11096e90]
+001A5E81  cmp      dword ptr [ecx + 0x74], 0
+001A5E85  jne      0x101a5e96
+001A5E87  mov      edx, dword ptr [0x11096e90]
+001A5E8D  push     edx
+001A5E8E  call     0x100ad560    ; [debug_check]
+001A5E93  add      esp, 4
+001A5E96  xor      eax, eax
+001A5E98  jne      0x101a5e63
+001A5E9A  mov      ecx, dword ptr [0x11096e90]
+001A5EA0  push     ecx
+001A5EA1  call     0x10003d80    ; [static_fields]
+001A5EA6  add      esp, 4
+001A5EA9  mov      ecx, eax
+001A5EAB  call     0x10003b90    ; get_ZisyaSyain
+001A5EB0  mov      dword ptr [ebp - 0x1c7c], eax
+001A5EB6  mov      edx, dword ptr [ebp - 4]
+001A5EB9  mov      dword ptr [ebp - 0x5c2c], edx
+001A5EBF  mov      eax, dword ptr [ebp - 0x1c7c]
+001A5EC5  push     eax
+001A5EC6  call     0x10002340    ; [nullchk]
+001A5ECB  add      esp, 4
+001A5ECE  mov      ecx, dword ptr [ebp - 0x5c2c]
+001A5ED4  mov      dword ptr [ebp - 0x5c30], ecx
+001A5EDA  mov      edx, dword ptr [ebp - 0x5c30]
+001A5EE0  push     edx
+001A5EE1  mov      ecx, dword ptr [ebp - 0x1c7c]
+001A5EE7  call     0x100021c0    ; [get]
+001A5EEC  mov      dword ptr [ebp - 0x5c34], eax
+001A5EF2  cmp      dword ptr [ebp - 0x5c34], 0
+001A5EF9  jge      0x101a5f05
+001A5EFB  jmp      0x101a605f
+001A5F00  jmp      0x101a605f
+001A5F05  mov      eax, dword ptr [0x11096e90]
+001A5F0A  mov      cl, byte ptr [eax + 0xbb]
+001A5F10  shr      cl, 1
+001A5F12  and      cl, 1
+001A5F15  movzx    edx, cl
+001A5F18  test     edx, edx
+001A5F1A  je       0x101a5f36
+001A5F1C  mov      eax, dword ptr [0x11096e90]
+001A5F21  cmp      dword ptr [eax + 0x74], 0
+001A5F25  jne      0x101a5f36
+001A5F27  mov      ecx, dword ptr [0x11096e90]
+001A5F2D  push     ecx
+001A5F2E  call     0x100ad560    ; [debug_check]
+001A5F33  add      esp, 4
+001A5F36  xor      edx, edx
+001A5F38  jne      0x101a5f05
+001A5F3A  mov      eax, dword ptr [0x11096e90]
+001A5F3F  push     eax
+001A5F40  call     0x10003d80    ; [static_fields]
+001A5F45  add      esp, 4
+001A5F48  mov      ecx, eax
+001A5F4A  call     0x10002c00    ; get_HumanBallTime
+001A5F4F  mov      dword ptr [ebp - 0x1c88], eax
+001A5F55  mov      ecx, dword ptr [0x11096e90]
+001A5F5B  push     ecx
+001A5F5C  call     0x10003d80    ; [static_fields]
+001A5F61  add      esp, 4
+001A5F64  mov      ecx, eax
+001A5F66  call     0x100038c0    ; get_SyainHuman
+001A5F6B  mov      dword ptr [ebp - 0x1c84], eax
+001A5F71  mov      edx, dword ptr [0x11096e90]
+001A5F77  push     edx
+001A5F78  call     0x10003d80    ; [static_fields]
+001A5F7D  add      esp, 4
+001A5F80  mov      ecx, eax
+001A5F82  call     0x10003b90    ; get_ZisyaSyain
+001A5F87  mov      dword ptr [ebp - 0x1c80], eax
+001A5F8D  mov      eax, dword ptr [ebp - 4]
+001A5F90  mov      dword ptr [ebp - 0x5c38], eax
+001A5F96  mov      ecx, dword ptr [ebp - 0x1c80]
+001A5F9C  push     ecx
+001A5F9D  call     0x10002340    ; [nullchk]
+001A5FA2  add      esp, 4
+001A5FA5  mov      edx, dword ptr [ebp - 0x5c38]
+001A5FAB  mov      dword ptr [ebp - 0x5c3c], edx
+001A5FB1  mov      eax, dword ptr [ebp - 0x5c3c]
+001A5FB7  push     eax
+001A5FB8  mov      ecx, dword ptr [ebp - 0x1c80]
+001A5FBE  call     0x100021c0    ; [get]
+001A5FC3  mov      dword ptr [ebp - 0x5c40], eax
+001A5FC9  mov      ecx, dword ptr [ebp - 0x1c84]
+001A5FCF  push     ecx
+001A5FD0  call     0x10002340    ; [nullchk]
+001A5FD5  add      esp, 4
+001A5FD8  mov      edx, dword ptr [ebp - 0x5c40]
+001A5FDE  mov      dword ptr [ebp - 0x5c44], edx
+001A5FE4  mov      eax, dword ptr [ebp - 0x5c44]
+001A5FEA  push     eax
+001A5FEB  mov      ecx, dword ptr [ebp - 0x1c84]
+001A5FF1  call     0x100021c0    ; [get]
+001A5FF6  mov      dword ptr [ebp - 0x5c48], eax
+001A5FFC  mov      ecx, dword ptr [ebp - 0x1c88]

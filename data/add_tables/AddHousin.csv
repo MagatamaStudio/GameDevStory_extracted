@@ -1,0 +1,6 @@
+﻿site,TName,TName_en,THiyou,TMemo,TMemo_en
+0x1b1dc0,通常開発,Normal,0,特に何も指示しません|通常の開発方針です,Don't do anything special.|Normal development.
+0x1b1de8,速度優先 ,Speed,20,開発速度を優先します|クオリティは度外視します,Emphasize speed.|Don't worry about quality.
+0x1b1e13,ｸｵﾘﾃｨ重視,Quality,30,速度は遅くなりがちだが|ひらめきが生まれやすい,"Can be slower, but break-|throughs are more likely."
+0x1b1e3b,研究重視,Research,30,研究ﾃﾞｰﾀ収集を主にします|社員の成長に最適です,Focus on Research Data.|Perfect for training staff.
+0x1b1e66,予算増額,Budget +,100,社員の気力が大幅ｱｯﾌﾟ|速度とｸｵﾘﾃｨを両立する,Eases burden on staff.|Speed + quality.

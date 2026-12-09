@@ -1,0 +1,918 @@
+==== hanbai RVA 0x149850..0x14a100
+00149850  insb     byte ptr es:[edi], dx
+00149851  mov      ebx, ebp
+00149853  inc      dword ptr [ebx - 0x6f5edb08]
+00149859  outsb    dx, byte ptr [esi]
+0014985A  or       dword ptr [ecx], edx
+0014985C  jle 0x14997a
+0014987F  mov      eax, dword ptr [eax + 0x5c]
+00149882  mov      ecx, dword ptr [eax + 0x74c]
+00149888  test     ecx, ecx
+0014988A  je 0x14b5e0
+00149890  push [eax+0x728]
+00149896  >> None[[eax+0x728]]
+0014989B  cmp eax, 0x25
+0014989E  eax = &GameForm.static
+001498A3  jle 0x14992f
+001498C6  eax = &GameForm  (static block)
+001498C9  ecx = GameForm.GameCrossTen
+001498CF  test     ecx, ecx
+001498D1  je 0x14b5e0
+001498D7  push GameForm.GameIndex
+001498DD  >> GameForm.GameCrossTen[GameForm.GameIndex]
+001498E2  cmp eax, 0x28
+001498E5  jg 0x149bd9
+001498EB  eax = &GameForm.static
+0014990D  eax = &GameForm  (static block)
+00149910  ecx = GameForm.HanbaiLong
+00149916  test     ecx, ecx
+00149918  je 0x14b5e0
+0014991E  eax = GameForm+0x1a8
+00149924  lea      eax, [eax + eax*2]
+00149927  shl      eax, 2
+0014992A  jmp 0x149bd2
+0014994C  mov      eax, dword ptr [eax + 0x5c]
+0014994F  mov      ecx, dword ptr [eax + 0x794]
+00149955  test     ecx, ecx
+00149957  je 0x14b5e0
+0014995D  imul     edx, dword ptr [eax + 0x1a8], 0x73
+00149964  mov      eax, 0x66666667
+00149969  imul     edx
+0014996B  sar      edx, 2
+0014996E  mov      eax, edx
+00149970  shr      eax, 0x1f
+00149973  add      eax, edx
+00149975  jmp 0x149bd2
+00149997  mov      eax, dword ptr [eax + 0x5c]
+0014999A  mov      ecx, dword ptr [eax + 0x794]
+001499A0  test     ecx, ecx
+001499A2  je 0x14b5e0
+001499A8  imul     eax, dword ptr [eax + 0x1a8], 0xb
+001499AF  jmp 0x149bd2
+001499D1  mov      eax, dword ptr [eax + 0x5c]
+001499D4  mov      ecx, dword ptr [eax + 0x794]
+001499DA  test     ecx, ecx
+001499DC  je 0x14b5e0
+001499E2  imul     edx, dword ptr [eax + 0x1a8], 0x69
+001499E9  jmp 0x149964
+00149A0B  mov      eax, dword ptr [eax + 0x5c]
+00149A0E  mov      ecx, dword ptr [eax + 0x794]
+00149A14  test     ecx, ecx
+00149A16  je 0x14b5e0
+00149A1C  mov      eax, dword ptr [eax + 0x1a8]
+00149A22  lea      eax, [eax + eax*4]
+00149A25  jmp 0x149bd0
+00149A47  mov      eax, dword ptr [eax + 0x5c]
+00149A4A  mov      ecx, dword ptr [eax + 0x794]
+00149A50  test     ecx, ecx
+00149A52  je 0x14b5e0
+00149A58  mov      eax, dword ptr [eax + 0x1a8]
+00149A5E  lea      eax, [eax + eax*8]
+00149A61  jmp 0x149bd2
+00149A83  mov      eax, dword ptr [eax + 0x5c]
+00149A86  mov      ecx, dword ptr [eax + 0x794]
+00149A8C  test     ecx, ecx
+00149A8E  je 0x14b5e0
+00149A94  imul     edx, dword ptr [eax + 0x1a8], 0x55
+00149A9B  jmp 0x149964
+00149ABD  mov      eax, dword ptr [eax + 0x5c]
+00149AC0  mov      ecx, dword ptr [eax + 0x794]
+00149AC6  test     ecx, ecx
+00149AC8  je 0x14b5e0
+00149ACE  mov      eax, dword ptr [eax + 0x1a8]
+00149AD4  shl      eax, 3
+00149AD7  jmp 0x149bd2
+00149AF9  mov      eax, dword ptr [eax + 0x5c]
+00149AFC  mov      ecx, dword ptr [eax + 0x794]
+00149B02  test     ecx, ecx
+00149B04  je 0x14b5e0
+00149B0A  imul     edx, dword ptr [eax + 0x1a8], 0x4b
+00149B11  jmp 0x149964
+00149B33  mov      eax, dword ptr [eax + 0x5c]
+00149B36  mov      ecx, dword ptr [eax + 0x794]
+00149B3C  test     ecx, ecx
+00149B3E  je 0x14b5e0
+00149B44  mov      eax, dword ptr [eax + 0x1a8]
+00149B4A  lea      edx, [eax*8]
+00149B51  sub      edx, eax
+00149B53  push edx
+00149B54  jmp 0x149bd3
+00149B76  mov      eax, dword ptr [eax + 0x5c]
+00149B79  mov      ecx, dword ptr [eax + 0x794]
+00149B7F  test     ecx, ecx
+00149B81  je 0x14b5e0
+00149B87  mov      eax, dword ptr [eax + 0x1a8]
+00149B8D  mov      edx, eax
+00149B8F  shl      edx, 6
+00149B92  add      edx, eax
+00149B94  jmp 0x149964
+00149BB6  mov      eax, dword ptr [eax + 0x5c]
+00149BB9  mov      ecx, dword ptr [eax + 0x794]
+00149BBF  test     ecx, ecx
+00149BC1  je 0x14b5e0
+00149BC7  mov      eax, dword ptr [eax + 0x1a8]
+00149BCD  lea      eax, [eax + eax*2]
+00149BD0  add      eax, eax
+00149BD2  push eax
+00149BD3  push edi
+00149BD4  >> GameForm.HanbaiLong[edi] = eax
+00149BD9  eax = &GameForm.static
+00149BFB  eax = &GameForm  (static block)
+00149BFE  ecx = GameForm.HanbaiLong
+00149C04  esi = GameForm.HanbaiBonus
+00149C0A  test     ecx, ecx
+00149C0C  je 0x14b5e0
+00149C12  push edi
+00149C13  >> GameForm.HanbaiLong[edi]
+00149C18  test     esi, esi
+00149C1A  je 0x14b5e0
+00149C20  lea      edx, [eax*8]
+00149C27  ecx = GameForm.HanbaiBonus
+00149C29  sub      edx, eax
+00149C2B  mov      eax, 0x66666667
+00149C30  imul     edx
+00149C32  sar      edx, 2
+00149C35  mov      eax, edx
+00149C37  shr      eax, 0x1f
+00149C3A  add      eax, edx
+00149C3C  push eax
+00149C3D  push edi
+00149C3E  >> GameForm.HanbaiBonus[edi] = eax
+00149C43  eax = &GameForm.static
+00149C48  eax = &GameForm  (static block)
+00149C4B  ecx = GameForm.HanbaiLong
+00149C51  esi = GameForm.HanbaiNinkiLong
+00149C57  test     ecx, ecx
+00149C59  je 0x14b5e0
+00149C5F  push edi
+00149C60  >> GameForm.HanbaiLong[edi]
+00149C65  test     esi, esi
+00149C67  je 0x14b5e0
+00149C6D  add      eax, -0x1e
+00149C70  ecx = GameForm.HanbaiNinkiLong
+00149C72  push eax
+00149C73  push edi
+00149C74  >> GameForm.HanbaiNinkiLong[edi] = eax
+00149C79  eax = &GameForm.static
+00149C7E  eax = &GameForm  (static block)
+00149C81  ecx = GameForm.HanbaiNinkiLong
+00149C87  test     ecx, ecx
+00149C89  je 0x14b5e0
+00149C8F  push edi
+00149C90  >> GameForm.HanbaiNinkiLong[edi]
+00149C95  test     eax, eax
+00149C97  jns 0x149cd4
+00149C99  eax = &GameForm.static
+00149CBB  eax = &GameForm  (static block)
+00149CBE  ecx = GameForm.HanbaiNinkiLong
+00149CC4  test     ecx, ecx
+00149CC6  je 0x14b5e0
+00149CCC  push 0
+00149CCE  push edi
+00149CCF  >> GameForm.HanbaiNinkiLong[edi] = 0
+00149CD4  eax = &MyConfig.static
+00149CF6  eax = &MyConfig  (static block)
+00149CF9  cmp byte ptr [eax + 8], 0   ; MyConfig+0x8
+00149CFD  je 0x149d64
+00149CFF  eax = &GameForm.static
+00149D21  eax = &GameForm  (static block)
+00149D24  ecx = GameForm.HanbaiLong
+00149D2A  test     ecx, ecx
+00149D2C  je 0x14b5e0
+00149D32  push edi
+00149D33  >> GameForm.HanbaiLong[edi]
+00149D38  mov      dword ptr [ebp - 0x54], eax
+00149D3B  lea      eax, [ebp - 0x54]
+00149D3E  push eax
+00149D3F  push int_TypeInfo
+00149D45  call 0xadd10(int_TypeInfo, eax)
+00149D4A  push 0
+00149D4C  push eax
+00149D4D  push STR "HanbaiLong:"
+00149D53  call String::public static string Concat(object arg0, object arg1) { }(STR "HanbaiLong:", eax, 0)
+00149D58  push 0
+00149D5A  push eax
+00149D5B  push ebx
+00149D5C  call GameForm::public void Print(string S) { }(ebx, eax, 0)
+00149D64  xor      esi, esi
+00149D66  push 0
+00149D68  push 9
+00149D6A  push ebx
+00149D6B  call GameForm::public int Rndm(int RndInt) { }(ebx, 9, 0)
+00149D70  mov      edi, eax
+00149D75  eax = &GameForm.static
+00149D97  eax = &GameForm  (static block)
+00149D9A  ecx = GameForm+0x7ac
+00149DA0  test     ecx, ecx
+00149DA2  je 0x14b5e0
+00149DA8  push esi
+00149DA9  >> GameForm+0x7ac[esi]
+00149DAE  cmp eax, 1
+00149DB1  jle 0x14a8e7
+00149DB7  eax = &GameForm.static
+00149DD9  eax = &GameForm  (static block)
+00149DDC  ecx = GameForm+0x7ac
+00149DE2  test     ecx, ecx
+00149DE4  je 0x14b5e0
+00149DEA  push esi
+00149DEB  >> GameForm+0x7ac[esi]
+00149DF0  cmp eax, 3
+00149DF3  jle 0x14a7c3
+00149DF9  eax = &GameForm.static
+00149E1B  eax = &GameForm  (static block)
+00149E1E  ecx = GameForm+0x7ac
+00149E24  test     ecx, ecx
+00149E26  je 0x14b5e0
+00149E2C  push esi
+00149E2D  >> GameForm+0x7ac[esi]
+00149E32  cmp eax, 4
+00149E35  jle 0x14a69f
+00149E3B  eax = &GameForm.static
+00149E5D  eax = &GameForm  (static block)
+00149E60  ecx = GameForm+0x7ac
+00149E66  test     ecx, ecx
+00149E68  je 0x14b5e0
+00149E6E  push esi
+00149E6F  >> GameForm+0x7ac[esi]
+00149E74  cmp eax, 5
+00149E77  jle 0x14a57b
+00149E7D  eax = &GameForm.static
+00149E9F  eax = &GameForm  (static block)
+00149EA2  ecx = GameForm+0x7ac
+00149EA8  test     ecx, ecx
+00149EAA  je 0x14b5e0
+00149EB0  push esi
+00149EB1  >> GameForm+0x7ac[esi]
+00149EB6  cmp eax, 6
+00149EB9  jle 0x14a457
+00149EBF  eax = &GameForm.static
+00149EE1  eax = &GameForm  (static block)
+00149EE4  ecx = GameForm+0x7ac
+00149EEA  test     ecx, ecx
+00149EEC  je 0x14b5e0
+00149EF2  push esi
+00149EF3  >> GameForm+0x7ac[esi]
+00149EF8  cmp eax, 7
+00149EFB  jle 0x14a333
+00149F01  eax = &GameForm.static
+00149F23  eax = &GameForm  (static block)
+00149F26  ecx = GameForm+0x7ac
+00149F2C  test     ecx, ecx
+00149F2E  je 0x14b5e0
+00149F34  push esi
+00149F35  >> GameForm+0x7ac[esi]
+00149F3A  cmp eax, 8
+00149F3D  jle 0x14a20f
+00149F43  eax = &GameForm.static
+00149F65  eax = &GameForm  (static block)
+00149F68  ecx = GameForm+0x7ac
+00149F6E  test     ecx, ecx
+00149F70  je 0x14b5e0
+00149F76  push esi
+00149F77  >> GameForm+0x7ac[esi]
+00149F7C  cmp eax, 9
+00149F7F  jle 0x14a0eb
+00149F85  eax = &GameForm.static
+00149FA7  eax = &GameForm  (static block)
+00149FAA  ecx = GameForm+0x7ac
+00149FB0  test     ecx, ecx
+00149FB2  je 0x14b5e0
+00149FB8  push esi
+00149FB9  >> GameForm+0x7ac[esi]
+00149FBE  cmp eax, 0xa
+00149FC1  jne 0x14aa93
+00149FC7  push 9
+00149FC9  push string[]_TypeInfo
+00149FCF  call 0xacab0(string[]_TypeInfo, 9)
+00149FD4  mov      ebx, eax
+00149FD9  test     ebx, ebx
+00149FDB  je 0x14b5e0
+00149FE1  push STR "パーフェクトやでーっ!!"
+00149FE7  push ebx
+00149FE8  call 0x20b0(ebx, STR "パーフェクトやでーっ!!")
+00149FF0  mov      ecx, ebx
+00149FF2  push STR "パーフェクトやでーっ!!"
+00149FF8  push 0
+00149FFA  >> None[0] = STR "パーフェクトやでーっ!!"
+00149FFF  push STR "これは…感動したぁ!!"
+0014A005  push ebx
+0014A006  call 0x20b0(ebx, STR "これは…感動したぁ!!")
+0014A00E  mov      ecx, ebx
+0014A010  push STR "これは…感動したぁ!!"
+0014A016  push 1
+0014A018  >> None[1] = STR "これは…感動したぁ!!"
+0014A01D  push STR "いいねいいね!!すごい♪"
+0014A023  push ebx
+0014A024  call 0x20b0(ebx, STR "いいねいいね!!すごい♪")
+0014A02C  mov      ecx, ebx
+0014A02E  push STR "いいねいいね!!すごい♪"
+0014A034  push 2
+0014A036  >> None[2] = STR "いいねいいね!!すごい♪"
+0014A03B  push STR "歴史に残る名作じゃ!!"
+0014A041  push ebx
+0014A042  call 0x20b0(ebx, STR "歴史に残る名作じゃ!!")
+0014A04A  mov      ecx, ebx
+0014A04C  push STR "歴史に残る名作じゃ!!"
+0014A052  push 3
+0014A054  >> None[3] = STR "歴史に残る名作じゃ!!"
+0014A059  push STR "これは稀に見る傑作!!"
+0014A05F  push ebx
+0014A060  call 0x20b0(ebx, STR "これは稀に見る傑作!!")
+0014A068  mov      ecx, ebx
+0014A06A  push STR "これは稀に見る傑作!!"
+0014A070  push 4
+0014A072  >> None[4] = STR "これは稀に見る傑作!!"
+0014A077  push STR "今世紀の最高傑作品!!"
+0014A07D  push ebx
+0014A07E  call 0x20b0(ebx, STR "今世紀の最高傑作品!!")
+0014A086  mov      ecx, ebx
+0014A088  push STR "今世紀の最高傑作品!!"
+0014A08E  push 5
+0014A090  >> None[5] = STR "今世紀の最高傑作品!!"
+0014A095  push STR "個人的に三本買いました"
+0014A09B  push ebx
+0014A09C  call 0x20b0(ebx, STR "個人的に三本買いました")
+0014A0A4  mov      ecx, ebx
+0014A0A6  push STR "個人的に三本買いました"
+0014A0AC  push 6
+0014A0AE  >> None[6] = STR "個人的に三本買いました"
+0014A0B3  push STR "充実したボリュームです"
+0014A0B9  push ebx
+0014A0BA  call 0x20b0(ebx, STR "充実したボリュームです")
+0014A0C2  mov      ecx, ebx
+0014A0C4  push STR "充実したボリュームです"
+0014A0CA  push 7
+0014A0CC  >> None[7] = STR "充実したボリュームです"
+0014A0D1  push STR "文句のつけようがない"
+0014A0D7  push ebx
+0014A0D8  call 0x20b0(ebx, STR "文句のつけようがない")
+0014A0E0  push STR "文句のつけようがない"
+0014A0E6  jmp 0x14aa06
+0014A0EB  push 9
+0014A0ED  push string[]_TypeInfo
+0014A0F3  call 0xacab0(string[]_TypeInfo, 9, STR "文句のつけようがない")
+0014A0F8  mov      ebx, eax
+0014A0FD  test     ebx, ebx
+
+==== wkpost RVA 0x149d64..0x14a400
+00149D64  xor      esi, esi
+00149D66  push 0
+00149D68  push 9
+00149D6A  push ebx
+00149D6B  call GameForm::public int Rndm(int RndInt) { }(ebx, 9, 0)
+00149D70  mov      edi, eax
+00149D75  eax = &GameForm.static
+00149D97  eax = &GameForm  (static block)
+00149D9A  ecx = GameForm+0x7ac
+00149DA0  test     ecx, ecx
+00149DA2  je 0x14b5e0
+00149DA8  push esi
+00149DA9  >> GameForm+0x7ac[esi]
+00149DAE  cmp eax, 1
+00149DB1  jle 0x14a8e7
+00149DB7  eax = &GameForm.static
+00149DD9  eax = &GameForm  (static block)
+00149DDC  ecx = GameForm+0x7ac
+00149DE2  test     ecx, ecx
+00149DE4  je 0x14b5e0
+00149DEA  push esi
+00149DEB  >> GameForm+0x7ac[esi]
+00149DF0  cmp eax, 3
+00149DF3  jle 0x14a7c3
+00149DF9  eax = &GameForm.static
+00149E1B  eax = &GameForm  (static block)
+00149E1E  ecx = GameForm+0x7ac
+00149E24  test     ecx, ecx
+00149E26  je 0x14b5e0
+00149E2C  push esi
+00149E2D  >> GameForm+0x7ac[esi]
+00149E32  cmp eax, 4
+00149E35  jle 0x14a69f
+00149E3B  eax = &GameForm.static
+00149E5D  eax = &GameForm  (static block)
+00149E60  ecx = GameForm+0x7ac
+00149E66  test     ecx, ecx
+00149E68  je 0x14b5e0
+00149E6E  push esi
+00149E6F  >> GameForm+0x7ac[esi]
+00149E74  cmp eax, 5
+00149E77  jle 0x14a57b
+00149E7D  eax = &GameForm.static
+00149E9F  eax = &GameForm  (static block)
+00149EA2  ecx = GameForm+0x7ac
+00149EA8  test     ecx, ecx
+00149EAA  je 0x14b5e0
+00149EB0  push esi
+00149EB1  >> GameForm+0x7ac[esi]
+00149EB6  cmp eax, 6
+00149EB9  jle 0x14a457
+00149EBF  eax = &GameForm.static
+00149EE1  eax = &GameForm  (static block)
+00149EE4  ecx = GameForm+0x7ac
+00149EEA  test     ecx, ecx
+00149EEC  je 0x14b5e0
+00149EF2  push esi
+00149EF3  >> GameForm+0x7ac[esi]
+00149EF8  cmp eax, 7
+00149EFB  jle 0x14a333
+00149F01  eax = &GameForm.static
+00149F23  eax = &GameForm  (static block)
+00149F26  ecx = GameForm+0x7ac
+00149F2C  test     ecx, ecx
+00149F2E  je 0x14b5e0
+00149F34  push esi
+00149F35  >> GameForm+0x7ac[esi]
+00149F3A  cmp eax, 8
+00149F3D  jle 0x14a20f
+00149F43  eax = &GameForm.static
+00149F65  eax = &GameForm  (static block)
+00149F68  ecx = GameForm+0x7ac
+00149F6E  test     ecx, ecx
+00149F70  je 0x14b5e0
+00149F76  push esi
+00149F77  >> GameForm+0x7ac[esi]
+00149F7C  cmp eax, 9
+00149F7F  jle 0x14a0eb
+00149F85  eax = &GameForm.static
+00149FA7  eax = &GameForm  (static block)
+00149FAA  ecx = GameForm+0x7ac
+00149FB0  test     ecx, ecx
+00149FB2  je 0x14b5e0
+00149FB8  push esi
+00149FB9  >> GameForm+0x7ac[esi]
+00149FBE  cmp eax, 0xa
+00149FC1  jne 0x14aa93
+00149FC7  push 9
+00149FC9  push string[]_TypeInfo
+00149FCF  call 0xacab0(string[]_TypeInfo, 9)
+00149FD4  mov      ebx, eax
+00149FD9  test     ebx, ebx
+00149FDB  je 0x14b5e0
+00149FE1  push STR "パーフェクトやでーっ!!"
+00149FE7  push ebx
+00149FE8  call 0x20b0(ebx, STR "パーフェクトやでーっ!!")
+00149FF0  mov      ecx, ebx
+00149FF2  push STR "パーフェクトやでーっ!!"
+00149FF8  push 0
+00149FFA  >> None[0] = STR "パーフェクトやでーっ!!"
+00149FFF  push STR "これは…感動したぁ!!"
+0014A005  push ebx
+0014A006  call 0x20b0(ebx, STR "これは…感動したぁ!!")
+0014A00E  mov      ecx, ebx
+0014A010  push STR "これは…感動したぁ!!"
+0014A016  push 1
+0014A018  >> None[1] = STR "これは…感動したぁ!!"
+0014A01D  push STR "いいねいいね!!すごい♪"
+0014A023  push ebx
+0014A024  call 0x20b0(ebx, STR "いいねいいね!!すごい♪")
+0014A02C  mov      ecx, ebx
+0014A02E  push STR "いいねいいね!!すごい♪"
+0014A034  push 2
+0014A036  >> None[2] = STR "いいねいいね!!すごい♪"
+0014A03B  push STR "歴史に残る名作じゃ!!"
+0014A041  push ebx
+0014A042  call 0x20b0(ebx, STR "歴史に残る名作じゃ!!")
+0014A04A  mov      ecx, ebx
+0014A04C  push STR "歴史に残る名作じゃ!!"
+0014A052  push 3
+0014A054  >> None[3] = STR "歴史に残る名作じゃ!!"
+0014A059  push STR "これは稀に見る傑作!!"
+0014A05F  push ebx
+0014A060  call 0x20b0(ebx, STR "これは稀に見る傑作!!")
+0014A068  mov      ecx, ebx
+0014A06A  push STR "これは稀に見る傑作!!"
+0014A070  push 4
+0014A072  >> None[4] = STR "これは稀に見る傑作!!"
+0014A077  push STR "今世紀の最高傑作品!!"
+0014A07D  push ebx
+0014A07E  call 0x20b0(ebx, STR "今世紀の最高傑作品!!")
+0014A086  mov      ecx, ebx
+0014A088  push STR "今世紀の最高傑作品!!"
+0014A08E  push 5
+0014A090  >> None[5] = STR "今世紀の最高傑作品!!"
+0014A095  push STR "個人的に三本買いました"
+0014A09B  push ebx
+0014A09C  call 0x20b0(ebx, STR "個人的に三本買いました")
+0014A0A4  mov      ecx, ebx
+0014A0A6  push STR "個人的に三本買いました"
+0014A0AC  push 6
+0014A0AE  >> None[6] = STR "個人的に三本買いました"
+0014A0B3  push STR "充実したボリュームです"
+0014A0B9  push ebx
+0014A0BA  call 0x20b0(ebx, STR "充実したボリュームです")
+0014A0C2  mov      ecx, ebx
+0014A0C4  push STR "充実したボリュームです"
+0014A0CA  push 7
+0014A0CC  >> None[7] = STR "充実したボリュームです"
+0014A0D1  push STR "文句のつけようがない"
+0014A0D7  push ebx
+0014A0D8  call 0x20b0(ebx, STR "文句のつけようがない")
+0014A0E0  push STR "文句のつけようがない"
+0014A0E6  jmp 0x14aa06
+0014A0EB  push 9
+0014A0ED  push string[]_TypeInfo
+0014A0F3  call 0xacab0(string[]_TypeInfo, 9, STR "文句のつけようがない")
+0014A0F8  mov      ebx, eax
+0014A0FD  test     ebx, ebx
+0014A0FF  je 0x14b5e0
+0014A105  push STR "いいねヒット間違い無し"
+0014A10B  push ebx
+0014A10C  call 0x20b0(ebx, STR "いいねヒット間違い無し")
+0014A114  mov      ecx, ebx
+0014A116  push STR "いいねヒット間違い無し"
+0014A11C  push 0
+0014A11E  >> None[0] = STR "いいねヒット間違い無し"
+0014A123  push STR "うむ　とっても楽しい!!"
+0014A129  push ebx
+0014A12A  call 0x20b0(ebx, STR "うむ　とっても楽しい!!")
+0014A132  mov      ecx, ebx
+0014A134  push STR "うむ　とっても楽しい!!"
+0014A13A  push 1
+0014A13C  >> None[1] = STR "うむ　とっても楽しい!!"
+0014A141  push STR "これは殿堂入りかなぁ？"
+0014A147  push ebx
+0014A148  call 0x20b0(ebx, STR "これは殿堂入りかなぁ？")
+0014A150  mov      ecx, ebx
+0014A152  push STR "これは殿堂入りかなぁ？"
+0014A158  push 2
+0014A15A  >> None[2] = STR "これは殿堂入りかなぁ？"
+0014A15F  push STR "グッジョブでござる"
+0014A165  push ebx
+0014A166  call 0x20b0(ebx, STR "グッジョブでござる")
+0014A16E  mov      ecx, ebx
+0014A170  push STR "グッジョブでござる"
+0014A176  push 3
+0014A178  >> None[3] = STR "グッジョブでござる"
+0014A17D  push STR "好きだ　毎日やってます"
+0014A183  push ebx
+0014A184  call 0x20b0(ebx, STR "好きだ　毎日やってます")
+0014A18C  mov      ecx, ebx
+0014A18E  push STR "好きだ　毎日やってます"
+0014A194  push 4
+0014A196  >> None[4] = STR "好きだ　毎日やってます"
+0014A19B  push STR "編集部一同ニコニコ"
+0014A1A1  push ebx
+0014A1A2  call 0x20b0(ebx, STR "編集部一同ニコニコ")
+0014A1AA  mov      ecx, ebx
+0014A1AC  push STR "編集部一同ニコニコ"
+0014A1B2  push 5
+0014A1B4  >> None[5] = STR "編集部一同ニコニコ"
+0014A1B9  push STR "久々に見る傑作ですね!!"
+0014A1BF  push ebx
+0014A1C0  call 0x20b0(ebx, STR "久々に見る傑作ですね!!")
+0014A1C8  mov      ecx, ebx
+0014A1CA  push STR "久々に見る傑作ですね!!"
+0014A1D0  push 6
+0014A1D2  >> None[6] = STR "久々に見る傑作ですね!!"
+0014A1D7  push STR "涙で画面が見えません!!"
+0014A1DD  push ebx
+0014A1DE  call 0x20b0(ebx, STR "涙で画面が見えません!!")
+0014A1E6  mov      ecx, ebx
+0014A1E8  push STR "涙で画面が見えません!!"
+0014A1EE  push 7
+0014A1F0  >> None[7] = STR "涙で画面が見えません!!"
+0014A1F5  push STR "家に帰って続きを遊ぶ"
+0014A1FB  push ebx
+0014A1FC  call 0x20b0(ebx, STR "家に帰って続きを遊ぶ")
+0014A204  push STR "家に帰って続きを遊ぶ"
+0014A20A  jmp 0x14aa06
+0014A20F  push 9
+0014A211  push string[]_TypeInfo
+0014A217  call 0xacab0(string[]_TypeInfo, 9, STR "家に帰って続きを遊ぶ")
+0014A21C  mov      ebx, eax
+0014A221  test     ebx, ebx
+0014A223  je 0x14b5e0
+0014A229  push STR "これはおもしろいね!!"
+0014A22F  push ebx
+0014A230  call 0x20b0(ebx, STR "これはおもしろいね!!")
+0014A238  mov      ecx, ebx
+0014A23A  push STR "これはおもしろいね!!"
+0014A240  push 0
+0014A242  >> None[0] = STR "これはおもしろいね!!"
+0014A247  push STR "若干ツメが甘いが合格点"
+0014A24D  push ebx
+0014A24E  call 0x20b0(ebx, STR "若干ツメが甘いが合格点")
+0014A256  mov      ecx, ebx
+0014A258  push STR "若干ツメが甘いが合格点"
+0014A25E  push 1
+0014A260  >> None[1] = STR "若干ツメが甘いが合格点"
+0014A265  push STR "好みもあるが「買い」だ"
+0014A26B  push ebx
+0014A26C  call 0x20b0(ebx, STR "好みもあるが「買い」だ")
+0014A274  mov      ecx, ebx
+0014A276  push STR "好みもあるが「買い」だ"
+0014A27C  push 2
+0014A27E  >> None[2] = STR "好みもあるが「買い」だ"
+0014A283  push STR "今年一番の出来栄えです"
+0014A289  push ebx
+0014A28A  call 0x20b0(ebx, STR "今年一番の出来栄えです")
+0014A292  mov      ecx, ebx
+0014A294  push STR "今年一番の出来栄えです"
+0014A29A  push 3
+0014A29C  >> None[3] = STR "今年一番の出来栄えです"
+0014A2A1  push STR "文句なく今週のオススメ"
+0014A2A7  push ebx
+0014A2A8  call 0x20b0(ebx, STR "文句なく今週のオススメ")
+0014A2B0  mov      ecx, ebx
+0014A2B2  push STR "文句なく今週のオススメ"
+0014A2B8  push 4
+0014A2BA  >> None[4] = STR "文句なく今週のオススメ"
+0014A2BF  push STR "合格点だがもうひと押し"
+0014A2C5  push ebx
+0014A2C6  call 0x20b0(ebx, STR "合格点だがもうひと押し")
+0014A2CE  mov      ecx, ebx
+0014A2D0  push STR "合格点だがもうひと押し"
+0014A2D6  push 5
+0014A2D8  >> None[5] = STR "合格点だがもうひと押し"
+0014A2DD  push STR "ひとひねり欲しかった"
+0014A2E3  push ebx
+0014A2E4  call 0x20b0(ebx, STR "ひとひねり欲しかった")
+0014A2EC  mov      ecx, ebx
+0014A2EE  push STR "ひとひねり欲しかった"
+0014A2F4  push 6
+0014A2F6  >> None[6] = STR "ひとひねり欲しかった"
+0014A2FB  push STR "長く遊べる良品ゲーム"
+0014A301  push ebx
+0014A302  call 0x20b0(ebx, STR "長く遊べる良品ゲーム")
+0014A30A  mov      ecx, ebx
+0014A30C  push STR "長く遊べる良品ゲーム"
+0014A312  push 7
+0014A314  >> None[7] = STR "長く遊べる良品ゲーム"
+0014A319  push STR "社員の個性を感じます"
+0014A31F  push ebx
+0014A320  call 0x20b0(ebx, STR "社員の個性を感じます")
+0014A328  push STR "社員の個性を感じます"
+0014A32E  jmp 0x14aa06
+0014A333  push 9
+0014A335  push string[]_TypeInfo
+0014A33B  call 0xacab0(string[]_TypeInfo, 9, STR "社員の個性を感じます")
+0014A340  mov      ebx, eax
+0014A345  test     ebx, ebx
+0014A347  je 0x14b5e0
+0014A34D  push STR "全体の詰めが甘い　残念"
+0014A353  push ebx
+0014A354  call 0x20b0(ebx, STR "全体の詰めが甘い　残念")
+0014A35C  mov      ecx, ebx
+0014A35E  push STR "全体の詰めが甘い　残念"
+0014A364  push 0
+0014A366  >> None[0] = STR "全体の詰めが甘い　残念"
+0014A36B  push STR "なかなか上出来だが…"
+0014A371  push ebx
+0014A372  call 0x20b0(ebx, STR "なかなか上出来だが…")
+0014A37A  mov      ecx, ebx
+0014A37C  push STR "なかなか上出来だが…"
+0014A382  push 1
+0014A384  >> None[1] = STR "なかなか上出来だが…"
+0014A389  push STR "非常に惜しい　もう一味"
+0014A38F  push ebx
+0014A390  call 0x20b0(ebx, STR "非常に惜しい　もう一味")
+0014A398  mov      ecx, ebx
+0014A39A  push STR "非常に惜しい　もう一味"
+0014A3A0  push 2
+0014A3A2  >> None[2] = STR "非常に惜しい　もう一味"
+0014A3A7  push STR "いい仕事をしている"
+0014A3AD  push ebx
+0014A3AE  call 0x20b0(ebx, STR "いい仕事をしている")
+0014A3B6  mov      ecx, ebx
+0014A3B8  push STR "いい仕事をしている"
+0014A3BE  push 3
+0014A3C0  >> None[3] = STR "いい仕事をしている"
+0014A3C5  push STR "作りは荒いが個性がある"
+0014A3CB  push ebx
+0014A3CC  call 0x20b0(ebx, STR "作りは荒いが個性がある")
+0014A3D4  mov      ecx, ebx
+0014A3D6  push STR "作りは荒いが個性がある"
+0014A3DC  push 4
+0014A3DE  >> None[4] = STR "作りは荒いが個性がある"
+0014A3E3  push STR "いいね　次回作に期待だ"
+0014A3E9  push ebx
+0014A3EA  call 0x20b0(ebx, STR "いいね　次回作に期待だ")
+0014A3F2  mov      ecx, ebx
+0014A3F4  push STR "いいね　次回作に期待だ"
+0014A3FA  push 5
+
+==== doev RVA 0x151200..0x151700
+00151200  nop      
+00151201  outsb    dx, byte ptr [esi]
+00151202  or       dword ptr [ecx], edx
+00151207  mov      eax, dword ptr [eax + 0x5c]
+0015120A  mov      ecx, dword ptr [eax + 0x9e8]
+00151210  test     ecx, ecx
+00151212  je 0x15cf67
+00151218  push esi
+00151219  >> None[esi]
+0015121E  cmp eax, 0xa
+00151221  jne 0x15128a
+00151223  eax = MyFormBase_TypeInfo
+00151228  test     byte ptr [eax + 0xbb], 2
+0015122F  je 0x151240
+00151231  cmp dword ptr [eax + 0x74], 0
+00151235  jne 0x151240
+00151237  push eax
+00151238  call 0xad560(eax)
+00151240  push 0
+00151242  push STR "そろそろオフィスを移転して、会社の規模を大きくするのはどうでしょうか？"
+00151248  call MyFormBase::public static string LT(string text) { }(STR "そろそろオフィスを移転して、会社の規模を大きくするのはどうでしょうか？", 0)
+0015124D  push 0
+0015124F  push 0
+00151251  push eax
+00151252  push ebx
+00151253  call GameForm::public void AddKaiwa(string TK, int TModori) { }(ebx, eax, 0, 0)
+00151258  eax = &GameForm.static
+0015127D  eax = &GameForm  (static block)
+00151280  mov      dword ptr [eax + 0x1ec], 0x11
+0015128A  eax = &GameForm.static
+001512AC  eax = &GameForm  (static block)
+001512AF  ecx = GameForm+0x9e8
+001512B5  test     ecx, ecx
+001512B7  je 0x15cf67
+001512BD  push esi
+001512BE  >> GameForm+0x9e8[esi]
+001512C3  cmp eax, 0xb
+001512C6  jne 0x151b23
+001512CC  eax = &GameForm.static
+001512EE  eax = &GameForm  (static block)
+001512F1  ecx = GameForm.HanbaiGame
+001512F7  test     ecx, ecx
+001512F9  je 0x15cf67
+001512FF  push GameForm+0x9dc
+00151305  >> GameForm.HanbaiGame[GameForm+0x9dc]
+0015130A  mov      ecx, eax
+0015130C  eax = &GameForm.static
+00151311  eax = &GameForm  (static block)
+00151314  mov      dword ptr [eax + 0x728], ecx
+0015131A  eax = &GameForm.static
+0015131F  eax = &GameForm  (static block)
+00151322  ecx = GameForm+0x734
+00151328  test     ecx, ecx
+0015132A  je 0x15cf67
+00151330  push GameForm.GameIndex
+00151336  >> GameForm+0x734[GameForm.GameIndex]
+0015133B  ecx = MyFormBase_TypeInfo
+00151341  mov      ebx, eax
+00151372  mov      edx, dword ptr [eax + 0x5c]
+00151375  mov      ecx, dword ptr [edx + 0x7a0]
+0015137B  test     ecx, ecx
+0015137D  je 0x15cf67
+00151383  push [edx+0x9dc]
+00151389  >> None[[edx+0x9dc]]
+0015138E  test     eax, eax
+00151390  je 0x15cf67
+00151396  push 0
+00151398  mov      ecx, eax
+0015139A  >> None[0]
+0015139F  push 0
+001513A1  cdq      
+001513A2  push edx
+001513A3  push eax
+001513A4  push STR ""
+001513AA  call MyFormBase::public static string UNI(string text, long value) { }(STR "", eax, edx, 0)
+001513AF  push 0
+001513B1  push STR "本でした。|売上チャートは…/"
+001513B7  mov      esi, eax
+001513B9  call MyFormBase::public static string LT(string text) { }(STR "本でした。|売上チャートは…/", 0)
+001513BE  push 0
+001513C0  push eax
+001513C1  push esi
+001513C2  push edi
+001513C3  push ebx
+001513C4  call String::public static string Concat(string str0, string str1, string str2, string str3) { }(ebx, edi, esi, eax, 0)
+001513C9  mov      esi, eax
+001513CE  eax = &GameForm.static
+001513D3  eax = &GameForm  (static block)
+001513D6  ecx = GameForm.HanbaiChart
+001513DC  test     ecx, ecx
+001513DE  je 0x15cf67
+001513E4  push GameForm+0x9dc
+001513EA  >> GameForm.HanbaiChart[GameForm+0x9dc]
+001513EF  test     eax, eax
+001513F1  je 0x15cf67
+001513F7  push 0
+001513F9  mov      ecx, eax
+001513FB  >> None[0]
+00151400  cmp eax, 1
+00151403  je 0x151aaa
+00151409  eax = &GameForm.static
+0015142B  eax = &GameForm  (static block)
+0015142E  ecx = GameForm.HanbaiChart
+00151434  test     ecx, ecx
+00151436  je 0x15cf67
+0015143C  push GameForm+0x9dc
+00151442  >> GameForm.HanbaiChart[GameForm+0x9dc]
+00151447  test     eax, eax
+00151449  je 0x15cf67
+0015144F  push 0
+00151451  mov      ecx, eax
+00151453  >> None[0]
+00151458  cmp eax, 2
+0015145B  je 0x151a83
+00151461  eax = &GameForm.static
+00151483  eax = &GameForm  (static block)
+00151486  ecx = GameForm.HanbaiChart
+0015148C  test     ecx, ecx
+0015148E  je 0x15cf67
+00151494  push GameForm+0x9dc
+0015149A  >> GameForm.HanbaiChart[GameForm+0x9dc]
+0015149F  test     eax, eax
+001514A1  je 0x15cf67
+001514A7  push 0
+001514A9  mov      ecx, eax
+001514AB  >> None[0]
+001514B0  cmp eax, 3
+001514B3  je 0x151a5c
+001514B9  eax = &GameForm.static
+001514DB  eax = &GameForm  (static block)
+001514DE  ecx = GameForm.HanbaiChart
+001514E4  test     ecx, ecx
+001514E6  je 0x15cf67
+001514EC  push GameForm+0x9dc
+001514F2  >> GameForm.HanbaiChart[GameForm+0x9dc]
+001514F7  test     eax, eax
+001514F9  je 0x15cf67
+001514FF  push 0
+00151501  mov      ecx, eax
+00151503  >> None[0]
+00151508  cmp eax, 0xa
+0015150B  jle 0x15199a
+00151511  eax = &GameForm.static
+00151533  eax = &GameForm  (static block)
+00151536  ecx = GameForm.HanbaiChart
+0015153C  test     ecx, ecx
+0015153E  je 0x15cf67
+00151544  push GameForm+0x9dc
+0015154A  >> GameForm.HanbaiChart[GameForm+0x9dc]
+0015154F  test     eax, eax
+00151551  je 0x15cf67
+00151557  push 0
+00151559  mov      ecx, eax
+0015155B  >> None[0]
+00151560  cmp eax, 0xf
+00151563  jle 0x1518d8
+00151569  eax = &GameForm.static
+0015158B  eax = &GameForm  (static block)
+0015158E  ecx = GameForm.HanbaiChart
+00151594  test     ecx, ecx
+00151596  je 0x15cf67
+0015159C  push GameForm+0x9dc
+001515A2  >> GameForm.HanbaiChart[GameForm+0x9dc]
+001515A7  test     eax, eax
+001515A9  je 0x15cf67
+001515AF  push 0
+001515B1  mov      ecx, eax
+001515B3  >> None[0]
+001515B8  cmp eax, 0x14
+001515BB  jle 0x151816
+001515C1  eax = &GameForm.static
+001515E3  eax = &GameForm  (static block)
+001515E6  ecx = GameForm.HanbaiChart
+001515EC  test     ecx, ecx
+001515EE  je 0x15cf67
+001515F4  push GameForm+0x9dc
+001515FA  >> GameForm.HanbaiChart[GameForm+0x9dc]
+001515FF  test     eax, eax
+00151601  je 0x15cf67
+00151607  push 0
+00151609  mov      ecx, eax
+0015160B  >> None[0]
+00151610  cmp eax, 0x19
+00151613  jle 0x151754
+00151619  eax = &GameForm.static
+0015163B  eax = &GameForm  (static block)
+0015163E  ecx = GameForm.HanbaiChart
+00151644  test     ecx, ecx
+00151646  je 0x15cf67
+0015164C  push GameForm+0x9dc
+00151652  >> GameForm.HanbaiChart[GameForm+0x9dc]
+00151657  test     eax, eax
+00151659  je 0x15cf67
+0015165F  push 0
+00151661  mov      ecx, eax
+00151663  >> None[0]
+00151668  cmp eax, 0x1e
+0015166B  eax = MyFormBase_TypeInfo
+00151670  jle 0x151697
+00151672  test     byte ptr [eax + 0xbb], 2
+00151679  je 0x15168a
+0015167B  cmp dword ptr [eax + 0x74], 0
+0015167F  jne 0x15168a
+00151681  push eax
+00151682  call 0xad560(eax)
+0015168A  push 0
+0015168C  push STR "圏外だったようです…|めげずに頑張りましょう…"
+00151692  jmp 0x151acf
+00151697  test     byte ptr [eax + 0xbb], 2
+0015169E  je 0x1516af
+001516A0  cmp dword ptr [eax + 0x74], 0
+001516A4  jne 0x1516af
+001516A6  push eax
+001516A7  call 0xad560(eax, STR "圏外だったようです…|めげずに頑張りましょう…", 0)
+001516AF  push 0
+001516B1  push STR "<0>位でした。/なんとかチャートインすることができました。次回作は上位を狙っていきたいですね。"
+001516B7  call MyFormBase::public static string LT(string text) { }(STR "<0>位でした。/なんとかチャートインすることができました。次回作は上位を狙っていきたいですね。", 0)
+001516BC  ecx = &GameForm.static
+001516C5  mov      ebx, eax
+001516E5  eax = &GameForm  (static block)
+001516E8  ecx = GameForm.HanbaiChart
+001516EE  test     ecx, ecx
+001516F0  je 0x15cf67
+001516F6  push GameForm+0x9dc

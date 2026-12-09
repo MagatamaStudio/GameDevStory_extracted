@@ -1,0 +1,179 @@
+0022D280  call     0x10002340    ; [nullchk]
+0022D285  add      esp, 4
+0022D288  push     0
+0022D28A  push     0
+0022D28C  mov      edx, dword ptr [ebp - 0x5070]
+0022D292  push     edx
+0022D293  mov      eax, dword ptr [ebp - 0x13c8]
+0022D299  push     eax
+0022D29A  call     0x1013a2c0    ; GameForm::public void AddKaiwa(string TK, int TModori) { }
+0022D29F  add      esp, 0x10
+0022D2A2  jmp      0x1024a932
+0022D2A7  mov      ecx, dword ptr [0x11096e90]
+0022D2AD  mov      dl, byte ptr [ecx + 0xbb]
+0022D2B3  shr      dl, 1
+0022D2B5  and      dl, 1
+0022D2B8  movzx    eax, dl
+0022D2BB  test     eax, eax
+0022D2BD  je       0x1022d2da
+0022D2BF  mov      ecx, dword ptr [0x11096e90]
+0022D2C5  cmp      dword ptr [ecx + 0x74], 0
+0022D2C9  jne      0x1022d2da
+0022D2CB  mov      edx, dword ptr [0x11096e90]
+0022D2D1  push     edx
+0022D2D2  call     0x100ad560    ; [debug_check]
+0022D2D7  add      esp, 4
+0022D2DA  xor      eax, eax
+0022D2DC  jne      0x1022d2a7
+0022D2DE  mov      ecx, dword ptr [0x11096e90]
+0022D2E4  push     ecx
+0022D2E5  call     0x10003d80    ; [static_fields]
+0022D2EA  add      esp, 4
+0022D2ED  mov      ecx, eax
+0022D2EF  call     0x10003410    ; get_List
+0022D2F4  mov      dword ptr [ebp - 0x13cc], eax
+0022D2FA  mov      edx, dword ptr [0x11096e90]
+0022D300  push     edx
+0022D301  call     0x10003d80    ; [static_fields]
+0022D306  add      esp, 4
+0022D309  mov      ecx, eax
+0022D30B  call     0x10002730    ; get_FormY
+0022D310  mov      dword ptr [ebp - 0x5078], eax
+0022D316  mov      eax, dword ptr [0x11096e90]
+0022D31B  push     eax
+0022D31C  call     0x10003d80    ; [static_fields]
+0022D321  add      esp, 4
+0022D324  mov      ecx, eax
+0022D326  call     0x10003850    ; get_StatusY
+0022D32B  mov      dword ptr [ebp - 0x5074], eax
+0022D331  mov      ecx, dword ptr [ebp - 0x13cc]
+0022D337  push     ecx
+0022D338  call     0x10002340    ; [nullchk]
+0022D33D  add      esp, 4
+0022D340  mov      edx, dword ptr [ebp - 0x5074]
+0022D346  push     edx
+0022D347  mov      eax, dword ptr [ebp - 0x5078]
+0022D34D  push     eax
+0022D34E  call     0x10002000    ; [add]
+0022D353  add      esp, 8
+0022D356  mov      dword ptr [ebp - 0x507c], eax
+0022D35C  mov      ecx, dword ptr [ebp - 0x507c]
+0022D362  push     ecx
+0022D363  mov      ecx, dword ptr [ebp - 0x13cc]
+0022D369  call     0x100021c0    ; [get]
+0022D36E  mov      dword ptr [ebp - 0x5080], eax
+0022D374  mov      edx, dword ptr [ebp - 0x5080]
+0022D37A  push     edx
+0022D37B  mov      eax, dword ptr [0x11096e90]
+0022D380  push     eax
+0022D381  call     0x10003d80    ; [static_fields]
+0022D386  add      esp, 4
+0022D389  mov      ecx, eax
+0022D38B  call     0x10004690    ; set_ZyuchuIndex
+0022D390  mov      ecx, dword ptr [0x11096e90]
+0022D396  push     ecx
+0022D397  call     0x10003d80    ; [static_fields]
+0022D39C  add      esp, 4
+0022D39F  mov      ecx, eax
+0022D3A1  call     0x10003c80    ; get_ZyuchuEnabled
+0022D3A6  mov      dword ptr [ebp - 0x13d0], eax
+0022D3AC  mov      edx, dword ptr [0x11096e90]
+0022D3B2  push     edx
+0022D3B3  call     0x10003d80    ; [static_fields]
+0022D3B8  add      esp, 4
+0022D3BB  mov      ecx, eax
+0022D3BD  call     0x10003ca0    ; get_ZyuchuIndex
+0022D3C2  mov      dword ptr [ebp - 0x5084], eax
+0022D3C8  mov      eax, dword ptr [ebp - 0x13d0]
+0022D3CE  push     eax
+0022D3CF  call     0x10002340    ; [nullchk]
+0022D3D4  add      esp, 4
+0022D3D7  push     2
+0022D3D9  mov      ecx, dword ptr [ebp - 0x5084]
+0022D3DF  push     ecx
+0022D3E0  mov      ecx, dword ptr [ebp - 0x13d0]
+0022D3E6  call     0x10002380    ; [set]  ZyuchuEnabled[idx]=val
+0022D3EB  push     1
+0022D3ED  mov      edx, dword ptr [0x11096e90]
+0022D3F3  push     edx
+0022D3F4  call     0x10003d80    ; [static_fields]
+0022D3F9  add      esp, 4
+0022D3FC  mov      ecx, eax
+0022D3FE  call     0x10004310    ; set_KikakuSigotoNow
+0022D403  push     -1
+0022D405  mov      eax, dword ptr [0x11096e90]
+0022D40A  push     eax
+0022D40B  call     0x10003d80    ; [static_fields]
+0022D410  add      esp, 4
+0022D413  mov      ecx, eax
+0022D415  call     0x100042f0    ; set_KikakuSeries
+0022D41A  push     5
+0022D41C  mov      ecx, dword ptr [0x11096e90]
+0022D422  push     ecx
+0022D423  call     0x10003d80    ; [static_fields]
+0022D428  add      esp, 4
+0022D42B  mov      ecx, eax
+0022D42D  call     0x100042a0    ; set_KikakuMode
+0022D432  push     0
+0022D434  mov      edx, dword ptr [0x11096e90]
+0022D43A  push     edx
+0022D43B  call     0x10003d80    ; [static_fields]
+0022D440  add      esp, 4
+0022D443  mov      ecx, eax
+0022D445  call     0x10004330    ; set_KikakuStopTime
+0022D44A  mov      eax, dword ptr [0x11096e90]
+0022D44F  push     eax
+0022D450  call     0x10003d80    ; [static_fields]
+0022D455  add      esp, 4
+0022D458  mov      ecx, eax
+0022D45A  call     0x10003ca0    ; get_ZyuchuIndex
+0022D45F  mov      dword ptr [ebp - 0x5088], eax
+0022D465  mov      ecx, dword ptr [ebp - 0x5088]
+0022D46B  push     ecx
+0022D46C  mov      edx, dword ptr [0x11096e90]
+0022D472  push     edx
+0022D473  call     0x10003d80    ; [static_fields]
+0022D478  add      esp, 4
+0022D47B  mov      ecx, eax
+0022D47D  call     0x10004380    ; set_KikakuZyuchu
+0022D482  mov      dword ptr [ebp - 0x14], 0
+0022D489  jmp      0x1022d527
+0022D48E  mov      eax, dword ptr [0x11096e90]
+0022D493  mov      cl, byte ptr [eax + 0xbb]
+0022D499  shr      cl, 1
+0022D49B  and      cl, 1
+0022D49E  movzx    edx, cl
+0022D4A1  test     edx, edx
+0022D4A3  je       0x1022d4bf
+0022D4A5  mov      eax, dword ptr [0x11096e90]
+0022D4AA  cmp      dword ptr [eax + 0x74], 0
+0022D4AE  jne      0x1022d4bf
+0022D4B0  mov      ecx, dword ptr [0x11096e90]
+0022D4B6  push     ecx
+0022D4B7  call     0x100ad560    ; [debug_check]
+0022D4BC  add      esp, 4
+0022D4BF  xor      edx, edx
+0022D4C1  jne      0x1022d48e
+0022D4C3  mov      eax, dword ptr [0x11096e90]
+0022D4C8  push     eax
+0022D4C9  call     0x10003d80    ; [static_fields]
+0022D4CE  add      esp, 4
+0022D4D1  mov      ecx, eax
+0022D4D3  call     0x100032e0    ; get_KikakuPara
+0022D4D8  mov      dword ptr [ebp - 0x13d4], eax
+0022D4DE  mov      ecx, dword ptr [ebp - 0x14]
+0022D4E1  mov      dword ptr [ebp - 0x508c], ecx
+0022D4E7  mov      edx, dword ptr [ebp - 0x13d4]
+0022D4ED  push     edx
+0022D4EE  call     0x10002340    ; [nullchk]
+0022D4F3  add      esp, 4
+0022D4F6  push     0
+0022D4F8  mov      eax, dword ptr [ebp - 0x508c]
+0022D4FE  push     eax
+0022D4FF  mov      ecx, dword ptr [ebp - 0x13d4]
+0022D505  call     0x10002380    ; [set]  KikakuPara[idx]=val
+0022D50A  mov      ecx, dword ptr [ebp - 0x14]
+0022D50D  mov      dword ptr [ebp - 0x5090], ecx
+0022D513  push     1
+0022D515  mov      edx, dword ptr [ebp - 0x5090]
+0022D51B  push     edx

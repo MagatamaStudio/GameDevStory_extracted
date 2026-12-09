@@ -1,0 +1,6 @@
+﻿site,TName,TName_en,THiyou,TDevPoint
+0x1b4d59,カセット式,Cartridge,30000,50
+0x1b4d79,CD-ROM,CD-ROM,50000,100
+0x1b4d99,DVD-ROM,DVD-ROM,150000,150
+0x1b4dbc,ﾌﾞﾙｰﾚｲﾃﾞｨｽｸ,BD-ROM,350000,250
+0x1b4ddc,ﾊﾟﾝﾁｶｰﾄﾞ,Punch Cards,939999,350

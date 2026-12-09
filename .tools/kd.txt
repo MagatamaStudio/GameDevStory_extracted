@@ -1,0 +1,173 @@
+00231A80  add      eax, 0x804e9
+00231A85  add      byte ptr [ebx + 0x96e900d], cl
+00231A8B  adc      dword ptr [edx + 0xbb91], ecx
+00231A91  add      al, dl
+00231A93  ljmp     0xc2b6:0xf01e280
+00231A9A  test     eax, eax
+00231A9C  je       0x10231ab9
+00231A9E  mov      ecx, dword ptr [0x11096e90]
+00231AA4  cmp      dword ptr [ecx + 0x74], 0
+00231AA8  jne      0x10231ab9
+00231AAA  mov      edx, dword ptr [0x11096e90]
+00231AB0  push     edx
+00231AB1  call     0x100ad560    ; [debug_check]
+00231AB6  add      esp, 4
+00231AB9  xor      eax, eax
+00231ABB  jne      0x10231a86
+00231ABD  mov      ecx, dword ptr [0x11096e90]
+00231AC3  push     ecx
+00231AC4  call     0x10003d80    ; [static_fields]
+00231AC9  add      esp, 4
+00231ACC  mov      ecx, eax
+00231ACE  call     0x10002fd0    ; get_ItemPoint
+00231AD3  mov      dword ptr [ebp - 0x1540], eax
+00231AD9  mov      edx, dword ptr [0x11096e90]
+00231ADF  push     edx
+00231AE0  call     0x10003d80    ; [static_fields]
+00231AE5  add      esp, 4
+00231AE8  mov      ecx, eax
+00231AEA  call     0x10004a60
+00231AEF  mov      dword ptr [ebp - 0x5428], eax
+00231AF5  mov      eax, dword ptr [ebp - 0x1540]
+00231AFB  push     eax
+00231AFC  call     0x10002340    ; [nullchk]
+00231B01  add      esp, 4
+00231B04  mov      ecx, dword ptr [ebp - 0x5428]
+00231B0A  mov      dword ptr [ebp - 0x542c], ecx
+00231B10  mov      edx, dword ptr [ebp - 0x542c]
+00231B16  push     edx
+00231B17  mov      ecx, dword ptr [ebp - 0x1540]
+00231B1D  call     0x100021c0    ; [get]
+00231B22  mov      dword ptr [ebp - 0x5430], eax
+00231B28  cmp      dword ptr [ebp - 0x5430], 3
+00231B2F  jle      0x10231b36
+00231B31  jmp      0x10231f72
+00231B36  mov      dword ptr [ebp - 0x1c], 0
+00231B3D  mov      eax, dword ptr [0x11096e90]
+00231B42  mov      cl, byte ptr [eax + 0xbb]
+00231B48  shr      cl, 1
+00231B4A  and      cl, 1
+00231B4D  movzx    edx, cl
+00231B50  test     edx, edx
+00231B52  je       0x10231b6e
+00231B54  mov      eax, dword ptr [0x11096e90]
+00231B59  cmp      dword ptr [eax + 0x74], 0
+00231B5D  jne      0x10231b6e
+00231B5F  mov      ecx, dword ptr [0x11096e90]
+00231B65  push     ecx
+00231B66  call     0x100ad560    ; [debug_check]
+00231B6B  add      esp, 4
+00231B6E  xor      edx, edx
+00231B70  jne      0x10231b3d
+00231B72  push     0
+00231B74  mov      eax, dword ptr [0x11096e90]
+00231B79  push     eax
+00231B7A  call     0x10003d80    ; [static_fields]
+00231B7F  add      esp, 4
+00231B82  mov      ecx, eax
+00231B84  call     0x10003f40    ; set_FormTime
+00231B89  push     4
+00231B8B  mov      ecx, dword ptr [0x11096e90]
+00231B91  push     ecx
+00231B92  call     0x10003d80    ; [static_fields]
+00231B97  add      esp, 4
+00231B9A  mov      ecx, eax
+00231B9C  call     0x10003f30    ; set_FormPageNow
+00231BA1  mov      edx, dword ptr [0x11096e90]
+00231BA7  push     edx
+00231BA8  call     0x10003d80    ; [static_fields]
+00231BAD  add      esp, 4
+00231BB0  mov      ecx, eax
+00231BB2  call     0x100024e0
+00231BB7  mov      dword ptr [ebp - 0x5434], eax
+00231BBD  mov      eax, dword ptr [ebp - 0x5434]
+00231BC3  push     eax
+00231BC4  mov      ecx, dword ptr [0x11096e90]
+00231BCA  push     ecx
+00231BCB  call     0x10003d80    ; [static_fields]
+00231BD0  add      esp, 4
+00231BD3  mov      ecx, eax
+00231BD5  call     0x10004340    ; set_KikakuUpPara
+00231BDA  mov      edx, dword ptr [0x11096e90]
+00231BE0  push     edx
+00231BE1  call     0x10003d80    ; [static_fields]
+00231BE6  add      esp, 4
+00231BE9  mov      ecx, eax
+00231BEB  call     0x10004840
+00231BF0  mov      dword ptr [ebp - 0x5438], eax
+00231BF6  mov      eax, dword ptr [ebp - 0x5438]
+00231BFC  push     eax
+00231BFD  mov      ecx, dword ptr [0x11096e90]
+00231C03  push     ecx
+00231C04  call     0x10003d80    ; [static_fields]
+00231C09  add      esp, 4
+00231C0C  mov      ecx, eax
+00231C0E  call     0x10004360    ; set_KikakuUpTime
+00231C13  push     4
+00231C15  mov      edx, dword ptr [0x11096e90]
+00231C1B  push     edx
+00231C1C  call     0x10003d80    ; [static_fields]
+00231C21  add      esp, 4
+00231C24  mov      ecx, eax
+00231C26  call     0x10004350    ; set_KikakuUpRizumu
+00231C2B  push     0
+00231C2D  mov      eax, dword ptr [0x11096e90]
+00231C32  push     eax
+00231C33  call     0x10003d80    ; [static_fields]
+00231C38  add      esp, 4
+00231C3B  mov      ecx, eax
+00231C3D  call     0x10004d30
+00231C42  mov      ecx, dword ptr [0x11096e90]
+00231C48  push     ecx
+00231C49  call     0x10003d80    ; [static_fields]
+00231C4E  add      esp, 4
+00231C51  mov      ecx, eax
+00231C53  call     0x10003360    ; get_KikakuUpTime
+00231C58  mov      dword ptr [ebp - 0x543c], eax
+00231C5E  cmp      dword ptr [ebp - 0x543c], 0
+00231C65  je       0x10231c6c
+00231C67  jmp      0x10231dae
+00231C6C  mov      edx, dword ptr [0x11096e90]
+00231C72  mov      al, byte ptr [edx + 0xbb]
+00231C78  shr      al, 1
+00231C7A  and      al, 1
+00231C7C  movzx    ecx, al
+00231C7F  test     ecx, ecx
+00231C81  je       0x10231c9d
+00231C83  mov      edx, dword ptr [0x11096e90]
+00231C89  cmp      dword ptr [edx + 0x74], 0
+00231C8D  jne      0x10231c9d
+00231C8F  mov      eax, dword ptr [0x11096e90]
+00231C94  push     eax
+00231C95  call     0x100ad560    ; [debug_check]
+00231C9A  add      esp, 4
+00231C9D  xor      ecx, ecx
+00231C9F  jne      0x10231c6c
+00231CA1  push     0x2b
+00231CA3  mov      edx, dword ptr [0x11096e90]
+00231CA9  push     edx
+00231CAA  call     0x10003d80    ; [static_fields]
+00231CAF  add      esp, 4
+00231CB2  mov      ecx, eax
+00231CB4  call     0x10004d40
+00231CB9  mov      eax, dword ptr [0x11096e64]
+00231CBE  mov      cl, byte ptr [eax + 0xbb]
+00231CC4  shr      cl, 1
+00231CC6  and      cl, 1
+00231CC9  movzx    edx, cl
+00231CCC  test     edx, edx
+00231CCE  je       0x10231cea
+00231CD0  mov      eax, dword ptr [0x11096e64]
+00231CD5  cmp      dword ptr [eax + 0x74], 0
+00231CD9  jne      0x10231cea
+00231CDB  mov      ecx, dword ptr [0x11096e64]
+00231CE1  push     ecx
+00231CE2  call     0x100ad560    ; [debug_check]
+00231CE7  add      esp, 4
+00231CEA  xor      edx, edx
+00231CEC  jne      0x10231cb9
+00231CEE  push     0
+00231CF0  mov      eax, dword ptr [0x11097d08]
+00231CF5  push     eax
+00231CF6  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+00231CFB  add      esp, 8

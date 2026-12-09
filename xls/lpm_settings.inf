@@ -1,0 +1,11 @@
+[Config]
+Includes=
+Keeps	= <0>%
+
+[FileAttributes]
+File	= Manual
+Type	= data
+SegCode	= 
+LineCode= 
+Includes= 
+Keeps	= 

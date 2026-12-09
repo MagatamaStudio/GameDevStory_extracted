@@ -1,0 +1,10 @@
+['0x7a0', '0x7a4', '0x7a8', '0x7ac']  GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+['0x7a0', '0x7a4', '0x7a8', '0x7ac']  GameForm::private static void .cctor() { }
+['0x7a0', '0x7a4', '0x7a8']  GameForm::public void LoadGameData(int id) { }
+['0x7a0', '0x7a4', '0x7a8']  GameForm::public void SaveGameData(int id) { }
+['0x7a0', '0x7a4']  GameForm::public void DoEvent() { }
+['0x7a0', '0x7a4']  GameForm::public void _draw(Graphics g) { }
+['0x7a0', '0x7a4']  EncodingTable::private static void .cctor() { }
+['0x7a8']  GameForm::public void AddHanbaiSendenNinki(int t, int TPlus) { }
+['0x7a8']  GameForm::public void AddHanbaiSyokaiNinki(int t, int TPlus) { }
+['0x7ac']  SubForm::public void _draw4(Graphics g) { }

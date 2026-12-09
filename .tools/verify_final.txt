@@ -1,0 +1,73 @@
+table counts:
+  AddObjec: 29
+  AddBodyFace: 42
+  AddJobType: 8
+  AddJobLevel: 32
+  AddSyain: 66
+  AddGaichu: 18
+  AddTaisyoCorp: 54
+  AddBosyu: 6
+  AddHousin: 5
+  AddFuki: 45
+  AddMaker: 7
+  AddHard: 26
+  AddItem: 8
+  AddEdu: 16
+  AddSenden: 12
+  AddSdKouka: 12
+  AddZyanru: 20
+  AddNaiyo: 81
+  AddAnken: 16
+  AddCPU: 4
+  AddMedia: 5
+  AddKeitai: 2
+  AddTarget: 17
+
+unresolved values:
+  AddObjec 0x1ace44 TX=<?:call>
+  AddObjec 0x1ace44 TY=<?:call>
+  AddObjec 0x1acf33 TX=<?:call>
+  AddObjec 0x1acf33 TY=<?:call>
+  AddObjec 0x1ad022 TX=<?:call>
+  AddObjec 0x1ad022 TY=<?:call>
+  AddObjec 0x1ad111 TX=<?:call>
+  AddObjec 0x1ad111 TY=<?:call>
+  AddObjec 0x1ad445 TX=<?:call>
+  AddObjec 0x1ad445 TY=<?:call>
+  AddObjec 0x1ad534 TX=<?:call>
+  AddObjec 0x1ad534 TY=<?:call>
+  AddObjec 0x1ad623 TX=<?:call>
+  AddObjec 0x1ad623 TY=<?:call>
+  AddObjec 0x1ad712 TX=<?:call>
+  AddObjec 0x1ad712 TY=<?:call>
+
+literal arrays:
+  GameForm..cctor COVER_POSTION role=row row=1 len=6 data=[79, 352, 0, 0, 131, 100]
+  GameForm..cctor COVER_POSTION role=row row=2 len=6 data=[70, 311, 0, 101, 206, 139]
+  GameForm..cctor OfficeZisyaMax role=field row=None len=3 data=[5, 7, 9]
+  GameForm..cctor KoubaiMonth role=field row=None len=12 data=[120, 110, 100, 90, 90, 80, 130, 110, 90, 80, 70, 120]
+  GameForm..cctor DexHiyou role=field row=None len=5 data=[0, 1500, 6000, 25000, 70000]
+  GameForm..cctor TaisyoSyokin role=field row=None len=5 data=[1000, 1000, -3000, 5000, 10000]
+  GameForm..cctor PCImgData role=row row=0 len=17 data=[56, 0, 30, 27, 26, 9, -7, 11, -7, 38, 32, 11, 6, 11, 0, 11, 12]
+  GameForm..cctor PCImgData role=row row=1 len=17 data=[0, 0, 28, 28, 23, 9, -4, 11, -9, 34, 38, 4, 5, 0, 0, 11, 12]
+  GameForm..cctor PCImgData role=row row=2 len=17 data=[28, 0, 28, 28, 23, 9, -4, 11, -9, 34, 38, 4, 5, 0, 0, 11, 12]
+  GameForm..cctor DeskImgData role=row row=0 len=14 data=[0, 50, 46, 50, 50, 0, 0, 0, 0, 0, 0, 37, 30, 0]
+  GameForm..cctor DeskImgData role=row row=1 len=14 data=[46, 48, 48, 46, 48, 0, 0, 0, 0, 0, 0, 39, 34, 0]
+  GameForm..cctor DeskImgData role=row row=2 len=14 data=[94, 50, 49, 50, 50, 0, 0, 0, 0, 0, 0, 39, 34, 0]
+  GameForm..cctor ChairImgData role=row row=0 len=14 data=[0, 14, 27, 15, 9, 15, 5, 4, 35, -7, 4, -10, 29, 11]
+  GameForm..cctor ChairImgData role=row row=1 len=14 data=[27, 19, 25, 17, 12, 16, 7, 2, 37, -6, 1, -7, 29, 12]
+  GameForm..cctor ChairImgData role=row row=2 len=14 data=[52, 21, 27, 20, 16, 20, 5, 2, 35, -6, 1, -7, 29, 12]
+  GameForm..cctor JobLevelPoint role=dims row=None len=3 data=[8, 4, 4]
+  GameForm..cctor FanHenkaPlus role=dims row=None len=3 data=[32, 5, 2]
+  GameForm..cctor SendenZinkoMax role=dims row=None len=3 data=[16, 5, 2]
+  GameForm..cctor SendenZinkoPlus role=dims row=None len=3 data=[16, 5, 2]
+  GameForm..cctor ZyanruHoukouLevel role=field row=None len=5 data=[0, 4, 12, 20, 38]
+  GameForm..cctor NaiyoHoukouLevel role=field row=None len=5 data=[0, 3, 10, 16, 32]
+  GameForm..cctor SyusiList role=dims row=None len=3 data=[7, 2, 3]
+  GameForm..cctor sintbl role=field row=None len=240 data=[0, 6, 13, 20, 26, 33, 40, 46, 53, 59]...
+  GameForm..cctor costbl role=field row=None len=240 data=[256, 255, 255, 255, 254, 253, 252, 251, 250, 248]...
+  GameForm..ctor imgHardware_list role=field row=None len=5 data=[-1, -1, -1, -1, -1]
+  GameForm..ctor BodyFaceUke role=row row=0 len=14 data=[-1, 11, 48, 0, 17, 16, 0, 0, 0, 0, 16, 15, 0, 0]
+  GameForm..ctor BodyFaceUke role=row row=1 len=14 data=[1, 7, 48, 16, 17, 18, 0, 0, 64, 0, 16, 15, 0, 0]
+  GameForm..ctor TEv role=row row=0 len=25 data=[10, 9, 8, 7, 6, 5, 4, 3, 2, 1]...
+  GameForm..ctor TEv role=row row=1 len=34 data=[0, 0, 1, 1, 2, 2, 3, 4, 4, 5]...

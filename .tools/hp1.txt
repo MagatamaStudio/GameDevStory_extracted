@@ -1,0 +1,121 @@
+00192520  add     byte ptr [ebx + 0x96e900d], cl
+00192526  adc     dword ptr [edx + 0xbb91], ecx
+0019252C  add     al, dl
+0019252E  ljmp    0xc2b6:0xf01e280
+00192535  test    eax, eax
+00192537  je      0x10192554
+00192539  mov     ecx, dword ptr [0x11096e90]
+0019253F  cmp     dword ptr [ecx + 0x74], 0
+00192543  jne     0x10192554
+00192545  mov     edx, dword ptr [0x11096e90]
+0019254B  push    edx
+0019254C  call    0x100ad560
+00192551  add     esp, 4
+00192554  xor     eax, eax
+00192556  jne     0x10192521
+00192558  mov     ecx, dword ptr [0x11096e90]
+0019255E  push    ecx
+0019255F  call    0x10003d80
+00192564  add     esp, 4
+00192567  mov     ecx, eax
+00192569  call    0x100032d0
+0019256E  mov     dword ptr [ebp - 0x120c], eax
+00192574  mov     edx, dword ptr [ebp - 8]
+00192577  mov     dword ptr [ebp - 0x45d4], edx
+0019257D  mov     eax, dword ptr [ebp - 0x120c]
+00192583  push    eax
+00192584  call    0x10002340
+00192589  add     esp, 4
+0019258C  mov     ecx, dword ptr [ebp - 0x45d4]
+00192592  mov     dword ptr [ebp - 0x45d8], ecx
+00192598  mov     edx, dword ptr [ebp - 0x45d8]
+0019259E  push    edx
+0019259F  mov     ecx, dword ptr [ebp - 0x120c]
+001925A5  call    0x100021c0
+001925AA  mov     dword ptr [ebp - 0x45e8], eax
+001925B0  mov     eax, dword ptr [0x11096e90]
+001925B5  push    eax
+001925B6  call    0x10003d80
+001925BB  add     esp, 4
+001925BE  mov     ecx, eax
+001925C0  call    0x100032e0
+001925C5  mov     dword ptr [ebp - 0x1210], eax
+001925CB  mov     ecx, dword ptr [ebp - 8]
+001925CE  mov     dword ptr [ebp - 0x45dc], ecx
+001925D4  mov     edx, dword ptr [ebp - 0x1210]
+001925DA  push    edx
+001925DB  call    0x10002340
+001925E0  add     esp, 4
+001925E3  mov     eax, dword ptr [ebp - 0x45dc]
+001925E9  mov     dword ptr [ebp - 0x45e0], eax
+001925EF  mov     ecx, dword ptr [ebp - 0x45e0]
+001925F5  push    ecx
+001925F6  mov     ecx, dword ptr [ebp - 0x1210]
+001925FC  call    0x100021c0
+00192601  mov     dword ptr [ebp - 0x45e4], eax
+00192607  mov     edx, dword ptr [ebp - 0x45e4]
+0019260D  push    edx
+0019260E  mov     eax, dword ptr [ebp - 0x45e8]
+00192614  push    eax
+00192615  call    0x10002060
+0019261A  add     esp, 8
+0019261D  test    eax, eax
+0019261F  jg      0x1019262b
+00192621  jmp     0x101926de
+00192626  jmp     0x101926de
+0019262B  mov     ecx, dword ptr [0x11096e00]
+00192631  mov     dl, byte ptr [ecx + 0xbb]
+00192637  shr     dl, 1
+00192639  and     dl, 1
+0019263C  movzx   eax, dl
+0019263F  test    eax, eax
+00192641  je      0x1019265e
+00192643  mov     ecx, dword ptr [0x11096e00]
+00192649  cmp     dword ptr [ecx + 0x74], 0
+0019264D  jne     0x1019265e
+0019264F  mov     edx, dword ptr [0x11096e00]
+00192655  push    edx
+00192656  call    0x100ad560
+0019265B  add     esp, 4
+0019265E  xor     eax, eax
+00192660  jne     0x1019262b
+00192662  mov     ecx, dword ptr [0x11096e00]
+00192668  push    ecx
+00192669  call    0x10003d80
+0019266E  add     esp, 4
+00192671  mov     ecx, eax
+00192673  call    0x100039e0
+00192678  mov     dword ptr [ebp - 0x1218], eax
+0019267E  mov     edx, dword ptr [ebp - 0xf0]
+00192684  mov     dword ptr [ebp - 0x45ec], edx
+0019268A  mov     eax, dword ptr [ebp - 0x45ec]
+00192690  mov     dword ptr [ebp - 0x1214], eax
+00192696  push    1
+00192698  mov     ecx, dword ptr [ebp - 0x1214]
+0019269E  push    ecx
+0019269F  call    0x10002000
+001926A4  add     esp, 8
+001926A7  mov     dword ptr [ebp - 0xf0], eax
+001926AD  mov     edx, dword ptr [ebp - 8]
+001926B0  mov     dword ptr [ebp - 0x45f0], edx
+001926B6  mov     eax, dword ptr [ebp - 0x1218]
+001926BC  push    eax
+001926BD  call    0x10002340
+001926C2  add     esp, 4
+001926C5  mov     ecx, dword ptr [ebp - 0x45f0]
+001926CB  push    ecx
+001926CC  mov     edx, dword ptr [ebp - 0x1214]
+001926D2  push    edx
+001926D3  mov     ecx, dword ptr [ebp - 0x1218]
+001926D9  call    0x10002380
+001926DE  mov     eax, dword ptr [ebp - 8]
+001926E1  mov     dword ptr [ebp - 0x45f4], eax
+001926E7  push    1
+001926E9  mov     ecx, dword ptr [ebp - 0x45f4]
+001926EF  push    ecx
+001926F0  call    0x10002000
+001926F5  add     esp, 8
+001926F8  mov     dword ptr [ebp - 8], eax
+001926FB  mov     edx, dword ptr [ebp - 8]
+001926FE  .byte   0x89
+001926FF  xchg    ebp, eax

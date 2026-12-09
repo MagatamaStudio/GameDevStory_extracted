@@ -1,0 +1,146 @@
+0	0	floor0	0	-1	Small Office			〇		
+1	1	floor1	0	-1	Medium Office			〇		
+2	2	floor2	0	0	Large Office	A quintessential working space. Can't beat the classics!		〇		
+3	3	floor3	0	4	Cool Office	A stylish working space designed by a top architect.				
+4	5	floor4	0	4	Dungeon Office	Contains a legendary sword that anyone can wield.				
+5	6	floor5	0	4	Hot Springs Office	Comes with its own open-air bath.				
+6	8	floor6	0	4	Basketball Office	Guaranteed to make your project a slam dunk!				
+7	12	floor7	0	4	Village Office	An office decorated with elaborate dioramas.				
+8	7	floor8	0	4	Cat's Meow Office	Boost your productivity with the soothing power of cats!				
+9	12	floor11	0	4	Startup Office	Popular with the quilted vest, button-down-shirt types.				
+10	30	floor12	0	4	Gamer Office	A place to create and celebrate games of all kinds.				
+11	16	floor13	0	4	Mountain Cabin Office	A stylish work space with the great outdoors vibe.				
+12	19	floor14	0	4	Space Colony Office	A place to develop games in zero gravity.				
+13	4	floor36	0	4	Basic Office	A clean-and-tidy office with understated decor.				
+14	10	floor34	0	4	Brilliant Office	A refined office space for classy fruitophiles.				
+15	11	floor17	0	4	Bakery Office	A work space where tasty treats are always within reach.				
+16	50	floor21	0	9	Lifelike Kairo Office	A perfect replica of Kairosoft's office.	24,19,10			
+17	13	floor31	0	4	Dreamy Cute Office	Cutesy and soothing to help avoid burnout.				
+18	14	floor18	0	4	Mini City Office	Get to work surrounded by tiny cars and model buildings.				
+19	15	floor19	0	4	Power Plant Office	The best hardware to help you create the best software!				
+20	17	floor16	0	4	Mystery Office	A studio full of secret passages and hidden contraptions.				
+21	21	floor15	0	4	Aquatic Office	Submerge yourself in a workspace dripping with creativity!				
+22	22	floor33	0	4	Forest Camp Office	Work surrounded by nature and soothing birdsong.				
+23	23	floor35	0	4	Pirate Office	Hoist anchor and sail the high seas of game development!				
+24	48	floor9	0	7	Dream Kairo Office	Kairobot's idealized fantasy version of an office.	4,5			
+50	100	-1	1	-1	Secretary's Desk					
+51	101	-1	1	-1	Small Front Desk					
+52	102	reception_000	1	0	Regular Front Desk	Staff are always ready to greet you with a cheery smile.		〇		
+53	103	reception_004	1	1	Guild Front Desk	Despite appearances, offers no quests.	61			
+54	104	reception_005	1	1	Inn Front Desk	Enjoy some good old-fashioned hospitality.				
+55	105	reception_006	1	1	Cheerleader Outfit	Share your team spirit and hype up the crowd.				
+56	106	reception_007	1	1	Construction Company	Safety is our watchword!				
+57	107	reception_008	1	2	Cat Cafe Front Desk	A reception counter with a distinctly feline flavor.				
+58	108	reception_003	1	1	Cool Front Desk	A reception counter with style and flair.				
+59	109	reception_036	1	1	Basic Front Desk	A basic front desk to greet your visitors.				
+60	110	reception_034	1	1	Brilliant Front Desk	A highly professional-looking counter for a modern office.				
+61	111	reception_017	1	2	Bakery Front Desk	A reception counter stocked with cakes and pastries.				
+62	112	reception_021	1	1	Office Front Desk	Gives the workplace a slick atmosphere.				
+63	113	reception_011	1	1	Casual Front Desk	A friendly-looking reception counter to put visitors at ease.				
+64	114	reception_031	1	1	Dreamy Cute Front Desk	A cutesy desk to make you feel warm and fuzzy inside.				
+65	115	reception_018	1	1	Train Front Desk	Get all the latest departure times for a smooth journey.				
+66	116	reception_019	1	1	Factory Front Desk	The perfect marriage of creativity and industry.				
+67	117	reception_013	1	1	Mountain Cabin Front Desk	A reception counter with a faint autumn-y smell about it.				
+68	118	reception_016	1	1	Classic Front Desk	The kind of front desk everyone can get behind - literally!				
+69	119	reception_012	1	2	Gamer Front Desk	A reception counter with super-cool prismatic RGB lighting.				
+70	120	reception_014	1	1	Space Colony Front Desk	A reception counter with a futuristic vibe.				
+71	121	reception_015	1	1	Resort Front Desk	Makes you feel like you're checking in for a fabulous vacation.				
+72	122	reception_033	1	1	Forest Front Desk	Get back to nature for a healthier way of life!				
+73	123	reception_035	1	3	Pirate Front Desk	The real treasure is the games we made along the way.				
+74	124	reception_009	1	5	Dream Kairo Front Desk	A fancy front desk complete with magically appearing doves.	73			
+100	200	desk_000	3	0	Office Desk	Simple and easy to use. Can't beat the classics!		〇		
+101	201	desk_001	3	1	Round Desk	Perfect for round-table talks.				
+102	202	desk_002	3	1	Manager's Desk	A desk that demands reverence and respect.				
+103	203	desk_003	3	1	Folding Desk	A desk that's easy to pack up and move someplace else.				
+104	204	desk_004	3	1	Cubicle Desk	A desk with partitions for added privacy while you work.				
+105	205	desk_005	3	1	Cardboard Desk	"Desk" is a little generous. Really, it's just a box.				
+106	206	desk_006	3	1	Basic Wood Desk	A plain, unadorned desk with a woodgrain effect.				
+107	207	desk_007	3	1	Basic Desk (Red)	A plain desk with a splash of color for that more personal touch.				
+108	208	desk_008	3	1	Basic Desk (Blue)	A plain desk with a splash of color for that more personal touch.				
+109	209	desk_009	3	1	Basic Desk (Green)	A plain desk with a splash of color for that more personal touch.				
+110	210	desk_010	3	1	Basic Desk (Yellow)	A plain desk with a splash of color for that more personal touch.				
+111	211	desk_011	3	1	Basic Desk (Pink)	A plain desk with a splash of color for that more personal touch.				
+112	212	desk_012	3	1	Basic Desk (Purple)	A plain desk with a splash of color for that more personal touch.				
+113	213	desk_013	3	1	Basic Desk (Orange)	A plain desk with a splash of color for that more personal touch.				
+114	214	desk_014	3	1	Round Corner Desk (Black)	Safe and easy-to-use design.				
+115	215	desk_015	3	1	Round Corner Desk (Blue)	Safe and easy-to-use design.				
+116	216	desk_016	3	1	Glass-Topped Desk	It's so clear, you'll think your stuff is floating midair!				
+117	217	desk_017	3	1	Glass Desk	They say transparency is important in business.				
+118	218	desk_018	3	1	School Desk	Don't forget your homework!				
+119	219	desk_019	3	1	Study Desk	A perfect place to cram for the next big test.				
+120	220	desk_020	3	1	Wooden Desk (Dark)	A desk with a subtle natural woodgrain effect.				
+121	221	desk_021	3	1	Wooden Desk (Light)	A desk with a beautiful natural woodgrain effect.				
+122	222	desk_022	3	1	Writing Desk	A place to pen your next literary masterpiece.				
+123	223	desk_023	3	1	Cat Paw Desk	A desk with an elegant, feline vibe.				
+124	224	desk_024	3	1	Spaceship Desk	A desk with far more buttons than it really needs.				
+125	225	desk_025	3	3	Anti-Grav Desk	There's no danger of dropping this on your foot!				
+126	226	desk_026	3	1	Metal Desk	A no-nonsense desk with a sleek finish.				
+127	227	desk_027	3	1	Busy Worker Desk	Has plenty of space for everything you could possibly need.				
+128	228	desk_028	3	2	RGB Desk	A cyberpunk-inspired desk with lots of neon-effect lights.				
+129	229	desk_029	3	5	Kairobot Desk	Develop games with Kairobot's support.	118,125			
+150	300	chair_000	4	0	Basic Chair	Pretty comfortable, and good value for money, too.		〇		
+151	305	chair_001	4	1	Stupendous Chair (Red)	The kind of chair you could happily sit in all day long.				
+152	301	chair_002	4	1	Cushioned Chair	A chair with extra padding for maximum comfort.				
+153	302	chair_003	4	1	Pipe Chair	A novelty chair that folds up like a telescope.				
+154	303	chair_004	4	1	Balance Ball	Work on your core strength while getting some work done!				
+155	304	chair_005	4	1	Cardboard Box	Surprisingly comfortable and 100% recyclable.				
+156	306	chair_006	4	1	Stupendous Chair (Blue)	The kind of chair you could happily sit in all day long.				
+157	307	chair_007	4	1	Stupendous Chair (Green)	The kind of chair you could happily sit in all day long.				
+158	308	chair_008	4	1	Stupendous Chair (Yellow)	The kind of chair you could happily sit in all day long.				
+159	309	chair_009	4	1	Stupendous Chair (Pink)	The kind of chair you could happily sit in all day long.				
+160	310	chair_010	4	1	Stupendous Chair (Purple)	The kind of chair you could happily sit in all day long.				
+161	311	chair_011	4	1	Stupendous Chair (Orange)	The kind of chair you could happily sit in all day long.				
+162	312	chair_012	4	1	Classroom Chair	Sit quietly - no talking in class!				
+163	313	chair_013	4	1	Folding Chair	Perfect for picnics and other outdoor gatherings.				
+164	314	chair_014	4	1	Wooden Chair	A cute little chair made from sustainable timber.				
+165	315	chair_015	4	1	Futon Chair	A pillowy-soft chair that's just begging to be slept in.				
+166	316	chair_016	4	1	Eastern-Style Chair	A chair with an air of quiet elegance and grace.				
+167	317	chair_017	4	1	Cat Ears Chair	An office chair topped with cute cat ears.				
+168	318	chair_018	4	1	Stylish Chair (White)	A chair that's fashionable yet functional.				
+169	319	chair_019	4	1	Stylish Chair (Black)	A chair that's fashionable yet functional.				
+170	320	chair_020	4	1	Modern Chair (Red)	A chair with a refreshingly unique design.				
+171	321	chair_021	4	1	Modern Chair (Yellow)	A chair with a unique, modern art design.				
+172	322	chair_022	4	1	Gamer Chair (Black)	Designed for maximum comfort and adaptability.				
+173	323	chair_023	4	1	Gamer Chair (White)	Designed for maximum comfort and adaptability.				
+174	324	chair_024	4	1	Bar Stool	For sipping coffee and staring wistfully into the distance.				
+175	325	chair_025	4	1	Barrel	An improvised chair that has an old-world charm.				
+176	326	chair_026	4	2	Slime Chair	Looks like an enemy from a fantasy game.				
+177	327	chair_027	4	2	Octoman Chair	A chair augmented with extraterrestrial technology.				
+178	328	chair_028	4	3	Piggy Chair	A cute chair in the shape of a pig. Oink, oink!				
+179	329	chair_029	4	4	Kairobot Chair	Join Kairobot and make some great games together!	178,177			
+200	400	pc_000	2	0	Wowdows 96	Beyond this monitor, an entire digital world awaits!		〇		
+201	401	pc_001	2	1	Wowdows CX	A slightly more advanced computer with a 32-bit OS.				
+202	410	pc_002	2	1	iHack (Blue)	A charming retro-style PC with an integrated monitor.				
+203	403	pc_003	2	2	Gaming PC	A custom-built rig with lots of flashing lights.				
+204	404	pc_004	2	1	Multi-Monitor Setup	Watch multiple screens at once for increased efficiency.				
+205	405	pc_005	2	1	PC With Figures	A machine surrounded by toys for extra motivation.				
+206	406	pc_006	2	1	Stylish PC	A sleek, slimline model that's good for small businesses.				
+207	466	pc_007	2	5	Super Duper Computer Kray	A top-of-the-range PC with unparalleled processing power.	208,234,223			
+208	408	pc_008	2	3	Kairo Notebook	A cute, compact computer you can take anywhere.				
+209	409	pc_009	2	1	Organic PC	Powered by electrolytes and positive energy.				
+210	410	pc_022	2	2	Kitty Cat PC	The purrfect machine for feline fanciers.				
+211	414	pc_014	2	1	Marpple ][	A revolutionary computer with a host of convenient features.				
+212	411	pc_012	2	1	iHack (Pink)	A charming retro-style PC with an integrated monitor.				
+213	412	pc_013	2	1	iHack (Purple)	A charming retro-style PC with an integrated monitor.				
+214	413	pc_011	2	1	HackBook mini	Same functionality as the base model, at half the weight!				
+215	415	pc_015	2	1	Golden Delicious	A desktop computer with an apple motif.				
+216	416	pc_016	2	1	Wooden PC	An all-natural PC that's kind to the environment.				
+217	417	pc_017	2	2	Tower PC	A high performance machine favored by hotshot developers.				
+218	465	pc_018	2	3	Golden PC	A luxury PC designed for use in society's upper echelons.				
+219	419	pc_019	2	2	Cyberslime PC	A PC with a robotic look that's a hit with sci-fi fans.				
+220	420	pc_020	2	3	Futuristic PC	A highly advanced machine with a bezel-less display.				
+221	421	pc_021	2	1	Retro-Future PC	A clunky computer with lots of chunky dials and levers.				
+222	422	pc_023	2	1	Celeb-Endorsed PC	A PC from the latest and most exclusive range.				
+223	423	pc_024	2	3	Kairo Family PC	Work in comfort with the Kairo family watching over you.				
+224	424	pc_010	2	1	Sweet PC	The perfect PC for those who like to snack at work.				
+225	425	pc_025	2	1	Typewriter PC	A retro machine with a satisfyingly chunky keyboard.				
+226	426	pc_035	2	1	Doorway 2007	A tower PC designed and developed on a dairy farm.				
+227	427	pc_026	2	1	Artisanal PC	A hand-crafted machine with snazzy vacuum tubes.				
+228	428	pc_027	2	1	YBM PC-AX	A PC mostly famous for its hilarious commercials.				
+229	429	pc_028	2	1	Bagintosh	A nice, accessible machine that anyone can use.				
+230	430	pc_029	2	1	BETTT 2021	An eccentric computer with a calculator-style keyboard.				
+231	431	pc_030	2	2	NeWSTEP	Optimized for performance with innovative new tech.				
+232	432	pc_031	2	1	PDA Pal	A palmtop PC you can carry with you anywhere.				
+233	433	pc_032	2	1	Amigo PC	A high-grade machine favored by video editors.				
+234	434	pc_033	2	2	FM-W CITIES	A 32-bit computer with built-in CD-ROM drive.				
+235	435	pc_034	2	1	PC 680500	A dual tower PC that demands attention.				

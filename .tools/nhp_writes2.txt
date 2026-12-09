@@ -1,0 +1,141 @@
+hits=10
+
+=== hit call 0x2380 @ 0013E526 call 0x10002380  [public void CallBallEnd(int t, int TMode) { } (+0x3f6)]
+  0013E502  push    dword ptr [ebp + 0xc]
+  0013E505  call    0x100021c0
+  0013E50A  test    edi, edi
+  0013E50C  je      0x1013ea09
+  0013E512  push    eax
+  0013E513  mov     ecx, edi
+  0013E515  call    0x100021c0
+  0013E51A  test    esi, esi
+  0013E51C  je      0x1013ea09
+  0013E522  push    eax
+  0013E523  push    ebx
+  0013E524  mov     ecx, esi
+
+=== hit call 0x2380 @ 00144468 call 0x10002380  [public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0x798)]
+  0014443F  cmp     dword ptr [ecx + 0x74], 0
+  00144443  jne     0x10144454
+  00144445  push    ecx
+  00144446  call    0x100ad560
+  0014444B  mov     ecx, dword ptr [0x11096e90]
+  00144451  add     esp, 4
+  00144454  mov     eax, dword ptr [ecx + 0x5c]
+  00144457  mov     ecx, dword ptr [eax + 0x5ac]
+  0014445D  test    ecx, ecx
+  0014445F  je      0x1014b5e0
+  00144465  push    0
+  00144467  push    esi
+
+=== hit call 0x2380 @ 00144518 call 0x10002380  [public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0x848)]
+  001444EE  mov     ecx, dword ptr [edx + 0x55c]
+  001444F4  test    ecx, ecx
+  001444F6  je      0x1014b5e0
+  001444FC  push    dword ptr [edx + 0x580]
+  00144502  call    0x100021c0
+  00144507  test    esi, esi
+  00144509  je      0x1014b5e0
+  0014450F  add     eax, edi
+  00144511  mov     ecx, esi
+  00144513  add     eax, ebx
+  00144515  push    eax
+  00144516  push    1
+
+=== hit call 0x2380 @ 0014459D call 0x10002380  [public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0x8cd)]
+  00144573  mov     ecx, dword ptr [edx + 0x55c]
+  00144579  test    ecx, ecx
+  0014457B  je      0x1014b5e0
+  00144581  push    dword ptr [edx + 0x580]
+  00144587  call    0x100021c0
+  0014458C  test    esi, esi
+  0014458E  je      0x1014b5e0
+  00144594  add     eax, edi
+  00144596  mov     ecx, esi
+  00144598  add     eax, ebx
+  0014459A  push    eax
+  0014459B  push    3
+
+=== hit call 0x2380 @ 001447A9 call 0x10002380  [public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0xad9)]
+  00144780  cmp     dword ptr [ecx + 0x74], 0
+  00144784  jne     0x10144795
+  00144786  push    ecx
+  00144787  call    0x100ad560
+  0014478C  mov     ecx, dword ptr [0x11096e90]
+  00144792  add     esp, 4
+  00144795  mov     eax, dword ptr [ecx + 0x5c]
+  00144798  mov     ecx, dword ptr [eax + 0x5ac]
+  0014479E  test    ecx, ecx
+  001447A0  je      0x1014b5e0
+  001447A6  push    0
+  001447A8  push    esi
+
+=== hit call 0x2380 @ 00144859 call 0x10002380  [public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0xb89)]
+  0014482F  mov     ecx, dword ptr [edx + 0x55c]
+  00144835  test    ecx, ecx
+  00144837  je      0x1014b5e0
+  0014483D  push    dword ptr [edx + 0x580]
+  00144843  call    0x100021c0
+  00144848  test    esi, esi
+  0014484A  je      0x1014b5e0
+  00144850  add     eax, edi
+  00144852  mov     ecx, esi
+  00144854  add     eax, ebx
+  00144856  push    eax
+  00144857  push    0
+
+=== hit call 0x2380 @ 001448DE call 0x10002380  [public void CommonCode(int TIndex, int TPara0, int TPara1) { } (+0xc0e)]
+  001448B4  mov     ecx, dword ptr [edx + 0x55c]
+  001448BA  test    ecx, ecx
+  001448BC  je      0x1014b5e0
+  001448C2  push    dword ptr [edx + 0x580]
+  001448C8  call    0x100021c0
+  001448CD  test    esi, esi
+  001448CF  je      0x1014b5e0
+  001448D5  add     eax, edi
+  001448D7  mov     ecx, esi
+  001448D9  add     eax, ebx
+  001448DB  push    eax
+  001448DC  push    2
+
+=== hit call 0x2380 @ 0015032F call 0x10002380  [public void DoEvent() { } (+0x49ff)]
+  00150312  call    0x100021c0
+  00150317  sub     edi, eax
+  00150319  test    edi, edi
+  0015031B  mov     edi, dword ptr [ebp - 0x24]
+  0015031E  jle     0x10150334
+  00150320  mov     eax, ebx
+  00150322  inc     ebx
+  00150323  test    edi, edi
+  00150325  je      0x1015cf67
+  0015032B  push    esi
+  0015032C  push    eax
+  0015032D  mov     ecx, edi
+
+=== hit call 0x2380 @ 00166D88 call 0x10002380  [public void LoadGameData(int id) { } (+0x14a8)]
+  00166D65  add     esp, 4
+  00166D68  mov     eax, dword ptr [ecx + 0x5c]
+  00166D6B  push    0
+  00166D6D  push    esi
+  00166D6E  mov     ebx, dword ptr [eax + 0x5ac]
+  00166D74  call    0x106217c0
+  00166D79  add     esp, 8
+  00166D7C  test    ebx, ebx
+  00166D7E  je      0x101694c4
+  00166D84  push    eax
+  00166D85  push    edi
+  00166D86  mov     ecx, ebx
+
+=== hit call 0x2380 @ 00166E04 call 0x10002380  [public void LoadGameData(int id) { } (+0x1524)]
+  00166DE1  add     esp, 4
+  00166DE4  mov     eax, dword ptr [ecx + 0x5c]
+  00166DE7  push    0
+  00166DE9  push    esi
+  00166DEA  mov     ebx, dword ptr [eax + 0x5b0]
+  00166DF0  call    0x106217c0
+  00166DF5  add     esp, 8
+  00166DF8  test    ebx, ebx
+  00166DFA  je      0x101694c4
+  00166E00  push    eax
+  00166E01  push    edi
+  00166E02  mov     ecx, ebx

@@ -1,0 +1,9 @@
+﻿site,TPoint,TDevMode,THeruka,THiyou,TData,TName,TName_en,TMemo,TMemo_en
+0x1b2a2e,0,1,0,2000,30,おもしろﾃｸﾉﾛｼﾞｰ,Fun Boost,研究ﾃﾞｰﾀを消費して|おもしろさをｱｯﾌﾟ,Use Research Data|to boost Fun.
+0x1b2a64,1,1,0,2000,30,独創性ﾃｸﾉﾛｼﾞｰ,Creativity Boost,研究ﾃﾞｰﾀを消費して|独創性をｱｯﾌﾟする,Use Research Data|to boost Creativity.
+0x1b2a97,2,1,0,2000,30,ｸﾞﾗﾌｨｯｸﾃｸﾉﾛｼﾞｰ,Graphics Boost,研究ﾃﾞｰﾀを消費して|ｸﾞﾗﾌｨｯｸをｱｯﾌﾟする,Use Research Data|to boost Graphics.
+0x1b2acd,3,1,0,2000,30,ﾅｲｽｻｳﾝﾄﾞﾃｸﾉﾛｼﾞｰ,Sound Boost,研究ﾃﾞｰﾀを消費して|ｻｳﾝﾄﾞﾎﾟｲﾝﾄをｱｯﾌﾟ,Use Research Data|to boost Sound.
+0x1b2b03,4,1,0,2000,30,バク消しﾃｸﾉﾛｼﾞｰ,Bug Spray,研究ﾃﾞｰﾀを消費して|バグを減少します,Use Research Data|to find bugs.
+0x1b2b36,5,1,0,2000,30,炎テクノロジー,Self-Help Book,研究ﾃﾞｰﾀを消費して|誰か社員が炎を出す,Use Research Data|to help motivate.
+0x1b2b6c,6,0,1,500,0,リポタンD2048,Dead Bull,全員の体力が回復し|研究ﾃﾞｰﾀが多く入る,Recharges staff|& boosts research.
+0x1b2ba2,7,0,1,500,0,転職の教科書,Career Change Manual,社員の一人が他の|職業に転職できる,Change one staff|member's job.

@@ -1,0 +1,678 @@
+=== call-site 0x2d7cc2 inside AppData::private void Init() { } start 0x2d79e0
+  002D79E0  push     ebp
+  002D79E1  mov      ebp, esp
+  002D79E3  push     -1
+  002D79E5  push     0x10888310
+  002D79EA  mov      eax, dword ptr fs:[0]    ;   [-0x10000000: slot_-10000000]
+  002D79F0  push     eax
+  002D79F1  mov      dword ptr fs:[0], esp    ;   [-0x10000000: slot_-10000000]
+  002D79F8  sub      esp, 0x28
+  002D79FB  cmp      byte ptr [0x11012333], 0    ;   [0x1012333: slot_1012333]
+  002D7A02  push     ebx
+  002D7A03  push     esi
+  002D7A04  push     edi
+  002D7A05  mov      dword ptr [ebp - 0x10], esp
+  002D7A08  jne      0x102d7a1f
+  002D7A0A  push     dword ptr [0x10b8d1e8]    ;   [0xb8d1e8: slot_B8D1E8]
+  002D7A10  call     0x101082a0    ; -> 0x1082a0
+  002D7A15  add      esp, 4
+  002D7A18  mov      byte ptr [0x11012333], 1    ;   [0x1012333: slot_1012333]
+  002D7A1F  mov      eax, 0x14
+  002D7A24  mov      dword ptr [ebp - 0x1c], 0
+  002D7A2B  call     0x10108646    ; -> 0x108646
+  002D7A30  mov      dword ptr [ebp - 0x10], esp
+  002D7A33  mov      eax, dword ptr [0x110990c8]    ;   [0x10990c8: Canvas_TypeInfo]
+  002D7A38  mov      dword ptr [ebp - 0x20], esp
+  002D7A3B  test     byte ptr [eax + 0xbb], 2
+  002D7A42  je       0x102d7a53
+  002D7A44  cmp      dword ptr [eax + 0x74], 0
+  002D7A48  jne      0x102d7a53
+  002D7A4A  push     eax
+  002D7A4B  call     0x100ad560    ; -> 0xad560
+  002D7A50  add      esp, 4
+  002D7A53  push     0
+  002D7A55  call     0x103d9300    ; -> Canvas::public static Canvas GetInstance() { }
+  002D7A5A  mov      esi, eax
+  002D7A5C  add      esp, 4
+  002D7A5F  mov      eax, dword ptr [0x11096e9c]    ;   [0x1096e9c: AppData_TypeInfo]
+  002D7A64  test     byte ptr [eax + 0xbb], 2
+  002D7A6B  je       0x102d7a81
+  002D7A6D  cmp      dword ptr [eax + 0x74], 0
+  002D7A71  jne      0x102d7a81
+  002D7A73  push     eax
+  002D7A74  call     0x100ad560    ; -> 0xad560
+  002D7A79  mov      eax, dword ptr [0x11096e9c]    ;   [0x1096e9c: AppData_TypeInfo]
+  002D7A7E  add      esp, 4
+  002D7A81  mov      eax, dword ptr [eax + 0x5c]
+  002D7A84  mov      dword ptr [eax + 4], esi
+  002D7A87  mov      eax, dword ptr [0x110990f8]    ;   [0x10990f8: Config_TypeInfo]
+  002D7A8C  test     byte ptr [eax + 0xbb], 2
+  002D7A93  je       0x102d7aa4
+  002D7A95  cmp      dword ptr [eax + 0x74], 0
+  002D7A99  jne      0x102d7aa4
+  002D7A9B  push     eax
+  002D7A9C  call     0x100ad560    ; -> 0xad560
+  002D7AA1  add      esp, 4
+  002D7AA4  push     0
+  002D7AA6  call     0x1035bf90    ; -> Config::public static string GetPlatform() { }
+  002D7AAB  mov      ecx, dword ptr [ebp + 8]
+  002D7AAE  add      esp, 4
+  002D7AB1  mov      dword ptr [ecx + 0x2c], eax
+  002D7AB4  mov      eax, dword ptr [0x110990dc]    ;   [0x10990dc: IApplication_TypeInfo]
+  002D7AB9  test     byte ptr [eax + 0xbb], 2
+  002D7AC0  je       0x102d7ad1
+  002D7AC2  cmp      dword ptr [eax + 0x74], 0
+  002D7AC6  jne      0x102d7ad1
+  002D7AC8  push     eax
+  002D7AC9  call     0x100ad560    ; -> 0xad560
+  002D7ACE  add      esp, 4
+  002D7AD1  push     0
+  002D7AD3  push     dword ptr [0x1109609c]    ;   [0x109609c: STR "MIDlet-Jar-URL"]
+  002D7AD9  call     0x1030a370    ; -> IApplication::public static string GetProperty(string key) { }
+  002D7ADE  push     0
+  002D7AE0  push     eax
+  002D7AE1  call     0x1035c080    ; -> Config::public static void Init(string sourceUrl) { }
+  002D7AE6  push     0
+  002D7AE8  push     dword ptr [0x1109609c]    ;   [0x109609c: STR "MIDlet-Jar-URL"]
+  002D7AEE  call     0x1030a370    ; -> IApplication::public static string GetProperty(string key) { }
+  002D7AF3  push     0
+  002D7AF5  push     eax
+  002D7AF6  call     0x1035c080    ; -> Config::public static void Init(string sourceUrl) { }
+  002D7AFB  push     0
+  002D7AFD  mov      dword ptr [ebp - 4], 0
+  002D7B04  call     0x104f4b00    ; -> RecordStore::public static bool Setup() { }
+  002D7B09  add      esp, 0x24
+  002D7B0C  test     al, al
+  002D7B0E  jne      0x102d7b1a
+  002D7B10  push     0
+  002D7B12  call     0x104f2d70    ; -> RecordStore::public static void CreateRecordStore() { }
+  002D7B17  add      esp, 4
+  002D7B1A  mov      dword ptr [ebp - 4], 0xffffffff
+  002D7B21  jmp      0x102d7b7a
+  002D7B23  mov      esi, dword ptr [ebp - 0x2c]
+  002D7B26  mov      eax, dword ptr [esi]
+  002D7B28  mov      dword ptr [ebp - 0x14], eax
+  002D7B2B  push     dword ptr [eax]
+  002D7B2D  push     dword ptr [0x1109d538]    ;   [0x109d538: Exception_TypeInfo]
+  002D7B33  call     0x100acd30    ; -> 0xacd30
+  002D7B38  add      esp, 8
+  002D7B3B  test     al, al
+  002D7B3D  je       0x102d818c
+  002D7B43  mov      eax, 0x102d7b49
+  002D7B48  ret      
+  002D7B49  mov      dword ptr [ebp - 4], 0xffffffff
+  002D7B50  mov      eax, dword ptr [0x11098b14]    ;   [0x1098b14: Log_TypeInfo]
+  002D7B55  test     byte ptr [eax + 0xbb], 2
+  002D7B5C  je       0x102d7b6d
+  002D7B5E  cmp      dword ptr [eax + 0x74], 0
+  002D7B62  jne      0x102d7b6d
+  002D7B64  push     eax
+  002D7B65  call     0x100ad560    ; -> 0xad560
+  002D7B6A  add      esp, 4
+  002D7B6D  push     0
+  002D7B6F  push     dword ptr [ebp - 0x14]
+  002D7B72  call     0x104bc3e0    ; -> Log::public static string Info(Exception t) { }
+  002D7B77  add      esp, 8
+  002D7B7A  mov      eax, dword ptr [0x11096e9c]    ;   [0x1096e9c: AppData_TypeInfo]
+  002D7B7F  test     byte ptr [eax + 0xbb], 2
+  002D7B86  je       0x102d7b9c
+  002D7B88  cmp      dword ptr [eax + 0x74], 0
+  002D7B8C  jne      0x102d7b9c
+  002D7B8E  push     eax
+  002D7B8F  call     0x100ad560    ; -> 0xad560
+  002D7B94  mov      eax, dword ptr [0x11096e9c]    ;   [0x1096e9c: AppData_TypeInfo]
+  002D7B99  add      esp, 4
+  002D7B9C  mov      eax, dword ptr [eax + 0x5c]
+  002D7B9F  mov      eax, dword ptr [eax + 0x10]
+  002D7BA2  test     eax, eax
+  002D7BA4  je       0x102d81ac
+  002D7BAA  cmp      dword ptr [eax + 0xc], 1
+  002D7BAE  jbe      0x102d819f
+  002D7BB4  cmp      byte ptr [0x110123a6], 0    ;   [0x10123a6: slot_10123A6]
+  002D7BBB  mov      esi, dword ptr [eax + 0x14]
+  002D7BBE  jne      0x102d7bd5
+  002D7BC0  push     dword ptr [0x10b91070]    ;   [0xb91070: slot_B91070]
+  002D7BC6  call     0x101082a0    ; -> 0x1082a0
+  002D7BCB  add      esp, 4
+  002D7BCE  mov      byte ptr [0x110123a6], 1    ;   [0x10123a6: slot_10123A6]
+  002D7BD5  mov      eax, dword ptr [0x110984ec]    ;   [0x10984ec: RecordStore_TypeInfo]
+  002D7BDA  mov      eax, dword ptr [eax + 0x5c]
+  002D7BDD  mov      dword ptr [eax + 8], esi
+  002D7BE0  mov      eax, dword ptr [0x11098644]    ;   [0x1098644: Storage_TypeInfo]
+  002D7BE5  test     byte ptr [eax + 0xbb], 2
+  002D7BEC  je       0x102d7bfd
+  002D7BEE  cmp      dword ptr [eax + 0x74], 0
+  002D7BF2  jne      0x102d7bfd
+  002D7BF4  push     eax
+  002D7BF5  call     0x100ad560    ; -> 0xad560
+  002D7BFA  add      esp, 4
+  002D7BFD  push     0
+  002D7BFF  push     dword ptr [0x1109608c]    ;   [0x109608c: STR "kairosoft/gamedev3"]
+  002D7C05  push     8
+  002D7C07  push     2
+  002D7C09  call     0x104f6f40    ; -> Storage::public static void Setup(int access, int share, string root) { }
+  002D7C0E  push     4
+  002D7C10  push     dword ptr [0x1109d2e4]    ;   [0x109d2e4: int[]_TypeInfo]
+  002D7C16  call     0x100acab0    ; -> 0xacab0
+  002D7C1B  push     0
+  002D7C1D  push     dword ptr [0x1109a154]    ;   [0x109a154: 739E0E8490EACBCB2EA11D4A5DBEFBAE888B092E]
+  002D7C23  mov      ebx, eax
+  002D7C25  push     ebx
+  002D7C26  call     0x1061e8a0    ; -> RuntimeHelpers::public static void InitializeArray(Array array, RuntimeFieldHand
+  002D7C2B  add      esp, 0x24
+  002D7C2E  test     ebx, ebx
+  002D7C30  je       0x102d81ac
+  002D7C36  mov      eax, dword ptr [ebx + 0xc]
+  002D7C39  shl      eax, 2
+  002D7C3C  push     eax
+  002D7C3D  push     dword ptr [0x1109d478]    ;   [0x109d478: byte[]_TypeInfo]
+  002D7C43  call     0x100acab0    ; -> 0xacab0
+  002D7C48  mov      edi, eax
+  002D7C4A  add      esp, 8
+  002D7C4D  xor      esi, esi
+  002D7C4F  xor      eax, eax
+  002D7C51  test     edi, edi
+  002D7C53  je       0x102d81ac
+  002D7C59  nop      dword ptr [eax]
+  002D7C60  mov      ecx, dword ptr [edi + 0xc]
+  002D7C63  cmp      eax, ecx
+  002D7C65  jge      0x102d7ca7
+  002D7C67  mov      eax, esi
+  002D7C69  cdq      
+  002D7C6A  and      edx, 3
+  002D7C6D  add      eax, edx
+  002D7C6F  sar      eax, 2
+  002D7C72  cmp      eax, dword ptr [ebx + 0xc]
+  002D7C75  jae      0x102d819f
+  002D7C7B  cmp      esi, ecx
+  002D7C7D  jae      0x102d819f
+  002D7C83  mov      ecx, esi
+  002D7C85  and      ecx, 0x80000003
+  002D7C8B  jns      0x102d7c92
+  002D7C8D  dec      ecx
+  002D7C8E  or       ecx, 0xfffffffc
+  002D7C91  inc      ecx
+  002D7C92  mov      eax, dword ptr [ebx + eax*4 + 0x10]
+  002D7C96  shl      ecx, 3
+  002D7C99  and      ecx, 0x1f
+  002D7C9C  sar      eax, cl
+  002D7C9E  mov      byte ptr [esi + edi + 0x10], al
+  002D7CA2  inc      esi
+  002D7CA3  mov      eax, esi
+  002D7CA5  jmp      0x102d7c60
+  002D7CA7  mov      eax, dword ptr [0x110985bc]    ;   [0x10985bc: Encrypter_TypeInfo]
+  002D7CAC  test     byte ptr [eax + 0xbb], 2
+  002D7CB3  je       0x102d7cc4
+  002D7CB5  cmp      dword ptr [eax + 0x74], 0
+  002D7CB9  jne      0x102d7cc4
+  002D7CBB  push     eax
+  002D7CBC  call     0x100ad560    ; -> 0xad560
+  002D7CC1  add      esp, 4
+  002D7CC4  push     0
+  002D7CC6  push     edi
+  002D7CC7  call     0x1028bee0    ; -> Encrypter::public static void SetEncryptionKey(byte[] key) { }
+  002D7CCC  mov      ecx, dword ptr [0x110990f8]    ;   [0x10990f8: Config_TypeInfo]
+  002D7CD2  add      esp, 8
+  002D7CD5  test     byte ptr [ecx + 0xbb], 2
+  002D7CDC  je       0x102d7cf3
+  002D7CDE  cmp      dword ptr [ecx + 0x74], 0
+  002D7CE2  jne      0x102d7cf3
+  002D7CE4  push     ecx
+  002D7CE5  call     0x100ad560    ; -> 0xad560
+  002D7CEA  mov      ecx, dword ptr [0x110990f8]    ;   [0x10990f8: Config_TypeInfo]
+  002D7CF0  add      esp, 4
+  002D7CF3  mov      eax, dword ptr [ecx + 0x5c]
+  002D7CF6  mov      al, byte ptr [eax + 0x10]
+  002D7CF9  test     al, al
+  002D7CFB  je       0x102d7d4a
+  002D7CFD  test     byte ptr [ecx + 0xbb], 2
+  002D7D04  je       0x102d7d1b
+  002D7D06  cmp      dword ptr [ecx + 0x74], 0
+  002D7D0A  jne      0x102d7d1b
+  002D7D0C  push     ecx
+  002D7D0D  call     0x100ad560    ; -> 0xad560
+  002D7D12  mov      ecx, dword ptr [0x110990f8]    ;   [0x10990f8: Config_TypeInfo]
+  002D7D18  add      esp, 4
+  002D7D1B  mov      eax, dword ptr [ecx + 0x5c]
+  002D7D1E  mov      al, byte ptr [eax + 0x11]
+
+=== call-site 0x3d0549 inside ApplicationManager::private static IContainerPlugin BeginContainerPlugin(string assemblyName) { } start 0x3d0340
+  003D0340  push     ebp
+  003D0341  mov      ebp, esp
+  003D0343  cmp      byte ptr [0x11012b4c], 0    ;   [0x1012b4c: slot_1012B4C]
+  003D034A  jne      0x103d0361
+  003D034C  push     dword ptr [0x10b8d3b8]    ;   [0xb8d3b8: slot_B8D3B8]
+  003D0352  call     0x101082a0    ; -> 0x1082a0
+  003D0357  add      esp, 4
+  003D035A  mov      byte ptr [0x11012b4c], 1    ;   [0x1012b4c: slot_1012B4C]
+  003D0361  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003D0366  test     byte ptr [eax + 0xbb], 2
+  003D036D  je       0x103d037e
+  003D036F  cmp      dword ptr [eax + 0x74], 0
+  003D0373  jne      0x103d037e
+  003D0375  push     eax
+  003D0376  call     0x100ad560    ; -> 0xad560
+  003D037B  add      esp, 4
+  003D037E  push     ebx
+  003D037F  push     esi
+  003D0380  mov      esi, dword ptr [ebp + 8]
+  003D0383  push     0
+  003D0385  push     esi
+  003D0386  call     0x103d0a10    ; -> ApplicationManager::private static IContainerPlugin GetContainerPlugin(string as
+  003D038B  mov      ebx, eax
+  003D038D  add      esp, 8
+  003D0390  test     ebx, ebx
+  003D0392  je       0x103d055c
+  003D0398  mov      eax, dword ptr [0x110990f8]    ;   [0x10990f8: Config_TypeInfo]
+  003D039D  test     byte ptr [eax + 0xbb], 2
+  003D03A4  je       0x103d03ba
+  003D03A6  cmp      dword ptr [eax + 0x74], 0
+  003D03AA  jne      0x103d03ba
+  003D03AC  push     eax
+  003D03AD  call     0x100ad560    ; -> 0xad560
+  003D03B2  mov      eax, dword ptr [0x110990f8]    ;   [0x10990f8: Config_TypeInfo]
+  003D03B7  add      esp, 4
+  003D03BA  mov      eax, dword ptr [eax + 0x5c]
+  003D03BD  push     edi
+  003D03BE  mov      edi, dword ptr [eax + 0x40]
+  003D03C1  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003D03C6  test     byte ptr [eax + 0xbb], 2
+  003D03CD  je       0x103d03e3
+  003D03CF  cmp      dword ptr [eax + 0x74], 0
+  003D03D3  jne      0x103d03e3
+  003D03D5  push     eax
+  003D03D6  call     0x100ad560    ; -> 0xad560
+  003D03DB  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003D03E0  add      esp, 4
+  003D03E3  mov      eax, dword ptr [eax + 0x5c]
+  003D03E6  mov      dword ptr [eax + 0x18], edi
+  003D03E9  test     esi, esi
+  003D03EB  je       0x103d0430
+  003D03ED  push     0
+  003D03EF  push     esi
+  003D03F0  call     0x1052af60    ; -> String::public string Trim() { }
+  003D03F5  add      esp, 8
+  003D03F8  test     eax, eax
+  003D03FA  je       0x103d0562
+  003D0400  cmp      dword ptr [eax + 8], 0
+  003D0404  je       0x103d0430
+  003D0406  push     0
+  003D0408  push     dword ptr [0x1109ffd8]    ;   [0x109ffd8: STR "Assembly-CSharp"]
+  003D040E  push     esi
+  003D040F  call     0x105261b0    ; -> String::public static bool Equals(string a, string b) { }
+  003D0414  add      esp, 0xc
+  003D0417  test     al, al
+  003D0419  jne      0x103d0430
+  003D041B  push     0
+  003D041D  push     dword ptr [0x11097f90]    ;   [0x1097f90: STR "/"]
+  003D0423  push     esi
+  003D0424  call     0x10524820    ; -> String::public static string Concat(string str0, string str1) { }
+  003D0429  add      esp, 0xc
+  003D042C  mov      edi, eax
+  003D042E  jmp      0x103d0436
+  003D0430  mov      edi, dword ptr [0x110981cc]    ;   [0x10981cc: STR ""]
+  003D0436  mov      eax, dword ptr [0x110990f8]    ;   [0x10990f8: Config_TypeInfo]
+  003D043B  test     byte ptr [eax + 0xbb], 2
+  003D0442  je       0x103d0458
+  003D0444  cmp      dword ptr [eax + 0x74], 0
+  003D0448  jne      0x103d0458
+  003D044A  push     eax
+  003D044B  call     0x100ad560    ; -> 0xad560
+  003D0450  mov      eax, dword ptr [0x110990f8]    ;   [0x10990f8: Config_TypeInfo]
+  003D0455  add      esp, 4
+  003D0458  mov      eax, dword ptr [eax + 0x5c]
+  003D045B  push     0
+  003D045D  mov      dword ptr [eax + 0x40], edi
+  003D0460  call     0x104f4b00    ; -> RecordStore::public static bool Setup() { }
+  003D0465  mov      eax, dword ptr [0x110985bc]    ;   [0x10985bc: Encrypter_TypeInfo]
+  003D046A  add      esp, 4
+  003D046D  test     byte ptr [eax + 0xbb], 2
+  003D0474  pop      edi
+  003D0475  je       0x103d0486
+  003D0477  cmp      dword ptr [eax + 0x74], 0
+  003D047B  jne      0x103d0486
+  003D047D  push     eax
+  003D047E  call     0x100ad560    ; -> 0xad560
+  003D0483  add      esp, 4
+  003D0486  push     0
+  003D0488  call     0x1028b9a0    ; -> Encrypter::public static void BackupKey() { }
+  003D048D  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003D0492  add      esp, 4
+  003D0495  test     byte ptr [eax + 0xbb], 2
+  003D049C  je       0x103d04b2
+  003D049E  cmp      dword ptr [eax + 0x74], 0
+  003D04A2  jne      0x103d04b2
+  003D04A4  push     eax
+  003D04A5  call     0x100ad560    ; -> 0xad560
+  003D04AA  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003D04AF  add      esp, 4
+  003D04B2  mov      eax, dword ptr [eax + 0x5c]
+  003D04B5  mov      eax, dword ptr [eax + 0x1c]
+  003D04B8  test     eax, eax
+  003D04BA  je       0x103d0562
+  003D04C0  push     dword ptr [0x110945c0]    ;   [0x10945c0: slot_10945C0]
+  003D04C6  push     esi
+  003D04C7  push     eax
+  003D04C8  call     0x1078d5d0    ; -> 0x78d5d0
+  003D04CD  add      esp, 0xc
+  003D04D0  test     al, al
+  003D04D2  je       0x103d050f
+  003D04D4  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003D04D9  test     byte ptr [eax + 0xbb], 2
+  003D04E0  je       0x103d04f6
+  003D04E2  cmp      dword ptr [eax + 0x74], 0
+  003D04E6  jne      0x103d04f6
+  003D04E8  push     eax
+  003D04E9  call     0x100ad560    ; -> 0xad560
+  003D04EE  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003D04F3  add      esp, 4
+  003D04F6  mov      eax, dword ptr [eax + 0x5c]
+  003D04F9  mov      eax, dword ptr [eax + 0x1c]
+  003D04FC  test     eax, eax
+  003D04FE  je       0x103d0562
+  003D0500  push     dword ptr [0x11095af4]    ;   [0x1095af4: slot_1095AF4]
+  003D0506  push     esi
+  003D0507  push     eax
+  003D0508  call     0x107d11f0    ; -> 0x7d11f0
+  003D050D  jmp      0x103d051d
+  003D050F  push     ebx
+  003D0510  push     dword ptr [0x11097ac0]    ;   [0x1097ac0: IContainerPlugin_TypeInfo]
+  003D0516  push     1
+  003D0518  call     0x10063610    ; -> 0x63610
+  003D051D  add      esp, 0xc
+  003D0520  push     0
+  003D0522  push     eax
+  003D0523  call     0x104c2b20    ; -> SecureByteArray::public static byte[] op_Implicit(SecureByteArray s) { }
+  003D0528  mov      ecx, dword ptr [0x110985bc]    ;   [0x10985bc: Encrypter_TypeInfo]
+  003D052E  add      esp, 8
+  003D0531  mov      esi, eax
+  003D0533  test     byte ptr [ecx + 0xbb], 2
+  003D053A  je       0x103d054b
+  003D053C  cmp      dword ptr [ecx + 0x74], 0
+  003D0540  jne      0x103d054b
+  003D0542  push     ecx
+  003D0543  call     0x100ad560    ; -> 0xad560
+  003D0548  add      esp, 4
+  003D054B  push     0
+  003D054D  push     esi
+  003D054E  call     0x1028bee0    ; -> Encrypter::public static void SetEncryptionKey(byte[] key) { }
+  003D0553  add      esp, 8
+  003D0556  mov      eax, ebx
+  003D0558  pop      esi
+  003D0559  pop      ebx
+  003D055A  pop      ebp
+  003D055B  ret      
+  003D055C  pop      esi
+  003D055D  xor      eax, eax
+  003D055F  pop      ebx
+  003D0560  pop      ebp
+  003D0561  ret      
+  003D0562  call     0x10108410    ; -> 0x108410
+  003D0567  int3     
+  003D0568  int3     
+  003D0569  int3     
+  003D056A  int3     
+  003D056B  int3     
+  003D056C  int3     
+  003D056D  int3     
+  003D056E  int3     
+  003D056F  int3     
+  003D0570  push     ebp
+  003D0571  mov      ebp, esp
+  003D0573  cmp      byte ptr [0x11012b48], 0    ;   [0x1012b48: slot_1012B48]
+  003D057A  jne      0x103d0591
+  003D057C  push     dword ptr [0x10b8d3bc]    ;   [0xb8d3bc: slot_B8D3BC]
+  003D0582  call     0x101082a0    ; -> 0x1082a0
+  003D0587  add      esp, 4
+  003D058A  mov      byte ptr [0x11012b48], 1    ;   [0x1012b48: slot_1012B48]
+  003D0591  push     ebx
+  003D0592  push     esi
+  003D0593  push     edi
+  003D0594  push     dword ptr [0x11097ab4]    ;   [0x1097ab4: <>c__DisplayClass20_0_TypeInfo]
+  003D059A  call     0x101083d0    ; -> 0x1083d0
+  003D059F  mov      esi, eax
+  003D05A1  push     0
+  003D05A3  push     esi
+  003D05A4  call     0x10132290    ; -> Achievement::private static void .cctor() { }
+
+=== call-site 0x3e89ac inside ApplicationManager.<>c__DisplayClass22_0::internal object <ReadSystemRecord>b__0() { } start 0x3e86c0
+  003E86C0  push     ebp
+  003E86C1  mov      ebp, esp
+  003E86C3  push     -1
+  003E86C5  push     0x10889620
+  003E86CA  mov      eax, dword ptr fs:[0]    ;   [-0x10000000: slot_-10000000]
+  003E86D0  push     eax
+  003E86D1  mov      dword ptr fs:[0], esp    ;   [-0x10000000: slot_-10000000]
+  003E86D8  sub      esp, 0x84
+  003E86DE  cmp      byte ptr [0x11012b5e], 0    ;   [0x1012b5e: slot_1012B5E]
+  003E86E5  push     ebx
+  003E86E6  push     esi
+  003E86E7  push     edi
+  003E86E8  mov      dword ptr [ebp - 0x10], esp
+  003E86EB  jne      0x103e8702
+  003E86ED  push     dword ptr [0x10bab92c]    ;   [0xbab92c: slot_BAB92C]
+  003E86F3  call     0x101082a0    ; -> 0x1082a0
+  003E86F8  add      esp, 4
+  003E86FB  mov      byte ptr [0x11012b5e], 1    ;   [0x1012b5e: slot_1012B5E]
+  003E8702  xorps    xmm0, xmm0
+  003E8705  mov      dword ptr [ebp - 0x40], 0
+  003E870C  mov      eax, 0x18
+  003E8711  movq     qword ptr [ebp - 0x68], xmm0
+  003E8716  movups   xmmword ptr [ebp - 0x78], xmm0
+  003E871A  mov      dword ptr [ebp - 0x18], 0
+  003E8721  call     0x10108630    ; -> 0x108630
+  003E8726  mov      eax, dword ptr [ebp + 8]
+  003E8729  or       edi, 0xffffffff
+  003E872C  mov      dword ptr [ebp - 0x10], esp
+  003E872F  mov      dword ptr [ebp - 0x28], esp
+  003E8732  mov      dword ptr [ebp - 0x24], edi
+  003E8735  mov      esi, dword ptr [eax + 8]
+  003E8738  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003E873D  test     byte ptr [eax + 0xbb], 2
+  003E8744  je       0x103e8755
+  003E8746  cmp      dword ptr [eax + 0x74], 0
+  003E874A  jne      0x103e8755
+  003E874C  push     eax
+  003E874D  call     0x100ad560    ; -> 0xad560
+  003E8752  add      esp, 4
+  003E8755  push     0
+  003E8757  push     esi
+  003E8758  call     0x103d0340    ; -> ApplicationManager::private static IContainerPlugin BeginContainerPlugin(string 
+  003E875D  add      esp, 8
+  003E8760  test     eax, eax
+  003E8762  je       0x103e8bf0
+  003E8768  mov      dword ptr [ebp - 0x14], 0
+  003E876F  push     dword ptr [0x1109852c]    ;   [0x109852c: ByteArrayOutputStream_TypeInfo]
+  003E8775  mov      dword ptr [ebp - 4], 0
+  003E877C  call     0x101083d0    ; -> 0x1083d0
+  003E8781  add      esp, 4
+  003E8784  mov      esi, eax
+  003E8786  mov      dword ptr [ebp - 0x20], esi
+  003E8789  push     0
+  003E878B  push     esi
+  003E878C  call     0x10621400    ; -> ByteArrayOutputStream::public void .ctor() { }
+  003E8791  add      esp, 8
+  003E8794  mov      dword ptr [ebp - 0x3c], esi
+  003E8797  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003E879C  xor      esi, esi
+  003E879E  mov      byte ptr [ebp - 4], 1
+  003E87A2  test     byte ptr [eax + 0xbb], 2
+  003E87A9  je       0x103e87be
+  003E87AB  cmp      dword ptr [eax + 0x74], esi
+  003E87AE  jne      0x103e87be
+  003E87B0  push     eax
+  003E87B1  call     0x100ad560    ; -> 0xad560
+  003E87B6  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003E87BB  add      esp, 4
+  003E87BE  mov      eax, dword ptr [eax + 0x5c]
+  003E87C1  mov      eax, dword ptr [eax + 0x1c]
+  003E87C4  test     eax, eax
+  003E87C6  je       0x103e8c09
+  003E87CC  mov      ecx, dword ptr [ebp + 8]
+  003E87CF  push     dword ptr [0x110945c0]    ;   [0x10945c0: slot_10945C0]
+  003E87D5  push     dword ptr [ecx + 8]
+  003E87D8  push     eax
+  003E87D9  call     0x1078d5d0    ; -> 0x78d5d0
+  003E87DE  add      esp, 0xc
+  003E87E1  test     al, al
+  003E87E3  je       0x103e8836
+  003E87E5  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003E87EA  test     byte ptr [eax + 0xbb], 2
+  003E87F1  je       0x103e8806
+  003E87F3  cmp      dword ptr [eax + 0x74], esi
+  003E87F6  jne      0x103e8806
+  003E87F8  push     eax
+  003E87F9  call     0x100ad560    ; -> 0xad560
+  003E87FE  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003E8803  add      esp, 4
+  003E8806  mov      eax, dword ptr [eax + 0x5c]
+  003E8809  mov      eax, dword ptr [eax + 0x1c]
+  003E880C  test     eax, eax
+  003E880E  je       0x103e8c09
+  003E8814  mov      ecx, dword ptr [ebp + 8]
+  003E8817  push     dword ptr [0x11095af4]    ;   [0x1095af4: slot_1095AF4]
+  003E881D  push     dword ptr [ecx + 8]
+  003E8820  push     eax
+  003E8821  call     0x107d11f0    ; -> 0x7d11f0
+  003E8826  add      esp, 0xc
+  003E8829  push     0
+  003E882B  push     eax
+  003E882C  call     0x104c2b20    ; -> SecureByteArray::public static byte[] op_Implicit(SecureByteArray s) { }
+  003E8831  add      esp, 8
+  003E8834  mov      esi, eax
+  003E8836  mov      eax, dword ptr [ebp + 8]
+  003E8839  push     0
+  003E883B  push     esi
+  003E883C  push     dword ptr [eax + 8]
+  003E883F  push     0
+  003E8841  call     0x104f3be0    ; -> RecordStore::public static RecordStore OpenRecordStore(int rsId, string assembly
+  003E8846  mov      esi, eax
+  003E8848  add      esp, 0x10
+  003E884B  mov      dword ptr [ebp - 0x14], esi
+  003E884E  test     esi, esi
+  003E8850  je       0x103e8c09
+  003E8856  push     0
+  003E8858  push     esi
+  003E8859  call     0x104f37e0    ; -> RecordStore::public int GetNumRecords() { }
+  003E885E  mov      ecx, dword ptr [0x11098ca0]    ;   [0x1098ca0: StreamUtil_TypeInfo]
+  003E8864  add      esp, 8
+  003E8867  mov      dword ptr [ebp - 0x30], eax
+  003E886A  mov      dword ptr [ebp - 0x48], eax
+  003E886D  test     byte ptr [ecx + 0xbb], 2
+  003E8874  je       0x103e8888
+  003E8876  cmp      dword ptr [ecx + 0x74], 0
+  003E887A  jne      0x103e8888
+  003E887C  push     ecx
+  003E887D  call     0x100ad560    ; -> 0xad560
+  003E8882  mov      eax, dword ptr [ebp - 0x30]
+  003E8885  add      esp, 4
+  003E8888  push     0
+  003E888A  push     eax
+  003E888B  push     dword ptr [ebp - 0x20]
+  003E888E  call     0x104d04d0    ; -> StreamUtil::public static void WriteInt(OutputStream os, int data) { }
+  003E8893  add      esp, 0xc
+  003E8896  xor      eax, eax
+  003E8898  mov      dword ptr [ebp - 0x38], eax
+  003E889B  nop      dword ptr [eax + eax]
+  003E88A0  cmp      eax, dword ptr [ebp - 0x30]
+  003E88A3  jge      0x103e8b1d
+  003E88A9  mov      dword ptr [ebp - 0x2c], 0
+  003E88B0  mov      byte ptr [ebp - 4], 2
+  003E88B4  test     esi, esi
+  003E88B6  je       0x103e8c09
+  003E88BC  push     0
+  003E88BE  push     eax
+  003E88BF  push     esi
+  003E88C0  call     0x104f4260    ; -> RecordStore::public byte[] ReadRecord(int rcId) { }
+  003E88C5  add      esp, 0xc
+  003E88C8  mov      dword ptr [ebp - 0x1c], eax
+  003E88CB  mov      byte ptr [ebp - 4], 1
+  003E88CF  jmp      0x103e8adb
+  003E88D4  mov      esi, dword ptr [ebp - 0x50]
+  003E88D7  mov      eax, dword ptr [esi]
+  003E88D9  push     dword ptr [eax]
+  003E88DB  push     dword ptr [0x110984b8]    ;   [0x10984b8: IllegalFileException_TypeInfo]
+  003E88E1  call     0x100acd30    ; -> 0xacd30
+  003E88E6  add      esp, 8
+  003E88E9  test     al, al
+  003E88EB  je       0x103e8c50
+  003E88F1  mov      eax, 0x103e88f7
+  003E88F6  ret      
+  003E88F7  mov      dword ptr [ebp - 4], 1
+  003E88FE  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003E8903  test     byte ptr [eax + 0xbb], 2
+  003E890A  je       0x103e8920
+  003E890C  cmp      dword ptr [eax + 0x74], 0
+  003E8910  jne      0x103e8920
+  003E8912  push     eax
+  003E8913  call     0x100ad560    ; -> 0xad560
+  003E8918  mov      eax, dword ptr [0x11098b44]    ;   [0x1098b44: ApplicationManager_TypeInfo]
+  003E891D  add      esp, 4
+  003E8920  mov      eax, dword ptr [eax + 0x5c]
+  003E8923  mov      eax, dword ptr [eax + 0x1c]
+  003E8926  test     eax, eax
+  003E8928  je       0x103e8c09
+  003E892E  push     dword ptr [0x110937b8]    ;   [0x10937b8: slot_10937B8]
+  003E8934  push     eax
+  003E8935  lea      eax, [ebp - 0x90]
+  003E893B  push     eax
+  003E893C  call     0x1078e480    ; -> 0x78e480
+  003E8941  add      esp, 0xc
+  003E8944  movups   xmm0, xmmword ptr [eax]
+  003E8947  movups   xmmword ptr [ebp - 0x78], xmm0
+  003E894B  movq     xmm0, qword ptr [eax + 0x10]
+  003E8950  movq     qword ptr [ebp - 0x68], xmm0
+  003E8955  mov      byte ptr [ebp - 4], 4
+  003E8959  nop      dword ptr [eax]
+  003E8960  push     dword ptr [0x11094a50]    ;   [0x1094a50: slot_1094A50]
+  003E8966  lea      eax, [ebp - 0x78]
+  003E8969  push     eax
+  003E896A  call     0x10714af0    ; -> 0x714af0
+  003E896F  add      esp, 8
+  003E8972  test     al, al
+  003E8974  je       0x103e8a55
+  003E897A  mov      eax, dword ptr [ebp - 0x68]
+  003E897D  mov      edi, dword ptr [ebp - 0x6c]
+  003E8980  push     0
+  003E8982  push     eax
+  003E8983  mov      dword ptr [ebp - 0x30], eax
+  003E8986  call     0x104c2b20    ; -> SecureByteArray::public static byte[] op_Implicit(SecureByteArray s) { }
+  003E898B  mov      ecx, dword ptr [0x110985bc]    ;   [0x10985bc: Encrypter_TypeInfo]
+  003E8991  add      esp, 8
+  003E8994  mov      esi, eax
+  003E8996  test     byte ptr [ecx + 0xbb], 2
+  003E899D  je       0x103e89ae
+  003E899F  cmp      dword ptr [ecx + 0x74], 0
+  003E89A3  jne      0x103e89ae
+  003E89A5  push     ecx
+  003E89A6  call     0x100ad560    ; -> 0xad560
+  003E89AB  add      esp, 4
+  003E89AE  push     0
+  003E89B0  push     esi
+  003E89B1  call     0x1028bee0    ; -> Encrypter::public static void SetEncryptionKey(byte[] key) { }
+  003E89B6  add      esp, 8
+  003E89B9  mov      esi, dword ptr [ebp - 0x14]
+  003E89BC  mov      byte ptr [ebp - 4], 5
+  003E89C0  test     esi, esi
+  003E89C2  je       0x103e8c09
+  003E89C8  push     0
+  003E89CA  push     dword ptr [ebp - 0x38]
+  003E89CD  push     esi
+  003E89CE  call     0x104f4260    ; -> RecordStore::public byte[] ReadRecord(int rcId) { }
+  003E89D3  add      esp, 0xc
+  003E89D6  mov      dword ptr [ebp - 0x1c], eax
+  003E89D9  mov      dword ptr [ebp - 0x2c], eax
+  003E89DC  mov      byte ptr [ebp - 4], 4
+  003E89E0  mov      eax, dword ptr [ebp + 8]
+  003E89E3  push     0
+  003E89E5  push     edi
+  003E89E6  push     dword ptr [eax + 8]
+  003E89E9  push     dword ptr [0x1109ff5c]    ;   [0x109ff5c: STR "[ApplicationManager.ReadSystemRecord] {0}☆{1}★及做瘍趙平奈互羥蚚今木化中引仄凶﹝"]
+  003E89EF  call     0x10526620    ; -> String::public static string Format(string format, object arg0, object arg1) { }
+  003E89F4  mov      ecx, dword ptr [0x11098b14]    ;   [0x1098b14: Log_TypeInfo]
+  003E89FA  add      esp, 0x10
+  003E89FD  mov      edi, eax
+  003E89FF  test     byte ptr [ecx + 0xbb], 2
+  003E8A06  je       0x103e8a17
+  003E8A08  cmp      dword ptr [ecx + 0x74], 0
+

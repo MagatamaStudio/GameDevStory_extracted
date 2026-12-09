@@ -1,0 +1,116 @@
+00230A90  pop      esp
+00230A92  lock inc dword ptr [ebx + 0x158b1cc4]
+00230A99  nop      
+00230A9A  outsb    dx, byte ptr [esi]
+00230A9B  or       dword ptr [ecx], edx
+00230A9D  mov      al, byte ptr [edx + 0xbb]
+00230AA3  shr      al, 1
+00230AA5  and      al, 1
+00230AA7  movzx    ecx, al
+00230AAA  test     ecx, ecx
+00230AAC  je       0x10230ac8
+00230AAE  mov      edx, dword ptr [0x11096e90]
+00230AB4  cmp      dword ptr [edx + 0x74], 0
+00230AB8  jne      0x10230ac8
+00230ABA  mov      eax, dword ptr [0x11096e90]
+00230ABF  push     eax
+00230AC0  call     0x100ad560    ; [debug_check]
+00230AC5  add      esp, 4
+00230AC8  xor      ecx, ecx
+00230ACA  jne      0x10230a97
+00230ACC  mov      edx, dword ptr [0x11096e90]
+00230AD2  push     edx
+00230AD3  call     0x10003d80    ; [static_fields]
+00230AD8  add      esp, 4
+00230ADB  mov      ecx, eax
+00230ADD  call     0x10004840
+00230AE2  mov      dword ptr [ebp - 0x532c], eax
+00230AE8  mov      eax, dword ptr [ebp - 0x532c]
+00230AEE  push     eax
+00230AEF  mov      ecx, dword ptr [0x11096e90]
+00230AF5  push     ecx
+00230AF6  call     0x10003d80    ; [static_fields]
+00230AFB  add      esp, 4
+00230AFE  mov      ecx, eax
+00230B00  call     0x10004360    ; set_KikakuUpTime
+00230B05  push     4
+00230B07  mov      edx, dword ptr [0x11096e90]
+00230B0D  push     edx
+00230B0E  call     0x10003d80    ; [static_fields]
+00230B13  add      esp, 4
+00230B16  mov      ecx, eax
+00230B18  call     0x10004350    ; set_KikakuUpRizumu
+00230B1D  mov      eax, dword ptr [0x11096e90]
+00230B22  push     eax
+00230B23  call     0x10003d80    ; [static_fields]
+00230B28  add      esp, 4
+00230B2B  mov      ecx, eax
+00230B2D  call     0x10004850
+00230B32  mov      dword ptr [ebp - 0x5330], eax
+00230B38  cmp      dword ptr [ebp - 0x5330], 1
+00230B3F  je       0x10230b46
+00230B41  jmp      0x10230d25
+00230B46  mov      ecx, dword ptr [0x11096e90]
+00230B4C  mov      dl, byte ptr [ecx + 0xbb]
+00230B52  shr      dl, 1
+00230B54  and      dl, 1
+00230B57  movzx    eax, dl
+00230B5A  test     eax, eax
+00230B5C  je       0x10230b79
+00230B5E  mov      ecx, dword ptr [0x11096e90]
+00230B64  cmp      dword ptr [ecx + 0x74], 0
+00230B68  jne      0x10230b79
+00230B6A  mov      edx, dword ptr [0x11096e90]
+00230B70  push     edx
+00230B71  call     0x100ad560    ; [debug_check]
+00230B76  add      esp, 4
+00230B79  xor      eax, eax
+00230B7B  jne      0x10230b46
+00230B7D  push     0
+00230B7F  mov      ecx, dword ptr [0x11096e90]
+00230B85  push     ecx
+00230B86  call     0x10003d80    ; [static_fields]
+00230B8B  add      esp, 4
+00230B8E  mov      ecx, eax
+00230B90  call     0x10004d30
+00230B95  push     0x28
+00230B97  mov      edx, dword ptr [0x11096e90]
+00230B9D  push     edx
+00230B9E  call     0x10003d80    ; [static_fields]
+00230BA3  add      esp, 4
+00230BA6  mov      ecx, eax
+00230BA8  call     0x10004d40
+00230BAD  mov      eax, dword ptr [0x11096e90]
+00230BB2  push     eax
+00230BB3  call     0x10003d80    ; [static_fields]
+00230BB8  add      esp, 4
+00230BBB  mov      ecx, eax
+00230BBD  call     0x10003740    ; get_ParaName
+00230BC2  mov      dword ptr [ebp - 0x14fc], eax
+00230BC8  mov      ecx, dword ptr [0x11096e90]
+00230BCE  push     ecx
+00230BCF  call     0x10003d80    ; [static_fields]
+00230BD4  add      esp, 4
+00230BD7  mov      ecx, eax
+00230BD9  call     0x100024e0
+00230BDE  mov      dword ptr [ebp - 0x5334], eax
+00230BE4  mov      edx, dword ptr [ebp - 0x14fc]
+00230BEA  push     edx
+00230BEB  call     0x10002340    ; [nullchk]
+00230BF0  add      esp, 4
+00230BF3  mov      eax, dword ptr [ebp - 0x5334]
+00230BF9  mov      dword ptr [ebp - 0x5338], eax
+00230BFF  mov      ecx, dword ptr [ebp - 0x5338]
+00230C05  push     ecx
+00230C06  mov      ecx, dword ptr [ebp - 0x14fc]
+00230C0C  call     0x100021c0    ; [get]
+00230C11  mov      dword ptr [ebp - 0x5348], eax
+00230C17  mov      edx, dword ptr [0x11096e90]
+00230C1D  push     edx
+00230C1E  call     0x10003d80    ; [static_fields]
+00230C23  add      esp, 4
+00230C26  mov      ecx, eax
+00230C28  call     0x10004840
+00230C2D  mov      dword ptr [ebp - 0x533c], eax
+00230C33  mov      eax, dword ptr [ebp - 0x533c]
+00230C39  mov      dword ptr [ebp - 0x5340], eax

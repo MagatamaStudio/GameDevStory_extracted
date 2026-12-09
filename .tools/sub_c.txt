@@ -1,0 +1,138 @@
+0023C700  rol      dword ptr [ebp - 0x5ee58b2e], 1
+0023C706  nop      
+0023C707  outsb    dx, byte ptr [esi]
+0023C708  or       dword ptr [ecx], edx
+0023C70A  cmp      dword ptr [eax + 0x74], 0
+0023C70E  jne      0x1023c71f
+0023C710  mov      ecx, dword ptr [0x11096e90]
+0023C716  push     ecx
+0023C717  call     0x100ad560    ; [debug_check]
+0023C71C  add      esp, 4
+0023C71F  xor      edx, edx
+0023C721  jne      0x1023c6ee
+0023C723  mov      eax, dword ptr [0x11096e90]
+0023C728  push     eax
+0023C729  call     0x10003d80
+0023C72E  add      esp, 4
+0023C731  mov      ecx, eax
+0023C733  call     0x10003c90    ; get_ZyuchuHousyu
+0023C738  mov      dword ptr [ebp - 0x195c], eax
+0023C73E  mov      ecx, dword ptr [0x11096e90]
+0023C744  push     ecx
+0023C745  call     0x10003d80
+0023C74A  add      esp, 4
+0023C74D  mov      ecx, eax
+0023C74F  call     0x10003390    ; get_KikakuZyuchu
+0023C754  mov      dword ptr [ebp - 0x5dd4], eax
+0023C75A  mov      edx, dword ptr [ebp - 0x195c]
+0023C760  push     edx
+0023C761  call     0x10002340    ; [nullchk]
+0023C766  add      esp, 4
+0023C769  mov      eax, dword ptr [ebp - 0x5dd4]
+0023C76F  mov      dword ptr [ebp - 0x5dd8], eax
+0023C775  mov      ecx, dword ptr [ebp - 0x5dd8]
+0023C77B  push     ecx
+0023C77C  mov      ecx, dword ptr [ebp - 0x195c]
+0023C782  call     0x100021c0    ; [get]
+0023C787  mov      dword ptr [ebp - 0x5ddc], eax
+0023C78D  mov      edx, dword ptr [ebp - 0x1960]
+0023C793  push     edx
+0023C794  call     0x10002340    ; [nullchk]
+0023C799  add      esp, 4
+0023C79C  push     0
+0023C79E  push     1
+0023C7A0  mov      eax, dword ptr [ebp - 0x5ddc]
+0023C7A6  cdq      
+0023C7A7  push     edx
+0023C7A8  push     eax
+0023C7A9  mov      eax, dword ptr [ebp - 0x1960]
+0023C7AF  push     eax
+0023C7B0  call     0x1013ddc0    ; GameForm::public void Calcu(long TMoney, int TMode) { }
+0023C7B5  add      esp, 0x14
+0023C7B8  mov      ecx, dword ptr [0x11096e90]
+0023C7BE  push     ecx
+0023C7BF  call     0x10003d80
+0023C7C4  add      esp, 4
+0023C7C7  mov      ecx, eax
+0023C7C9  call     0x10003c80    ; get_ZyuchuEnabled
+0023C7CE  mov      dword ptr [ebp - 0x1964], eax
+0023C7D4  mov      edx, dword ptr [0x11096e90]
+0023C7DA  push     edx
+0023C7DB  call     0x10003d80
+0023C7E0  add      esp, 4
+0023C7E3  mov      ecx, eax
+0023C7E5  call     0x10003390    ; get_KikakuZyuchu
+0023C7EA  mov      dword ptr [ebp - 0x5de0], eax
+0023C7F0  mov      eax, dword ptr [ebp - 0x1964]
+0023C7F6  push     eax
+0023C7F7  call     0x10002340    ; [nullchk]
+0023C7FC  add      esp, 4
+0023C7FF  push     0
+0023C801  mov      ecx, dword ptr [ebp - 0x5de0]
+0023C807  push     ecx
+0023C808  mov      ecx, dword ptr [ebp - 0x1964]
+0023C80E  call     0x10002380    ; [set]
+0023C813  push     0
+0023C815  mov      edx, dword ptr [0x11096e90]
+0023C81B  push     edx
+0023C81C  call     0x10003d80
+0023C821  add      esp, 4
+0023C824  mov      ecx, eax
+0023C826  call     0x10004310    ; set_KikakuSigotoNow
+0023C82B  push     0
+0023C82D  mov      eax, dword ptr [0x11096e90]
+0023C832  push     eax
+0023C833  call     0x10003d80
+0023C838  add      esp, 4
+0023C83B  mov      ecx, eax
+0023C83D  call     0x100042a0    ; set_KikakuMode
+0023C842  mov      ecx, dword ptr [0x11096e90]
+0023C848  push     ecx
+0023C849  call     0x10003d80
+0023C84E  add      esp, 4
+0023C851  mov      ecx, eax
+0023C853  call     0x10002f60    ; get_InfoMode
+0023C858  mov      dword ptr [ebp - 0x1968], eax
+0023C85E  mov      edx, dword ptr [0x11096e90]
+0023C864  push     edx
+0023C865  call     0x10003d80
+0023C86A  add      esp, 4
+0023C86D  mov      ecx, eax
+0023C86F  call     0x10002f30    ; get_InfoIndex
+0023C874  mov      dword ptr [ebp - 0x5de4], eax
+0023C87A  mov      eax, dword ptr [ebp - 0x1968]
+0023C880  push     eax
+0023C881  call     0x10002340    ; [nullchk]
+0023C886  add      esp, 4
+0023C889  mov      ecx, dword ptr [ebp - 0x5de4]
+0023C88F  mov      dword ptr [ebp - 0x5de8], ecx
+0023C895  mov      edx, dword ptr [ebp - 0x5de8]
+0023C89B  push     edx
+0023C89C  mov      ecx, dword ptr [ebp - 0x1968]
+0023C8A2  call     0x100021c0    ; [get]
+0023C8A7  mov      dword ptr [ebp - 0x5dec], eax
+0023C8AD  cmp      dword ptr [ebp - 0x5dec], 0
+0023C8B4  je       0x1023c8b8
+0023C8B6  jmp      0x1023c904
+0023C8B8  mov      eax, dword ptr [0x11096e90]
+0023C8BD  mov      cl, byte ptr [eax + 0xbb]
+0023C8C3  shr      cl, 1
+0023C8C5  and      cl, 1
+0023C8C8  movzx    edx, cl
+0023C8CB  test     edx, edx
+0023C8CD  je       0x1023c8e9
+0023C8CF  mov      eax, dword ptr [0x11096e90]
+0023C8D4  cmp      dword ptr [eax + 0x74], 0
+0023C8D8  jne      0x1023c8e9
+0023C8DA  mov      ecx, dword ptr [0x11096e90]
+0023C8E0  push     ecx
+0023C8E1  call     0x100ad560    ; [debug_check]
+0023C8E6  add      esp, 4
+0023C8E9  xor      edx, edx
+0023C8EB  jne      0x1023c8b8
+0023C8ED  push     0
+0023C8EF  mov      eax, dword ptr [0x11096e90]
+0023C8F4  push     eax
+0023C8F5  call     0x10003d80
+0023C8FA  add      esp, 4
+0023C8FD  mov      ecx, eax

@@ -1,0 +1,98 @@
+0023AAFE  xchg     edx, eax
+0023AAFF  fdiv     st(7), st(0)
+0023AB01  add      esp, 4
+0023AB04  mov      ecx, eax
+0023AB06  call     0x10003b00    ; get_TimeDay
+0023AB0B  mov      dword ptr [ebp - 0x5c14], eax
+0023AB11  mov      edx, dword ptr [ebp - 0x5c14]
+0023AB17  push     edx
+0023AB18  mov      eax, dword ptr [0x11096e90]
+0023AB1D  push     eax
+0023AB1E  call     0x10003d80    ; [static_fields]
+0023AB23  add      esp, 4
+0023AB26  mov      ecx, eax
+0023AB28  call     0x10004320    ; set_KikakuStartDay
+0023AB2D  mov      ecx, dword ptr [0x11096e90]
+0023AB33  push     ecx
+0023AB34  call     0x10003d80    ; [static_fields]
+0023AB39  add      esp, 4
+0023AB3C  mov      ecx, eax
+0023AB3E  call     0x10003100    ; get_KaishaProjectMax
+0023AB43  mov      dword ptr [ebp - 0x5c18], eax
+0023AB49  mov      edx, dword ptr [ebp - 0x5c18]
+0023AB4F  push     edx
+0023AB50  mov      eax, dword ptr [0x11096e90]
+0023AB55  push     eax
+0023AB56  call     0x10003d80    ; [static_fields]
+0023AB5B  add      esp, 4
+0023AB5E  mov      ecx, eax
+0023AB60  call     0x100042c0    ; set_KikakuProject
+0023AB65  mov      ecx, dword ptr [0x11096e90]
+0023AB6B  push     ecx
+0023AB6C  call     0x10003d80    ; [static_fields]
+0023AB71  add      esp, 4
+0023AB74  mov      ecx, eax
+0023AB76  call     0x10002a00    ; get_HardDevelop
+0023AB7B  mov      dword ptr [ebp - 0x188c], eax
+0023AB81  mov      edx, dword ptr [0x11096e90]
+0023AB87  push     edx
+0023AB88  call     0x10003d80    ; [static_fields]
+0023AB8D  add      esp, 4
+0023AB90  mov      ecx, eax
+0023AB92  call     0x10003250    ; get_KikakuHard
+0023AB97  mov      dword ptr [ebp - 0x5c1c], eax
+0023AB9D  mov      eax, dword ptr [ebp - 0x188c]
+0023ABA3  push     eax
+0023ABA4  call     0x10002340    ; [nullchk]
+0023ABA9  add      esp, 4
+0023ABAC  mov      ecx, dword ptr [ebp - 0x5c1c]
+0023ABB2  push     ecx
+0023ABB3  mov      ecx, dword ptr [ebp - 0x188c]
+0023ABB9  call     0x10002160    ; [elemaddr]
+0023ABBE  mov      dword ptr [ebp - 0x1890], eax
+0023ABC4  mov      edx, dword ptr [ebp - 0x1890]
+0023ABCA  mov      eax, dword ptr [edx]
+0023ABCC  mov      dword ptr [ebp - 0x5c20], eax
+0023ABD2  push     1
+0023ABD4  mov      ecx, dword ptr [ebp - 0x5c20]
+0023ABDA  push     ecx
+0023ABDB  call     0x10002000    ; [add]
+0023ABE0  add      esp, 8
+0023ABE3  mov      edx, dword ptr [ebp - 0x1890]
+0023ABE9  mov      dword ptr [edx], eax
+0023ABEB  mov      eax, dword ptr [0x11096e90]
+0023ABF0  push     eax
+0023ABF1  call     0x10003d80    ; [static_fields]
+0023ABF6  add      esp, 4
+0023ABF9  mov      ecx, eax
+0023ABFB  call     0x10003bf0    ; get_ZyanruLevel
+0023AC00  mov      dword ptr [ebp - 0x1894], eax
+0023AC06  mov      ecx, dword ptr [0x11096e90]
+0023AC0C  push     ecx
+0023AC0D  call     0x10003d80    ; [static_fields]
+0023AC12  add      esp, 4
+0023AC15  mov      ecx, eax
+0023AC17  call     0x10003380    ; get_KikakuZyanru
+0023AC1C  mov      dword ptr [ebp - 0x5c24], eax
+0023AC22  mov      edx, dword ptr [ebp - 0x1894]
+0023AC28  push     edx
+0023AC29  call     0x10002340    ; [nullchk]
+0023AC2E  add      esp, 4
+0023AC31  mov      eax, dword ptr [ebp - 0x5c24]
+0023AC37  mov      dword ptr [ebp - 0x5c28], eax
+0023AC3D  mov      ecx, dword ptr [ebp - 0x5c28]
+0023AC43  push     ecx
+0023AC44  mov      ecx, dword ptr [ebp - 0x1894]
+0023AC4A  call     0x100021c0    ; [get]
+0023AC4F  mov      dword ptr [ebp - 0x5c2c], eax
+0023AC55  cmp      dword ptr [ebp - 0x5c2c], 0xa
+0023AC5C  jl       0x1023ac63
+0023AC5E  jmp      0x1023acf7
+0023AC63  mov      edx, dword ptr [0x11096e90]
+0023AC69  mov      al, byte ptr [edx + 0xbb]
+0023AC6F  shr      al, 1
+0023AC71  and      al, 1
+0023AC73  movzx    ecx, al
+0023AC76  test     ecx, ecx
+0023AC78  je       0x1023ac94
+0023AC7A  mov      edx, dword ptr [0x11096e90]

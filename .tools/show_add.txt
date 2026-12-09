@@ -1,0 +1,42 @@
+===== AddSyain (66) params=27
+  TPoint=0 | TSyurui=0 | TName='社長太郎' | TMiniName='社長' | TFaceG=2 | TBodyG=0 | TBosyuP=0 | TKyuryo=0 | TKeiyaku=0 | TSpeed=50 | TTaikyu=80 | TPara0=0 | TPara1=0 | TPara2=0 | TPara3=0 | TSuperMax=3 | TJobType=1 | TJobMuchP=0 | TJobLebel0=0 | TJobLebel1=0 | TJobLebel2=0 | TJobLebel3=0 | TJobLebel4=0 | TJobLebel5=0 | TJobLebel6=0 | TJobLebel7=0 | TMemo='社長'
+  TPoint=1 | TSyurui=0 | TName='井上こうぞう' | TMiniName='井上' | TFaceG=7 | TBodyG=7 | TBosyuP=0 | TKyuryo=200 | TKeiyaku=400 | TSpeed=22 | TTaikyu=8 | TPara0=3 | TPara1=20 | TPara2=5 | TPara3=11 | TSuperMax=2 | TJobType=1 | TJobMuchP=0 | TJobLebel0=0 | TJobLebel1=0 | TJobLebel2=0 | TJobLebel3=0 | TJobLebel4=0 | TJobLebel5=0 | TJobLebel6=0 | TJobLebel7=0 | TMemo='つい熱中しちゃう性格です'
+===== AddJobType (8) params=13
+  TPoint=0 | TEnabled=1 | TName='ﾌﾟﾛｸﾞﾗﾏ' | TLevel0=0 | TLevel1=15 | TLevel2=25 | TLevel3=40 | TLevel4=55 | TLevel5=200 | TPer0=120 | TPer1=100 | TPer2=70 | TPer3=60
+  TPoint=1 | TEnabled=1 | TName='ｼﾅﾘｵﾗｲﾀｰ' | TLevel0=0 | TLevel1=15 | TLevel2=20 | TLevel3=30 | TLevel4=50 | TLevel5=200 | TPer0=100 | TPer1=120 | TPer2=77 | TPer3=60
+===== AddJobLevel (32) params=4
+  T0=8 | T1=0 | T2=3 | T3=0
+  T0=9 | T1=3 | T2=0 | T3=0
+===== AddEdu (16) params=16
+  TPoint=0 | TEnabled=0 | TName='散歩' | TGraph=2 | THiyou=300 | TSuperRnd=10 | TPlus0=0 | TPMax0=30 | TPlus1=3 | TPMax1=30 | TPlus2=3 | TPMax2=30 | TPlus3=0 | TPMax3=50 | TPlus4=20 | TPMax4=50
+  TPoint=1 | TEnabled=0 | TName='読書' | TGraph=1 | THiyou=300 | TSuperRnd=6 | TPlus0=4 | TPMax0=30 | TPlus1=3 | TPMax1=50 | TPlus2=0 | TPMax2=30 | TPlus3=0 | TPMax3=50 | TPlus4=20 | TPMax4=50
+===== AddItem (8) params=7
+  TPoint=0 | TDevMode=1 | THeruka=0 | THiyou=2000 | TData=30 | TName='おもしろﾃｸﾉﾛｼﾞｰ' | TMemo='研究ﾃﾞｰﾀを消費して|おもしろさをｱｯﾌﾟ'
+  TPoint=1 | TDevMode=1 | THeruka=0 | THiyou=2000 | TData=30 | TName='独創性ﾃｸﾉﾛｼﾞｰ' | TMemo='研究ﾃﾞｰﾀを消費して|独創性をｱｯﾌﾟする'
+===== AddSenden (12) params=7
+  TPoint=0 | TEnabled=0 | TName='雑誌に広告' | THiyou=300 | TBonusUpPer=5 | TKikakuTimeiUp=6 | TKikakuTimeiMax=20
+  TPoint=1 | TEnabled=0 | TName='ネット広告' | THiyou=500 | TBonusUpPer=5 | TKikakuTimeiUp=6 | TKikakuTimeiMax=25
+===== AddAnken (16) params=15
+  TPoint=0 | TName='ゲーム漫画執筆' | THousyu=800 | TData=15 | TSimekiri=10 | TNokoriDay=5 | TNextDay=48 | TFace=17 | TBody=9 | TPara0=8 | TPara1=0 | TPara2=18 | TPara3=0 | TOffice=0 | TMemo='\u3000パッケージゲームのオマケに付ける漫画を描ける会社を探しています。'
+  TPoint=1 | TName='着信メロディ' | THousyu=1000 | TData=10 | TSimekiri=11 | TNokoriDay=5 | TNextDay=20 | TFace=22 | TBody=6 | TPara0=0 | TPara1=0 | TPara2=0 | TPara3=30 | TOffice=0 | TMemo='\u3000携帯向け音楽サイトに提供する作品をお願いします。有名曲の耳コピがメインです。'
+===== AddGaichu (18) params=7
+  TPoint=0 | TNinki=50 | TName='ｹﾞｰﾑ好き' | THiyou=100 | TKitai=2 | TTimeido=0 | TMemo='専門学校を卒業したての新人'
+  TPoint=1 | TNinki=50 | TName='ﾌﾟﾗﾝﾅｰ' | THiyou=1000 | TKitai=2 | TTimeido=6 | TMemo='関わったｹﾞｰﾑはあまり売れてない'
+===== AddBosyu (6) params=5
+  TEnabled=1 | TName='知り合い経由' | THiyou=500 | TDay=1 | TMemo='社員の紹介で確かな人材を'
+  TEnabled=1 | TName='雑誌で募集' | THiyou=1200 | TDay=2 | TMemo='知識豊富な人材が集まる'
+===== AddHousin (5) params=3
+  TName='通常開発' | THiyou=0 | TMemo='特に何も指示しません|通常の開発方針です'
+  TName='速度優先 ' | THiyou=20 | TMemo='開発速度を優先します|クオリティは度外視します'
+===== AddCPU (4) params=3
+  TName='16ﾋﾞｯﾄﾁｯﾌﾟ' | THiyou=10000 | TDevPoint=50
+  TName='32ﾋﾞｯﾄﾁｯﾌﾟ' | THiyou=100000 | TDevPoint=100
+===== AddMedia (5) params=3
+  TName='カセット式' | THiyou=30000 | TDevPoint=50
+  TName='CD-ROM' | THiyou=50000 | TDevPoint=100
+===== AddKeitai (2) params=3
+  TName='据え置き型' | THiyou=60000 | TDevPoint=200
+  TName='携帯型' | THiyou=40000 | TDevPoint=100
+===== AddMaker (7) params=3
+  TPoint=0 | TEnabled=1 | TName='不特定'
+  TPoint=1 | TEnabled=1 | TName='雨天堂'

@@ -1,0 +1,17 @@
+﻿site,TPoint,TName,TName_en,THousyu,TData,TSimekiri,TNokoriDay,TNextDay,TFace,TBody,TPara0,TPara1,TPara2,TPara3,TOffice,TMemo,TMemo_en
+0x1b48a2,0,ゲーム漫画執筆,Game Comic,800,15,10,5,48,17,9,8,0,18,0,0,　パッケージゲームのオマケに付ける漫画を描ける会社を探しています。,We're looking for a company to design a comic book to include with one of our games.
+0x1b48e8,1,着信メロディ,Ringtones,1000,10,11,5,20,22,6,0,0,0,30,0,　携帯向け音楽サイトに提供する作品をお願いします。有名曲の耳コピがメインです。,We need ringtones for a mobile music site. We need you to create ringtones of famous songs.
+0x1b492e,2,ゲームシナリオ,Game Scenario,2000,20,10,5,20,2,0,25,30,0,0,0,　弊社で開発予定のゲームのシナリオ部分を担当してくれる会社を探しています。,We're looking for a company to come up with a scenario for our upcoming game.
+0x1b4974,3,町内会のﾏｽｺｯﾄ,Town Mascots,1000,15,11,5,20,6,18,5,0,35,0,0,　全国の自治体から注文を受けてマスコットキャラクターを製作しています。,We need mascots designed for local governments around the country.
+0x1b49ba,4,キャラデザイン,Character Design,1500,20,10,5,20,18,22,0,15,30,0,0,　ゲームに使用する独創的なキャラクターのデザインを全体的にお願いします。,We need some creative character designs for a video game.
+0x1b4a00,5,アニメの効果音,SFX for Cartoon,1200,10,11,5,20,12,13,0,5,0,30,0,　子供向けのアニメ番組を制作しています。変身シーンに最適な効果音をお願いします。,We need a special sound effect for when the heroes transform in our animated show.
+0x1b4a46,6,ﾊﾟﾁﾝｺのﾑｰﾋﾞｰ,Pinball Movie,2000,10,10,5,20,11,2,0,0,30,20,0,　アイドルが出演するパチンコを制作中です。大当たり中に流れる映像を作って下さい。,We need some video for a new pinball machine. It will play for the maximum bonus.
+0x1b4a8c,7,映画の3Dﾑｰﾋﾞｰ,Movie CGI,4000,15,10,5,20,0,4,0,0,50,20,1,　幕末の日本を舞台にした映画を製作中です。決闘シーンのムービーをお願いします。,"We're shooting a movie set in the middle ages, and we need CGI for the final battle."
+0x1b4ad2,8,ツール開発,Tool Development,2000,35,9,5,20,4,9,20,20,0,0,1,　ゲームの開発に必要なツールの開発をお願いします。,We would like you to make some software tools for creating video games.
+0x1b4b18,9,ﾐﾆｹﾞｰﾑの下請け,Mini-Games,3500,10,6,5,20,2,8,30,20,0,0,1,　簡単なミニゲームなんですけど短期間でいっぱい作れる方を探しています。,We need someone who can create many simple mini-games in a short amount of time.
+0x1b4b5e,10,ﾃｰﾏｿﾝｸﾞ作曲,Theme Song,1800,26,10,5,20,17,11,0,10,0,40,1,　子供向けテレビアニメのテーマ曲をお願いします。ヒーローが悪者を倒していく内容です。,We need a theme song for an animated children's show with the hero defeating the villains.
+0x1b4ba4,11,ｹﾞｰﾑｴﾝｼﾞﾝ制作,Game Engine,5000,35,8,5,20,4,9,0,50,0,40,1,　ゲームのエンジン部分の開発をお願いします。高度な技術が必要と思います。,We need you to create a game engine. This requires some very high level skills.
+0x1b4bea,12,映画音楽,Movie Music,2500,30,12,5,20,17,7,0,0,0,80,2,　現在撮影中の映画音楽の制作です。かなり音楽が得意なスタジオじゃないと難しいと思います。,We need a score for a movie that is in production. You need to be very skilled at music.
+0x1b4c30,13,ｹﾞｰﾑｿﾌﾄの移植,Game Port,2500,40,13,5,20,6,10,70,0,70,0,2,　既に出来てるゲームを他のハードに移植してください。〆切は長めです。,We need an existing game ported over to a new console. The deadline isn't too strict.
+0x1b4c76,14,海外ｹﾞｰﾑの翻訳,Game Translation,6000,40,8,5,20,3,6,60,80,0,0,2,　外国の高性能ゲームソフトを移植できる技術力の高い会社に任せたいです。,We need a company with the technical skill to translate a sophisticated foreign game.
+0x1b4cbc,15,ｹﾞｰﾑ機の分析,Console Analysis,8500,60,8,5,20,6,0,100,100,0,0,2,　ゲーム機の性能を最大限に発揮するための分析作業をお願いします。,We want our game console analyzed in order to make the most of its capabilities.

@@ -1,0 +1,540 @@
+Assembly-CSharp.dll		AppPluginPartial
+Assembly-CSharp.dll		Lib
+Assembly-CSharp.dll	BuildInfos	BuildInfo
+Assembly-CSharp.dll	analytics	AnalyticsTracker
+Assembly-CSharp.dll	cfg	MyConfig
+Assembly-CSharp.dll	data	AchievementData
+Assembly-CSharp.dll	data	BaseData
+Assembly-CSharp.dll	data	BonusData
+Assembly-CSharp.dll	data	EventMessageData
+Assembly-CSharp.dll	data	LeaderboardData
+Assembly-CSharp.dll	data	MissionData
+Assembly-CSharp.dll	form	BananaForm
+Assembly-CSharp.dll	form	BootForm
+Assembly-CSharp.dll	form	FormManager
+Assembly-CSharp.dll	form	GameForm
+Assembly-CSharp.dll	form	MyFormBase
+Assembly-CSharp.dll	form	RankForm
+Assembly-CSharp.dll	form	SpForm
+Assembly-CSharp.dll	form	SubForm
+Assembly-CSharp.dll	form	TitleForm
+Assembly-CSharp.dll	kairoland.system.form	LoginForm
+Assembly-CSharp.dll	kairoland.system.form	NewsForm
+Assembly-CSharp.dll	kairoland.system.form	RankingForm
+Assembly-CSharp.dll	main	Anim
+Assembly-CSharp.dll	main	AppData
+Assembly-CSharp.dll	main	Main
+Assembly-CSharp.dll	main	NetSystem
+Assembly-CSharp.dll	native	AppPlugin
+Assembly-CSharp.dll	panel	MainPanel
+Assembly-CSharp.dll	surface	GamePad
+Assembly-CSharp.dll	surface	GameView
+Assembly-CSharp.dll	surface	SurfaceManager
+Assembly-CSharp.dll	surface	TouchEffect
+Assembly-CSharp.dll	surface	TouchEffectManager
+Assembly-CSharp.dll	system	KairoAccountConnect
+Assembly-CSharp.dll	system	KairoService
+Assembly-CSharp.dll	system	KairoText
+Assembly-CSharp.dll	system.billing	MyBilling
+Assembly-CSharp.dll	system.billing.ui	ApplyTask
+Assembly-CSharp.dll	system.billing.ui	BillingItem
+Assembly-CSharp.dll	system.billing.ui	BillingManager
+Assembly-CSharp.dll	system.billing.ui	PurchaseLogView
+Assembly-CSharp.dll	system.billing.ui	PurchaseRecord
+Assembly-CSharp.dll	system.billing.ui	Receipt
+Assembly-CSharp.dll	system.billing.ui	StoreBase
+Assembly-CSharp.dll	system.billing.util	IabHelper
+Assembly-CSharp.dll	system.billing.util	Inventory
+Assembly-CSharp.dll	system.billing.util	Json
+Assembly-CSharp.dll	system.billing.util	Purchase
+Assembly-CSharp.dll	system.billing.util	SkuDetails
+Assembly-CSharp.dll	system.form	BillingForm
+Assembly-CSharp.dll	system.form	ConnectForm
+Assembly-CSharp.dll	system.form	FriendForm
+Assembly-CSharp.dll	system.form	HttpForm
+Assembly-CSharp.dll	system.form	InstallForm
+Assembly-CSharp.dll	system.form	KeyboardForm
+Assembly-CSharp.dll	system.form	LanguageForm
+Assembly-CSharp.dll	system.form	LineupForm
+Assembly-CSharp.dll	system.form	MatchForm
+Assembly-CSharp.dll	system.form	MigrationForm
+Assembly-CSharp.dll	system.form	RestoreForm
+Assembly-CSharp.dll	system.form	TapjoyForm
+Assembly-CSharp.dll	system.friend	MyFriend
+Assembly-CSharp.dll	system.friend.ui	Friend
+Assembly-CSharp.dll	system.friend.ui	FriendData
+Assembly-CSharp.dll	system.friend.ui	FriendPlayTimeData
+Assembly-CSharp.dll	system.install	MyInstall
+Assembly-CSharp.dll	system.install.ui	BonusItem
+Assembly-CSharp.dll	system.install.ui	IbHelper
+Assembly-CSharp.dll	system.install.ui	IbResult
+Assembly-CSharp.dll	system.install.ui	InstallManager
+Assembly-CSharp.dll	system.lineup	MyLineup
+Assembly-CSharp.dll	system.migration	MyMigration
+Assembly-CSharp.dll	system.migration.ui	Migration
+Assembly-CSharp.dll	system.notification	MyNotify
+Assembly-CSharp.dll	system.panel	InputPanel
+Assembly-CSharp.dll	system.surface	GameBanner
+Assembly-CSharp.dll	system.tapjoy	MyTapjoy
+Assembly-CSharp.dll	system.tapjoy.ui	Tapjoy
+KairoLibrary.dll		SteamManager
+KairoLibrary.dll	kairo.unity.component	MonoComponent
+KairoLibrary.dll	kairo.unity.graphics	Blur
+KairoLibrary.dll	kairo.unity.graphics	Offscreen
+KairoLibrary.dll	kairo.unity.mono	InterfaceBase`1
+KairoLibrary.dll	kairo.unity.ui	IApplication
+Purchasing.Common.dll		AssemblyInfo
+Purchasing.Common.dll		INativeStore
+Purchasing.Common.dll		MiniJSON
+Purchasing.Common.dll	UnityEngine.Purchasing	VersionCheck
+Unity.Analytics.DataPrivacy.dll		AssemblyInfo
+Unity.Analytics.DataPrivacy.dll	UnityEngine.Analytics	DataPrivacy
+Unity.Analytics.DataPrivacy.dll	UnityEngine.Analytics	DataPrivacyButton
+UnityEngine.Advertisements.dll		AssemblyInfo
+UnityEngine.Advertisements.dll		BannerPosition
+UnityEngine.Advertisements.dll		IBanner
+UnityEngine.Advertisements.dll		INativeBanner
+UnityEngine.Advertisements.dll		INativePlatform
+UnityEngine.Advertisements.dll		IPlatform
+UnityEngine.Advertisements.dll		IPurchase
+UnityEngine.Advertisements.dll		IPurchasingEventSender
+UnityEngine.Advertisements.dll		IUnityAdsInitializationListener
+UnityEngine.Advertisements.dll		IUnityAdsListener
+UnityEngine.Advertisements.dll		IUnityAdsLoadListener
+UnityEngine.Advertisements.dll		IUnityAdsShowListener
+UnityEngine.Advertisements.dll		IUnityLifecycleManager
+UnityEngine.Advertisements.dll		MiniJSON
+UnityEngine.Advertisements.dll		PlacementState
+UnityEngine.Advertisements.dll		ShowResult
+UnityEngine.Advertisements.dll		UnityAdsCompletionState
+UnityEngine.Advertisements.dll		UnityAdsInitializationError
+UnityEngine.Advertisements.dll		UnityAdsLoadError
+UnityEngine.Advertisements.dll		UnityAdsShowCompletionState
+UnityEngine.Advertisements.dll		UnityAdsShowError
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	Advertisement
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	AndroidInitializationListener
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	AndroidLoadListener
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	AndroidShowListener
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	Banner
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	BannerLoadOptions
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	BannerOptions
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	Configuration
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	IosShowListener
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	MetaData
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	Placeholder
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements	ShowOptions
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Events	FinishEventArgs
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Events	StartEventArgs
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform	Platform
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.Android	AndroidBanner
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.Android	AndroidPlatform
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.Android	BannerBundle
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.Editor	BannerPlaceholder
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.Editor	EditorBanner
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.Editor	EditorPlatform
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.Unsupported	UnsupportedBanner
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.Unsupported	UnsupportedPlatform
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.iOS	IosBanner
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.iOS	IosInitializationListener
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.iOS	IosLoadListener
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.iOS	IosNativeObject
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Platform.iOS	IosPlatform
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Purchasing	Purchase
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Purchasing	Purchasing
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Purchasing	PurchasingPlatform
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Utilities	ApplicationQuit
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Utilities	Color
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Utilities	CoroutineExecutor
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Utilities	EnumUtilities
+UnityEngine.Advertisements.dll	UnityEngine.Advertisements.Utilities	UnityLifecycleManager
+UnityEngine.IMGUIModule.dll	UnityEngine	GUISkin
+UnityEngine.Monetization.dll		AssemblyInfo
+UnityEngine.Monetization.dll		IMonetizationPlatform
+UnityEngine.Monetization.dll		INativePromoAdapter
+UnityEngine.Monetization.dll		IPlacementContentOperations
+UnityEngine.Monetization.dll		IPurchasingAdapter
+UnityEngine.Monetization.dll		MiniJSON
+UnityEngine.Monetization.dll		MonetizationPlatform
+UnityEngine.Monetization.dll		PlacementContentState
+UnityEngine.Monetization.dll		PlacementContentType
+UnityEngine.Monetization.dll		Product
+UnityEngine.Monetization.dll		PromoMetadata
+UnityEngine.Monetization.dll		PurchasingAdapterCallbacks
+UnityEngine.Monetization.dll		Store
+UnityEngine.Monetization.dll		TransactionError
+UnityEngine.Monetization.dll	UnityEngine.Monetization	Analytics
+UnityEngine.Monetization.dll	UnityEngine.Monetization	AndroidAnalytics
+UnityEngine.Monetization.dll	UnityEngine.Monetization	AndroidJavaObjectExtensions
+UnityEngine.Monetization.dll	UnityEngine.Monetization	AndroidNativePromoAdapter
+UnityEngine.Monetization.dll	UnityEngine.Monetization	AndroidPlacementContentOperations
+UnityEngine.Monetization.dll	UnityEngine.Monetization	Configuration
+UnityEngine.Monetization.dll	UnityEngine.Monetization	Creator
+UnityEngine.Monetization.dll	UnityEngine.Monetization	EditorNativePromoAdapter
+UnityEngine.Monetization.dll	UnityEngine.Monetization	EditorPlacementContentOperations
+UnityEngine.Monetization.dll	UnityEngine.Monetization	IosAnalytics
+UnityEngine.Monetization.dll	UnityEngine.Monetization	IosNativePromoAdapter
+UnityEngine.Monetization.dll	UnityEngine.Monetization	IosPlacementContentOperations
+UnityEngine.Monetization.dll	UnityEngine.Monetization	JavaEnumUtilities
+UnityEngine.Monetization.dll	UnityEngine.Monetization	JavaMapUtilities
+UnityEngine.Monetization.dll	UnityEngine.Monetization	MetaData
+UnityEngine.Monetization.dll	UnityEngine.Monetization	Monetization
+UnityEngine.Monetization.dll	UnityEngine.Monetization	Placeholder
+UnityEngine.Monetization.dll	UnityEngine.Monetization	PlacementContent
+UnityEngine.Monetization.dll	UnityEngine.Monetization	PlacementContentReadyEventArgs
+UnityEngine.Monetization.dll	UnityEngine.Monetization	PlacementContentStateChangeEventArgs
+UnityEngine.Monetization.dll	UnityEngine.Monetization	UnityServicesErrorEventArgs
+UnityEngine.Monetization.dll	UnityEngine.Monetization	UnsupportedPlatform
+UnityEngine.Purchasing.AppleCore.dll		AssemblyInfo
+UnityEngine.Purchasing.AppleCore.dll		INativeAppleStore
+UnityEngine.Purchasing.AppleMacosStub.dll		AssemblyInfo
+UnityEngine.Purchasing.AppleMacosStub.dll	UnityEngine.Purchasing	OSXStoreBindings
+UnityEngine.Purchasing.AppleStub.dll		AssemblyInfo
+UnityEngine.Purchasing.AppleStub.dll	UnityEngine.Purchasing	iOSStoreBindings
+UnityEngine.Purchasing.Codeless.dll		AssemblyInfo
+UnityEngine.Purchasing.Codeless.dll		ComboBox
+UnityEngine.Purchasing.Codeless.dll	UnityEngine.Purchasing	CodelessIAPStoreListener
+UnityEngine.Purchasing.Codeless.dll	UnityEngine.Purchasing	IAPButton
+UnityEngine.Purchasing.Codeless.dll	UnityEngine.Purchasing	IAPConfigurationHelper
+UnityEngine.Purchasing.Codeless.dll	UnityEngine.Purchasing	IAPListener
+UnityEngine.Purchasing.SecurityCore.dll		AssemblyInfo
+UnityEngine.Purchasing.SecurityCore.dll		IPurchaseReceipt
+UnityEngine.Purchasing.SecurityCore.dll	UnityEngine.Purchasing.Security	AppleReceipt
+UnityEngine.Purchasing.SecurityCore.dll	UnityEngine.Purchasing.Security	IAPSecurityException
+UnityEngine.Purchasing.SecurityStub.dll		AssemblyInfo
+UnityEngine.Purchasing.SecurityStub.dll	UnityEngine.Purchasing.Security	AppleValidator
+UnityEngine.Purchasing.SecurityStub.dll	UnityEngine.Purchasing.Security	CrossPlatformValidator
+UnityEngine.Purchasing.SecurityStub.dll	UnityEngine.Purchasing.Security	GooglePlayReceipt
+UnityEngine.Purchasing.SecurityStub.dll	UnityEngine.Purchasing.Security	Obfuscator
+UnityEngine.Purchasing.Stores.dll		AndroidStore
+UnityEngine.Purchasing.Stores.dll		AppStore
+UnityEngine.Purchasing.Stores.dll		AssemblyInfo
+UnityEngine.Purchasing.Stores.dll		EventDestType
+UnityEngine.Purchasing.Stores.dll		FakeAmazon
+UnityEngine.Purchasing.Stores.dll		FakeAppleConfiguration
+UnityEngine.Purchasing.Stores.dll		IAmazonConfiguration
+UnityEngine.Purchasing.Stores.dll		IAmazonExtensions
+UnityEngine.Purchasing.Stores.dll		IAndroidJavaObjectWrapper
+UnityEngine.Purchasing.Stores.dll		IAndroidStoreSelection
+UnityEngine.Purchasing.Stores.dll		IAppleConfiguration
+UnityEngine.Purchasing.Stores.dll		IAppleExtensions
+UnityEngine.Purchasing.Stores.dll		IAsyncWebUtil
+UnityEngine.Purchasing.Stores.dll		IBillingClientStateListener
+UnityEngine.Purchasing.Stores.dll		IFakeExtensions
+UnityEngine.Purchasing.Stores.dll		IGoogleBillingClient
+UnityEngine.Purchasing.Stores.dll		IGoogleCachedQuerySkuDetailsService
+UnityEngine.Purchasing.Stores.dll		IGoogleFetchPurchases
+UnityEngine.Purchasing.Stores.dll		IGoogleFinishTransactionService
+UnityEngine.Purchasing.Stores.dll		IGoogleLastKnownProductService
+UnityEngine.Purchasing.Stores.dll		IGooglePlayConfiguration
+UnityEngine.Purchasing.Stores.dll		IGooglePlayStoreExtensions
+UnityEngine.Purchasing.Stores.dll		IGooglePlayStoreExtensionsInternal
+UnityEngine.Purchasing.Stores.dll		IGooglePlayStoreFinishTransactionService
+UnityEngine.Purchasing.Stores.dll		IGooglePlayStorePurchaseService
+UnityEngine.Purchasing.Stores.dll		IGooglePlayStoreRetrieveProductsService
+UnityEngine.Purchasing.Stores.dll		IGooglePlayStoreService
+UnityEngine.Purchasing.Stores.dll		IGooglePriceChangeService
+UnityEngine.Purchasing.Stores.dll		IGooglePurchaseCallback
+UnityEngine.Purchasing.Stores.dll		IGooglePurchaseService
+UnityEngine.Purchasing.Stores.dll		IGooglePurchaseUpdatedListener
+UnityEngine.Purchasing.Stores.dll		IGoogleQueryPurchasesService
+UnityEngine.Purchasing.Stores.dll		IManagedStoreConfig
+UnityEngine.Purchasing.Stores.dll		IManagedStoreExtensions
+UnityEngine.Purchasing.Stores.dll		IMicrosoftConfiguration
+UnityEngine.Purchasing.Stores.dll		IMicrosoftExtensions
+UnityEngine.Purchasing.Stores.dll		INativeStoreProvider
+UnityEngine.Purchasing.Stores.dll		INativeUDPStore
+UnityEngine.Purchasing.Stores.dll		IQuerySkuDetailsService
+UnityEngine.Purchasing.Stores.dll		ISamsungAppsCallback
+UnityEngine.Purchasing.Stores.dll		ISamsungAppsConfiguration
+UnityEngine.Purchasing.Stores.dll		ISamsungAppsExtensions
+UnityEngine.Purchasing.Stores.dll		IStoreInternal
+UnityEngine.Purchasing.Stores.dll		ITransactionHistoryExtensions
+UnityEngine.Purchasing.Stores.dll		IUDPExtensions
+UnityEngine.Purchasing.Stores.dll		IUnityCallback
+UnityEngine.Purchasing.Stores.dll		IUtil
+UnityEngine.Purchasing.Stores.dll		SamsungAppsMode
+UnityEngine.Purchasing.Stores.dll		StoreSpecificPurchaseErrorCode
+UnityEngine.Purchasing.Stores.dll		UDPReflectionConsts
+UnityEngine.Purchasing.Stores.dll		UDPReflectionUtil
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	AdsIPC
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	AmazonAppStoreStoreExtensions
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	AmazonApps
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	AndroidJavaStore
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	AppleAppStore
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	AppleStoreImpl
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	AsyncWebUtil
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	BillingClientStateListener
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	CloudCatalogImpl
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	EventQueue
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FakeAppleExtensions
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FakeGooglePlayStoreConfiguration
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FakeGooglePlayStoreExtensions
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FakeManagedStoreConfig
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FakeManagedStoreExtensions
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FakeMicrosoftExtensions
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FakeSamsungAppsExtensions
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FakeStore
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FakeTransactionHistoryExtensions
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FakeUDPExtension
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	FileReference
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GetGoogleProductMetadataExtension
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GoogleAcknowledgePurchaseListener
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GoogleCachedQuerySkuDetailsService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GoogleConsumeResponseListener
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GoogleFetchPurchases
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GoogleFinishTransactionService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GoogleLastKnownProductService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePlay
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePlayConfiguration
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePlayProrationMode
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePlayPurchaseCallback
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePlayStore
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePlayStoreExtensions
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePlayStoreFinishTransactionService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePlayStorePurchaseService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePlayStoreRetrieveProductsService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePlayStoreService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePriceChangeConfirmationListener
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePriceChangeService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GoogleProductMetadata
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePurchaseService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GooglePurchaseUpdatedListener
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	GoogleQueryPurchasesService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	JSONSerializer
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	JSONStore
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	JavaBridge
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	ListExtension
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	MacAppStore
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	NativeStoreProvider
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	ProductCatalog
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	ProductDefinitionExtensions
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	ProfileData
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	Promo
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	PurchasingEvent
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	QueryHelper
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	QuerySkuDetailsService
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	SamsungApps
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	SamsungAppsJavaBridge
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	SamsungAppsStoreExtensions
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	ScriptingStoreCallback
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	ScriptingUnityCallback
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	SkuDetailsResponseListener
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	StandardPurchasingModule
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	StoreCallbackExtensionMethods
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	StoreCatalogImpl
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	StoreConfiguration
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	SubscriptionManager
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	UDP
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	UDPBindings
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	UDPImpl
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	UIFakeStore
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	UnifiedReceipt
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	UnityActivity
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	WinRTStore
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	WindowsPhone8
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing	WindowsStore
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Extension	UnityUtil
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Models	BillingClientResponseEnum
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Models	GoogleBillingClient
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Models	GoogleBillingResponseCode
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Models	GoogleBillingResult
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Models	GoogleBillingStrings
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Models	GooglePurchase
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Models	GooglePurchaseResult
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Models	GooglePurchaseStateEnum
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Models	GoogleSkuTypeEnum
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Models	ProductDescriptionQuery
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Utils	AndroidJavaObjectWrapper
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Utils	GooglePurchaseHelper
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Utils	GoogleReceiptEncoder
+UnityEngine.Purchasing.Stores.dll	UnityEngine.Purchasing.Utils	SkuDetailsConverter
+UnityEngine.Purchasing.WinRTCore.dll		AssemblyInfo.cs
+UnityEngine.Purchasing.WinRTCore.dll		IWinRT
+UnityEngine.Purchasing.WinRTCore.dll	UnityEngine.Purchasing.Default	WinProductDescription
+UnityEngine.Purchasing.WinRTStub.dll		AssemblyInfo
+UnityEngine.Purchasing.WinRTStub.dll	UnityEngine.Purchasing.Default	Factory
+UnityEngine.Purchasing.dll		AssemblyInfo
+UnityEngine.Purchasing.dll		ICatalogProvider
+UnityEngine.Purchasing.dll		IExtensionProvider
+UnityEngine.Purchasing.dll		IInternalStoreListener
+UnityEngine.Purchasing.dll		IPurchasingBinder
+UnityEngine.Purchasing.dll		IPurchasingModule
+UnityEngine.Purchasing.dll		IStore
+UnityEngine.Purchasing.dll		IStoreCallback
+UnityEngine.Purchasing.dll		IStoreConfiguration
+UnityEngine.Purchasing.dll		IStoreController
+UnityEngine.Purchasing.dll		IStoreExtension
+UnityEngine.Purchasing.dll		IStoreListener
+UnityEngine.Purchasing.dll		IUnityAnalytics
+UnityEngine.Purchasing.dll		InitializationFailureReason
+UnityEngine.Purchasing.dll		PayoutType
+UnityEngine.Purchasing.dll		ProductType
+UnityEngine.Purchasing.dll		PurchaseFailureReason
+UnityEngine.Purchasing.dll		PurchaseProcessingResult
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	AnalyticsReporter
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	ConfigurationBuilder
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	PayoutDefinition
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	Product
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	ProductCollection
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	ProductDefinition
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	ProductMetadata
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	PurchaseEventArgs
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	PurchaseFailedEventArgs
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	PurchasingFactory
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	PurchasingManager
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	SimpleCatalogProvider
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	StoreListenerProxy
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	TransactionLog
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	UnityAnalytics
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing	UnityPurchasing
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing.Extension	AbstractPurchasingModule
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing.Extension	AbstractStore
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing.Extension	ProductDescription
+UnityEngine.Purchasing.dll	UnityEngine.Purchasing.Extension	PurchaseFailureDescription
+UnityEngine.SpatialTracking.dll		AssemblyInfo
+UnityEngine.SpatialTracking.dll	UnityEngine.Experimental.XR.Interaction	BasePoseProvider
+UnityEngine.SpatialTracking.dll	UnityEngine.SpatialTracking	TrackedPoseDriver
+UnityEngine.TextCoreModule.dll	UnityEngine.TextCore	FontAsset
+UnityEngine.TextCoreModule.dll	UnityEngine.TextCore	TextGradientPreset
+UnityEngine.TextCoreModule.dll	UnityEngine.TextCore	TextSettings
+UnityEngine.TextCoreModule.dll	UnityEngine.TextCore	TextSpriteAsset
+UnityEngine.TextCoreModule.dll	UnityEngine.TextCore	TextStyleSheet
+UnityEngine.TilemapModule.dll	UnityEngine.Tilemaps	Tile
+UnityEngine.TilemapModule.dll	UnityEngine.Tilemaps	TileBase
+UnityEngine.UI.dll		AssemblyInfo
+UnityEngine.UI.dll		ColorBlock
+UnityEngine.UI.dll		CoroutineTween
+UnityEngine.UI.dll		EventHandle
+UnityEngine.UI.dll		EventInterfaces
+UnityEngine.UI.dll		EventTriggerType
+UnityEngine.UI.dll		IClipRegion
+UnityEngine.UI.dll		IGraphicEnabledDisabled
+UnityEngine.UI.dll		ILayoutElement
+UnityEngine.UI.dll		IMask
+UnityEngine.UI.dll		IMaskable
+UnityEngine.UI.dll		IMaterialModifier
+UnityEngine.UI.dll		IMeshModifier
+UnityEngine.UI.dll		IndexedSet
+UnityEngine.UI.dll		ListPool
+UnityEngine.UI.dll		MoveDirection
+UnityEngine.UI.dll		Navigation
+UnityEngine.UI.dll		ObjectPool
+UnityEngine.UI.dll		RaycastResult
+UnityEngine.UI.dll		SpriteState
+UnityEngine.UI.dll	UnityEngine.EventSystems	AxisEventData
+UnityEngine.UI.dll	UnityEngine.EventSystems	BaseEventData
+UnityEngine.UI.dll	UnityEngine.EventSystems	BaseInput
+UnityEngine.UI.dll	UnityEngine.EventSystems	BaseInputModule
+UnityEngine.UI.dll	UnityEngine.EventSystems	BaseRaycaster
+UnityEngine.UI.dll	UnityEngine.EventSystems	EventSystem
+UnityEngine.UI.dll	UnityEngine.EventSystems	EventTrigger
+UnityEngine.UI.dll	UnityEngine.EventSystems	ExecuteEvents
+UnityEngine.UI.dll	UnityEngine.EventSystems	Physics2DRaycaster
+UnityEngine.UI.dll	UnityEngine.EventSystems	PhysicsRaycaster
+UnityEngine.UI.dll	UnityEngine.EventSystems	PointerEventData
+UnityEngine.UI.dll	UnityEngine.EventSystems	PointerInputModule
+UnityEngine.UI.dll	UnityEngine.EventSystems	RaycasterManager
+UnityEngine.UI.dll	UnityEngine.EventSystems	StandaloneInputModule
+UnityEngine.UI.dll	UnityEngine.EventSystems	TouchInputModule
+UnityEngine.UI.dll	UnityEngine.EventSystems	UIBehaviour
+UnityEngine.UI.dll	UnityEngine.UI	AnimationTriggers
+UnityEngine.UI.dll	UnityEngine.UI	AspectRatioFitter
+UnityEngine.UI.dll	UnityEngine.UI	BaseMeshEffect
+UnityEngine.UI.dll	UnityEngine.UI	Button
+UnityEngine.UI.dll	UnityEngine.UI	CanvasScaler
+UnityEngine.UI.dll	UnityEngine.UI	CanvasUpdateRegistry
+UnityEngine.UI.dll	UnityEngine.UI	ClipperRegistry
+UnityEngine.UI.dll	UnityEngine.UI	Clipping
+UnityEngine.UI.dll	UnityEngine.UI	ContentSizeFitter
+UnityEngine.UI.dll	UnityEngine.UI	DefaultControls
+UnityEngine.UI.dll	UnityEngine.UI	Dropdown
+UnityEngine.UI.dll	UnityEngine.UI	FontData
+UnityEngine.UI.dll	UnityEngine.UI	FontUpdateTracker
+UnityEngine.UI.dll	UnityEngine.UI	Graphic
+UnityEngine.UI.dll	UnityEngine.UI	GraphicRaycaster
+UnityEngine.UI.dll	UnityEngine.UI	GraphicRebuildTracker
+UnityEngine.UI.dll	UnityEngine.UI	GraphicRegistry
+UnityEngine.UI.dll	UnityEngine.UI	GridLayoutGroup
+UnityEngine.UI.dll	UnityEngine.UI	HorizontalLayoutGroup
+UnityEngine.UI.dll	UnityEngine.UI	HorizontalOrVerticalLayoutGroup
+UnityEngine.UI.dll	UnityEngine.UI	Image
+UnityEngine.UI.dll	UnityEngine.UI	InputField
+UnityEngine.UI.dll	UnityEngine.UI	LayoutElement
+UnityEngine.UI.dll	UnityEngine.UI	LayoutGroup
+UnityEngine.UI.dll	UnityEngine.UI	LayoutRebuilder
+UnityEngine.UI.dll	UnityEngine.UI	LayoutUtility
+UnityEngine.UI.dll	UnityEngine.UI	Mask
+UnityEngine.UI.dll	UnityEngine.UI	MaskUtilities
+UnityEngine.UI.dll	UnityEngine.UI	MaskableGraphic
+UnityEngine.UI.dll	UnityEngine.UI	Misc
+UnityEngine.UI.dll	UnityEngine.UI	MultipleDisplayUtilities
+UnityEngine.UI.dll	UnityEngine.UI	Outline
+UnityEngine.UI.dll	UnityEngine.UI	PositionAsUV1
+UnityEngine.UI.dll	UnityEngine.UI	RawImage
+UnityEngine.UI.dll	UnityEngine.UI	RectMask2D
+UnityEngine.UI.dll	UnityEngine.UI	RectangularVertexClipper
+UnityEngine.UI.dll	UnityEngine.UI	ReflectionMethodsCache
+UnityEngine.UI.dll	UnityEngine.UI	ScrollRect
+UnityEngine.UI.dll	UnityEngine.UI	Scrollbar
+UnityEngine.UI.dll	UnityEngine.UI	Selectable
+UnityEngine.UI.dll	UnityEngine.UI	SetPropertyUtility
+UnityEngine.UI.dll	UnityEngine.UI	Shadow
+UnityEngine.UI.dll	UnityEngine.UI	Slider
+UnityEngine.UI.dll	UnityEngine.UI	StencilMaterial
+UnityEngine.UI.dll	UnityEngine.UI	Text
+UnityEngine.UI.dll	UnityEngine.UI	Toggle
+UnityEngine.UI.dll	UnityEngine.UI	ToggleGroup
+UnityEngine.UI.dll	UnityEngine.UI	VertexHelper
+UnityEngine.UI.dll	UnityEngine.UI	VerticalLayoutGroup
+UnityEngine.UIElementsModule.dll	UnityEngine.UIElements	StyleSheet
+UnityEngine.UIElementsModule.dll	UnityEngine.UIElements	TemplateAsset
+UnityEngine.UIElementsModule.dll	UnityEngine.UIElements	VectorImage
+UnityEngine.UIElementsModule.dll	UnityEngine.UIElements	VisualTreeAsset
+UnityEngine.XR.LegacyInputHelpers.dll	UnityEditor.XR.LegacyInputHelpers	CameraOffset
+UnityEngine.XR.LegacyInputHelpers.dll	UnityEngine.XR.LegacyInputHelpers	ArmModel
+UnityEngine.XR.LegacyInputHelpers.dll	UnityEngine.XR.LegacyInputHelpers	SwingArmModel
+UnityEngine.XR.LegacyInputHelpers.dll	UnityEngine.XR.LegacyInputHelpers	TransitionArmModel
+com.unity.multiplayer-hlapi.Runtime.dll		AssemblyInfo
+com.unity.multiplayer-hlapi.Runtime.dll		ChannelPacket
+com.unity.multiplayer-hlapi.Runtime.dll		CustomAttributes
+com.unity.multiplayer-hlapi.Runtime.dll		INetworkTransport
+com.unity.multiplayer-hlapi.Runtime.dll		LocalConnections
+com.unity.multiplayer-hlapi.Runtime.dll		Messages
+com.unity.multiplayer-hlapi.Runtime.dll		NetworkBuffer
+com.unity.multiplayer-hlapi.Runtime.dll		NetworkHash128
+com.unity.multiplayer-hlapi.Runtime.dll		NetworkInstanceId
+com.unity.multiplayer-hlapi.Runtime.dll		NetworkSceneId
+com.unity.multiplayer-hlapi.Runtime.dll		SyncList
+com.unity.multiplayer-hlapi.Runtime.dll		UNetwork
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	ChannelBuffer
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	ClientScene
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	ConnectionArray
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	DefaultNetworkTransport
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	DotNetCompatibility
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	LocalClient
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	LogFilter
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkAnimator
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkBehaviour
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkCRC
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkCallbacks
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkClient
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkConnection
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkDiscovery
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkIdentity
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkLobbyManager
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkLobbyPlayer
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkManager
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkManagerHUD
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkMessageHandlers
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkMigrationManager
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkProximityChecker
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkReader
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkScene
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkServer
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkServerSimple
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkStartPosition
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkTransform
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkTransformChild
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkTransformVisualizer
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	NetworkWriter
+com.unity.multiplayer-hlapi.Runtime.dll	UnityEngine.Networking	PlayerController

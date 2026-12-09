@@ -1,0 +1,1717 @@
+おはよう	Morning!
+さよなら	Bye!
+つかれた	Whew...
+よろしく	Hi!
+ねぇねぇ	Look!
+ふーん	Hmm...
+どっこいしょ	Work!
+よいしょ	Let's go!
+ふむふむ	Let's see.
+なるほど！	I see!
+いいね！	Good!
+そうか！	Of course!
+めんどくさい	Lame...
+いらっしゃいませ	Hello!
+ようこそ	Welcome!
+ひまだなあ	I'm bored!
+がんばるぞ	Fight!
+おつかれー	Goodbye!
+さいならー	Bye!
+ばいばい	Bye bye!
+失礼します	See you!
+やったー!!	Yay!
+おりゃー!!	Ha!
+しょんぼり…	Aw...
+取材です	I'm a reporter.
+お願いします	Thanks.
+どきどき	Exciting!
+わあ!!すごい!!	Wow! Amazing!
+つまらない…	Boring...
+すごいなあ	Incredible!
+まあステキ!!	Wonderful!
+うーむ	Uh...
+他に行こう	Let's go.
+おもしろい	Fun!
+感動した	Impressive!
+取材完了	Reporting complete.
+ごくろうさま	Good job.
+またよろしく	See you later.
+もうちょい	A bit more.
+あと少し	Almost.
+よくできた	Well done.
+順調だ	Nicely done.
+いいかんじ	Nice.
+あちゃー…	Yikes!
+また遊んでね!!	Play again!
+ヘルプ	Help
+自社 	Co.
+会社名	Company Name
+ゲームタイトル	Game Title
+ゲーム機	Platform
+なし	None
+発売ｹﾞｰﾑなし	No games on sale
+ピコピコ物産	Sunny Studios
+アイテム屋さん	Salesman
+秘山ひしょ子	Secretary
+自社ハード	Your Console
+ライセンス担当者	License Negotiator
+可愛さ	Cuteness
+親しみ	Approachability
+手軽さ	Simplicity
+世界観	Game World
+ﾘｱﾙさ	Realism
+ﾏﾆｱｯｸ	Niche Appeal
+斬新さ	Innovation
+作り込み	Polish
+おもしろさ	Fun
+独創性	Creativity
+ｸﾞﾗﾌｨｯｸ	Graphics
+ｻｳﾝﾄﾞ	Sound
+ﾊﾞｸﾞ	Bugs
+ﾌﾟﾛｸﾞﾗﾑ	Program
+ｼﾅﾘｵ	Scenario
+男	Male
+女	Female
+小学生	5-12
+中高生	13-18
+大学生	19-24
+社会人	25-40
+熟年層	41+
+ｼﾞｬﾝﾙ『<0>』増加	“<0>” genre unlocked.
+内容 <0> 発見	“<0>” type unlocked.
+内容『<0>』を新発見!!	“<0>” type unlocked.
+なんと…	What's this...?
+クライアント	Client
+<0>を行いました。/	You used “<0>.”
+<0>が <1>ｱｯﾌﾟしました!!	<0> went up by <1>!
+<0>が <1>減りました…	<0> went down by <1>...
+バグが <0>増えました…	Bugs increased by <0>...
+『<0>』	“<0>”
+<0> 発売	<0> is now on sale.
+<0>の販売が終了	<0> is now off the market.
+<0>の販売終了	<0> is now off the market.
+売上は <0>本でした	<0> units were sold.
+ゲーム 第<0>作	Game #<0>
+続編のｹﾞｰﾑ	Sequel
+ﾊｰﾄﾞ名	Platform
+ｼﾘｰｽﾞ元名	Original Game
+みなさん、こんにちは	Greetings, ladies and gentlemen.
+不特定	None
+雨天堂	Intendro
+セタガヤ	Senga
+ソヌィ	Sonny
+ﾏｲﾛﾌｰﾄ	Microx
+ニポン	Nipon
+ｶﾛｲｿﾌﾄ	Karoisoft
+16ﾋﾞｯﾄﾁｯﾌﾟ	16-bit Chip
+32ﾋﾞｯﾄﾁｯﾌﾟ	32-bit Chip
+64ﾋﾞｯﾄﾁｯﾌﾟ	64-bit Chip
+ﾎﾟﾃﾄﾁｯﾌﾟ	Potato Chip
+カセット式	Cartridge
+CD-ROM	CD-ROM
+DVD-ROM	DVD-ROM
+ﾌﾞﾙｰﾚｲﾃﾞｨｽｸ	BD-ROM
+ﾊﾟﾝﾁｶｰﾄﾞ	Punch Cards
+据え置き型	Console
+携帯型	Portable
+　このゲームはゲーム会社	In this simulation game, you
+経営シミュレーションゲー	play the president of a video
+ムです。	game company.
+　ミリオンヒットするゲー	Do your best to create a
+ムを開発して日本ゲーム大	million-selling game and
+賞グランプリを狙っていき	win the Grand Prize in the
+ましょう。	Global Game Awards.
+▼ゲームの流れ	▼Game Flow
+　まず社員を増やします。	First, you'll need to hire
+　ゲームを開発すれば売上	some employees. You can
+が出ますが、最初は受注開	start developing a game
+発でお金を貯めながら、	to earn money, or take
+社員教育をして会社に力を	contracting jobs and
+つけるのも良いでしょう。	focus on training your staff.
+▼研究データ	▼Research Data
+　画面左上のフロッピーの	The upper left floppy disk
+数字は研究データです。	shows your Research Data.
+　ゲームの開発やバグつぶ	Earn more by developing
+しで蓄積され、社員のレベ	and debugging games. This
+ルアップやテクノロジーに	allows you to level up staff
+使えます。	and use boosts.
+▼受注開発	▼Contracting
+　用意された仕事をこなし	If you do a contracted
+て報酬と研究データが得ら	job well, you will get money
+れます。	and Research Data.
+　大きな売上には結びつき	It's hard to make a lot of
+づらいですが、元手をかけ	money this way, but it
+ずに売上を得られます。	doesn't require any capital.
+▼ゲームの開発 1	▼Game Development 1
+　まずはジャンルと内容を	First, you have to select a
+決定します。この組み合わ	game genre and type. The
+せはゲームの売れ行きに大	combination of these will
+きく影響します。	have a big effect on sales.
+　ﾊｰﾄﾞによっては ﾗｲｾﾝｽが	You will need a license to
+必要なこともあります。	develop for a game console.
+▼ゲームの開発 2	▼Game Development 2
+　開発のｽﾀｰﾄ時に企画を考	Next, you need a game
+えます。ｼﾅﾘｵﾗｲﾀｰの経験者	proposal. You can ask an
+か外部に頼めます。	employee with scenario
+　頼む人の能力やｹﾞｰﾑの内	writing experience, or
+容によって数値が伸びるこ	outsource it. Your choice
+とがあります。	affects the game's quality.
+▼ゲームの開発 3	▼Game Development 3
+　開発の途中に原画と音楽	During development, you'll
+を入れる場面があり、ﾃﾞｻﾞ	also have to add graphics
+ｲﾅｰとｻｳﾝﾄﾞｸﾘｴｲﾀｰ経験者か	and sound. You can use
+外部に頼めます。同じ人に	your own staff or outsource
+頼み続けると力を発揮でき	these, but using someone
+ないことがあります。	too often will tire them out.
+▼ジャンルの増え方	▼Unlocking More Genres
+　職業のレベルによって新	The higher your staff's
+しく作れるゲームのジャン	job level, the more genres
+ルが増えます。	you can develop in.
+　開発時に割り振る方向性 	Genres may also be
+によってｼﾞｬﾝﾙも ﾚﾍﾞﾙｱｯﾌﾟ	unlocked due to the choices
+することがあります。	you make in development.
+▼内容の増え方	▼Unlocking More Types
+　教育時に現在の職業によ	Depending on a staff
+って作れるｹﾞｰﾑの内容が増	member's job, they may
+える場合があります。	unlock new game types
+　開発時に割り振る方向性	during training. Choices
+によって内容はﾚﾍﾞﾙｱｯﾌﾟす	you make in development
+ることがあります。	can cause types to level up.
+▼ゲームの方向性 1	▼Game Direction 1
+　開発するｹﾞｰﾑには方向性	When developing a game,
+をつけられます。同じｼﾞｬﾝ	you must choose a game
+ﾙ や内容でも売れ行きが変	direction. Even games with
+動することもあります。	the same genre and type
+　この数値は会社に対する	may sell differently due to
+ｲﾒｰｼﾞとして蓄積され、	their direction.
+▼ゲームの方向性 2	▼Game Direction 2
+　ファン層の拡大にも影響	This also affects your
+します。割り振る方向性と	company's reputation and
+ジャンルや内容がマッチし	fan base. If a game's genre,
+ているとジャンルや内容が	type, and direction match,
+レベルアップすることがあ	you may be able to level up
+ります。	that genre or type.
+▼ゲームのﾊﾟﾗﾒｰﾀ 1	▼Game Parameters 1
+　開発するｹﾞｰﾑには各種ﾊﾟ	The games you develop all
+ﾗﾒｰﾀがあります。おもしろ	have a set of parameters:
+さが高いと売れやすく独創	Fun affects sales, while
+性は ﾋｯﾄの秘訣でもありま	Creativity can help make
+す。ｸﾞﾗﾌｨｯｸ､ｻｳﾝﾄﾞも 重要	a hit. Graphics and Sound
+な要素です。	are also very important.
+▼ゲームのﾊﾟﾗﾒｰﾀ 2	▼Game Parameters 2
+　バグはゲーム開発の大き	Bugs are a game
+な敵です。残したまま出荷	developer's worst enemy.
+すると大きな損害を出して	Shipping a game with bugs
+しまうかもしれません。バ	can lead to big problems.
+グはつぶすたびに研究デー	Each time you fix a bug,
+タが手に入ります。	you get Research Data.
+▼社員 レベルアップ	▼Leveling Up Your Staff
+　研究データを使うと社員	You can use Research Data
+がレベルアップします。	to level up your staff. This
+　能力が全体的に向上して	increases their abilities
+新しいジャンルを発見する	across the board, and may
+こともありますが年俸も上	unlock new genres, but it
+がってしまいます。	also increases their salary.
+▼社員 パラメータ 1	▼Staff Parameters 1
+■ﾌﾟﾛｸﾞﾗﾑ	■Programming
+全てに関わる重要なﾊﾟﾗﾒｰﾀ	This is an important all-
+です。 開発中のﾎﾟｲﾝﾄや企	around parameter. It affects
+画、原画を描くときも、こ	development points and
+の数値が高いほど能力が発	gives bonuses to both
+揮されやすくなります。	proposals and game art.
+▼社員 パラメータ 2	▼Staff Parameters 2
+■ｼﾅﾘｵ	■Scenario
+高いほど研究データを多く	Aids in getting Research
+発見したり、独創的なゲー	Data, and makes it easier to
+ムを作りやすくなります。	make creative games.
+▼社員 パラメータ 3	▼Staff Parameters 3
+■ｸﾞﾗﾌｨｯｸ､ｻｳﾝﾄﾞ	■Graphics / Sound
+高いほど開発中のｹﾞｰﾑのﾎﾟ	These affect the number of
+ｲﾝﾄにも反映されます。	development points you get.
+■体力(POWER)	■Energy: Work and training
+開発や教育で減少し、無く	consume Energy. Staff with
+なると一時帰宅します。	zero Energy will go home.
+▼社員 職業	▼Staff Jobs
+　ﾌﾟﾛｸﾞﾗﾏやﾃﾞｨﾚｸﾀｰなどの	Each employee has a job,
+職業についてます。	such as Programmer or
+　職種によって社員のパラ	Director. Jobs affect an
+メータの傾向が変わったり	employee's parameters and
+教育の時に新しいゲームの	the genres that may be
+内容を発見します。	unlocked during training.
+▼社員 転職	▼Changing Jobs
+　アイテムで転職の教科書	Using a particular item will
+を使うと違う職業に転職で	make it possible for a staff
+きます。	member to change jobs.
+　いくつかの職業をLv.5ま	There are also advanced
+でマスターすると就ける上	jobs that are only open to
+級の職業もあります。	staff of level 5 or above.
+▼社員 年俸	▼Staff Salaries
+　雇う時には契約金が必要	When you hire an employee
+になります。その後は毎年	you must pay an initial
+ 3月末に年俸が引かれます	contract fee. You must also
+。社員がレベルアップする	pay them a yearly salary at
+と年俸が上がるので資金難	the end of March. Leveling
+には要注意です。	up increases staff salaries.
+▼自社のファン	▼Company Fans
+　年齢別にファンが存在し	Your fans are divided into
+ていて、ゲームの売上にも	age groups, and can affect
+影響します。時間がたつと	the sales of your games.
+ファンも世代交代するので	Fans age as time passes, so
+低年齢層から育てる戦略も	you'll have to try and appeal
+良いと思います。	to new young gamers, too.
+▼宣伝広告	▼Advertising
+　お金をかけてファン層を	You can increase your fan
+拡大できます。宣伝によっ	base by advertising, but
+ては途中で効果がなくなる	some kinds become less
+こともあります。良いゲー	effective over time. Putting
+ムを出すことが一番のファ	out good games is the best
+ン拡大でもあります。	way to attract more fans.
+▼アイテムについて	▼Items
+　たまにアイテム屋さんが	You will occasionally be
+訪問すると購入できます。	visited by a salesman who
+　各種 ﾃｸﾉﾛｼﾞｰは開発中の	sells various items that can
+ｹﾞｰﾑに効果を発揮します。	improve in-progress games.
+ｱｲﾃﾑによっては使うとなく	Some items disappear after
+なるものもあります。	you use them.
+▼自社ハードの開発	▼Your Own Console
+　会社の規模も大きくなり	If your company is large
+ﾊｰﾄﾞｴﾝｼﾞﾆｱがいれば自社で	enough and has a hardware
+ハードを発売できます。	engineer, you can release
+　今まで開拓したファンも	your own console. Use your
+活用してゲーム業界の覇者	fan base to become the king
+をめざしましょう。	of the game industry!
+▼ﾋｯﾄｹﾞｰﾑを出すには	▼The Key to Creating a Hit
+ ｼﾞｬﾝﾙと内容の組合わせが	The combination of genre
+とても大切です。夏休みや	and type are very important.
+冬休みの時期は販売数があ	Also, sales tend to spike
+がりやすいので、発売のﾀｲ	during the winter holidays,
+ﾐﾝｸﾞを狙うのもいいかもし	so the timing of a release
+れません。	also affects its success.
+▼日本ゲーム発展大賞	▼Global Game Awards
+　毎年開催され、いくつか	A number of prizes are
+の賞が設定されています。	given during these awards,
+　グランプリを受賞すれば	which are held yearly. If
+あなたの会社も立派に大手	you get the Grand Prize,
+の仲間入りを果たしたとい	it means that you're one of
+えるでしょう。	the pillars of the industry.
+▼エンディング	▼Ending
+　ゲームが20年経過すると	The game “ends” after 20
+ｴﾝﾃﾞｨﾝｸﾞを迎えます。ここ	years have passed. Your
+までの総資産は ハイスコア	total assets at this point will
+に登録できます。	be saved as your high
+　その後もずっとｹﾞｰﾑは続	score. However, you can
+けることができます。	continue playing after this.
+▼その他	▼Other Notes
+　エンディング時のジャン	The level that you reached
+ルと内容のレベルは次回プ	for each game genre and
+レイにも引継がれます。	type are carried over from
+　またｹﾞｰﾑを進めると秘密	one game to the next. Also,
+の特別ｷｬﾗｸﾀｰが雇えように	keep an eye out for some
+なるかもしれません。	secret characters to hire...
+<0>ブース前	<0> Booth
+<0>人	<0> People
+<0>年 <1>月 <2>週	Y<0> M<1> W<2>
+納期 <0>週	Due: <0> Wk.
+<0>週	<0> Wk.
+ﾁｬｰﾄ --位	Rank: --
+ﾁｬｰﾄ 圏外	Rank: N/A
+ﾁｬｰﾄ <0>位	Rank: #<0>
+<0>台	<0> Units
+遊び方 <0>/29	Manual <0>/29
+社員一覧 <0>/2	Staff List <0>/2
+<0>位	#<0>
+--万台	-- K units
+<0>点	<0> pts
+発売 <0>年 <1>月 <2>週	Released: Y<0> M<1> W<2>
+--位	#--
+圏外	N/A
+<0>さん	<0>
+<0>個	<0>
+年間販売	Yr Sales
+年間利益	Yr Profit
+残ﾊﾞｸﾞ	Bugs
+受注	Sub
+納期	Due
+新作	New
+続編	Sequel
+期待度	Hype
+知名度	Fame
+前半工程	1st Half
+後半工程	2nd Half
+販売終了	Sales Finished
+名前	Name
+合計	Total
+職業	Job
+年俸	Salary
+体力	Energy
+開発費	Dev Cost
+ﾊｰﾄﾞ	Platform
+方針	Direction
+決定	OK
+<0>さんを	<0>:
+<0>の	<0>:
+ﾉｳﾊｳ	Skill
+人気	Pop
+費用	Cost
+<0>と組合せ =	Combo with <0>
+初挑戦	First Try
+完成度	Finish
+タイトル	Title
+出荷本数	Units Shipped
+募集方法	Hiring Method
+宣伝方法	Advertising
+自社ハードの設計	Design Console
+初	NEW
+低	C
+中	B
+高	A
+ﾀｲﾄﾙ変更	Change Title
+ <0>の続編	Sequel to <0>
+無料	Free
+契約金	Contract Fee
+使う	Use
+  決定	OK
+<0> 職務履歴	<0>'s Work History
+前回	Prev
+自社	In
+外注	Out
+収入	Income
+支出	Expenses
+ﾒｰｶｰ	Co.
+出荷	Units
+ﾗｲｾﾝｽ	License
+ﾗｲｾﾝｽなし	Not Licensed
+ﾗｲｾﾝｽあり	Licensed
+過去開発	Used
+<0>回	<0> Times
+市場ｼｪｱ	Share
+発売日	Released
+うーむ	Hmm...
+製品詳細 	Product Details
+雑誌ﾚﾋﾞｭｰ	Reviews
+製作費	Cost
+売上	Sales
+売上額	Sales
+最高	Top
+イベント	Event
+<0>さん 転職	Change Job for <0>
+<0> Lv.<1>から	From Lvl <1> <0>
+<0> Lv.<1>になります	Becomes a Lvl <1> <0>
+能力変化	Parameter Changes
+転職職業	New Job
+年俸 20%ｱｯﾌﾟ <0> → <1>	Salary +20%: <0> → <1>
+仕事内容	Job Type
+報酬	Pay
+<0> 会社情報	<0> Company Info
+ｹﾞｰﾑﾃﾞｯｸｽ記録	GAMEDEX Records
+同じ	No Change
+いよいよ開発に着手します。完成まで頑張っていきましょう。	At last, it's time to start game development. Good luck!
+これは人気が出そうな組み合わせですね。完成が楽しみです。	This should be a popular combination. I'm looking forward to seeing it finished.
+とても良い組み合わせですね!!社員の士気も高まっています。	What a great combination!! Your staff is very excited to get to work on this one!
+ちょっと微妙な組み合わせですね…うまく開発できればいいのですが…	That's a bit of an odd combination. I'm sure you can pull it off, but...
+ジャンルと内容の組み合わせが悪いですね…売上が伸びるか怖いところです…	That genre and type don't go together at all... I hope it sells...
+かなり奇抜な組み合わせですね…はたしてどっちに転ぶでしょうか。	That's a bizarre combination... I wonder how this will turn out...
+開発	Develop
+社員	Staff
+行動	Action
+情報	Info
+ｼｽﾃﾑ	System
+ｻｲﾄへ	Website
+週間	Week
+月間	Month
+年間	Year
+席替えをしました	Seat changed.
+誰を移動しますか	Who do you want to move?
+どの席と交換しますか	Where should they go?
+<0>本	<0> units
+記録がありません	No records
+ダメだこりゃ	Pathetic...
+ぶっ	Pffft...
+…	...
+思わず叩き割った	Kill it! Kill it with fire!
+個性を履き違えてる	Oh... My... God...
+本当は０点を与えたい	I'd give it a zero if I could.
+編集部一同絶句	We're all speechless...
+返品したいんですけど	Can I get a refund?
+かわいそうに…	Ouch...
+ゴミ箱にダンク	It went right to the trash.
+こりゃつまらん	Oh dear...
+なんじゃこりゃ…！	What the heck is this?!
+ｱｲﾃﾞｱは悪くないが…	The idea isn't bad, but...
+社員に教育をしてみよう	They need more practice.
+次があったら頑張れ	Better luck next time.
+世に出さないでほしい	Why'd they do this to us?
+悪くはないが良くもない	Not bad. But not good.
+仕事としてやりました	I got paid to play it, so...
+まだまだですな	Still needs work.
+いちから出直そう	Try again.
+将来性を感じる作りだ!!	This shows promise!
+組み合わせを見直すべき	Rethink the combination.
+努力の痕跡が見られる	They worked hard on it.
+おつかれさまでした	Good job.
+うーん…技術不足	Needs work, technically.
+個人的には好きな部類だ	I like this kind of game.
+ｱｲﾃﾞｱはおもしろかった!	It's an interesting idea!
+ちょっと期待はずれ	I'm a little disappointed...
+惜しい　もっとがんばれ	Close. Try harder.
+ｱｲﾃﾞｱは好きだ 楽しめた	Good idea. I enjoyed it.
+狙いは良いと思う	Good overall.
+好きな人もいると思うが	Some people may like it.
+タイトル画面は良かった	Title screen wasn't bad...
+悪くない　次回作に期待	Look forward to a sequel.
+作り手の感情が出過ぎだ	Good, but limited appeal.
+ﾎﾞﾘｭｰﾑ感が不足している	Too short.
+ちょっとイイかも!!	This is pretty good!
+全てが中途半端	It all needs more work.
+ちょっとマニア向けかな	It's for hardcore gamers.
+完成度が低く感じます…	Needs more polish.
+気軽には楽しめるが…	It's easy to play, but...
+悪くはないが良くはない	Not bad. But not great.
+一般人にはｵｽｽﾒできない	Not for most players.
+見た目は楽しそうだった	It looked fun.
+私は長時間ハマれました	I got really hooked.
+全体の詰めが甘い　残念	Rough around the edges.
+なかなか上出来だが…	It's pretty well done.
+非常に惜しい　もう一味	So close and yet so far...
+いい仕事をしている	They do good work.
+作りは荒いが個性がある	A bit rough, but creative.
+いいね　次回作に期待だ	Nice. What's next?
+会社が伸びてきてるな…	They've come a long way.
+組み合わせが楽しめた	It's a fun combination.
+内容がとてもよかった	Its content was good.
+これはおもしろいね!!	I had a lot of fun with it!
+若干ツメが甘いが合格点	A little rough, but good.
+好みもあるが「買い」だ	I give it a “buy.”
+今年一番の出来栄えです	Best game of the year.
+文句なく今週のオススメ	My pick of the week.
+合格点だがもうひと押し	Good. Could be better.
+ひとひねり欲しかった	Needs a twist.
+長く遊べる良品ゲーム	I could play this for days.
+社員の個性を感じます	Has lots of personality.
+いいねヒット間違い無し	A guaranteed hit!
+うむ　とっても楽しい!!	I had a ball with this one!
+これは殿堂入りかなぁ？	An instant classic!
+グッジョブでござる	They did a great job.
+好きだ　毎日やってます	I play this one every day!
+編集部一同ニコニコ	Everybody loved it!
+久々に見る傑作ですね!!	A rare masterpiece!!
+涙で画面が見えません!!	I was about to cry!
+家に帰って続きを遊ぶ	I can't wait to play more!
+パーフェクトやでーっ!!	Perfect!
+これは…感動したぁ!!	It's... so beautiful...!
+いいねいいね!!すごい♪	Amazing! I'm impressed!
+歴史に残る名作じゃ!!	This'll go down in history!
+これは稀に見る傑作!!	A masterpiece!!
+今世紀の最高傑作品!!	The game of the century!
+個人的に三本買いました	I bought 3 copies myself.
+充実したボリュームです	An amazingly large game!
+文句のつけようがない	Perfect in every way.
+さっそく私や社員の知り合いを当たってみます!!/良い人が見つかったらお知らせしますので、少々お待ち下さい。	I'll ask around and see what I can find!/I'll let you know if I hear of any promising candidates.
+本日からゲーム雑誌へ求人広告を掲載いたしました。/しばらくすると多数の応募があると思うので、楽しみにお待ち下さい。	I just took out an ad in a game magazine./We should get a number of applicants soon, so just wait a bit.
+本日から求人サイトに広告を掲載いたいます。/少しすると結果が出てくると思いますので、期待してお待ち下さい。	I took out an ad on an employment website./We should get the results soon.
+各地の専門学校で求人募集をしてきました。/生徒からの応募をまとめてから結果をお知らせできると思います。	I sent notices to a number of vocational schools./I'll let you know what the results are once I hear back.
+帝都ホテル鳳凰の間を会場にして、大々的に会社社説明会を行います。/いままでの作品なども入念に説明して、会社の魅力を説明してきます。/厳選された人材を紹介できると思いますので、期待してお待ちください。	I just rented out a luxurious ballroom at the Apogee Hotel./We'll conduct a detailed explanation of our company and our games./Afterward, I'll introduce the selected applicants to you.
+これから飛行機に乗ってハリウッド中の協力を仰いで優秀な人材を探してきます!!/結果をまとめたら連絡しますので、それまでお待ち下さい。	I'm about to jump on a flight to Hollywood to meet with a talent agent./I'm sure we'll be able to find plenty of promising candidates!
+おっと、また私の企画ですか…ちょっと連続すぎて、力が発揮できるか心配です…	Another proposal? I'm not sure I can give this one my best...
+おっと、また私の絵ですか…ちょっと連続すぎて、力が発揮できるか心配です…	I'm doing the graphics again? I'm not sure I can give this one my best...
+おっと、また私の音楽ですか…ちょっと連続すぎて、力が発揮できるか心配です…	Another soundtrack? I'm not sure I can give this one my best...
+まだゲームを発売したことがないのに、ライセンス交渉は無謀です。/まずはパソコンゲームの開発を行ってみましょう。	I'm afraid we can't allow a company with no experience to have a license for our console./Why don't you start out by developing some PC games?
+低い点数でした…|次こそはもっと点数が高いゲームになるように頑張りましょう。	That's pretty low...|Let's try to get a better score next time.
+ちょっと低い点数ですが…|もしかしたらユーザーは買ってくれるかもしれません。/売れることを願いましょう!!	Those aren't great scores...|But maybe the players won't mind. Let's hope it sells.
+低い点数ですが…|まあ雑誌の評価ですから、あまり気にせず販売を待ちましょう!!	Those scores are pretty low...|But not everybody listens to the critics. Let's just see if it sells!
+もう一歩でしたね、|宣伝の具合によっては良く売れるかもしれません!!	Looks like it could've used a bit more work.|But it may sell well, depending on how we promote it!
+なかなかな点数ですね!!|はたしてどのくらい売れるか楽しみです。	Those are pretty good scores!|I can't wait to see how well this one sells!
+かなり高得点でしたね!!|次の作品こそは殿堂入りを狙いましょう。	Those are great scores!|Maybe our next game will be in the Hall of Fame!
+あと一歩で殿堂入りでしたね!!|これだけの点数だと売上にも期待が持てそうです。	We almost got in the Hall of Fame!|Scores like this should really help our sales!
+殿堂入りできませんでした…|これでこのシリーズは今回で終了となってしまいます……	It didn't make it into the Hall of Fame...|I guess this will be the last entry in the series...
+開発中のゲームのα版が完成しました。これから本格的に絵を入れていきましょう。/キャラクターデザインは誰に頼みましょうか。	The alpha version of the current game is now finished. It's time to really start working on the graphics./Who should we put in charge of character design?
+開発中のゲームのβ版が完成しました。最後に音楽を作りこみましょう。	The beta version of the current game is now complete. We should start paying attention to the sound now.
+/社内のデザイナー経験者か外部の専門家が作れます。	/You can either choose a designer on your staff, or outsource it to an outside specialist.
+/社内のサウンドクリエイター経験者か外部の専門家が作れます。	/You can either choose a sound engineer on your staff, or outsource it to an outside specialist.
+こんにちわ!!/これから<0>の秘書を務めさせてもらう、秘山ひしょ子と申します。/初めての方も、すでに私のことをどこかで知ってる方も、今後ともよろしくお願い致します。/今後は人気ゲームを出すためにサポートさせて頂きます。|日本ゲーム発展大賞を狙っていっしょに頑張りましょう!!/ゲームで困ったことがあれば、いつでもメニューから「ｼｽﾃﾑ」の「遊び方」を開いてくださいね。/まずは社員が少ないので、|メニューを開いて|「社員」-「雇用する」を行いましょう。	Hello!/I'll be your secretary here at <0>./I look forward to working with you, whether you're an expert or this is your first time./I'll do whatever I can to help you make a best-selling game.|Maybe we can even win the Grand Prize in the Global Game Awards!/If you ever have any questions, just tap “System” on the game menu and select “Manual.”/First of all, you'll need to hire some employees.|Open the menu and select “Staff” > “Hire.”
+年度末になりました。来期分の社員の合計年俸が引かれます。/しかし今期はゲーム振興特例法により国が年俸を負担してくれました!!/来期からは年度末に社員全員分の年俸が引かれるので、資金難にご注意ください。	The fiscal year just ended. Normally, you'd have to pay your staff's salary at this point./However, this year the government is going to pay to encourage development of the game industry!/You'll have to pay starting next year, so make sure you have enough cash available.
+そろそろ年度末が近づいてきました。/3月末には社員の年俸が引かれるので今のうちに資金繰りを考えておくと良いと思われます。	The fiscal year is almost over./You will have to pay your staff's salaries at the end of March./You should make sure you have enough money available.
+社員のレベルアップを行いました。/レベルアップにより能力があがり、新しいゲームのジャンルを発見する場合があります。/しかし年俸もアップしてしまうので、成長を急いで経営難にならぬよう注意して下さい。	You leveled up one of your staff members./When you level up an employee, their parameters go up and you may unlock new game genres./But their salary also goes up, make sure you have enough money to pay them!
+この画面では開発するゲームの方向性を決めます。/割り振る方向性によってジャンルや内容がレベルアップすることがあります。/またこの方向性は会社に蓄積されて、ファン層の開拓にもつながる重要な場面です。	On this screen you can adjust the direction of a game that you are developing./Depending on the direction you choose, the genre or game type my go up in level./Also, the choices that you make over time will help you attract new fans.
+記念すべき一作目の開発ですね。企画は誰にやってもらいましょう。/企画は社内のシナリオライター経験者か外部の専門家が作ることができます。	Congratulations on starting your first game!/Who should we have write the game proposal?/You can either use a scenario writer on staff, or hire an outside expert.
+/これから開発中に発生していたバグ取り作業に入ります。/バグは消すたびに研究データが手に入り、社員のﾚﾍﾞﾙｱｯﾌﾟなどに使えます。/また開発中のゲーム情報の画面からバグが残っていても出荷することができます。	/Now you will start the debugging process./Each time you fix a bug you will get Research Data, which you can use to level up your staff./Also, on the game information screen you have the option to ship a game without fixing all of the bugs.
+/低年齢層のファン数は伸びが良いので、うまく波に乗れば全体のファン数を拡大するチャンスでもあります。	/You've got a fair number of younger fans. If you take advantage of this, you may be able to expand your entire fan base.
+ファン層の世代交代が起きているようです。	Your fan base is aging. Each age group moves up, and a new group of young players appears at the bottom.
+出展しない	Don't attend show
+ゲストなし	Don't hire anyone
+ぬいぐるみを配置	Use costumes
+コンパニオンを配置	Hire booth babes
+豪華ゲストを呼ぶ	Hire a guest star
+ﾃﾞｻﾞｲﾝ賞	Best Design
+音楽賞	Best Music
+ｸｿｹﾞｰﾑ賞	Worst Game
+準ｸﾞﾗﾝﾌﾟﾘ	Runner Up
+ｸﾞﾗﾝﾌﾟﾘ	Grand Prize
+何もなし	Nothing.
+まあ良い	Not bad.
+傑作です	Amazing!
+微妙だな	Hmm...
+悪いです	Not good.
+独創的だ	Creative.
+そうですか…せっかくの知名度を上げるチャンスだったのに…/来年こそは盛大に出展したいですね!!	I see... I thought it would be a good chance to get our name out there, but.../I hope we'll be able to attend next year!
+かしこまりました。|さっそく出展ブースの準備を開始します。	Understood.|I'll go ahead and prepare our booth.
+たくさんの人が来てくれるといいですね!!	I hope a lot of people come!
+/大手ぬいぐるみメーカーに発注しておきましたので、今回は親子連れにもアピールできそうですね!!	/I've ordered some adorable costumes. I'm sure we'll attract a lot of parents with kids!
+/人材派遣会社に優秀なコンパニオンを呼んでもらいました。|マスコミも多くやってきそうですね!!	/I've made arrangements to have some beautiful spokesmodels at our booth!|I think we'll even make the news!
+/大手広告代理店に頼んだところ、今回の豪華ゲストとして…/	/I talked to a major talent agency. This time... 
+はじめまして、私はアイテム販売をしている日本アイテム商事の者です。/ちょっと高額ですが、とっても役立つアイテムを取り扱っております。/各種テクノロジーは使うときに研究データが必要ですが何度でも使えますよ。	Hello. I'm a representative of Items & Things./The items we sell are very useful, and they are priced accordingly./Boost items require Research Data to use, but can be used any number of times.
+ゲームデックス事務局からブース出展の要請がきました!!/毎年ゲームデックスには日本中の会社が出展して、自社製品をアピールしています。/わが社もいよいよ初出展をして、売上を倍増させるチャンスですね!!	A representative from Gamedex just asked us if we want to have a booth at the show!/Game companies from all over use Gamedex as an opportunity to show off their games./I think it would be a great chance to increase our sales!
+今年もゲームデックスの開催時期がやってまいりました。/会社を世の中にアピールする良い機会です。|出展いたしますか？	It's almost time for Gamedex again./It's always a good chance for us to get our name out there.|Will we be attending this year?
+た、大変です!!|停電が発生して開発中のゲームのポイントが減少しました…	Oh no!|There's been a blackout! Our current game has lost some points...
+た、大変です!!|停電が発生しました…/しかし、|開発中のゲームもなく|特に影響はありませんでした…	Oh no!|There's been a blackout!/But since you don't have any games in development, it didn't have any effect.
+ちょっと会社の資金が少なくなってしまいましたね…/しょうがないので隠し金庫にあった1500万円を出すことにしましょう。/開発中に資金がなくなると、最悪のケースで開発中止もありえます。/もう残り財産はありませんので今後は資金難になる前に「開発」-「受注開発」で仕事を受けるようにしましょう。	We're getting a little low on capital.../It looks like we're going to have to dip into our emergency fund of $150K./If you run out of money while developing a game, you may even have to cancel the project./This is all the money we have, so if you find yourself running low, select “Develop” > “Contract” to get a job.
+こんにちは、/アイテム販売の者ですが、|何か購入いたしますか？	Hello!/I'm a traveling salesman.|Can I interest you in any items today?
+/販売が終了したハードはゲームの開発ができなくなりますのでご注意下さい。	/You can't develop games for consoles that are no longer on the market, so be careful.
+せ、生活がかかってるんです…	B-But I need this job...
+そうですか…私は用済みですか…	So you don't need me anymore...
+覚悟はできています…けど…	I understand... But...
+解雇を再考すると良いと思います	Please reconsider this...
+ちょ、ちょっと待って下さい…	W-Wait a minute...
+まだやりたい仕事があるんです!!	I've still got work to do!
+1位でした!!/どのくらいまで売れるか楽しみです!!	#1!/I can't wait to see how well this one will sell!
+2位でした!!/惜しくもトップは逃しましたが、どこまで売れるか楽しみです!!	#2!/It's too bad we didn't make it to the top, but I can't wait to see how well this one sells!
+3位でした!!/もうちょっとでトップでしたね!!このあともどれくらい売れるか楽しみです!!	#3!/Just a bit more and we would've been #1. I can't wait to see how this sells!
+<0>位でした!!/みごとトップ10に入れました!!注目度もアップして販売本数が期待できます。	#<0>!/We made it into the top 10! That should get us some attention and boost our sales.
+<0>位でした。/惜しくもトップ10入りは逃しましたが、今後注文の伸びがあるかもしれません。	#<0>./We didn't make it into the top 10, but it may still sell well.
+<0>位でした。/宣伝等を行って知名度をあげて、次回は更に上位を目指したいですね。	#<0>./Try using some advertising to get our name out there and maybe we'll do better next time.
+<0>位でした。/まあまあでしたが次回はもっと上を狙いたいですね。無事にチャートインしたことを喜びましょう。	#<0>./That's not too bad, but we can do better. Still, at least we're on the charts.
+<0>位でした。/なんとかチャートインすることができました。次回作は上位を狙っていきたいですね。	#<0>./Well, we made it on the charts at least. Let's hope our next game does better.
+圏外だったようです…|めげずに頑張りましょう…	We didn't make it on the charts this time.|But we can't let it get to us. Let's try harder next time!
+リサーチ会社の調査によると、最近の我が社は同じゲームの	According to our market research company,
+ジャンルと内容が連続してるため/ファン層がかなり縮小している模様です…	we've been releasing too many games of the same genre and type./Our fan base is really shrinking...
+ジャンルが連続してるため/ファン層がやや縮小している模様です…	we've been releasing too many games of the same genre./Our fan base is shrinking a bit...
+内容が連続してるため/ファン層がやや縮小している模様です…	we've been releasing too many games of the same type./Our fan base is shrinking a bit...
+現在、募集期間中です。|結果が出るまで少々お待ち下さい。	We're still waiting for applicants.|I'll let you know when we get the results.
+現在他のプロジェクトが進行しています。	You already have a project in progress.
+ただいま受注できる仕事の候補が無いようです…	There aren't any jobs available at the moment.
+続編が作れる殿堂入りしたゲームがありません…	You don't have any Hall of Fame games that you can make sequels for.
+何の続編を作るか決めて下さい。	Which game are you going to make a sequel for?
+ライセンス交渉に失敗しました…実績を積んで将来また交渉に行きましょう。	The license negotiations failed... Try to build up some experience and try again later.
+おっと、次の営業に行く時間になってしまいました。/またのご利用を|お待ちしております。	Oops! I have another sales call to make./Bye!|Thanks for your business!
+しかしファンの数は変化ありませんでした…この宣伝方法ではこれ以上自社ファンが増えないようです。/他の方法で自社ファン拡大を目指しましょう!!	However, our fan base did not change.../It looks like this kind of advertising won't increase our fan base anymore./You'll have to try using another method to increase our number of fans!
+殿堂入りを果たしました!!|大きな売上の伸びが|期待できますね!!	Our game made it into the Hall of Fame!|That should really boost our sales!
+殿堂入りおめでとうございます。発売が楽しみですね。|これでこのゲームの続編も開発可能になりました。	Congratulations on making it into the Hall of Fame. I can't wait for this one to go on sale.|You'll be able to make a sequel to this game in the future.
+すみません…ちょっと体力の限界が近いので休ませて下さい…	I'm sorry... I'm beat. You'll have to let me rest...
+先日の『<0>』で募った入社希望者の結果が出ました…/	The results of the <0> from the other day are here.../
+応募は0件でした…|次は他の方法で募集をかけてみましょう…	We got 0 applicants.|We'll have to try another method.
+なんと、|<0>人の応募がありました!!|誰を採用しましょう。	Wow!|We got <0> applicants! Who should we hire?
+/なお、スクロールバーを下に移動すれば過去の職歴も見れますよ。	/You can see past records by moving the scroll bar down.
+普通　高速	Normal  Fast
+ｹﾞｰﾑｽﾋﾟｰﾄﾞ	Speed
+BGM	Music
+効果音	SFX
+ゲームの動作速度を変更	Change the pace
+します	of the game.
+ゲーム中のボリュームを	Adjust the game's
+設定します	volume.
+最初から	New Game
+ゲームロード	Continue
+ハイスコア	High Scores
+<0> 新ハード発表会	<0> Release Announcement
+第 <0>回 日本ゲーム発展大賞	Global Game Awards #<0>
+第<0>回 ゲームデックス	Gamedex #<0>
+|　この前出た<0>は友達に借りて遊んでみました。	|I borrowed a new <0> from a friend and tried it out.
+|　この前発売された<0>も雑誌で見てから発売が待ち遠しくてたまりませんでした。	|Ever since I read about the <0> in a magazine, I can't wait to get one.
+|　この前発売された<0>も発売日に並んで買いました!!	|I lined up on release day to buy the <0>!
+/今回新しく入ってきた小学生達には我が社	/There's a new generation of elementary schoolers now.
+のゲームは人気は低いようです…これから開拓していきましょう!!	But it looks like our games aren't very popular with them. We'll have to correct that!
+のゲームの人気はまあまあ高いようです。良い傾向ですね。	It looks like our games are somewhat popular with them. That's encouraging.
+のゲームの人気は高く学校でもはやっているようです!!	From what I hear, they love our games and even play them during class!
+のゲームのファンがたくさんいます!!これからもっと伸ばしましょう!!	We've got a lot of fans among them, too! Let's try and get even more!
+のゲームの人気は抜群です!!これからも勢いを維持したいものです。	Our games are incredibly popular with them. Let's keep it up!
+　先日雨天堂から発表されたﾌｧﾐｵﾝにより、現在市場に出回るゲーム機は4種類となりました。|　業界が行った調査では子供がいま最も欲しいものはゲーム機が選ばれ、新規参入を狙うゲームメーカーも増えてきています。|　まさにこれからはゲームの戦国時代に突入といった模様になってきました。	With the release of the new IES from Intendro, there are now 4 game consoles on the market.|Recent studies have shown that video games are the most wanted item among children, and many companies are working to enter the market.|The game market is about to become a lot more crowded.
+研究データがかなり蓄積されてきましたね。/左上のフロッピーの絵は現在の研究データ量を表しています。/研究データは社員のレベルアップに使ったり、開発中のゲームに使うことが出来ます。	You've stored up a lot of Research Data, haven't you?/The number next to the floppy disk icon in the upper left is your Research Data./Use it to level up your staff or improve the game you are developing.
+　突然のお手紙で失礼します。わたしは<0>のファンの者です。	Excuse me for writing out of the blue, but I'm a big fan of <0>.
+　こんにちわ!!わたしは<0>の大ファンです!!	Hello! I'm a huge fan of <0>!
+　はじめまして、わたしは昔から<0>のゲームが大好きです。	Hello. I've been a fan of <0> for quite some time.
+　はじめまして!!いつも<0>のゲームで遊んでいます!!	Hi! I play <0> games all the time!
+　こんにちわ!!僕は<0>の大ファンです!!	Hello! I'm a big <0> fan!
+小学生からの手紙	Elem. school student
+中高生からの手紙	High school student
+大学生からの手紙	College student
+社会人からの手紙	Letter from an adult
+熟年層からの手紙	Senior citizen
+テクノロジーの秘密	The Secret of Boosts
+　我が出版社のゲームチームが総力をあげて取材を行ったところテクノロジーの詳細が明らかになりました。|　アイテム屋で買えるテクノロジーは購入する順番によって値段が高くなるようです。|　そして使う際に必要な研究データは会社に蓄積されたデータ量によって高くなるそうです。|　売上が伸びている会社ほどテクノロジーの使い方が上手なので、あまり使ってない開発会社さんも検討をしてみるといいかもしれません。	After an extensive investigation by our game team, we have discovered the secret to the items known as “Boosts.”|First, it seems as though Boosts become progressively more expensive with each one you purchase.|In addition, the amount of Research Data required to use a Boost depends on the total amount of data your company has accumulated.|They say that the most successful companies are also the best at using Boosts, so if you haven't tried it, we suggest you do.
+かなり資金が潤沢になって来ましたね!!/しかしここからのお金の使い方もよく考えないといけません。/宣伝等に投資してファン層を開拓しておくと、会社の将来も安定すると思われます。	You've got quite a lot of cash at your disposal now!/But you still have to be careful about how you use your funds./Consider investing in advertising to expand your fan base and secure the company's future.
+先日のラジオ広告が好評で、巷でファンが微増しているようです!!	The radio advertisements you purchased seem to have been popular. Our fan base has increased slightly overall!
+発売したゲームが<0>作をこえました。/次にゲームを発売すると、過去に発売したゲームの詳細データが古い順に消されていきます。/殿堂入りしたゲームもここで消えてしまうと続編が作れなくなってしまうのでご注意下さい。/いままでの最高販売数や累計販売数などは残っているのでご安心下さい!!	You have now released <0> games./When you release your next game, your past game data will start to be deleted, starting with the oldest game first./If a Hall of Fame game is deleted in this way, you will no longer be able to make sequels for it./But don't worry--records such as your top sales numbers and cumulative sales will not be deleted!
+行列ができてます!!/開発中のゲームの<0>に|期待する人々がゲームショップに|列をなしているようです!!	Fans are lining up already!/They've heard about the <0>|of your next game and are already lining up!
+第 <0>台目の自社ゲーム機|<1>を出荷します!!	The <1> (console #<0>)|is now starting to ship!
+<0>を使いました。	You used the “<0>.”
+現在の職業は<0>です。	Their current job is <0>.
+新しい事務所に引っ越しました。	You have moved to a new office.
+会社の規模が拡大し|雇える社員も増えました!!	Now that your company is bigger,|you can hire more people!
+<0>かけて|オフィスを移転しますか？	Will you spend <0>|to move to a new office?
+<0>が受賞しました!!	<0> won an award!
+全国の中高生を中心に|我が社のファンが|急増している模様です!!	There's been a sudden increase|in the number of our fans|in junior high and high school!
+全国の社会人を中心に|我が社のファンが|急増している模様です!!	There's been a sudden increase| in our number of|adult fans!
+なお初回出荷台数は <0>の予定です	The initial shipment is planned<br>to be <0> units!
+皆さん楽しみにお待ち下さい!!	Stay tuned, everyone!
+次々とおもしろいゲームを出すので	We will be releasing lots of fun games!
+本日は弊社最新ハードの…	Today, we would like to announce<br>our new console...
+<0>の発表です！！	The <0>!
+/なお、この体験版では4年の3月末まで遊べます。どうぞお楽しみください。	/This Free version of the game can be played until March of Year 4. We hope you enjoy it!
+ハイスコア機能は正式版でご利用いただけます!!	The full version of the game includes a High Score function!
+おつかれさまでした。ここで体験版は終了となります。/なお製品版では年数制限なく心ゆくまでゲームを遊べます。/このあと正式版のサイトにアクセスすることが出来ます。/それではまた会いましょう。	Well done. You have played through the Free version of the game./In the full version, you can play as long as you like./On the following screen, you will be able to access the site for the full version of the game./We hope to see you again soon.
+正式版へ	Full Version
+Lite Version	Lite Version
+いままで開発した|ﾏﾆｱｯｸな方向性のｹﾞｰﾑが好評で、/秋葉原を中心に我が社のファンが拡大している模様です。	Our games targeted at|niche audiences have been very popular./This means that our fan base among hardcore gamers is expanding.
+いままで開発した|可愛さの方向性のｹﾞｰﾑが好評で、/女子高を中心に我が社のファンが拡大している模様です。	Our games featuring|cute aesthetics have been very popular./This means that our fan base among high school girls is expanding.
+いままで開発した|手軽さの方向性のｹﾞｰﾑが好評で、/電車通勤する人を中心に我が社のファンが拡大している模様です。	Our games with|simple, pick-up-and-play design have been quite popular./This means that our fan base among casual gamers is expanding.
+いままで開発した|世界観の方向性のｹﾞｰﾑが好評で、/同人誌業界を中心に我が社のファンが拡大している模様です。	Our games with|deep, immersive game worlds and intricate backstory have been very popular./This means that our fan base among comic enthusiasts is expanding.
+いままで開発した|作りこみの方向性のｹﾞｰﾑが好評で、/ゲーム業界関係者を中心に我が社のファンが拡大している模様です。	Our highly|polished games have been very popular./This means that our fan base among people in the game industry is expanding.
+Lite	Lite
+教育する	Train
+ﾚﾍﾞﾙｱｯﾌﾟ	Level Up
+雇用する	Hire
+解雇する	Fire
+セーブ	Save
+設定変更	Options
+遊び方	Manual
+ハイスコア	Hi-Scores
+ｹﾞｰﾑ終了	Quit game
+中断データから再開	Load Autosave Data
+セーブデータを読込	Load Saved Game Data
+セーブデータを選んで下さい	Select Save Game Data
+新規企画	New Game
+続編開発	Sequel
+ﾊｰﾄﾞ開発	Console
+過去製品	Products
+社員一覧	Staff List
+市場ﾘｻｰﾁ	Research
+受賞ﾄﾛﾌｨｰ	Trophies
+ｱｲﾃﾑ使用	Use Item
+席替え	Move Seats
+空席	Empty
+消費データ 	Data Used
+代金	Cost
+済み	Owned
+所有	Stock:
+購入	Buy
+開発方針	Direction
+受注決定	Accept
+<0>使用中	Using <0>
+挑戦費用	Cost
+完了	Finish
+<0>回目	<0> times
+成功率	Success
+失敗…	Failed...
+成功!!	Success!
+  挑戦中…	Attempting...
+完了!!	Finished!
+--万	--K
+前作	Previous
+教育方法 	Training Method 
+教育中	Training
+<0> 教育中	Training: <0>
+<0>年目	Year <0>
+過去 <0>回 受賞しました	You have won <0> awards in the past.
+今回のゲームの方向性	Direction of current game
+<0> 納品完了	<0> Finished
+受け取る	Accept
+自社ハード開発	Console Development
+自社ハードが完成	Console Finished
+このデータは既に	This data has already
+登録されています	been registered.
+ランキングに登録を	Please register in the
+先に行って下さい	rankings first.
+通信を許可し電波状況	Enable communications and
+を確認して下さい	check your connection.
+ロードできるデータ	There is no loadable data
+がありません	present.
+ファンレター	A fan letter for your
+が届きました	company has arrived.
+最後の一人は	You cannot fire your
+解雇できません	last employee.
+ピコゲーマガジン最新号	The latest issue of Game
+が発行されました	Guy magazine has arrived.
+ゲームセーブ中	Saving game.
+ゲームセーブ完了	Game saved.
+資金が足りません	You don't have enough money.
+雇用できる人がいません	There is no one you can hire.
+これ以上雇えません	You cannot hire more employees.
+開発が開始されました	Development has started.
+完成しました	Finished.
+バグはありません	There are no bugs.
+0本は登録できません	You cannot register with 0 games.
+0万円は登録できません	You cannot register with $0.
+自社ハードを開発中です	Now developing a console.
+ファンレターが届きました	You got a fan letter.
+ﾊｲｽｺｱ	High Score
+商品選択	Select Product
+対象ﾊｰﾄﾞ	Platform
+ジャンル選択 	Select Genre 
+ゲーム内容選択 	Select Type 
+企画一覧 	Project List 
+過去製品 	Past Products 
+何で探しますか	How do you want to search?
+宣伝方法 	Advertising Method 
+自社ハードのCPU	Console CPU
+自社ハードのメディア	Console Media
+自社ハードの形態	Console Type
+CPU	CPU
+ﾒﾃﾞｨｱ	Media
+形態	Type
+名前変更	Change Name
+<0>台目のｹﾞｰﾑ機	Game Console #<0>
+ｹﾞｰﾑｿﾌﾄ	Game
+受注開発	Contract
+備品設備	Equipment
+ｱｲﾃﾑ関連	Item-Related
+宣伝広告	Advertising
+人件費	Personnel Cost
+その他	Other
+最高売上本数	Sales
+20年までの最高資産	Capital Until Year 20
+すばらしい絵の	An award given to games with
+ｹﾞｰﾑに贈られる賞 	outstanding graphics.
+すばらしい音楽の	An award given to games with
+ｹﾞｰﾑに贈られる賞	outstanding music.
+非常に面白くなかった	An award given to games that
+ｹﾞｰﾑに授与される不名誉	are very boring.
+年間で優秀なｹﾞｰﾑに	An award given to one of the
+授与される賞	outstanding games of the year.
+年間で最も優れたｹﾞｰﾑ	An award given to the best
+に授与される難しい賞	game of the year.
+ちょうど<0>のための良い案が浮かんでいたんですよ!!思う存分能力を発揮できそうです。	I just came up with a great idea for a <0> game! I really think I can do a good job on this one!
+ちょうど<0>のための良い絵が浮かんでいたんですよ!!思う存分能力を発揮できそうです。	I was just doing some sketches that would be perfect for a <0> game! I really think I can do a good job on this one!
+ちょうど<0>のための良い曲が浮かんでいたんですよ!!思う存分能力を発揮できそうです。	I was just composing some music that would be perfect for a <0> game! I really think I can do a good job on this one!
+日本に滞在中でゲーム好きのアブファラ国王が来てくれることになりました!!/話題性十分で世界中に<0>をアピールできそうですね!!	A Middle Eastern king who loves video games is going to be coming!/He should be able to attract global attention to <0>!
+量産型ロボットのカイロくんが来てくれることになりました!!/話題性十分で宇宙中に<0>をアピールできそうですね!!	Kairobot the Robot is going to be coming!/He should be able to attract attention to <0> throughout the galaxy!
+<0>をアピールできそうですね!!	They should be able to attract attention to <0>!
+ゲーム好きな有名芸能人が来てくれることになりました!!/話題性十分で日本中に<0>をアピールできそうですね!!	A famous star who loves video games is going to come!/They should be able to attract national attention to <0>!
+いよいよ日本ゲーム発展大賞の時期になりました。/今年発売されたゲームソフトに対して、いくつかの賞が設定されています。	It's time for the Global Game Awards!/They'll be giving a number of awards to games released this year.
+/しかし今年は自社からのエントリーは無かったようです…来年に期待しましょう。	/Unfortunately, we have no games up for consideration. Maybe next year.
+/<0>からは<1>作がエントリーされたようです。|受賞できるか楽しみですね!!/さあ会場に足を運んでみましょう。	/<0> has <1> game(s) up for consideration!|I hope we win!/Let's go to the awards ceremony.
+これはおもしろそうなハードですね!!/ぜひライセンスを取得して参入しましょう!!	This looks like an interesting console!/We should do our best to get a license!
+おめでとうございます!!|<0>でゲーム開発ができるようになりました!!	Congratulations!|You can now develop games for the <0>!
+『やる気がさがるなぁ…』|社員全員の気力が急激にダウンしました…	Your staff's morale has suddenly gone down...
+社員の年俸が引かれました	Staff pay taken from funds.
+現在開発中のゲームを中止しました…	The game in progress has been canceled.
+まだ完成してないので出荷できません。	You cannot ship an incomplete game.
+まだ発売した製品がありません。	You have not released anything yet.
+アイテムをひとつも持っていません。	You don't have any items.
+記事の影響により全国で|<0>のファンが|減少傾向にあります…	Because of the article,|<0>'s fan base|throughout the country seems to be shrinking a bit...
+記事の影響により全国で|<0>のファンが|増えているようです!!	Thanks to the article,|<0>'s fan base|throughout the country has increased!
+毎度ありがとうございました。	Thank you for your business!
+そろそろオフィスを移転して、会社の規模を大きくするのはどうでしょうか？	It's about time to move to a different office and expand the size of your company.
+ﾊｰﾄﾞ 前半工程	Devel. Part 1
+ﾊｰﾄﾞ 後半工程	Devel. Part 2
+新作開発中	New Game
+続編開発中	Sequel
+新規開発なし	No Project
+最高来場者更新!!	New visitor record!
+|　大変なお仕事だと思いますが、今後も頑張ってください。さようなら。	|I'm sure it's not easy work, but do your best. Goodbye.
+|　まわりの友達にも勧めておいたので今後も開発を頑張って下さい。	|I've recommended your company to all my friends, so please work hard on your next games.
+<0>が高かったのが特によかったです!!	I loved how much <0> the game had!
+|　<0>のジャンルは好きなのですが内容も<1>ということで楽しめました。	|I like <0> games in general, and I really enjoyed that this one was a <1> game.
+|　<0>と<1>の組み合わせということで心配していたのですが、すっかりハマってしまいました。	|I thought combining a <0> game with a <0> game might not work, but it was very addictive.
+|　<0>みたいなゲームが好きだったのですが、次に発売するゲームには期待をしてるので頑張って下さい!!	|I like games like <0>, and I'm really looking forward to your next game!
+|　たぶん<0>が低かったのが原因ではないかと思いました。	|I think the problem was that it didn't have enough <0>.
+まわりの友達の評判もよくなかったです…	My friends didn't seem to like it much...
+|　<0>ということ楽しみにしていたのですが、遊んでみたらあんまり面白くなかったです…	|I was really looking forward to a new <0> game, but it wasn't that much fun... 
+|　ゲームのおもしろさも低かったですし、次は組み合わせを見直しておもしろいゲームを作って下さい。お願いします。	|This game may not have been much fun, but I'm sure the next one will be better if you use a different combination.
+|　ゲームは楽しめたのですが、今後はもっと良い組み合わせにすればもっと面白いものが作れると思います。	|I enjoyed the game, but I think it could have been even better with a different combination.
+|　まわりの知り合いも「微妙だなぁ」と言ってましたので、次に作るゲームはおもしろい組み合わせをお願いします。応援してます!!	|None off my friends really knew what to make of the game, so I hope you choose a better combination next time. I'll be cheering for you!
+|　いままで楽しめるゲームを作ってきてたのにガッカリしてしまいました。もうファンもやめようと思います。さようなら。	|I was pretty disappointed, because I enjoyed your other games. I'm thinking about not being your fan anymore... Bye.
+|　<0>と<1>の組み合わせが世間では評判が悪いようですが、この手のゲームが大好きな人たちもいますので、今後も良い意味で期待を裏切るゲームに期待しています!!	|I guess most people don't like the combination of a <0> game and a <0> game, but some people really like that kind of thing. I hope the games you make in the future will surprise me--in a good way!
+|　<0>と<1>の組み合わせでは、さすがにちょっとまずいのではないでしょうか…	|I think the combination of a <0> game and a <0> game just doesn't work very well...
+社員選択 	Select Employee 
+社員解雇 	Fire Employee 
+新規雇用 	Hire New Employees 
+誰が使いますか 	Who will you use? 
+社員選択 	Select Employee 
+企画を頼む人 	Game Proposal 
+原画を頼む人 	Graphics 
+音楽を頼む人 	Music 
+社員情報 	Employee Info 
+残り工程	Remaining Man Hours
+残り納期 <0>週	Due: <0> Wk.
+ 新作ｹﾞｰﾑ	New Game
+開発中止	Cancel
+出荷する	Ship
+メッセージ	Message
+会話ウィンドウ	Dialog Window
+新規企画書	New Game
+設定変更	Options
+/今回は<0>が高いものの、全体は低調です…	/This one has high <0> but is low in everything else...
+/今回は<0>が高くて良い傾向です。	/This game seems to have good <0>. Excellent.
+/今回は<0>が高く期待が持てるんじゃないでしょうか。	/A game with such good <0> should be promising.
+/今回は<0>が高く殿堂入りが期待できます!!	/A game with <0> like this might make it to the Hall of Fame!
+/組み合わせの良さは売上にも大きくプラスしそうですよ!!	/And a good combination like this should help boost sales!
+/組み合わせの悪さは売上げに影響が出てしまうかもしれません…	/But this combination is bad enough that it might affect sales...
+/組み合わせの奇抜さはどこまで受け入れられるか不安ですね…	/I don't know how well people will accept such a strange combination...
+年度末になりました。|来期分の社員の合計年俸|<0>が引かれます。	It is now the end of the fiscal year.|<0> has been deducted|from your funds to pay for your staff's salaries.
+ハード開発着手	Hardware Development
+　<0>がついに自社ハードの開発に着手したようです。|　業界では最近<0>がハードエンジニアを育成しているために噂になっていましたが、ついに現実になりました。|　この後無事に完成したとしても、売れるかどうかはファンの数や社員の能力まで会社全体が関係してくるのです。|　はたしてゲーム界の雄となれるのか、今後も注目していきたいと思います。	It seems that <0> has started development on its own console.|Their recent hire of a hardware engineer had sparked rumors in the industry, and it appears the rumors were right.|Of course, once development is finished, things like the number of the company's fans and the talent of its employees will determine how well it sells.|We'll be waiting to see if they'll be able to replicate their past success with this new venture.
+匿名希望の男性	Anonymous
+　はじめまして、わたしは<0>のファンでした。あの日までは…|　発売されるゲームを何日も前からテントで暮らしながら待っていたんですよ!!|　それが直前になって発売中止にするなんて…|　もうファンをやめます。さようなら。	I used to be a big <0> fan. Until recently, that is..|I had been living in a tent waiting for your next game to be released!|And you go and cancel it at the last minute!|You can consider me an ex-fan! Goodbye forever.
+了解	OK
+はい	Yes
+いいえ	No
+ハード情報 	Console Info 
+開発ハード 	Developed Console 
+市場リサーチ 	Research 
+会社人気	Popularity
+発売ｹﾞｰﾑ	Games
+殿堂入り	Hall of Fame
+ﾌｧﾝの数	Fans
+ｼﾞｬﾝﾙ	Genre
+内容	Type
+最高売上数	Top Sales
+今期の利益	Current Profits
+ハイスコア 	High Score 
+アップに挑戦	Boost attempt
+受注開発-詳細 	Contracting: Details 
+アイテム一覧 	Item List 
+よろしくお願いします。がんばって働きます!!	Thank you! I'll do my best!
+わぁ、夢にまでみた<0>で働けるとは!!/頑張りますので、よろしくお願いします。	It's been my dream to work for <0>! I promise you won't regret this!
+やったぁ!!ふつつかものですが、よろしくお願いします。	Yes! I may be inexperienced, but I'll do my best.
+ありがとうございます。私が来たからには大船に乗ったつもりでいてください。	Thanks. You can count on me.
+<0>に骨をうずめる覚悟ですので、よろしくお願いします。	I'm happy to be a part of <0>.
+かしこまりました。|わたしが温めていたすばらしい<0>向けのゲームを作ります!!	Understood.|Once I get warmed up, I'm sure I can make a great <0> game.
+<0>のゲームですね。今までにない新しいものになるよう頑張ります!!	A <0> game? I'll try and make something that's never been done before!
+了解しました。|<0>といえば私の得意ｼﾞｬﾝﾙですので、お任せ下さい。	Understood.|<0> games are my specialty. Just leave this to me.
+なるほど、|<0>のゲームですね…。|はい、きっと面白いものを考えてみせます!!	I see.|A <0> game?|Okay, I'll think of something interesting!
+あら、ついにこの日が来ましたか!!<0>発展のために『<1>』の絵を頑張ります。	This is my big chance! I'll make some great <1> graphics! I'm sure this game will be a big success for <0>!
+『<0>』のゲームですね、これは面白そうだ!!/気合いを入れて描きますのでお楽しみに。	A <0> game? Sounds interesting!/I'll do my best to come up with some impressive graphics.
+ゲーム内容は『<0>』ですか…売れるかわかりませんけど、仕事なので描きます。	So it's a <0> game, huh? I can't guarantee it'll sell, but a job's a job.
+わたしに注文して頂けるとは光栄です。『<0>』にぴったりなデザインをしたいと思います。	It's an honor to work for you. I'm sure I can come up with some designs that are just perfect for a <0> game.
+ついに私の出番ですね!!|『<0>』のゲーム性をいかす音楽を頑張ります。	It's finally my turn up at bat!|I'll come up with some music that'll be a perfect match for a <0> game.
+わかりました。『<0>』のイメージに合った音楽になるよう頑張ります。	I understand. I'll try to compose some music that will match a <0> game.
+人数がいっぱいです。|<0>さんを雇うには、今いる誰かを解雇しないといけません…/誰を解雇しましょう。	You don't have any more openings.|If you want to hire <0>, you will need to fire someone else.../Who do you want to fire?
+ﾃｸﾉﾛｼﾞｰを使う人を選択	Select who will use the Boost.
+転職する人を選びます	Select who will change jobs.
+上限ﾚﾍﾞﾙに達しています	Already at the maximum level.
+Lvｱｯﾌﾟに研究ﾃﾞｰﾀを<0>使います	Use <0> Research Data to lvl. up.
+決定キーで頼む人を決めます	Press OK to select someone.
+受注開発は中止できません	Contracted jobs cannot be canceled.
+ゲームソフトが完成	Game complete
+<0>の続編が完成	Sequel to <0> complete
+…そうですか…残念ですが、明日から職探しをします。/さようなら。	I see... That's too bad. I'll have to look for work tomorrow then./Goodbye.
+いままで一生懸命働いてきたのに…/次の会社ではヒット作を作って見せます!!	But I worked my hardest for you...!/I'll make a hit game at my next job. You'll see!
+ちょうどやめようと思ってたんですよ。さようなら。	I was just thinking of quitting anyway. See you.
+今までありがとうございました。とても楽しい職場でしたので、他の方々にもよろしくお伝えください。	Thanks for everything. I enjoyed working here. Say goodbye to everyone for me.
+大変お世話になりました…/残念ではありますが、私の役割が終わったのだと思います。/今後は１ファンとして発売されるゲームを遊んでいきたいと思います。	Thank you for letting me work here.../I'm sad that you won't be needing me anymore./But I'll still be a fan of your games.
+いよいよハードの開発に着手します!!/ハードの開発は二段階で、まずは前半工程が開始されます。|長く険しい戦いですが頑張りましょう!!	It's time to start developing your own console!/The development process is divided into two parts. The first is pre-development.|We have a long, hard road ahead!
+受注開発中	Contracting
+開発中のｹﾞｰﾑ情報	Current Game Info
+知名度と自社ファンが変化します	Affects company fame and fans.
+過去 <0>作品まで記録されます	Your last <0> games will be recorded.
+アプリ紹介画面へ接続します	go to Application Description
+ゲームを終了します	Quit game
+ゲームを終了して	Quit the game and
+カイロパークへ接続します	visit the Kairosoft website.
+雇用を終了します	Quit hiring.
+本当にこのゲームの	Are you sure you want to
+開発を中止しますか	stop development of this game?
+まだバグがありますが	This game still has bugs.
+出荷しますか？	Do you want to ship it?
+新ハードの開発を	Do you want to start development
+開始しますか？	of a new console?
+ライセンス交渉に向かいます	Starting license negotiations.
+このゲームについて	About this game
+ゲーム発展国++	Game Dev Story
+(C)カイロソフト	(C) Kairosoft Co., Ltd.
+現在の自社で雇用している社員を表示します。	Display the staff currently employed at your company.
+エンディング	Ending
+昨年からの全体の伸び率	Growth since last year.
+世代交代がおきています	Your fan base is aging.
+<0>のファン 流入中	Influx of <0> fans
+ファンの世代交代	Fan aging
+研究データが <0>ふえました	Research Data increased by <0>.
+残りの方向性ポイント	Remaining Direction Points
+まだ受賞していません	You haven't won any awards.
+日本ゲーム発展大賞	Global Game Awards
+受賞トロフィー 	Trophies Won 
+特に変化は	There were no
+ありませんでした	changes.
+自社ファンの変化	Changes to company fan base
+ファン層の世代交代	Fan Base Aging
+能力がアップしました!!	Parameters increased!
+能力がスーパーアップしました!!	Parameters greatly increased!
+特に変化がありませんでした…	There were no changes.
+スーパー能力アップ!!	Super parameter power up!
+どの教育をさせましょう	Choose type of training.
+体力の限界を迎えてます	Energy is almost depleted.
+続編企画書	Sequel Proposal
+過去最高の来場者数	Record Visitors
+ブースの内容	Booth Type
+ゲームデックス	Gamedex
+挑戦スタート	Start Challenge
+使う研究ﾃﾞｰﾀ	Research Data Used
+企画をまとめ中	Writing game proposal...
+原画デザイン中	Designing graphics...
+サウンド制作中	Composing music...
+どの方針にしますか	What direction will you use?
+使うと数が減ります 	Good for one use.
+ファンレター 	Fan Letter
+ピコゲーマガジン 	Game Guy Magazine
+発売中のゲーム機 市場シェア	Current Consoles  Market Share
+<0>のファン 合計 <1>	<0>'s total fans: <1>
+どの続編か選択 	Select which sequel
+合計　　点でした	Total        Points
+雑誌レビュー	Magazine Reviews
+ライセンス交渉	License Negotiation
+収支一覧表 	Income and Expenses 
+<0>歴代売上ﾄｯﾌﾟ10	<0>'s Top Ten
+アイテムを使うと転職できます	You can use an item to change jobs.
+自社の社員の情報です	Information about your staff.
+教育する人を選びます	Select someone to train.
+体力の限界を迎えてます	Energy is almost depleted.
+解雇しますか	Fire this employee?
+ふー、完成が楽しみです	Whew... I can't wait to see it done.
+今回はこのくらいですな…	I think that's all I can do...
+ふー、我ながら良いできばえです	Not bad, if I do say so myself.
+こんなもんで どうでしょう	How's that?
+ふー、かなり気合いを入れました!!	Whew. I really worked hard on that.
+まあ、こんなもんかな。	I guess that's good enough.
+じゃあこうしてみよう!!	I know! I'll try this!
+まあ、こんなもんかな。	I guess that's good enough.
+って事は、これをこうして…	Ah, then I should do this...
+よし、いい案が浮かんできた	I just got a good idea for this...
+あ、ここをこうすれば!!	I just have to do this and...!
+よし、あとこれを追加だ。	Then I'll add this.
+もうちょい追加っ!!	Just a bit more!
+うーむ!!妙案が浮かんだぞ!!	Yes! I just got a great idea!
+こりゃおもしろくなるぞ!!	This'll really make it fun!
+おりゃあたたたたたた!!	I'm on a roll now!
+た、大変です!!|現在開発中のゲームに|よく似たものが発売されました/売上に悪影響がでそうです…	Oh no!|A game that's very similar|to ours has been released!/This will probably affect our sales...
+た、大変です!!|ゲームの開発機材が故障してしまいました…/すぐに復旧したものの開発した|ポイントの一部が消えてしまいました…	Oh no!|We've had an equipment failure.../We're back up and running now,|but our game in development lost some points...
+ジャンルは<0>か…	A <0> game, huh...?
+内容は<0>だな	So it's a <0> game...
+内容が<0>とは!!	A <0> game?!
+内容が<0>とは…	You say it's a <0> game?
+現在開発中のゲームが|ﾊｰﾄﾞｰﾒｰｶｰの主力ﾀｲﾄﾙとして|援護されることになりました!!/発売後の売上大幅アップが|期待できます。	Our current game|is going to be promoted by the console maker|as one of their top titles!/That should really boost our sales|once it's released.
+現在開発中のゲームが|今週発売のゲーム雑誌で大きく特集されました!!/発売後の売上大幅アップが|期待できます。	A game magazine did a big article|about our current game!/That should really boost our sales|once it's released.
+開発中のゲームのアイデアが|急にあふれでてきました!!/ゲームのポイントが|全体的に大幅上昇しました!!	The staff has been struck by a|wave of inspiration about our current game!/The game's points|have greatly increased!
+開発中のゲームの|<0>がかなり高くなってきましたね!!/今後の開発は、|更に<0>を掘り下げていきたいと思います。	The <0>|of our current game is quite high!/I think we should work on increasing its |<0> even further.
+ついに自社ゲームの発売が開始されました!!/さっそく全国でファンがちらほらと微増しているようです。/今後は宣伝も行って更に会社の知名度があがるといいですね。	Our company's game is finally on sale!/Our fans are slowly increasing around the country./We should try advertising to get our name out there.
+ただ今入った情報によると、|<0>の販売が３ヶ月後をめどに終了するようです。	I just heard that the|<0> is going to be discontinued in 3 months.
+リサーチ会社の調査によると、最近の我が社はしばらくゲームを出してないために|ファンが離れていっているようです…	According to our research firm, we're starting to lose our fans|because we haven't put out a game in a while...
+ゲームの方向性と内容が|マッチして <0>が|Lv<1>に成長しました!!	Because the game's direction and type match,|<0> has increased to|Lvl <1>!
+/また新しい方向性も発見し|今後割り振れる方向性ﾎﾟｲﾝﾄが|2ﾎﾟｲﾝﾄ増加します!!	/We have also discovered some new tricks, giving us an additional|2 points to allocate to the game's direction!
+ゲームの方向性とジャンルが|マッチして <0>が|Lv<1>に成長しました!!	Because the game's direction and genre match,|<0> has increased to|Lvl <1>!
+販売中の<0>が|三流雑誌で紹介されました!!|売上微増が期待できます。	A minor magazine|wrote an article about <0>! That should slightly increase our sales.
+販売中の<0>が|二流雑誌で紹介されました!!|売上アップが期待できます。	A magazine wrote|an article about <0>! That should somewhat increase our sales.
+販売中の<0>が|ネット上で話題になってます!!|売上大幅アップが期待できます	Everybody online|is talking about <0>! That should really boost our sales!
+販売中の<0>が|大人気雑誌で紹介されました!!|売上大幅アップが期待できます	A respected magazine|wrote an article about <0>! That should really boost our sales.
+販売中の<0>が|テレビ番組で紹介されました!!|売上大幅アップが期待できます	A TV show did a segment|about <0>! That should really boost our sales.
+た、大変です!!|販売中の<0>にバグが発見されてしまいました。/大したことないバグでしたが|会社の人気が下がってしまいました…	Oh no!|A bug has been found in <0>!/Luckily, it's not serious,|but our popularity has taken a bit of a hit...
+た、大変です!!|販売中の<0>にバグが発見されてしまいました。/重大なバグで販売は中止され|一本あたり1200円で回収することになってしまいました…	Oh no!|A bug has been found in <0>!/It's a major bug, so we have stop selling the game|and pay $12 apiece to recall each one we sold...
+<0>の売上が|<1>万本を達成しました!!|おめでとうございます。	<0> has sold over|<1>0K units!|Congratulations!
+ついにゲームの開発が開始されました。/パソコンから飛び出るのは開発してるゲームのポイントで、おもしろさや独創性やバグなどがあります。/メイン画面で上下キーを押すと情報バーがスクロールして、決定キーで詳細も見れます。	We've started development on our new game!/The icons floating up from each staff member's computer represent game points, which are added to Fun, Creativity, Bugs, etc./Press up or down on the main screen to scroll the information bar, and tap the OK key to display detailed information.
+会社も順調に成長してきましたね。/そろそろ何かゲーム機の開発ライセンスを取得してみてはどうでしょうか。/費用はかかりますがパソコンで出すよりも多くの売上本数が望めますよ。	Your company is growing at a nice pace./Pretty soon you may want to get a license to develop for one of the game consoles./It's not cheap, but you can sell a lot more games than on the PC.
+の一週目の売上速報が届きました。販売数は、|	s first week's sales have just come in. Sales totaled|
+本でした。|売上チャートは…/	 units.|Its sales ranking was.../
+社長。/<0>の|<1>アップに挑戦したいのですが。許可を頂けるでしょうか…	Excuse me.../I'd like to try increasing the <1> for our <0> job. Could I have your permission to try?
+社長。/自社ハード開発の|<0>アップに挑戦したいのですが。許可を頂けるでしょうか…	Excuse me.../I'd like to try increasing the|<0> of our console in development. Could I have your permission to try?
+社長。/開発中のゲームの|<0>アップに挑戦したいのですが。許可を頂けるでしょうか…	Excuse me.../I'd like to try increasing the|<0> of our game in development. Could I have your permission to try?
+<0>の納期がきてしまいました。	The deadline for the <0> job is up.
+なんと、|<0>社が新しいハードを発表するという情報が入ってきました。/さっそく発表会場に足を運んでみましょう!!	Wow!|I've just learned that <0> is going to be announcing a new console!/Let's go to the press conference right away!
+開発中だった|『<0>』の続編が|ついに完成しました!!	The sequel to|“<0>”|is finally complete!
+<0>作品目のゲームソフトがついに完成しました!!	Our company's game #<0> is finally complete!
+記念すべき１作品目のゲームソフトがついに完成しました!!	Our company's first game is finally complete!
+/これからバグ取り作業に入りますが、途中でも出荷できます。	/Now we will start the debugging process, although it's possible to release a game before all of the bugs are fixed.
+『<0>』の続編の開発が完了しました。	The sequel to “<0>” is finally complete!
+開発中のゲームが完成しました。	The game under development is now complete.
+受注開発していた、|<0>が完成しました。さっそく納品しましょう。	The work for the <0> job is now complete. We should submit it to the client.
+自社最高売上更新!!	Company sales record!
+自社ハードは同時にひとつしか発売できません。/新しいハードを発売すると、自動的に<0>の販売は終了いたします。	You can only release one console at a time./If you develop a new console, the <0> will automatically be discontinued.
+<0>作目は『<1>』で『<2>』の開発ですね。企画は誰にやってもらいましょう。	Okay. Game #<0> will be a <1> <2> game. Who do you want to write the proposal?
+ついに<0>の続編として、『<1>』で『<2>』の開発ですね!!/今回の続編で殿堂入りしない場合は、このシリーズが作れなくなってしまうので、慎重に開発しましょう。/企画は誰にやってもらいましょうか。	So, you're going to make a <1> <2> game as a sequel to <0>!/If the sequel doesn't make it into the Hall of Fame, you won't be able to make any more sequels in this series./So be sure and do a good job on this one.
+わたしは悪くありません。|わたしの腕が悪いんです…||ごめんなさい。	I'm not a bad person.|I'm just not skilled enough... I'm sorry...
+もうちょっとだったのですが…|力不足だったようです。ご迷惑をおかけしてごめんなさい…	I was so close...|But I guess I'm just not good enough. I'm sorry for the trouble I caused...
+す、すみませんでした!!|この後頑張って挽回したいと思います。	I'm sorry!|I'll do my best to make up for this!
+チャンスを頂き|ありがとうございました。	Thanks!|I appreciate you giving me a chance.
+|この仕事の完成も早くなりそうですね!!	|It looks like this job will end pretty quickly!
+|ゲームの完成が楽しみですね!!	|I can't wait for this game to be finished!
+残念ながら|効果がありませんでした…	Unfortunately, it didn't have any effect...
+次の開発ﾎﾟｲﾝﾄが出るときに|社員の<0>人が炎を出します!!	The next time they produce development points,|<0> will be extra motivated!
+開発中のゲームのバグ数が|<0>減少しました!!	Your current game's bugs have decreased by|<0>!
+開発中のゲームのバグ数は|変化しませんでした…	There was no change|in the number of bugs in your current game...
+<0>は変化しませんでした…	<0> did not change...
+<0>アップの挑戦は|失敗に終わりました。|	The attempt to boost|<0> failed.|
+<0>アップの挑戦は|失敗に終わりました。|	The attempt to boost|<0> failed.|
+研究データがありません…	You don't have any Research Data.
+資金が足りません…	You don't have enough money.
+<0>を受注しました。納期は<1>週後です。	You took the <0> job. The deadline is in <1> weeks.
+はい、|<0>ですね。|ありがとうございました。	Ah yes.|The <0>.|Thank you.
+おっと、|<0>はこれ以上所有できないようです。|ごめんなさい。	Uh-oh.|You can't carry any more of those.|I'm sorry.
+研究データが足りません…	You don't have enough Research Data.
+現在使用しても効果はありません。	Using that now would have no effect.
+開発中のゲームがありません。	You are not currently developing a game.
+他にも誰か雇いますか？	Do you want to hire someone else?
+<0>の上限レベルに達しています。	They are at the maximum level for <0>.
+研究データが足りません。	You don't have enough Research Data.
+<0>の知名度と開発中のゲームの知名度があがりました。	Fame has increased for both <0> and the game under development.
+<0>の知名度があがりました。	<0>'s fame has increased.
+まだゲームを出してないのに宣伝をしても効果がありません。ゲームの開発をしましょう!!	There's no point in advertising until you've released a game. Let's concentrate on game development for now!
+/また次の機会が宜しくお願いします。/それではさようなら。	/Maybe next time./Goodbye.
+こんにちは、|この度は『<0>』のライセンス申請ありがとうございます。	Hello.|Thank you for applying to develop for the <0>.
+他にも何か購入しますか？	Do you want to buy anything else?
+ごくろうであった。|次からも頑張ってくれ。	Well done.|I hope to work with you again.
+ありがとうございました。|またよろしくお願いします!!	Thank you!|We'll definitely work together again!
+おお、さすが<0>ですね。出来栄えに満足しています。今後もよろしく。	An excellent job. Just what I would expect from <0>. See you again.
+自社ハードを開発するには、|現役ハードエンジニアが最低一人必要です。	To develop your own console,|you will need at least one Hardware Engineer.
+新規に開発するゲームの企画書をまとめます。ジャンルと内容は決定キーを押すと変更できます。	Now we will come up with a proposal for the new game. You can change the genre and type by pressing the OK key.
+おめでとうございます!!見事にグランプリを受賞しました!!/さっそく会社に戻って社員たちに自慢しましょう。	Congratulations! You won the Grand Prize!/We have to get back to the office and tell everyone!
+なんとクソゲーム賞を受賞してしまいました…/二度と受賞しないように努力しましょう…	Oh no! You won the Worst Game award!/We'll have to work hard to make sure that never happens again...
+見事に<0>個のトロフィーを受賞しました。これで我が社の知名度もうなぎのぼりですな。	You won <0> trophies. This should really help boost our fame.
+惜しくも受賞を逃しましたが、来年こそはグランプリを狙いましょう!!	Too bad. You didn't win any awards. But there's always next year! Aim for the Grand Prize!
+　世の中には常人の能力を超えた人がたまにいます。|　<0>では<1>さんがそれにあたり、次々と職業をマスターしていっているようです。|　ゲーム開発という仕事においては作る人の個性がにじみ出ることもあるので、今後の同社のリリースするゲームを楽しみに注目したいと思います。	From time to time, you encounter people with extraordinary abilities-- abilities that go far beyond those of the average person.|<1> at <0> is one of those people. They have mastered one job after another.|A game creator's personality often shows through in the games that they make, so we look forward to seeing what they can come up with in the future.
+ｹﾞｰﾑ戦国時代の幕開け	Game Market Heats Up
+カリスマ社員のいる会社	Charismatic Staff
+ついに100万台突破	1 Million Units Sold
+　先日発売されたゲーム機の<0>の人気が高く、あっという間に出荷台数が100万台に到達しました。|　ゲーム機も時間と共に売れていきます。|　人気ゲームソフトが出るとゲーム機と一緒に買っていく人も多いようです。|　一本のヒット作がゲーム機の勢力図を変える可能性もあるのです。	The recently released <0> has proven to be quite popular, reaching 1 million units sold in a very short period of time.|But consoles must continue to sell in order to be considered a success.|In many cases, a hit game prompts people to purchase a system.|Indeed, a single hit game can greatly change a console's fortunes.
+ﾐﾘｵﾝﾋｯﾄの快進撃	Million-Hit Still Selling
+　最近人気の高まっていた、<0>がついに100万本の売上げを突破しました。|　<1>として久々の快挙で業界関係者の受けもよく、『仕入れる度に売切れになるんですよ。私も人気の秘訣を知るために最近ずっと遊んでます、おかげでお店が傾いてます。』(小売関係者)との声が出ている。どこまで本数が伸びるか楽しみだ。	The popular game <0> has now sold more than 1 million units.|This is the first <1> game in some time to reach this mark, and has proved quite popular even with people in the game industry. As one retail store owner put it, “It sells out as soon as we put it on the shelves. I've been playing it to try and discover why it's so popular, and now I'm hooked. Now my sales are suffering...” One can only wonder how many units it will end up selling.
+200万本のお化けｹﾞｰﾑ	Monster Hit At 2 Million
+　爆発的人気を呼びつつある<0>が売上本数200万本を突破しました!!|　おなじみ<1>が総力を結集したゲームで<2>という内容が絶妙な雰囲気を出しています。|　繁華街にあるゲーム屋さんでは『子供に頼まれたのですが売ってないので、似てる違うゲームを買っていきます』という大人もいて、一部地域では品薄になりつつあるようです。	The popularity of <0> continues unabated. Indeed, it recently topped 2 million in sales!|<1> certainly put their all into this <2> game.|The game is still in short supply, with some shop owners saying that parents have resorted to buying other, similar games because they can't find the genuine article.
+ゲーム業界の動向	Game Industry Trends
+　入学シーズンが終わり最近は電車の中でゲームをする学生の姿がちらほら見えます。|　このピコゲーマガジンはそんなゲームファンのための雑誌なのです。|　さて、間もなくゲーム業界は夏休み商戦に入ります。|　夏休みや冬休みの時期はゲームの売上げが伸びるため、ゲーム会社は競って新作を出してきますのでどんなゲームが出てくるか楽しみですね。|　また、最近は<0>という会社も新規参入をしたようで、今後も注目していきたいと思います。	Competition in the game industry continues to heat up as newcomer <0> enters the market.|We look forward to seeing what they have in store for us.|It will need to be impressive to make an impact in this crowded market.
+中規模ｵﾌｨｽに引っ越し	Moving to Bigger Digs
+　じわじわと人気を広げている<0>が中規模オフィスに引っ越しをしたことがわかりました。|　新しい事務所は敷地面積が二倍になり、机や椅子も新調されました。|　社員の<1>さんは、私たちの取材に対して「いやー、立派なオフィスですよ。毎日ゲームのアイデアがあふれてきそうです」と瞳に炎を燃やしていました。	<0> is riding the wave of its recent success by moving to larger offices.|Their new headquarters are said to be twice as big as the old ones, and their desks, chairs, and other furnishings are all brand new.|<1>, one of their employees, had this to say about their new digs: “It's a wonderful office. I can't wait to come here every day and start to work making great games!”
+大規模ｵﾌｨｽに引っ越し	Big Sales, Big Office
+　ゲームファンにはおなじみの<0>が先週大規模オフィスに引っ越しをしたことがわかりました。|　新しい事務所は都心の駅前一等地に居を構え、床は豪華なペルシャじゅうたんが敷き詰められています。|　社長は「創造的な空間を提供することが会社の役割だ」と語っており、今後は入社希望者も増えてくるかもしれません。	Sources say that <0>, which should be a familiar name to any game fan by now, has recently moved to new offices.|The new offices are in a prime location near a train station and are carpeted with the finest Persian rugs.|The president commented that, “It's my job to provide a workplace that brings out the best in our employees.” And indeed, it seems to be working--the company has been flooded with applications for work.
+内容の発見方法	New Game Types
+　わたしたち取材班は今回、有名なゲーム開発者とのコンタクトに成功しました。|　そこでのインタビューによると、作れるゲームの内容を増やすには社員教育を行うと良いようです。|　また職業の種類やレベルによって教育で発見される内容は違うそうです。|　シナリオライターは職業がら特に内容の発見が得意らしいので、いろいろな教育をしてみると良いでしょう。	We here at Game Guy magazine have recently succeeded in interviewing a famous game developer.|According to him, the best way to increase the number of game types you have available is to train your employees.|Your employees' job types and levels also affect the types of games they can discover.|From what we understand, Scenario Writers are particularly good at discovering new game types, so you may want to try training yours.
+ゲーム発展大賞の結果	Global Game Awards
+　わたしたちも何度か取り上げたことのある<0>が先日の日本ゲーム発展大賞でみごと<1>を受賞しました!!|　審査員も満場一致での推薦となり、ゲームのクオリティの高さをうかがい知れます。|　今後はファンも増加しゲームの売上げも大きく伸びることは間違いなさそうです。	<0>, which we have covered many times in the past, recently won <1> in the Global Game Awards!|The judges unanimously agreed on their choice and talked at length about the game's quality.|This will no doubt increase the company's fans and sales in the near future.
+ｹﾞｰﾑ発展大賞ｸﾞﾗﾌﾟﾘ	GGA Grand Prize
+　日本最高峰のゲームの祭典である日本ゲーム発展大賞、今年は<0>がグランプリを受賞いたしました。|　当日会場には<0>のファンが大勢訪れ、発表の瞬間には大きな歓声があがりました。|　もはや日本中で最も有名なゲーム会社とも言える<0>の次の一手には業界全体が注目しています。	The Global Game Awards, which recognize the best in video games throughout the world, have chosen <0> to receive the Grand Prize.|Many <0> fans were present at the ceremony, and cried out in unison when the results were announced.|The entire industry is waiting to see what <0> will do next.
+謎の覆面男	Masked Man?
+　最近我が出版社に送られる情報によると、謎の覆面をつけたあやしい男がゲーム会社に就職を希望しているもようです。|　調べよると中身は普通の人でまじめに働くタイプらしいので、見かけたら雇用してみるとよいでしょう。	According to information acquired by our magazine, a mysterious masked man has recently been seen trying to apply at various video game companies.|Our sources indicate that he is simply a hardworking guy in a mask, so companies should certainly give him a second look.
+ｱﾌﾞﾌｧﾗ国王 失踪	Missing King
+　中東の石油王のアブファラ国王が、秋葉原へ買い物に出かけたすきに家来達の眼を盗み失踪したという情報が入ってきました。|　家臣の一人は「国王はジャパンのゲーム会社に就職を希望していたようだが、それでは我々の国が困ってしまう」と心配そうな顔をしながらゲームをしていました。	A Middle Eastern oil baron disappeared during a recent trip to the consumer electronics district, and hasn't been seen since.|One of his servants looked up from the game he was playing long enough to talk to us. “We knew that the king was obsessed with video games. He kept saying that he wanted to work at a game company, but we didn't think he'd actually try and do it!”
+巨大動物が脱走中	Beast On The Loose
+　特派員からの連絡によると自然豊かなカイロパークの森林地帯から凶暴な動物が脱出したそうです。|　ハッキリと目撃した人はいないのですが、遠目から見たところ鋭いツメで凶暴で獰猛だということです。みなさん注意してください。|　社員の募集をすると発見されるかもしれません。	According to one of our reporters, a dangerous wild animal has recently escaped from a forested area in Kairo Park.|While the animal in question has only been sighted from far away, it is said to have long sharp claws and a vicious temperament. Please use caution if you see it.|The animal apparently has a fondness for video games, and so may be found if a company starts accepting new applicants.
+チンパンＧさん再就職	A Job For Chimpan Z
+　ただ今入った情報によるとカイロパーク島内のチンパンＧさんが就職先を探しているようです。|　島内で経営していたバナナ農園が先日の日照りにより全滅したため、得意のゲーム開発の能力を発揮したいと語っています。|　募集をすると発見されるかもしれません。	We have just learned that Mr. Chimpan Z, a resident of an island on Kairo Park, is looking for employment.|The recent heatwave has apparently decimated the crop of bananas he was tending on the island, leading him to seek work in video game development.|Companies looking for employees may encounter him.
+カイロくん現る	Kairobot
+　ただ今入った情報によるとカイロパーク出身の量産型ロボット『カイロくん』がゲーム会社に潜入を試みているようです。|　私たちの取材に対しては「いろいろな経験をつんできましたが、ついにこの舞台に立てる日がきました。吾輩に搭載されているAI技術を使ってすばらしいSLGを作りたいです」と語っていました。	According to one of our sources, Kairobot, a robot from Kairo Park, is trying to join a game company.|He told us that he had gained a large amount of experience, and felt it was time for him to take this step. He said that he wanted to use his advanced AI technology to create an amazing simulation game. 
+埼玉県 山田たけし(15)	Bobby Anderson (15)
+　はじめまして、僕は県立高校に通う男子です。<0>のゲームが大好きで、この前の中間テストも赤点になってしまうほどでした!!|　これからも出すゲームに期待してますので頑張ってください。|　ちなみに僕が一番好きなゲームはこの前の…えーと、、<1>です。	Hello. I'm a high school student and I love <0> games. In fact, I've been playing them so much, I failed my last math test!|I'm really looking forward to what you're going to put out in the future, so please work hard on them!|By the way, my favorite game is, um... <1>.
+東京都 高橋たか子(21)	Amy Jackson (21)
+　こんにちは、わたしはあまりゲームをしないのですが最近テレビで話題になっている御社の脳トレのゲームを買ってみました。|　おばあちゃんにも遊んでもらったところ、脳年齢が80歳から5歳に若返ったんですよ!!|　わたしもゲームで脳を鍛えたところ、来年からは国連に努めるまでの学力が身につきました。|　今後は外国から応援してます。	Hi! I don't play games very much, but everybody on TV was talking so much about your brain training games that I finaly broke down and bought one.|I had my grandmother try it out, and the age of her brain went from 80 to 5!|I tried it myself, and now I'm smart enough to get into an Ivy League college!|You've got a fan for life!
+岡山県 佐藤一輝(28)	Hank Wright (28)
+　僕はプロのレーサーをやっているものです、初めてのファンレターで文章が読みづらいかもしれません…|　いつも初めてのサーキットは御社のゲームでおぼえてから戦いに行きます。|　おかげさまで先日のチンパン島レースでも16位に入ることができました。仲間のレーサーにもゲームを進めようと思っています。	I'm a professional race car driver. This is my first fan letter, so forgive me if it's hard to read...|I always use your racing game to practice a new track before actually getting into my car.|Thanks to you, I was able to come in 16th in the recent Chimpan Island Race. I recommend your game to all my friends.
+滋賀県 紅葉秀樹(56)	Jim Hollingsworth (56)
+　私は昔ゲームの開発をやっていたものです。今でもゲームは遊ぶのですが、先日あなたの会社から出たシューティングゲームは絶品だと思いました。|　あそこまでの完成度が出せるのは日ごろの社員教育があるからでしょうか…|　私が現役だったら入社したい所ですが、いまは遊ぶことしかできないのが残念です。	I used to be a game developer myself in my younger days. Now I just play them, but I had to write in and say how much I enjoyed your latest shooter.|The average company couldn't come close to replicating that kind of perfection...|If I wasn't retired, I'd love to apply for a job at your company, but I guess I'll have to content myself with playing your games.
+保谷市 ﾋﾊﾞﾘｰ･ｹﾝｲﾁ(25)	Beverly Kane (25)
+　いつも御社のゲームで遊ばせてもらっています。|　この前出ていた素材集のゲームも楽しませてもらいました。まさか<0>の内容とは、さすが絶妙な組み合わせですね。|　これからも応援してるので頑張ってください。	I always play your company's games.|I especially enjoyed the trivia game you recently released. I never thought combining it with a <0> would work, but it was perfect!|I can't wait to see what you come up with next.
+へそ山たかし 高校生	James Bonehill (15)
+　はじめまして。この前のゲームデックスで初めて<0>のことを知りました。|　あんなゲームを作ってる会社があるんだなと感心して、そのあと近所のゲームショップで御社のゲームをいっぱい買いました。|　今では町内でも一番の<0>ファンと自負しています。今後も良い意味で期待を裏切るゲームを出していってください。	Hello. I first heard of <0> at the recent Gamedex show.|I was very impressed that someone was making games like yours, so I went to my local shop and bought a bunch of your games.|I'm pretty sure I'm the biggest <0> fan in my town now. I hope you'll keep surprising me with your games in the future.
+百河めぐこ 社会人	Julie Jameson (29)
+　この前のゲームデックスはすごかったですね!!テレビでも大きく取り上げられていて、わたしのまわりでもファンが拡大しているんですよ。|　昔から<0>のファンでしたが、ついにここまで立派になったものかと涙が止まりませんでした。|　今後も枠にとらわれず斬新なゲームを出して言って下さい。	Gamedex was amazing! They really covered it a lot on TV, so I think most of my friends are fans of yours now.|I've been playing <0> games for a long time, and I was very impressed to see how far you've come.|I hope you won't let success go to your heads. Keep putting out the games we all love! Thanks.
+まずはステキな絵のｹﾞｰﾑに贈られる	First up is best graphical design.
+賞金1000万のﾃﾞｻﾞｲﾝ賞です…!!	The Best Design Award,<br>with a reward of $100K!
+続きまして賞金1000万の音楽賞は…	Next is the $100K Best Music Award!
+次は賞金5000万の準ｸﾞﾗﾝﾌﾟﾘです…	Next is the $500K Runner Up Award!
+さて最後のｸﾞﾗﾝﾌﾟﾘ発表の前に	Before we award the Grand Prize...
+罰金3000万のｸｿｹﾞｰﾑ賞の発表です	We must announce the Worst Game<br> Award, with a penalty of $300K!
+二度と受賞しないよう努力して下さい	Try not to receive that one again.
+さて!!いよいよｸﾞﾗﾝﾌﾟﾘの発表です!!	Now then, it's finally time<br>to announce the Grand Prize!
+今年の日本ｹﾞｰﾑ発展大賞ｸﾞﾗﾝﾌﾟﾘは…	This year's Global Game<br>Awards Grand Prize goes to...
+みごと賞金10,000万も獲得しました	They will also receive<br>an award of $1 million!
+今年受賞した会社もそうでない会社も	Whether you received an award or not...
+また来年を目指して頑張ってください	We hope you'll keep at it for next year!
+それではさようなら	Until then, good luck and good gaming!
+間に合ってないじゃないか!!|もうお宅の会社には頼まないからね!!	You've missed the deadline!/I'm never using your company again!
+受注開発に失敗しました…|会社の信用が下がりました…	You failed to complete your contracting job.../Your company's reputation has gone down...
+全社員の体力が回復しました|更にしばらく研究データが|多く入るようになります!!	The Energy of all of your employees has been restored./You will also receive more Research Data!
+/せっかくお越し頂いたのですが、当社では資本に余裕のあるゲーム会社だけ集める戦略ですので、もう少し成長させてから改めてお越しください。	/I'm sorry you had to come all the way out here, but I'm afraid that we can't grant a license to a company with such little capital at hand. Why don't you come back when you've grown a bit more?
+/ふむふむ。資本力についても問題ないようですね。	/Hmm... It looks like you've got enough capital.
+/さっそくライセンスの許可と開発機材をお渡ししますので、/当社ハードの普及に貢献できるようなゲームソフトの開発をよろしくお願いします。|頑張ってくださいね!!	/All right. I'll give you a license and development kit./I hope you'll develop some games that will help promote our console./Good luck!
+ありがとうございました!!|今後は<0>として頑張っていきます!!	Thank you!|I'll do my best from now on as a <0>!
+全国で<0>のファンが|減少傾向にあります…	<0>'s fan base throughout the country is shrinking...
+全国で<0>のファンが|増えているようです!!	<0>'s fan base throughout the country is growing!
+ゲームデックスが無事に終了しました。	Gamedex is now over.
+<0>ブースへの来場者数は、過去最高の<1>人を記録しました!!	We had a record number of visitors at the <0> booth: <1>!
+<0>ブースへの来場者数は、<1>人に達しました。	The number of visitors at the <0> booth was <1>.
+/ここでの来客は年末に向けてゲームを買ってくれること間違いなしです!!/来年もぜひ出展しましょう。	/I'm sure most of those visitors will end up buying our game!/We should definitely go to the show next year, too!
+自社ハード開発の前半工程が完了しました!!/これから後半工程に入ります。	The first half of the development of our console is finished!/Now we will start the second half.
+ついに自社ハードが完成しました!!あとは名前をつければ出荷が開始されます。/自社ハードは販売終了がありませんし、ゲームソフトを発売すればハードの出荷数も延びます。	Our console is finally finished! Now all we have to do is give it a name and we can ship it./A console made by our company will never go off the market. Plus, you can increase console sales by releasing games for it.
+<0>年が終了しました。これにてゲームは一区切りとなります。/<1>は<2>作のゲームを発売し、累計で <3>本の売上げを記録しました。/最も売れたゲームソフトは|<4>で|<5>本を記録しました。/この後もまだまだゲームを遊べます。しかしスコアの総資産は更新されません。/次回ニューゲームではここまでのジャンルと内容のレベルが引き継がれてハイスコアの更新がしやすくなります。	<0> years have now passed. This ends the main portion of the game./<1> released <2> games and sold a total of <3> units./The top selling game was|<4>| with total sales of <5>./You can keep playing the game from now on. However, your high score (total capital) will no longer be updated from this point on./If you start a new game, you will be able to start playing using the current levels for game genre and type, which should make it easier to beat your high score next time.
+では引き続き最高販売記録の更新を狙ってゲームを進めていきましょう!!	But feel free to continue playing your current game to try and beat your top sales record!
+新しいゲーム機が発売されましたね。資金に余裕ができたら我が社もライセンスを取得して参入しましょう!!	I see they've released a new console. After we've built up some capital, we should try getting a license!
+出荷台数が多いですね。本格的に普及を狙っているようです。我が社もぜひ参入したいところです。	They're going to ship a lot of those. It looks like they're really trying to dominate the market. We should try to get in on the action, too!
+大人気だったファミオンの後継機種のようです。/これはぜひともライセンスを取得したいところですね!!	This seems to be the successor to the popular IES console./We should definitely try and get a license!
+3Dグラフィックに力を入れた新しい時代の波を感じるゲーム機です。|普及に力を入れているようなので今後も注目しておきましょう。	This console seems to be focusing on 3D graphics.|They seem to be putting a lot of effort into promoting it. We'll definitely want to keep an eye on this one in the future.
+ゲームセンターで人気のメーカーが発売するようです。どのくらい売れるか注目ですね。	This console is being put out by a company best known for its arcade games. I wonder how well it will sell.
+あまり売れなそうですし、ライセンスも高いようです…/参入メーカーが少ないためにヒット作を狙えるかもしれません。	This one doesn't seem like it will sell very well, and the license fees are very high, too.../But with relatively few companies developing for it, it might be easier to create a hit.
+大人気だったプレステータスの後継機種のようです。既に家電量販店の前は長蛇の列となっいるとテレビでやってました。	This is the successor to the wildly popular PlayStatus console. They said on TV that people have been lining up for days to buy it.
+強力なゲーム機ですね!!ライセンスは高いものの参入を検討したいところです。	This is an impressive console! The license fees are high, but we should think about developing for it!
+強力な技術力を持って開発されたゲーム機のようです。/世界中で同時販売されるので販売台数は伸びるかもしれません!!	This console includes some very impressive technology./It's going on sale at the same time throughout the world, so our sales might get a boost!
+リモコンで操作したりインターネットにも接続するようです…/奇抜ですが今までにないゲーム層まで広がるかもしれません!!	Apparently you can control this console with a remote, and even use it to access the Internet.../It's unusual, but it might expand the game market to people who wouldn't normally play games!
+大人気ゲーム機によく似てるものの、どうも微妙な気もします…/ライセンスや開発費はやや安く抑えられるようです。	It's pretty similar to other popular game systems, but there's something a little odd about this one.../Still, the license and development costs are relatively low.
+うーん、悪くはないんですが売れるかどうかあやしいところです…/市場の動向によっては参入してもいいかもしれません。	Hmm... It doesn't look bad, but I'm not sure it will sell.../Depending on how the market reacts, it might be worth developing for this console.
+なんか変わったゲーム機ですねぇ…出荷台数は多いので参入してもいいかもしれません。	This is a pretty unusual console... But they're going to be shipping a lot of them, so it might be worth developing for.
+ゲームセンターの移植物などがラインナップにあがっているユニークなゲーム機のようです。	This unique console features many ports of arcade games.
+のぞくと立体的に見えるゲーム機のようですが…/ちょっと売れるかはわかりません。	Apparently you look through those goggles to see a three-dimensional image.../I'm not sure this one will sell very well...
+初の携帯型ゲーム機が登場しましたね。低年齢層に特に人気がでそうです!!	This is the first portable game console! I bet it'll be especially popular with younger players!
+カラー液晶を搭載した携帯型ゲーム機のようです。/携帯型ゲーム機の市場も拡大されそうですね!!	This is a portable console with a color LCD screen./The portable game market is about to expand!
+有名メーカーもいくつか参入する最新鋭の携帯型ゲーム機のようです!!/ぜひとも参入を期待したいところですね。	This cutting edge portable console has an impressive number of developers lined up!/We should really think about developing for it!
+綺麗な液晶を搭載した大容量ゲームの開発が可能のようです。/出荷台数も多いようなのでライセンスを取得したいですね。	This console has a beautiful LCD screen and high capacity game discs./They're shipping it in large numbers, so I would suggest trying to get a license.
+タッチペンを搭載するという奇抜なゲーム機のようです。/ファミリー層もターゲットに入れて強気な出荷台数の戦略のようです。	This unusual portable console has a touch screen and a stylus./They must be targeting children and families if they plan on shipping so many of them.
+これはまるでゲーム機には見えませんね!!/オプションのトイレペーパーが人気のようです。	This one doesn't even look like a game console!/The optional “TP Controller” seems quite popular.
+火星探査もできる優れものだそうです。/ゲーム機としてはよくわかりません。	This console can apparently even explore the reaches of outer space!/I'm not sure how it is as a game console though...
+本	units
+ﾌﾟﾛｸﾞﾗﾏ	Coder
+ｼﾅﾘｵﾗｲﾀｰ	Writer
+ﾃﾞｻﾞｲﾅｰ	Designer
+ｻｳﾝﾄﾞｸﾘｴｲﾀ	Snd. Eng.
+ﾃﾞｨﾚｸﾀｰ	Director
+ﾌﾟﾛﾃﾞｭｰｻ	Producer
+ﾊｰﾄﾞｴﾝｼﾞﾆｱ	Hard. Eng.
+ｽｰﾊﾟｰﾊｯｶｰ	Hacker
+井上こうぞう	John Gameson
+森田かずお	Newb Ownerton
+宮沢はやと	S. Presso
+永下ひろみ	Dee Coder
+加藤三木助	Sam Ulation
+三段腹へるお	Biggs Porkins
+松山ちさと	Ann Deroid
+ビルゲイ子	Gilly Bates
+宮村みちこ	Amy Less
+桃山モモコ	Callie Fornia
+角川かどみ	Holly Cow
+杏仁なみこ	Lady Googoo
+鳥谷あきを	Chuck Shultz
+猿元ﾌﾘﾄﾞﾘｯﾋ	Vincent Vangoo
+桂こじろう	Abraham Malcolm
+秋みかん	Clementine Jones
+ﾏﾘﾘﾝ ｼｬﾎﾟﾗﾜ	Marla Sharpovich
+堀田雄三	Shigeto Minamoto
+梶山奈保	Shirley Ugest
+ｶﾂﾔﾏﾘﾝ 3世	Dave Lightman
+鼻ほじろう	Bob Clockwatcher
+猫村みみこ	Kitty Pawson
+石森しょうた	Frank Biller
+牧枝ふとし	Max Torque
+大島よしぢ	George Marlin
+雪山ほの子	Honey Sweety
+木下めぐこ	Jane Dough
+木下としお	John Dough
+沢上エリ子	Charlize Theory
+神宮寺はるお	Charles Royal
+ガッデム乳山	Bubbles Morgan
+中元工事	Donny Jepp
+奥村サンタコ	Sandy Claus
+ｴﾋﾞｰ･ﾁｬﾝ	Mindy Crawford
+ｽﾃｲﾌﾞｼﾞｮﾋﾞﾝ	Stephen Jobson
+藤山ふじおA	Walt Sidney
+第壱ともこ	Sophie Kairo
+すぎもと耕二	Dexter McPhee
+大堂ﾄﾞﾙﾘﾝ子	Cokie Bottleson
+ﾌﾗﾝｿﾜｰｽﾞ花	Francoise Bloom
+石橋はしお	Josh Slackerville
+豊臣秀丸	Mark Jersey
+斉東たわあ	Sid Hightower
+飯乃堅太郎	Hugh Jative
+園山ひろこ	Ima Gamer
+ｳｨﾘｱﾑ･ﾄﾏﾄ	William Tomato
+上村はるき	Steve Kingly
+織田英太郎	Jake Kirby
+鳥村あきこ	Quinn Harley
+モネ山ピカ草	Pablo Piccolo
+赤束ふじみ	Art Major
+ｹﾞｲﾘｰ・ｹｲﾑﾗ	Kim Poster
+米東べん	B. Toven
+網通あると	Moe Zart
+ﾆｺ･ｵｼﾘﾌｽｷｰ	Wolfgang Smith
+坂元龍司	Amadeus Rhodes
+三十島ゆきえ	Muse Icalgenious
+ﾐﾙｸ･ﾌﾟﾘﾝｽｷｰ	Milk Puddingsky
+ミスターＸ	Mister X
+ｱﾌﾞﾌｧﾗ国王	King Ackbar
+森野ｸﾏｯｸｽ	Grizzly Bearington
+ﾁﾝﾊﾟﾝGﾌｫｰｽ	Chimpan Z-Force
+カイロくん	Kairobot
+井上	John
+森田	Newb
+宮沢	S
+永下	Dee
+加藤	Sam
+三段	Biggs
+松山	Ann
+ビル	Gilly
+宮村	Amy
+桃山	Callie
+角川	Holly
+杏仁	Lady
+鳥谷	Chck
+猿元	Vince
+桂	Abe
+秋	Clem
+ﾏﾘﾘﾝ	Marla
+堀田	Shige
+梶山	Shirl
+ｶﾂﾔﾏ	Dave
+鼻	Bob
+猫村	Kitty
+石森	Frank
+牧枝	Max
+大島	Grge
+雪山	Hny
+木下	Jane
+木下	John
+沢上	Chlz
+神宮	Chlrs
+ｶﾞﾃﾑ	Bubb
+中元	Donn
+奥村	Sand
+ｴﾋﾞｰ	Mind
+ｽﾃｲﾌ	Steph
+藤山	Walt
+第壱	Soph
+すぎ	Dex
+大堂	Cokie
+ﾌﾗﾝｿ	Fran
+ﾐｽﾀX	Mr X
+国王	King
+森野	Grizz
+ﾁﾝﾊﾟ	Chim
+ｶｲﾛ	Kairo
+つい熱中しちゃう性格です	Tends to get absorbed in work.
+前職ではﾐﾆｹﾞｰﾑを作ってました	Previously designed mini-games.
+左手でもｲﾗｽﾄが描けるんです	Can draw with either hand.
+ｹﾞｰﾑの専門学校を卒業しました	Game design school graduate.
+昔からｼｽﾃﾑ開発をしてました	An old hand at system design.
+食後のドーナツがかかせません	Loves donuts for dessert.
+絶対音感のような物があります	Has perfect pitch.
+米国ﾊﾙﾊﾞｰﾄﾞ大学を首席で卒業	Was valedictorian at Harvard.
+ﾏﾁｭｰｾｯﾂ農業大学を次席で卒業	Was second in class at MIT.
+高校時代からﾊﾞﾝﾄﾞをしてました	In a band since high school.
+純文学系の小説をよく読みます	Often reads high-brow literature.
+幼き頃からﾋﾟｱﾉを習ってました	Has played piano since childhood.
+昔は漫画家をしていました	Used to be a comic book artist.
+ドイツ仕込みのプログラムが持味	Uses German-style programming.
+物事に熱中すると突き詰めるﾀｲﾌﾟ	Often gets lost in a story.
+音楽が好きでﾎﾞｰｶﾙもしてました	Loves music. Used to be a singer.
+ﾃﾆｽｹﾞｰﾑを遊ぶのが大好きです	Loves to play tennis games.
+ｹﾞｰﾑ業界は初めてだけどよろっく	A game industry newcomer.
+前職は貿易関係の検査官です	Used to be a customs inspector.
+長野でほうとう職人をしてました	Used to be a chef.
+一流専門学校を中退しｹﾞｰﾑ業界へ	Quit tech college to make games.
+極めて常識人 ﾀﾞﾝｻｰとしても活躍	Also works as a dancer.
+一か月で600ﾍﾟｰｼﾞの漫画が描けます	Draws 600 comic pages a month.
+秘書検定合格者だが現在浪人中	A well-qualified secretary.
+雑誌に載ってるｺｰﾄﾞを打つのが得意	Loves literature on programming.
+古くからTVｹﾞｰﾑの最前線で活躍	Has worked in games for years.
+劇団を夢見居ながらｹﾞｰﾑに熱中中	An aspiring actor but loves games.
+3Dﾃﾞｻﾞｲﾅｰとして活躍し現在ﾄﾞｯﾄ師	Works as a 3D designer.
+別にｹﾞｰﾑには興味ありません	Not really interested in games.
+鋭いｾﾝｽの持ち主 開発経験も豊富	Has good instincts and experience.
+古くからｹﾞｰﾑ業界で活躍経験あり	Worked in game industry for ages.
+ﾄﾗﾝﾎﾟﾘﾝﾋﾟｯｸにも出場しました	Competes in Iron Man races.
+子供にﾌﾟﾚｾﾞﾝﾄをあげるのが趣味	Loves giving presents to kids.
+若い頃から雑誌ﾓﾃﾞﾙとして活躍	Once worked as a fashion model.
+米国のｺﾝﾋﾟｭｰﾀ会社に在籍経験あり	Worked at a computer company.
+ﾄﾗﾝﾎﾟﾘﾝﾋﾟｯｸにも出場しました	Has competed in Iron Man races.
+新宿十二社の出身 八階が大好き	Worked at a famous studio.
+ﾎﾟｯﾌﾟﾐｭｰｼﾞｯｸの作曲が上手です	A skilled pop music composer.
+毎朝のｺｰﾋｰで眠気もｽｯｷﾘします	Is useless without morning coffee.
+ﾌﾗﾝｽ人のｸｵｰﾀｰで気が強い一面も	1/4 French. Strong-willed.
+謎につつまれているが実力は確か	A figure shrouded in mystery.
+中東の石油王　ゲームが趣味	A Middle Eastern oil baron.
+蜂蜜を求めて森から出てきました	Left the woods looking for honey.
+バナナの皮をむかずに食べられる	Eats bananas peels and all.
+発見してくれてありがとう!!	Thanks for finding me!
+ｹﾞｰﾑ好き	Gamer
+ﾌﾟﾗﾝﾅｰ	Planner
+漫画好き	Comic Fan
+漫画家	Comic Artist
+ｲﾗｽﾄﾚｲﾀｰ	Illustrator
+絵画家	Painter
+音楽好き	Music Fan
+作曲家	Composer
+ﾐｭｰｼﾞｼｬﾝ	Musician
+専門学校を卒業したての新人	A new vocational school graduate.
+関わったｹﾞｰﾑはあまり売れてない	Their games haven't sold well.
+よく作りこまれたｹﾞｰﾑが得意	Specializes in well made games.
+過去にﾋｯﾄ多数の有名ｸﾘｴｲﾀｰ	A famous creator with many hits.
+元大手ｹﾞｰﾑ会社で働いていた	Worked at a major game company.
+世界的に売れたｹﾞｰﾑを作った人	Created many global hits.
+生き生きとしたｷｬﾗﾃﾞｻﾞｲﾝが特徴	Lively characters are a specialty.
+ﾃﾞﾋﾞｭｰ直後だが才能はある	A new face, but very talented.
+ｺﾐｯｸｽ1億冊突破の人気漫画家	Has sold millions of comics.
+ﾊﾟﾘで30年ほど画家として活躍	Was an artist in Paris for 30 years.
+少年誌や青年誌でも活躍中	Also works for kids magazines.
+可愛いｷｬﾗｸﾀｰのﾃﾞｻﾞｲﾝが得意	Specializes in cute characters.
+鼻歌から口笛まで幅広くｶﾊﾞｰ	Can hum or even whistle...
+ｹﾞｰﾑ音楽の作曲経験は少ない	Little experience with game music.
+ｸﾗｼｯｸなど大人向けの音楽	Mostly works in classical music.
+ﾐﾘｵﾝｾｰﾙｽを連発するﾋｯﾄﾒｰｶｰ	Made many million-selling hits.
+偉大な音楽家にしてｹﾞｰﾑも大好き	A famed musician and game fan.
+全米で2000万枚を売り上げた人	Sold more than 2 million albums.
+ﾊﾟｿｺﾝｹﾞｰﾑ	PC Game
+ﾏｲｸﾛﾝ-SX	Microx SX
+ｳﾙﾄﾗﾄﾞﾗｲﾌﾞ	Exodus
+ﾌｧﾐｵﾝ	IES
+ｽｰﾊﾟｰﾌｧﾐｵﾝ	Super IES
+ﾌﾟﾚｽﾃｰﾀｽ	PlayStatus
+ｾﾀｶﾞﾔﾀｰﾝ	Uranus
+ﾌﾟﾚﾃﾞｨｱﾝ	Playdion
+ﾌﾟﾚｽﾃｰﾀｽ2	PlayStatus 2
+ﾗﾎﾞﾘｭｰｼｭﾝ	Game-Box
+ﾏｲｸﾛｯｸｽ480	Microx 480
+ｳﾝﾃﾝﾀｳﾝｽﾞ	Whoops
+ﾌﾟﾚｲﾎﾟｯﾎﾟX	Play Popo X
+ﾊｰﾎﾟﾄﾞﾗｲﾌﾞ	Harpo Drive
+PCC-FQX	PCC-FQX
+ぴゅう五郎	Admiral 64
+ﾈｵﾝｼﾞｵﾝ	NEONGEON
+ﾊﾞｰﾁｬﾒｶﾞﾈ	Virtual Kid
+ｹﾞｰﾑﾎﾞｰﾔ	Game Kid
+ﾎﾟｹｯﾄｷﾞｱ	Play Gear
+ﾜｰﾙﾄﾞｽｵﾝ	Game Swan
+ﾌﾟﾚｽﾎﾟｹｯﾄ	Mini Status
+ｳﾃﾝﾄﾞｳDM	Intendro DM
+ｵｼﾘｰﾇPOKET	GameJohn
+ｵﾎﾟﾁｭﾆﾃｨ512	Jupiter 512
+自社ﾊｰﾄﾞ予約	Your Console
+散歩	Stroll
+読書	Reading
+映画鑑賞	Movie
+アニメ鑑賞	Anime
+ｹﾞｰﾑで遊ぶ	Game
+音楽ﾗｲﾌﾞ	Concert
+ﾈｯﾄｻｰﾌｨﾝ	Net Surf
+瞑想	Meditate
+パチンコ	Pinball
+大学で勉強	College
+研究所	Lab Study
+国内旅行	Short Trip
+海外旅行	Long Trip
+宇宙旅行	Retreat
+ｼﾞｮｷﾞﾝｸﾞ	Jogging
+科学博物館	Museum
+雑誌に広告	Magazine Ads
+ネット広告	Online Ads
+ラジオ広告	Radio Ads
+体験版を配布	Demo Distribution
+ちんどん屋	Marching Band
+テレビＣＭ	TV Ads
+着ぐるみショウ	Animal Costumes
+ﾃﾚﾋﾞ番組ｽﾎﾟﾝｻｰ	TV Sponsorship
+ｷｬﾗﾊﾞﾝｶｰが走る	Racecar Sponsorship
+ｶｰﾄﾞｹﾞｰﾑ大会	Card Game Contest
+飛行船を飛ばす	Blimp Sponsorship
+月面広告	Lunar Writing
+ﾄﾞﾗｶﾞﾝｼｴｽﾄ	Dragon Crest
+ﾌｧｲﾌｧｲﾝﾀｼﾞｰ	Last Fantasy
+頂きますｽﾄﾘｰﾄ	Ninja Hidin'
+ｹﾞｰﾑ発展先進国	Medical Gear
+パンティ大作戦	Hot Dog Time
+ｹﾞｰﾑｼｮｯﾌﾟ冬物語	Hack Man
+まんが奥の太道	Big Bug
+Yes!財閥ｼﾃｨ5	Donkey King
+ＴＨＥ古本屋参	Buck Hunt
+ｽﾄﾗｲﾝﾌｧｲﾀｰ2	Street Cleaner II
+バイトハマール	Resident Neutrality
+戦国の狼少年	Hack & Field
+ちょう魔物町	Omega Man
+A汽車でゆこう4	Train-X
+ルナードーン	Goon Patrol
+Oh!伝家御免	Ms. Hack Man
+サイタマ	Mole Position
+ﾀｲ焼きのしっぽ	Z-Bert
+シムティ3000DX	SimuVillage 3000DX
+タウンタワー	Rolling Lightning
+ﾊｹﾞﾁｬﾋﾞﾝ物語	Solomon's Lock
+ふんどし麻雀5	Dragon Ace
+ほがらかﾊﾟﾝﾃｨ	Lace Invaders
+ﾌﾞﾗｼﾞｬｰ合唱団	Spitball
+ﾂﾝﾊﾟﾃﾞﾙｺﾝｸｲ2	Space Lair
+おにく君運動会	Jungle Bunt
+おにく君のｻｯｶｰ	Cheetah Women
+どんだけｸｴｽﾄ	Double Lizard
+名曲組体操	Goggle 13
+金次朗電鉄	Somberman
+金次朗活劇	Adventure Peninsula
+山下名人の冒険	Dr. Sergio
+画家への道のり	Hunch Out
+ぱくんちょﾄﾞｰﾅﾂ	Battlefrogs
+感じる釣りゲー	Alpha Man
+キウイゲーム	Towervania
+三国の希望	Bronze Sword
+長靴の野望	Culturia
+第一ともこビル	Phantastic Star
+スカイタワーG+	Sky Tower G+
+マミーファイブ	Waterbound
+Drﾏｲｹﾙﾌﾞﾗｻﾞｰｽﾞ	Super Sergio Bros.
+ｽﾏｯｼｭ兄弟のﾃﾆｽ	Super Mash Sisters
+脳力ゲームDX	Brain Strainer DX
+ゼウスの大伝説	The Legend of Helga
+ﾗｹｯﾄﾎﾟﾝｽﾀｰBLUE	Packet Monster Blue
+ﾊﾞｰﾁｬﾙﾌｧｲﾔｰ	Virtua Negotiator
+ｽﾍﾟｰｽﾊｲﾔｰPP	Space Barrier
+ﾍﾆｯｸｻﾞｿｯｸﾞﾎｯｸﾞ	Panic the Prairie Dog
+アイダホUSA	Fontana USA
+ぷよりんぷよ	Bunyon Bunyon
+ﾊﾟﾗﾍﾟﾘﾊﾟｯﾊﾟｰ	Parracka the Hacker
+みんなのゴリラ	Hot Shots Gorilla
+太郎といっしょ	Tagamochi
+ｴﾆｯｽｳｪｱ社	Round Phoenix
+カロイソフト社	Karoi Soft
+ガンプコン社	Campcon
+ハートデンク社	Heart Dink
+マックリル社	Muxxis
+ﾁﾝﾊﾟﾝｹﾞｰﾑ社	Chimpan Games
+ﾊﾟﾜｰﾌﾘﾘﾝ社	Hurricane Games
+ヨコミチソフト	Lame-o Games
+コーナー社	Cornami Games
+雨天堂	Intendro
+セタガヤ	Senga
+ソヌィ	Sonny
+ﾜﾄｿﾝｹﾞｰﾑ社	Budson
+知り合い経由	Word of Mouth
+雑誌で募集	Magazine Ad
+ネットで募集	Online Ad
+専門学校で探す	Vocational School
+会社説明会を開く	Open House
+ハリウッドで探す	Hollywood Agent
+社員の紹介で確かな人材を	Ask staff to recommend someone.
+知識豊富な人材が集まる	Place an ad in a game magazine.
+初心者からﾍﾞﾃﾗﾝまで広く募集	Search from newbies to veterans.
+将来性のある人が見つかるかも	Look for young kids with promise.
+お金はかかるが確かな実績	Expensive, but effective.
+世界的に優秀な人を探せます	Conduct a worldwide search.
+通常開発	Normal
+速度優先 	Speed
+ｸｵﾘﾃｨ重視	Quality
+研究重視	Research
+予算増額	Budget +
+特に何も指示しません|通常の開発方針です	Don't do anything special.|Normal development.
+開発速度を優先します|クオリティは度外視します	Emphasize speed.|Don't worry about quality.
+速度は遅くなりがちだが|ひらめきが生まれやすい	Can be slower, but break-|throughs are more likely.
+研究ﾃﾞｰﾀ収集を主にします|社員の成長に最適です	Focus on Research Data.|Perfect for training staff.
+社員の気力が大幅ｱｯﾌﾟ|速度とｸｵﾘﾃｨを両立する	Eases burden on staff.|Speed + quality.
+おもしろﾃｸﾉﾛｼﾞｰ	Fun Boost
+独創性ﾃｸﾉﾛｼﾞｰ	Creativity Boost
+ｸﾞﾗﾌｨｯｸﾃｸﾉﾛｼﾞｰ	Graphics Boost
+ﾅｲｽｻｳﾝﾄﾞﾃｸﾉﾛｼﾞｰ	Sound Boost
+バク消しﾃｸﾉﾛｼﾞｰ	Bug Spray
+炎テクノロジー	Self-Help Book
+リポタンD2048	Dead Bull
+転職の教科書	Career Change Manual
+研究ﾃﾞｰﾀを消費して|おもしろさをｱｯﾌﾟ	Use Research Data|to boost Fun.
+研究ﾃﾞｰﾀを消費して|独創性をｱｯﾌﾟする	Use Research Data|to boost Creativity.
+研究ﾃﾞｰﾀを消費して|ｸﾞﾗﾌｨｯｸをｱｯﾌﾟする	Use Research Data|to boost Graphics.
+研究ﾃﾞｰﾀを消費して|ｻｳﾝﾄﾞﾎﾟｲﾝﾄをｱｯﾌﾟ	Use Research Data|to boost Sound.
+研究ﾃﾞｰﾀを消費して|バグを減少します	Use Research Data|to find bugs.
+研究ﾃﾞｰﾀを消費して|誰か社員が炎を出す	Use Research Data|to help motivate.
+全員の体力が回復し|研究ﾃﾞｰﾀが多く入る	Recharges staff|& boosts research.
+社員の一人が他の|職業に転職できる	Change one staff|member's job.
+RPG	RPG
+ｼﾐｭﾚｰｼｮﾝ	Simulation
+ﾃｰﾌﾞﾙｹﾞｰﾑ	Table
+ｱｸｼｮﾝｹﾞｰﾑ	Action
+ｱﾄﾞﾍﾞﾝﾁｬｰ	Adventure
+ｼｭｰﾃｨﾝｸﾞ	Shooter
+ｱｸｼｮﾝRPG	Action RPG
+ﾚｰｽｹﾞｰﾑ	Racing
+ﾈｯﾄRPG	Online RPG
+ﾈｯﾄSLG	Online Sim
+素材集	Trivia
+育成	Life
+ﾎﾞｰﾄﾞｹﾞｰﾑ	Board
+ﾊﾟｽﾞﾙ	Puzzle
+音楽ｹﾞｰﾑ	Music
+ｻｳﾝﾄﾞﾉﾍﾞﾙ	Audio Novel
+体感ｹﾞｰﾑ	Motion
+教育	Educational
+ｼﾐｭﾚｰｼｮﾝRPG	Sim RPG
+ｶｰﾄﾞｹﾞｰﾑ	Card Game
+ｽﾎﾟｰﾂ	Sports
+冒険物	Exploration
+拳法	Martial Arts
+ﾌｧﾝﾀｼﾞｰ	Fantasy
+競馬	Virtual Pet
+戦国	Samurai
+ﾀﾞﾝｼﾞｮﾝ	Dungeon
+恋愛	Romance
+埋蔵金	Pirate
+お笑い	Comedy
+ﾎﾗｰ	Horror
+脳トレ	Word
+電車	Train
+動物	Animal
+ﾛﾎﾞｯﾄ	Robot
+宇宙	Space
+飛行機	Airplane
+ｺﾝﾋﾞﾆ	Conv. Store
+時代劇	Historical
+古本屋	Bookstore
+漫画家 	Comics
+美術	Art
+映画	Movies
+ｹﾞｰﾑ会社	Game Co.
+ｴｼﾞﾌﾟﾄ	Egypt
+街開発	Town
+ﾋﾞﾙ建築	Architecture
+裁判	Lawyer
+中世欧州	Medieval
+妖怪	Monster
+狩り	Hunting
+高校	High School
+中学校	Junior High
+戦争	War
+忍者	Ninja
+美少女	Cutie
+ぶ少女	Ogre
+美男子	Fashion
+探偵	Detective
+ﾐｽﾃﾘｰ	Mystery
+幕末	Cowboy
+輪投げ	Horseshoes
+総理大臣	President
+株式	Stocks
+ｱﾆﾒ	Cartoon
+ｺｽﾌﾟﾚ	Cosplay
+ｱｲﾄﾞﾙ	Pop Star
+ﾊﾟﾝﾁﾗ	Swimsuit
+ﾌﾞﾗｼﾞｬｰ	Mini-skirt
+ﾏﾂﾀｹ	Mushroom
+ﾎﾟﾝﾁｮ	Poncho
+将棋	Chess
+囲碁	Checkers
+麻雀	Mahjong
+ﾘﾊﾞｰｼ	Reversi
+ﾀﾞﾝｽ	Dance
+ﾄﾞﾗﾑ	Drums
+ﾌｨｯﾄﾈｽ	Fitness
+ﾌﾟﾛﾚｽ	Wrestling
+なわとび	Jumprope
+ﾊﾞｽｹｯﾄ	Basketball
+ｽｷｰ	Skiing
+ｽﾉｰﾎﾞｰﾄﾞ	Snowboard
+ｺﾞﾙﾌ	Golf
+水泳	Swimming
+ﾊﾞﾚｰﾎﾞｰﾙ	Volleyball
+ﾓｰﾀｰｽﾎﾟｰﾂ	Motorsport
+ｻｯｶｰ	Soccer
+卓球	Ping Pong
+相撲	Sumo
+野球	Baseball
+ﾚｽﾘﾝｸﾞ	Wrestling
+ﾏﾗｿﾝ	Marathon
+F1	F1 Racing
+ﾊﾟﾁﾝｺ	Pinball
+ｽﾛｯﾄ	Slots
+萌え	Dating
+港湾	Harbor
+ﾀｲﾑｽﾘｯﾌﾟ	Time Travel
+ｽﾊﾟｲ	Spy
+芸能人	Celebrity
+ゲーム漫画執筆	Game Comic
+着信メロディ	Ringtones
+ゲームシナリオ	Game Scenario
+町内会のﾏｽｺｯﾄ	Town Mascots
+キャラデザイン	Character Design
+アニメの効果音	SFX for Cartoon
+ﾊﾟﾁﾝｺのﾑｰﾋﾞｰ	Pinball Movie
+映画の3Dﾑｰﾋﾞｰ	Movie CGI
+ツール開発	Tool Development
+ﾐﾆｹﾞｰﾑの下請け	Mini-Games
+ﾃｰﾏｿﾝｸﾞ作曲	Theme Song
+ｹﾞｰﾑｴﾝｼﾞﾝ制作	Game Engine
+映画音楽	Movie Music
+ｹﾞｰﾑｿﾌﾄの移植	Game Port
+海外ｹﾞｰﾑの翻訳	Game Translation
+ｹﾞｰﾑ機の分析	Console Analysis
+　パッケージゲームのオマケに付ける漫画を描ける会社を探しています。	We're looking for a company to design a comic book to include with one of our games.
+　携帯向け音楽サイトに提供する作品をお願いします。有名曲の耳コピがメインです。	We need ringtones for a mobile music site. We need you to create ringtones of famous songs.
+　弊社で開発予定のゲームのシナリオ部分を担当してくれる会社を探しています。	We're looking for a company to come up with a scenario for our upcoming game.
+　全国の自治体から注文を受けてマスコットキャラクターを製作しています。	We need mascots designed for local governments around the country.
+　ゲームに使用する独創的なキャラクターのデザインを全体的にお願いします。	We need some creative character designs for a video game.
+　子供向けのアニメ番組を制作しています。変身シーンに最適な効果音をお願いします。	We need a special sound effect for when the heroes transform in our animated show.
+　アイドルが出演するパチンコを制作中です。大当たり中に流れる映像を作って下さい。	We need some video for a new pinball machine. It will play for the maximum bonus.
+　幕末の日本を舞台にした映画を製作中です。決闘シーンのムービーをお願いします。	We're shooting a movie set in the middle ages, and we need CGI for the final battle.
+　ゲームの開発に必要なツールの開発をお願いします。	We would like you to make some software tools for creating video games.
+　簡単なミニゲームなんですけど短期間でいっぱい作れる方を探しています。	We need someone who can create many simple mini-games in a short amount of time.
+　子供向けテレビアニメのテーマ曲をお願いします。ヒーローが悪者を倒していく内容です。	We need a theme song for an animated children's show with the hero defeating the villains.
+　ゲームのエンジン部分の開発をお願いします。高度な技術が必要と思います。	We need you to create a game engine. This requires some very high level skills.
+　現在撮影中の映画音楽の制作です。かなり音楽が得意なスタジオじゃないと難しいと思います。	We need a score for a movie that is in production. You need to be very skilled at music.
+　既に出来てるゲームを他のハードに移植してください。〆切は長めです。	We need an existing game ported over to a new console. The deadline isn't too strict.
+　外国の高性能ゲームソフトを移植できる技術力の高い会社に任せたいです。	We need a company with the technical skill to translate a sophisticated foreign game.
+　ゲーム機の性能を最大限に発揮するための分析作業をお願いします。	We want our game console analyzed in order to make the most of its capabilities.
+撮影	Capture
+ゲーム発展国++でゲームをつくっているんだよ\n#カイロソフト\n	I'm making a wonderful game in Game Dev Story\n#Kairosoft
+この画面を撮影して\nTwitterやfacebookで\n自慢できるよ！	Let's share a screenshot\nof this screen to your\nTwitter or facebook friends.
+プッシュ通知をONにしていると<br>カイロ社の新作ゲームやセール情報が届くかも	Turn on push notifications <br>To get Kairo's new games and sale information.
+ゲームを再起動してください	Game will restart
+決定ボタンで頼む人を決めます	Press OK button to select someone.
+ついにゲームの開発が開始されました。/パソコンから飛び出るのは開発してるゲームのポイントで、おもしろさや独創性やバグなどがあります。/メイン画面で上下ボタンを押すと情報バーがスクロールして、決定ボタンで詳細も見れます。	We've started development on our new game!/The icons floating up from each staff member's computer represent game points, which are added to Fun, Creativity, Bugs, etc./Press UP or DOWN button on the main screen to scroll the information bar, and press OK button to display detailed information.
+新規に開発するゲームの企画書をまとめます。ジャンルと内容は決定ボタンを押すと変更できます。	Now we will come up with a proposal for the new game. You can change the genre and type by pressing OK button.
+グランプリ獲得おめでとうございます!!/この後、遊んだ感想のレビューをお願いしています!	Amazing! You won the Grand Prize!/Why not leave us a review?
+レビューありがとうございます!!	Thanks for leaving a review!
+ついにゲームの開発が開始されました。/パソコンから飛び出るのは開発してるゲームのポイントで、おもしろさや独創性やバグなどがあります。/メイン画面で上下キーを押すと情報バーがスクロールして、決定ボタンで詳細も見れます。	We've started development on our new game!/The icons floating up from each staff member's computer represent game points, which are added to Fun, Creativity, Bugs, etc./Press UP or DOWN button on the main screen to scroll the information bar, and press OK button to display detailed information.
+ﾁﾝﾊﾟﾝｺﾝｻﾙ研究所	Chimpan Research Lab
+今週の依頼は既に<co=0c45fb>達成済み</co>です!<br>追加のﾊﾞﾅﾅは<co=ff0000>次の日曜日</co>に<br>船便で届く予定です。	You have <co=0c45fb>completed</co> all the requests for this week! The next batch of bonus bananas will be delivered on <co=ff0000>Sunday</co>.
+今週の依頼は達成されました<br>バナナがまもなく到着します	You've completed this week's requests. Your bananas will be delivered to you shortly.
+今週の依頼は達成されました<br>バナナの宅配に向かっています<br>あと<0>:<1>	You've completed this week's requests. Your bananas will be delivered shortly.<br>Time left: <0>:<1>
+今週の依頼	This Week's Requests
+依頼を確認	Confirm Request
+内装を変更	Change Interior
+ｵﾌｨｽ	Studio
+受付	Front Desk
+ﾊﾟｿｺﾝ	PC
+机	Desk
+椅子	Chair
+全内装のｺﾝﾌﾟﾘｰﾄ率	Completion Rate
+どの<0>にしますか	Which <0> do you want?
+が必要です	needed
+ﾊﾞﾅﾅ<0>本を使って<br><1>を購入します	Spend bananas x<0> to purchase <1>?
+現在開催中のNetﾗﾝｷﾝｸﾞ	Current Online Leaderboards
+現在開催されていません	There are currently no leaderboards.
+(ユーザー名未取得)	(No Player Name)
+<0>%	<0>%
+<co=3c64c8>残り</co> <0>日	<co=3c64c8>Remaining</co>: <0> Day(s)
+<co=3c64c8>残り</co> <0>時間	<co=3c64c8>Remaining</co>: <0> Hr(s)
+<co=3c64c8>残り</co> <0>分	<co=3c64c8>Remaining</co>: <0> Min(s)
+開催中	In Progress
+<0>人中	Out of <0>
+記録	Score
+あなたの順位	Your Rank
+世界の登録者	Players Worldwide
+ステキ	Wonderful!
+さすがだね	Well done.
+いい感じ	Looking good.
+まずまず	Not bad.
+開催終了しています	The ranking period has now ended.
+あと<0>日で終了します	Remaining: <0> Day(s)
+あと<0>時間で終了します	Remaining: <0> Hr(s)
+開催中です	In Progress
+バナナ配布中	Sending Bananas
+バナナ宅配中	Delivering Bananas
+あと<0>:<1>	Left: <0>:<1>
+もう少し	Just a little more!
+チンパン研究所	Chimpan Lab
+紹介	Introduce
+チンパン博士	Chimpan PhD
+クマックス工務店	Bearington Construction
+ありがとう	Thanks.
+購入可能	Available
+ﾊﾞﾅﾅ不足	Not Enough Bananas
+タッチすればバナナをGET!!チンパン研究所から今週の依頼が追加されました。	Tap to claim bananas! The Chimpan Lab<br>added new requests for this week.
+今後登場予定	Coming Soon
+ﾁﾝﾊﾟﾝｺﾝｻﾙ研究所との時間同期に<br>失敗しました。端末の時計を確認してから<br>もう一度お試しください。	Failed to sync with the Chimpan Lab. Please check your device's Time & Date Settings and try again.
+ﾁﾝﾊﾟﾝｺﾝｻﾙ研究所との通信に<br>失敗しました。電波の良い所で<br>もう一度お試しください。	Failed to sync with the Chimpan Lab. Please check your internet connection and try again.
+ランキングデータを取得できませんでした。	Failed to retrieve lederboard data.
+この機能をご利用になるには[iOS 14～]が必要です。	iOS 14 or newer is required to use this feature.
+<po=m>この機能を利用するにはGame Centerへのログインが必要です。<br><br>設定アプリ > Game Center	<po=rm>You must sign in to Game Center to use this feature.<br><br>This can be done from Settings > Game Center.
+通知を'許可'していただくと<br>ゲーム内のお知らせが届いたり<br>ﾊﾞﾅﾅGETのチャンスが増えるかもしれません	Enable notifications to get in-game updates and more chances to get bananas!
+<po=m>※たまにスコアの反映が遅れるときがあるので<br>その時は開きなおしてね	<po=rm>It may take time for scores to update.<br>If this happens, reopen the app and check again.
+あと<0>分で終了します	Ends in <0> min
+Netﾗﾝｷﾝｸﾞ開催中	Online Leaderboards Open
+<0>さんの順位	<0>'s Rank
+<0>のゲーム	<0> Games
+<0>年<1>月	Y<0> M<1>

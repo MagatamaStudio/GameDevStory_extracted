@@ -1,0 +1,67 @@
+002396C0  mov     word ptr [ecx - 0x7a760024], fs
+002396C6  clc     
+002396C7  movsb   byte ptr es:[edi], byte ptr [esi]
+002396C8  .byte   0xff
+002396C9  inc     dword ptr [ebx - 0x5b0743]
+002396CF  dec     dword ptr [eax]
+002396D1  je      0x102396d8
+002396D3  jmp     0x1023c483
+002396D8  mov     ecx, dword ptr [0x11096e90]
+002396DE  mov     dl, byte ptr [ecx + 0xbb]
+002396E4  shr     dl, 1
+002396E6  and     dl, 1
+002396E9  movzx   eax, dl
+002396EC  test    eax, eax
+002396EE  je      0x1023970b
+002396F0  mov     ecx, dword ptr [0x11096e90]
+002396F6  cmp     dword ptr [ecx + 0x74], 0
+002396FA  jne     0x1023970b
+002396FC  mov     edx, dword ptr [0x11096e90]
+00239702  push    edx
+00239703  call    0x100ad560
+00239708  add     esp, 4
+0023970B  xor     eax, eax
+0023970D  jne     0x102396d8
+0023970F  push    1
+00239711  mov     ecx, dword ptr [0x11096e90]
+00239717  push    ecx
+00239718  call    0x10003d80
+0023971D  add     esp, 4
+00239720  mov     ecx, eax
+00239722  call    0x10004310
+00239727  push    0
+00239729  mov     edx, dword ptr [0x11096e90]
+0023972F  push    edx
+00239730  call    0x10003d80
+00239735  add     esp, 4
+00239738  mov     ecx, eax
+0023973A  call    0x100042a0
+0023973F  push    0
+00239741  mov     eax, dword ptr [0x11096e90]
+00239746  push    eax
+00239747  call    0x10003d80
+0023974C  add     esp, 4
+0023974F  mov     ecx, eax
+00239751  call    0x10004380
+00239756  push    0
+00239758  mov     ecx, dword ptr [0x11096e90]
+0023975E  push    ecx
+0023975F  call    0x10003d80
+00239764  add     esp, 4
+00239767  mov     ecx, eax
+00239769  call    0x10004330
+0023976E  mov     dword ptr [ebp - 0x14], 0
+00239775  jmp     0x10239814
+0023977A  mov     edx, dword ptr [0x11096e90]
+00239780  mov     al, byte ptr [edx + 0xbb]
+00239786  shr     al, 1
+00239788  and     al, 1
+0023978A  movzx   ecx, al
+0023978D  test    ecx, ecx
+0023978F  je      0x102397ab
+00239791  mov     edx, dword ptr [0x11096e90]
+00239797  cmp     dword ptr [edx + 0x74], 0
+0023979B  jne     0x102397ab
+0023979D  .byte   0xa1
+0023979E  nop     
+0023979F  outsb   dx, byte ptr [esi]

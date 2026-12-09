@@ -1,0 +1,86 @@
+
+== language ==
+names=12 base=384 sum_sizes=1614153 remain=1614213
+   GameDevStory_de.csv -> 00 00 00 00 00 00 00 00 00 00 00 00 00 01 ba 67 40 74 69 74 6c 65 2c 44 65 75 74 73 63 68 0d 0a 40 6c 61 6e 67 75 61 67
+   GameDevStory_es.csv -> 31 39 2c 4a 3c 30 3e 20 4d 3c 31 3e 00 01 ab fb 40 74 69 74 6c 65 2c 45 73 70 61 c3 b1 6f 6c 0d 0a 40 6c 61 6e 67 75 61
+   GameDevStory_fr.csv -> 31 39 2c 41 3c 30 3e 20 4d 3c 31 3e 00 01 d8 99 40 74 69 74 6c 65 2c 46 72 61 6e c3 a7 61 69 73 0d 0a 40 6c 61 6e 67 75
+
+== xls ==
+names=17 base=648 sum_sizes=188062 remain=188147
+   lpm_settings.inf -> 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 7f 5b 43 6f 6e 66 69 67 5d 0d 0a 49 6e 63 6c 75 64 65 73 3d
+   English.lproj/achievement.txt -> 6c 75 64 65 73 3d 20 0d 0a 4b 65 65 70 73 09 3d 20 00 00 03 c9 30 09 67 6d 30 30 38 41 5f 41 43 56 5f 47 41 4d 45 44 45
+   English.lproj/bonus.txt -> 30 38 41 5f 41 43 56 5f 48 41 52 44 5f 4f 53 48 49 00 00 34 2a 30 09 30 09 66 6c 6f 6f 72 30 09 30 09 2d 31 09 53 6d 61
+
+== office ==
+names=170 base=4099 sum_sizes=7545065 remain=7545915
+   img.inf -> 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   seb.inf -> 0a 72 65 63 65 70 74 69 6f 6e 5f 30 31 37 2e 70 6e 67 0d 0a 72 65 63 65 70 74 69 6f 6e 5f 30 31 38 2e 70 6e 67 0d 0a 72
+   chair_000.png -> 62 0d 0a 66 6c 6f 6f 72 31 32 2e 73 65 62 0d 0a 66 6c 6f 6f 72 31 34 2e 73 65 62 0d 0a 66 6c 6f 6f 72 31 35 2e 73 65 62
+
+== kairolib ==
+names=39 base=1048 sum_sizes=94907 remain=95102
+   img.inf -> 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   seb.inf -> 79 31 2e 70 6e 67 2c 62 69 6e 0d 0a 31 39 09 63 75 72 72 65 6e 63 79 5f 70 6f 6c 69 63 79 32 2e 70 6e 67 2c 62 69 6e 00
+   balloon.png -> 76 61 63 79 5f 70 6f 6c 69 63 79 2e 73 65 62 0d 0a 31 36 09 63 75 72 72 65 6e 63 79 5f 70 6f 6c 69 63 79 2e 73 65 62 00
+
+== game ==
+names=155 base=3620 sum_sizes=1625662 remain=1626437
+   img.inf -> 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   seb.inf -> 35 36 0d 0a 31 31 34 09 6d 61 69 6e 30 31 2e 70 6e 67 0d 0a 31 31 35 09 6e 75 6d 37 2e 70 6e 67 0d 0a 31 31 36 09 6e 75
+   appicon_24.png -> 36 09 6e 75 6d 62 65 72 5f 74 69 6d 65 2e 70 6e 67 0d 0a 31 31 37 09 70 63 2e 70 6e 67 0d 0a 31 31 38 09 74 69 74 6c 65
+
+== system ==
+names=12 base=477 sum_sizes=650370 remain=650430
+   drawable-hdpi/battery.png -> 00 00 00 00 00 00 00 00 00 00 00 00 00 00 0b 4c 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 00 c0 00 00 00 60
+   drawable-hdpi/buttoneffect.png -> 00 00 00 00 49 45 4e 44 ae 42 60 82 00 00 90 33 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 00 c0 00 00 00 c0
+   drawable-hdpi/keypad01.png -> 00 00 00 00 49 45 4e 44 ae 42 60 82 00 04 1c a0 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 03 00 00 00 01 80
+
+== com ==
+names=68 base=1864 sum_sizes=394792 remain=395132
+   img.inf -> 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+   seb.inf -> 67 0d 0a 33 34 09 72 61 6e 6b 69 6e 67 5f 63 6f 6e 66 65 74 74 69 2e 70 6e 67 0d 0a 33 35 09 72 61 6e 6b 69 6e 67 5f 67
+   back00_240.png -> 73 65 62 0d 0a 32 36 09 72 61 6e 6b 69 6e 67 5f 67 6c 6f 72 79 2e 73 65 62 0d 0a 32 37 09 72 61 6e 6b 69 6e 67 5f 62 75
+
+== load ==
+names=2 base=52 sum_sizes=404 remain=414
+   img.inf -> 00 00 00 00 00 0b 30 09 6b 61 69 72 6f 2e 70 6e 67 00 00 01 89 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 00
+   kairo.png -> 6e 67 00 00 01 89 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 00 0f 00 00 00 1b 04 03 00 00 00 51 bf c8 f4 00
+
+--- plain filelist ---
+com.bytes
+filelist.txt
+game.bytes
+kairolib.bytes
+language.bytes
+language_pack_format.txt
+language_pack_template_en.txt
+language_pack_template_ja.txt
+load.bytes
+office.bytes
+system.bytes
+xls.bytes
+sound/fire.ogg
+sound/gamedex.ogg
+sound/happy.ogg
+sound/hardwear.ogg
+sound/kikaku.ogg
+sound/kyouiku_bara1.ogg
+sound/kyouiku_bara2.ogg
+sound/kyouiku_bara3.ogg
+sound/level1.ogg
+sound/level2.ogg
+sound/level3.ogg
+sound/sad.ogg
+sound/snd.txt
+sound/title.ogg
+sound/z_se00.ogg
+sound/z_se03.ogg
+sound/z_se04.ogg
+sound/z_se05.ogg
+sound/z_se06.ogg
+
+--- plain applist head/tail ---
+Traceback (most recent call last):
+  File "D:\Gemes\Game.Dev.Story\.tools\extract_test.py", line 75, in <module>
+    print(al[:600])
+UnicodeEncodeError: 'gbk' codec can't encode character '\u017b' in position 2: illegal multibyte sequence

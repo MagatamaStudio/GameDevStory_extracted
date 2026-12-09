@@ -1,0 +1,33 @@
+insns 474223 hits 32
+0014991E [0x01a8] mov eax, dword ptr [eax + 0x1a8]                 GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+0014995D [0x01a8] imul edx, dword ptr [eax + 0x1a8], 0x73          GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+001499A8 [0x01a8] imul eax, dword ptr [eax + 0x1a8], 0xb           GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+001499E2 [0x01a8] imul edx, dword ptr [eax + 0x1a8], 0x69          GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00149A1C [0x01a8] mov eax, dword ptr [eax + 0x1a8]                 GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00149A58 [0x01a8] mov eax, dword ptr [eax + 0x1a8]                 GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00149A94 [0x01a8] imul edx, dword ptr [eax + 0x1a8], 0x55          GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00149ACE [0x01a8] mov eax, dword ptr [eax + 0x1a8]                 GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00149B0A [0x01a8] imul edx, dword ptr [eax + 0x1a8], 0x4b          GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00149B44 [0x01a8] mov eax, dword ptr [eax + 0x1a8]                 GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00149B87 [0x01a8] mov eax, dword ptr [eax + 0x1a8]                 GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00149BC7 [0x01a8] mov eax, dword ptr [eax + 0x1a8]                 GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+001C85C7 [0x01a8] mov dword ptr [eax + 0x1a8], 0xa                 GameForm::private static void .cctor() { }
+00167D36 [0x0798] mov edi, dword ptr [eax + 0x798]                 GameForm::public void LoadGameData(int id) { }
+001BCDCA [0x0798] mov ecx, dword ptr [eax + 0x798]                 GameForm::public void SaveGameData(int id) { }
+001CB340 [0x0798] mov dword ptr [ecx + 0x798], eax                 GameForm::private static void .cctor() { }
+001490D5 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+0014911F [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00151375 [0x07a0] mov ecx, dword ptr [edx + 0x7a0]                 GameForm::public void DoEvent() { }
+00167DA6 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void LoadGameData(int id) { }
+00167DF0 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void LoadGameData(int id) { }
+001BCE45 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void SaveGameData(int id) { }
+001BCE8F [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void SaveGameData(int id) { }
+001CB3B1 [0x07a0] mov dword ptr [ecx + 0x7a0], eax                 GameForm::private static void .cctor() { }
+001D2495 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void _draw(Graphics g) { }
+001D24E9 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void _draw(Graphics g) { }
+001D25E5 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void _draw(Graphics g) { }
+001D2627 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void _draw(Graphics g) { }
+001D2BA6 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void _draw(Graphics g) { }
+001D2C55 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void _draw(Graphics g) { }
+001D2DA5 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void _draw(Graphics g) { }
+001D31D5 [0x07a0] mov ecx, dword ptr [eax + 0x7a0]                 GameForm::public void _draw(Graphics g) { }

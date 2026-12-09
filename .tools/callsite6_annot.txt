@@ -1,0 +1,62 @@
+0020B820  shr      cl, 1
+0020B822  and      cl, 1
+0020B825  movzx    edx, cl
+0020B828  test     edx, edx
+0020B82A  je       0x1020b846
+0020B82C  mov      eax, dword ptr [0x11096e90]
+0020B831  cmp      dword ptr [eax + 0x74], 0
+0020B835  jne      0x1020b846
+0020B837  mov      ecx, dword ptr [0x11096e90]
+0020B83D  push     ecx
+0020B83E  call     0x100ad560    ; [debug_check]
+0020B843  add      esp, 4
+0020B846  xor      edx, edx
+0020B848  jne      0x1020b815
+0020B84A  push     0
+0020B84C  mov      eax, dword ptr [0x11096e90]
+0020B851  push     eax
+0020B852  call     0x10003d80    ; [static_fields]
+0020B857  add      esp, 4
+0020B85A  mov      ecx, eax
+0020B85C  call     0x10004470    ; set_ModeMenu
+0020B861  mov      ecx, dword ptr [0x11096e90]
+0020B867  push     ecx
+0020B868  call     0x10003d80    ; [static_fields]
+0020B86D  add      esp, 4
+0020B870  mov      ecx, eax
+0020B872  call     0x10003850    ; get_StatusY
+0020B877  mov      dword ptr [ebp - 0x3450], eax
+0020B87D  cmp      dword ptr [ebp - 0x3450], 0
+0020B884  je       0x1020b88b
+0020B886  jmp      0x1020bab0
+0020B88B  mov      ecx, dword ptr [ebp + 8]
+0020B88E  call     0x10003cd0    ; get_ROOT_FOLDER
+0020B893  mov      dword ptr [ebp - 0xa8c], eax
+0020B899  mov      edx, dword ptr [ebp - 0xa8c]
+0020B89F  push     edx
+0020B8A0  call     0x10002340    ; [nullchk]
+0020B8A5  add      esp, 4
+0020B8A8  mov      ecx, dword ptr [ebp - 0xa8c]
+0020B8AE  call     0x10003ab0    ; get_ResSetTypeName
+0020B8B3  mov      dword ptr [ebp - 0xa90], eax
+0020B8B9  mov      eax, dword ptr [ebp - 0xa90]
+0020B8BF  push     eax
+0020B8C0  call     0x10002340    ; [nullchk]
+0020B8C5  add      esp, 4
+0020B8C8  push     0
+0020B8CA  push     0
+0020B8CC  push     0
+0020B8CE  push     2
+0020B8D0  mov      ecx, dword ptr [ebp - 0xa90]
+0020B8D6  push     ecx
+0020B8D7  call     0x10143cd0    ; GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+0020B8DC  add      esp, 0x14
+0020B8DF  mov      edx, dword ptr [0x11096e90]
+0020B8E5  mov      al, byte ptr [edx + 0xbb]
+0020B8EB  shr      al, 1
+0020B8ED  and      al, 1
+0020B8EF  movzx    ecx, al
+0020B8F2  test     ecx, ecx
+0020B8F4  je       0x1020b910
+0020B8F6  mov      edx, dword ptr [0x11096e90]
+0020B8FC  cmp      dword ptr [edx + 0x74], 0

@@ -1,0 +1,221 @@
+classes: 2887
+assembly-csharp-ish: 105
+
+3750 KairoText statics=2 arrays=1
+   A: private static readonly string[][] TRANSLATE_TABLE;
+
+3755 GameBanner statics=3 arrays=1
+   A: internal static readonly string[] FILENAMES;
+
+3759 Migration statics=18 arrays=5
+   A: public static SecureProperty[] defMigSaveP_;
+   A: public static int[] defMigSaveI_;
+   A: public static long[] defMigSaveL_;
+   A: public static string[] defMigSaveS_;
+   A: public static byte[][] defMigSaveB_;
+
+3766 InstallManager statics=12 arrays=5
+   A: public static readonly SecureProperty[] defInstallSaveP_;
+   A: public static readonly int[] defInstallSaveI_;
+   A: public static readonly long[] defInstallSaveL_;
+   A: public static readonly string[] defInstallSaveS_;
+   A: public static readonly byte[][] defInstallSaveB_;
+
+3767 InstallManager.InstallDataInfo statics=0 arrays=0
+
+3768 InstallManager.GameAppliState statics=0 arrays=0
+
+3771 FriendData statics=6 arrays=5
+   A: public static readonly SecureProperty[] defFriSaveP_;
+   A: public static readonly int[] defFriSaveI_;
+   A: public static readonly long[] defFriSaveL_;
+   A: public static readonly string[] defFriSaveS_;
+   A: public static readonly byte[][] defFriSaveB_;
+
+3772 FriendPlayTimeData statics=0 arrays=0
+
+3773 BillingForm statics=6 arrays=2
+   A: private static readonly int[][] configData_;
+   A: private static int[] drawAdOffButtoan_result;
+
+3775 FriendForm statics=9 arrays=2
+   A: private static readonly int[][] softLabels_;
+   A: private static int[] drawRandomFriend_result;
+
+3777 HttpForm.ResultData statics=0 arrays=0
+
+3779 InstallForm statics=2 arrays=1
+   A: private static readonly int[][] configData_;
+
+3784 LineupForm statics=2 arrays=1
+   A: private static readonly int[][] configData_;
+
+3785 LoginForm statics=3 arrays=0
+   S: private static long touchBegin_;
+   S: private static string msg_;
+   S: private static bool flgLogin;
+
+3786 LoginForm. statics=0 arrays=0
+
+3787 LoginForm. statics=0 arrays=0
+
+3788 LoginForm. statics=0 arrays=0
+
+3789 LoginForm. statics=0 arrays=0
+
+3790 LoginForm. statics=0 arrays=0
+
+3791 LoginForm. statics=2 arrays=0
+   S: public static readonly LoginForm.<>c <>9;
+   S: public static IApplication.UIMethod <>9__42_0;
+
+3792 MatchForm statics=2 arrays=2
+   A: private static readonly int[][] configData_;
+   A: private static byte[] upload_;
+
+3794 MigrationForm statics=4 arrays=2
+   A: private static int[][] softLabels_;
+   A: private static int[] ancPos_;
+
+3816 Receipt statics=1 arrays=1
+   A: private static byte[] PASSKEY;
+
+3818 StoreBase statics=4 arrays=1
+   A: internal static string[] PAYMENT_PRODUCTS;
+
+3822 GamePad statics=14 arrays=6
+   A: internal static Image[] images_;
+   A: internal static readonly string[] FILENAMES;
+   A: internal static readonly int[] IMAGE_WIDTH;
+   A: internal static readonly int[][] TEXTURES;
+   A: internal static readonly int[][] COMPONENTS;
+   A: internal static readonly string[] WEB_NAMES;
+
+3823 GameView statics=7 arrays=6
+   A: internal static Image[] images_;
+   A: internal static readonly string[] FILENAMES;
+   A: internal static readonly int[] IMAGE_WIDTH;
+   A: public static readonly int[][] TEXTURES;
+   A: internal static readonly int[][] TOUCHPARAMS;
+   A: private static float[] GetImageRect_result;
+
+3828 BuildInfo statics=0 arrays=0
+
+3831 Anim statics=18 arrays=18
+   A: public static int[] TUpDown_1;
+   A: public static int[] TNinki_1;
+   A: public static int[] TEventGo_1;
+   A: public static int[] TEventData_1;
+   A: public static int[] TZisyaList_1;
+   A: public static int[] TZyanruPointMax_1;
+   A: public static int[] TNaiyoPointMax_1;
+   A: public static int[][] TZyanruPointList_1;
+   A: public static int[][] TNaiyoPointList_1;
+   A: public static int[] TUpDown_2;
+   A: public static int[] TBallList_1;
+   A: public static int[] TTargetList_1;
+   A: public static int[] TData_1;
+   A: public static int[] TList_1;
+   A: public static int[] TJump_1;
+   A: public static int[][] TTop_1;
+   A: public static int[] TPururu_1;
+   A: public static int[] TUp_1;
+
+3832 AppData statics=31 arrays=19
+   A: public static string[] strDatFileName_;
+   A: public static int[] dateFileHead_;
+   A: public static readonly string[][] RSFILENAMESS;
+   A: public static string[] CGI;
+   A: public static readonly int[] BGM;
+   A: public static readonly int[] SE;
+   A: public static readonly string[] softLabels_;
+   A: public static readonly Property[] defSysSaveP_;
+   A: public static readonly int[] defSysSaveI_;
+   A: public static readonly long[] defSysSaveL_;
+   A: public static readonly string[] defSysSaveS_;
+   A: public static readonly byte[][] defSysSaveB_;
+   A: public static readonly Property[] defSaveP_;
+   A: public static readonly int[] defSaveI_;
+   A: public static readonly long[] defSaveL_;
+   A: public static readonly string[] defSaveS_;
+   A: public static readonly byte[][] defSaveB_;
+   A: public static string[] talks_;
+   A: public static string[] newss_;
+
+3833 AppData. statics=3 arrays=0
+   S: public static readonly AppData.<>c <>9;
+   S: public static Dialog.OnFinishMethod <>9__352_0;
+   S: public static Dialog.OnFinishMethod <>9__352_1;
+
+3835 NetSystem statics=14 arrays=1
+   A: public static string[] CGI;
+
+3836 BootForm statics=2 arrays=1
+   A: private static readonly int[][] softLabels_;
+
+3839 GameForm statics=744 arrays=373
+   A: private static readonly int[][] softLabels_;
+   A: public static string[] fukiList;
+   A: public static readonly string[] IMG_LIST;
+   A: public static readonly string[] TEXT_LIST;
+   A: public static readonly int[][] COVER_POSTION;
+   A: internal static int[][] BodyFace;
+   A: internal static int[] DebugMode;
+   A: public static int[] DM_On;
+   A: public static string[] KirokuName;
+   A: public static int[] KirokuSuzi;
+   A: internal static int[] KirokuTouroku;
+   A: internal static int[] KirokuZyanruLevel;
+   A: internal static int[] KirokuNaiyoLevel;
+   A: public static int[] FukiCX;
+   A: public static int[] FukiCY;
+   A: public static int[] FukiWX;
+   A: internal static string[] KaiwaHumanSetName;
+   A: internal static int[] KaiwaHumanSetFaceG;
+   A: internal static int[] KaiwaHumanSetBodyG;
+   A: public static string[] KaiwaLine;
+
+3840 GameForm. statics=0 arrays=0
+
+3841 GameForm. statics=3 arrays=0
+   S: public static readonly GameForm.<>c <>9;
+   S: public static Dialog.OnFinishMethod <>9__961_0;
+   S: public static Dialog.OnFinishMethod <>9__961_1;
+
+3843 RankForm statics=1 arrays=1
+   A: private static readonly int[][] softLabels_;
+
+3844 SpForm statics=1 arrays=1
+   A: private static readonly int[][] softLabels_;
+
+3846 SubForm statics=4 arrays=2
+   A: private static readonly int[][] configData_;
+   A: public static string[] dev_category;
+
+3847 TitleForm statics=14 arrays=7
+   A: private static readonly int[][] softLabels_;
+   A: private static string[] CM_JA_GOOGLE;
+   A: private static string[] CM_JA_AMAZON;
+   A: private static string[] CM_EN_GOOGLE;
+   A: private static string[] CM_EN_AMAZON;
+   A: private static string[] CM_JA;
+   A: private static string[] CM_EN;
+
+3848 AchievementData statics=0 arrays=0
+
+3849 BaseData statics=0 arrays=0
+
+3850 BonusData statics=0 arrays=0
+
+3851 EventMessageData statics=0 arrays=0
+
+3852 LeaderboardData statics=0 arrays=0
+
+3853 LeaderboardData. statics=2 arrays=0
+   S: public static readonly LeaderboardData.<>c <>9;
+   S: public static Comparison<LeaderboardData> <>9__16_0;
+
+3854 MissionData statics=0 arrays=0
+
+3855 MyConfig statics=46 arrays=1
+   A: public static bool[] debugFlag_;

@@ -1,0 +1,347 @@
+== EventMode R 44
+  00137E65 mov ecx, dword ptr [ecx + 0x9e8]         GameForm::public void AddEvent(int T_Mode, int T_Temp, int T_Temp2) { }
+  00137E9C mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void AddEvent(int T_Mode, int T_Temp, int T_Temp2) { }
+  00137ED8 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void AddEvent(int T_Mode, int T_Temp, int T_Temp2) { }
+  0014B983 mov eax, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  0014B9BE mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  0014BAAF mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  0014D01E mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  0014F197 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  001500A3 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  001501AA mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00150811 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00150B72 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00150CC4 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  0015120A mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  001512AF mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00151B48 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00151C72 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00151D9C mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00152390 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00153348 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  001535EF mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  001538EB mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00153D00 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00154538 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00154828 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00158397 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00158962 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00158D54 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00158FD9 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  0015913A mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  001592A4 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00159367 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00159524 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00159FFB mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  0015A38C mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  0015A431 mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  0015A487 mov eax, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  0015A4BB mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void DoEvent() { }
+  00168E67 mov eax, dword ptr [eax + 0x9e8]         GameForm::public void LoadGameData(int id) { }
+  00168EA2 mov ebx, dword ptr [eax + 0x9e8]         GameForm::public void LoadGameData(int id) { }
+  00169328 mov eax, dword ptr [eax + 0x9e8]         GameForm::public void LoadGameData(int id) { }
+  0016935C mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void LoadGameData(int id) { }
+  001BDE47 mov eax, dword ptr [eax + 0x9e8]         GameForm::public void SaveGameData(int id) { }
+  001BDE7F mov ecx, dword ptr [eax + 0x9e8]         GameForm::public void SaveGameData(int id) { }
+== EventMode W 1
+  001CC20B mov dword ptr [ecx + 0x9e8], eax         GameForm::private static void .cctor() { }
+== EventSuzi R 5
+  0014F095 mov eax, dword ptr [ecx + 0x9dc]         GameForm::public void DoEvent() { }
+  001500E7 mov eax, dword ptr [ecx + 0x9dc]         GameForm::public void DoEvent() { }
+  00150D0C mov eax, dword ptr [ecx + 0x9dc]         GameForm::public void DoEvent() { }
+  00153644 mov eax, dword ptr [ecx + 0x9dc]         GameForm::public void DoEvent() { }
+  0015972B mov eax, dword ptr [eax + 0x9dc]         GameForm::public void DoEvent() { }
+== EventSuzi W 79
+  0014BA75 mov dword ptr [eax + 0x9dc], ecx         GameForm::public void DoEvent() { }
+  001501FA push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  001512FF push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  00151383 push dword ptr [edx + 0x9dc]             GameForm::public void DoEvent() { }
+  001513E4 push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  0015143C push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  00151494 push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  001514EC push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  00151544 push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  0015159C push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  001515F4 push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  0015164C push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  001516F6 push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  001517B8 push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  0015187A push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  0015193C push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  001519FE push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  00151DE6 cmp dword ptr [eax + 0x9dc], 0           GameForm::public void DoEvent() { }
+  00151E14 cmp dword ptr [eax + 0x9dc], 4           GameForm::public void DoEvent() { }
+  00151E42 cmp dword ptr [eax + 0x9dc], 9           GameForm::public void DoEvent() { }
+  00151E70 cmp dword ptr [eax + 0x9dc], 0xb         GameForm::public void DoEvent() { }
+  00151E9E cmp dword ptr [eax + 0x9dc], 0xd         GameForm::public void DoEvent() { }
+  00151EC8 cmp dword ptr [eax + 0x9dc], 0xf         GameForm::public void DoEvent() { }
+  001523E9 cmp dword ptr [eax + 0x9dc], 1           GameForm::public void DoEvent() { }
+  00152417 cmp dword ptr [eax + 0x9dc], 0xf         GameForm::public void DoEvent() { }
+  00152445 cmp dword ptr [eax + 0x9dc], 0x10        GameForm::public void DoEvent() { }
+  00152473 cmp dword ptr [eax + 0x9dc], 0x1e        GameForm::public void DoEvent() { }
+  001524A1 cmp dword ptr [eax + 0x9dc], 0x1f        GameForm::public void DoEvent() { }
+  001524CF cmp dword ptr [eax + 0x9dc], 0x20        GameForm::public void DoEvent() { }
+  001524FD cmp dword ptr [eax + 0x9dc], 0x21        GameForm::public void DoEvent() { }
+  0015252B cmp dword ptr [eax + 0x9dc], 0x22        GameForm::public void DoEvent() { }
+  0015339B cmp dword ptr [eax + 0x9dc], 0           GameForm::public void DoEvent() { }
+  00153952 cmp dword ptr [eax + 0x9dc], 0           GameForm::public void DoEvent() { }
+  00153DD5 cmp dword ptr [eax + 0x9dc], 0           GameForm::public void DoEvent() { }
+  00153E03 cmp dword ptr [eax + 0x9dc], 1           GameForm::public void DoEvent() { }
+  00153E31 cmp dword ptr [eax + 0x9dc], 2           GameForm::public void DoEvent() { }
+  00153E5F cmp dword ptr [eax + 0x9dc], 3           GameForm::public void DoEvent() { }
+  00153E8D cmp dword ptr [eax + 0x9dc], 4           GameForm::public void DoEvent() { }
+  00154887 cmp dword ptr [eax + 0x9dc], 0           GameForm::public void DoEvent() { }
+  001548B5 cmp dword ptr [eax + 0x9dc], 1           GameForm::public void DoEvent() { }
+  001548E3 cmp dword ptr [eax + 0x9dc], 2           GameForm::public void DoEvent() { }
+  00154911 cmp dword ptr [eax + 0x9dc], 3           GameForm::public void DoEvent() { }
+  0015493F cmp dword ptr [eax + 0x9dc], 4           GameForm::public void DoEvent() { }
+  0015496D cmp dword ptr [eax + 0x9dc], 5           GameForm::public void DoEvent() { }
+  0015499B cmp dword ptr [eax + 0x9dc], 6           GameForm::public void DoEvent() { }
+  001549C9 cmp dword ptr [eax + 0x9dc], 7           GameForm::public void DoEvent() { }
+  001549F7 cmp dword ptr [eax + 0x9dc], 8           GameForm::public void DoEvent() { }
+  00154A25 cmp dword ptr [eax + 0x9dc], 9           GameForm::public void DoEvent() { }
+  00154A53 cmp dword ptr [eax + 0x9dc], 0xa         GameForm::public void DoEvent() { }
+  00154A81 cmp dword ptr [eax + 0x9dc], 0xb         GameForm::public void DoEvent() { }
+  00154AAF cmp dword ptr [eax + 0x9dc], 0xc         GameForm::public void DoEvent() { }
+  00154ADD cmp dword ptr [eax + 0x9dc], 0xd         GameForm::public void DoEvent() { }
+  00154B0B cmp dword ptr [eax + 0x9dc], 0xe         GameForm::public void DoEvent() { }
+  00154B39 cmp dword ptr [eax + 0x9dc], 0xf         GameForm::public void DoEvent() { }
+  00154B67 cmp dword ptr [eax + 0x9dc], 0x12        GameForm::public void DoEvent() { }
+  00154B95 cmp dword ptr [eax + 0x9dc], 0x13        GameForm::public void DoEvent() { }
+  00154BC3 cmp dword ptr [eax + 0x9dc], 0x28        GameForm::public void DoEvent() { }
+  00154BF1 cmp dword ptr [eax + 0x9dc], 0x29        GameForm::public void DoEvent() { }
+  00154C1F cmp dword ptr [eax + 0x9dc], 0x2a        GameForm::public void DoEvent() { }
+  00154C4D cmp dword ptr [eax + 0x9dc], 0x2b        GameForm::public void DoEvent() { }
+  00154C7B cmp dword ptr [eax + 0x9dc], 0x2c        GameForm::public void DoEvent() { }
+  00154CA9 cmp dword ptr [eax + 0x9dc], 0x2d        GameForm::public void DoEvent() { }
+  00154CD7 cmp dword ptr [eax + 0x9dc], 0x2e        GameForm::public void DoEvent() { }
+  00154D05 cmp dword ptr [eax + 0x9dc], 0x3c        GameForm::public void DoEvent() { }
+  00154D33 cmp dword ptr [eax + 0x9dc], 0x3d        GameForm::public void DoEvent() { }
+  001550F8 cmp dword ptr [eax + 0x9dc], 0x28        GameForm::public void DoEvent() { }
+  0015830B cmp dword ptr [eax + 0x9dc], 0x28        GameForm::public void DoEvent() { }
+  001589B5 cmp dword ptr [eax + 0x9dc], 0           GameForm::public void DoEvent() { }
+  00158DAD cmp dword ptr [eax + 0x9dc], 3           GameForm::public void DoEvent() { }
+  00158DDB cmp dword ptr [eax + 0x9dc], 4           GameForm::public void DoEvent() { }
+  00159029 push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  0015908A push dword ptr [edx + 0x9dc]             GameForm::public void DoEvent() { }
+  001591BB push dword ptr [eax + 0x9dc]             GameForm::public void DoEvent() { }
+  00159758 cmp dword ptr [eax + 0x9dc], 1           GameForm::public void DoEvent() { }
+  00159786 cmp dword ptr [eax + 0x9dc], 2           GameForm::public void DoEvent() { }
+  001597B4 cmp dword ptr [eax + 0x9dc], 3           GameForm::public void DoEvent() { }
+  0015A045 cmp dword ptr [eax + 0x9dc], 7           GameForm::public void DoEvent() { }
+  0015A073 cmp dword ptr [eax + 0x9dc], 8           GameForm::public void DoEvent() { }
+  0026EDA4 cmp dword ptr [eax + 0x9dc], 0x28        SubForm::public void _draw5(Graphics g) { }
+== EventTemp2 R 4
+  00137F0E mov ecx, dword ptr [eax + 0x9f0]         GameForm::public void AddEvent(int T_Mode, int T_Temp, int T_Temp2) { }
+  0014BA83 mov ecx, dword ptr [eax + 0x9f0]         GameForm::public void DoEvent() { }
+  00168EF6 mov ebx, dword ptr [eax + 0x9f0]         GameForm::public void LoadGameData(int id) { }
+  001BDECF mov ecx, dword ptr [eax + 0x9f0]         GameForm::public void SaveGameData(int id) { }
+== EventTemp2 W 1
+  001CC243 mov dword ptr [ecx + 0x9f0], eax         GameForm::private static void .cctor() { }
+== GameDay R 16
+  00146C0B mov ecx, dword ptr [edx + 0x768]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  0014AF8E mov edi, dword ptr [eax + 0x768]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  0014AFBE mov ebx, dword ptr [ecx + 0x768]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  0014BDFE mov edi, dword ptr [eax + 0x768]         GameForm::public void DoEvent() { }
+  0014BE33 mov ebx, dword ptr [eax + 0x768]         GameForm::public void DoEvent() { }
+  0014D2A1 mov ecx, dword ptr [eax + 0x768]         GameForm::public void DoEvent() { }
+  00167A13 mov ebx, dword ptr [eax + 0x768]         GameForm::public void LoadGameData(int id) { }
+  001BCAC8 mov ecx, dword ptr [eax + 0x768]         GameForm::public void SaveGameData(int id) { }
+  001D3710 mov ecx, dword ptr [eax + 0x768]         GameForm::public void _draw(Graphics g) { }
+  001D90F3 mov ecx, dword ptr [edi + 0x768]         LeaderboardData::public void SetSaveData(string gameName, int score, int gameIndex = -1
+  001ECAF6 mov ebx, dword ptr [eax + 0x768]         SubForm::public void MainProcess() { }
+  001ECB3C mov edi, dword ptr [ecx + 0x768]         SubForm::public void MainProcess() { }
+  00264771 mov ecx, dword ptr [eax + 0x768]         SubForm::public void _draw4(Graphics g) { }
+  00264800 mov ecx, dword ptr [eax + 0x768]         SubForm::public void _draw4(Graphics g) { }
+  00264823 mov ecx, dword ptr [edx + 0x768]         SubForm::public void _draw4(Graphics g) { }
+  002648BC mov ecx, dword ptr [eax + 0x768]         SubForm::public void _draw4(Graphics g) { }
+== GameDay W 1
+  001CB1B4 mov dword ptr [ecx + 0x768], eax         GameForm::private static void .cctor() { }
+== GameHanbai R 20
+  0014904C mov ecx, dword ptr [eax + 0x748]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00153D9E mov ecx, dword ptr [eax + 0x748]         GameForm::public void DoEvent() { }
+  0015432E mov ecx, dword ptr [eax + 0x748]         GameForm::public void DoEvent() { }
+  0015442C mov ecx, dword ptr [eax + 0x748]         GameForm::public void DoEvent() { }
+  001678B4 mov ebx, dword ptr [eax + 0x748]         GameForm::public void LoadGameData(int id) { }
+  001BC988 mov ecx, dword ptr [eax + 0x748]         GameForm::public void SaveGameData(int id) { }
+  001D2BAF mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D2C64 mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D2DAE mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D2E78 mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D2F08 mov edx, dword ptr [ecx + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D2FC2 mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D3076 mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D31DE mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D3266 mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D32F4 mov eax, dword ptr [ecx + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D3637 mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D37A7 mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D389A mov ecx, dword ptr [eax + 0x748]         GameForm::public void _draw(Graphics g) { }
+  001D39C8 mov edx, dword ptr [ecx + 0x748]         GameForm::public void _draw(Graphics g) { }
+== GameHanbai W 1
+  001CB0D1 mov dword ptr [ecx + 0x748], eax         GameForm::private static void .cctor() { }
+== GameNinki R 27
+  00146EA9 mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  0014700E mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00147160 mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00147AFC mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00147BD6 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00147CBC mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00147E11 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00147EE6 mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  001481CD mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  001481F0 mov ebx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148263 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148347 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  001483E8 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  001484D5 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148516 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148576 mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  001485B9 mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148BD1 mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148CF2 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148D37 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148D79 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148E03 mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148E57 mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148EB0 mov esi, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00148FCF mov ecx, dword ptr [eax + 0x750]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00167908 mov ebx, dword ptr [eax + 0x750]         GameForm::public void LoadGameData(int id) { }
+  001BC9D8 mov ecx, dword ptr [eax + 0x750]         GameForm::public void SaveGameData(int id) { }
+== GameNinki W 1
+  001CB109 mov dword ptr [ecx + 0x750], eax         GameForm::private static void .cctor() { }
+== GameSyukka R 13
+  00146C34 mov ecx, dword ptr [eax + 0x73c]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00153A6A mov ecx, dword ptr [eax + 0x73c]         GameForm::public void DoEvent() { }
+  00164C51 mov ecx, dword ptr [ecx + 0x73c]         GameForm::public void HiScoreSave(bool forceSave = False) { }
+  00164CD2 mov ecx, dword ptr [eax + 0x73c]         GameForm::public void HiScoreSave(bool forceSave = False) { }
+  00167836 mov ebx, dword ptr [eax + 0x73c]         GameForm::public void LoadGameData(int id) { }
+  001BC910 mov ecx, dword ptr [eax + 0x73c]         GameForm::public void SaveGameData(int id) { }
+  001D279E mov ecx, dword ptr [eax + 0x73c]         GameForm::public void _draw(Graphics g) { }
+  001D2823 mov ecx, dword ptr [eax + 0x73c]         GameForm::public void _draw(Graphics g) { }
+  00257C32 mov ecx, dword ptr [eax + 0x73c]         SubForm::public void _draw3(Graphics g) { }
+  00257CA3 mov ecx, dword ptr [eax + 0x73c]         SubForm::public void _draw3(Graphics g) { }
+  00257D14 mov ecx, dword ptr [eax + 0x73c]         SubForm::public void _draw3(Graphics g) { }
+  00264506 mov ecx, dword ptr [eax + 0x73c]         SubForm::public void _draw4(Graphics g) { }
+  00264554 mov ecx, dword ptr [eax + 0x73c]         SubForm::public void _draw4(Graphics g) { }
+== GameSyukka W 1
+  001CB07A mov dword ptr [ecx + 0x73c], eax         GameForm::private static void .cctor() { }
+== GameTopChart R 6
+  00146CA1 mov ecx, dword ptr [eax + 0x76c]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00167A3D mov ebx, dword ptr [eax + 0x76c]         GameForm::public void LoadGameData(int id) { }
+  001BCAF0 mov ecx, dword ptr [eax + 0x76c]         GameForm::public void SaveGameData(int id) { }
+  00264AB1 mov ecx, dword ptr [eax + 0x76c]         SubForm::public void _draw4(Graphics g) { }
+  00264AF7 mov ecx, dword ptr [eax + 0x76c]         SubForm::public void _draw4(Graphics g) { }
+  00264B70 mov ecx, dword ptr [eax + 0x76c]         SubForm::public void _draw4(Graphics g) { }
+== GameTopChart W 1
+  001CB1D0 mov dword ptr [ecx + 0x76c], eax         GameForm::private static void .cctor() { }
+== GameUriage R 5
+  00146C57 mov ecx, dword ptr [eax + 0x744]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  0016788A mov ebx, dword ptr [eax + 0x744]         GameForm::public void LoadGameData(int id) { }
+  001BC960 mov ecx, dword ptr [eax + 0x744]         GameForm::public void SaveGameData(int id) { }
+  0026468E mov ecx, dword ptr [eax + 0x744]         SubForm::public void _draw4(Graphics g) { }
+  00264F86 mov ecx, dword ptr [eax + 0x744]         SubForm::public void _draw4(Graphics g) { }
+== GameUriage W 1
+  001CB0B5 mov dword ptr [ecx + 0x744], eax         GameForm::private static void .cctor() { }
+== HanbaiBonus R 9
+  0013828B mov eax, dword ptr [eax + 0x790]         GameForm::public void AddHanbaiSendenNinki(int t, int TPlus) { }
+  00138465 mov ecx, dword ptr [ecx + 0x790]         GameForm::public void AddHanbaiSendenNinki(int t, int TPlus) { }
+  001384FA mov eax, dword ptr [eax + 0x790]         GameForm::public void AddHanbaiSendenNinki(int t, int TPlus) { }
+  0013869B mov eax, dword ptr [eax + 0x790]         GameForm::public void AddHanbaiSyokaiNinki(int t, int TPlus) { }
+  00138875 mov ecx, dword ptr [ecx + 0x790]         GameForm::public void AddHanbaiSyokaiNinki(int t, int TPlus) { }
+  0013890A mov eax, dword ptr [eax + 0x790]         GameForm::public void AddHanbaiSyokaiNinki(int t, int TPlus) { }
+  00149C04 mov esi, dword ptr [eax + 0x790]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00167CE2 mov edi, dword ptr [eax + 0x790]         GameForm::public void LoadGameData(int id) { }
+  001BCD7A mov ecx, dword ptr [eax + 0x790]         GameForm::public void SaveGameData(int id) { }
+== HanbaiBonus W 1
+  001CB308 mov dword ptr [ecx + 0x790], eax         GameForm::private static void .cctor() { }
+== HanbaiChart R 26
+  0014914D mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  001513D6 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  0015142E mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  00151486 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  001514DE mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  00151536 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  0015158E mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  001515E6 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  0015163E mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  001516E8 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  001517AA mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  0015186C mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  0015192E mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  001519F0 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void DoEvent() { }
+  00167E30 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void LoadGameData(int id) { }
+  001BCEC7 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void SaveGameData(int id) { }
+  001D2E6F mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void _draw(Graphics g) { }
+  001D2EFF mov edx, dword ptr [ecx + 0x7a4]         GameForm::public void _draw(Graphics g) { }
+  001D2FB9 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void _draw(Graphics g) { }
+  001D306D mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void _draw(Graphics g) { }
+  001D325D mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void _draw(Graphics g) { }
+  001D32EB mov eax, dword ptr [ecx + 0x7a4]         GameForm::public void _draw(Graphics g) { }
+  001D3628 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void _draw(Graphics g) { }
+  001D3798 mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void _draw(Graphics g) { }
+  001D388B mov ecx, dword ptr [eax + 0x7a4]         GameForm::public void _draw(Graphics g) { }
+  001D39BF mov edx, dword ptr [ecx + 0x7a4]         GameForm::public void _draw(Graphics g) { }
+== HanbaiChart W 1
+  001CB406 mov dword ptr [ecx + 0x7a4], eax         GameForm::private static void .cctor() { }
+== HanbaiEvent R 17
+  00138338 mov eax, dword ptr [eax + 0x7a8]         GameForm::public void AddHanbaiSendenNinki(int t, int TPlus) { }
+  00138389 mov eax, dword ptr [eax + 0x7a8]         GameForm::public void AddHanbaiSendenNinki(int t, int TPlus) { }
+  001383DD mov eax, dword ptr [eax + 0x7a8]         GameForm::public void AddHanbaiSendenNinki(int t, int TPlus) { }
+  00138438 mov eax, dword ptr [ecx + 0x7a8]         GameForm::public void AddHanbaiSendenNinki(int t, int TPlus) { }
+  00138748 mov eax, dword ptr [eax + 0x7a8]         GameForm::public void AddHanbaiSyokaiNinki(int t, int TPlus) { }
+  00138799 mov eax, dword ptr [eax + 0x7a8]         GameForm::public void AddHanbaiSyokaiNinki(int t, int TPlus) { }
+  001387ED mov eax, dword ptr [eax + 0x7a8]         GameForm::public void AddHanbaiSyokaiNinki(int t, int TPlus) { }
+  00138848 mov eax, dword ptr [ecx + 0x7a8]         GameForm::public void AddHanbaiSyokaiNinki(int t, int TPlus) { }
+  001491A5 mov ecx, dword ptr [eax + 0x7a8]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  001491EB mov ecx, dword ptr [eax + 0x7a8]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  0014924B mov ecx, dword ptr [eax + 0x7a8]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  001493BC mov ecx, dword ptr [eax + 0x7a8]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149415 mov ecx, dword ptr [eax + 0x7a8]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149463 mov ecx, dword ptr [eax + 0x7a8]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  001494E0 mov ecx, dword ptr [eax + 0x7a8]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00167E70 mov ecx, dword ptr [eax + 0x7a8]         GameForm::public void LoadGameData(int id) { }
+  001BCEFF mov ecx, dword ptr [eax + 0x7a8]         GameForm::public void SaveGameData(int id) { }
+== HanbaiEvent W 1
+  001CB45B mov dword ptr [ecx + 0x7a8], eax         GameForm::private static void .cctor() { }
+== HanbaiLong R 17
+  00149910 mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  0014994F mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  0014999A mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  001499D4 mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149A0E mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149A4A mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149A86 mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149AC0 mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149AFC mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149B36 mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149B79 mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149BB9 mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149BFE mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149C4B mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149D24 mov ecx, dword ptr [eax + 0x794]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00167D0C mov edi, dword ptr [eax + 0x794]         GameForm::public void LoadGameData(int id) { }
+  001BCDA2 mov ecx, dword ptr [eax + 0x794]         GameForm::public void SaveGameData(int id) { }
+== HanbaiLong W 1
+  001CB324 mov dword ptr [ecx + 0x794], eax         GameForm::private static void .cctor() { }
+== HanbaiMaxLong R 2
+  00167D36 mov edi, dword ptr [eax + 0x798]         GameForm::public void LoadGameData(int id) { }
+  001BCDCA mov ecx, dword ptr [eax + 0x798]         GameForm::public void SaveGameData(int id) { }
+== HanbaiMaxLong W 1
+  001CB340 mov dword ptr [ecx + 0x798], eax         GameForm::private static void .cctor() { }
+== HanbaiNinkiLong R 7
+  00149C51 mov esi, dword ptr [eax + 0x79c]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149C81 mov ecx, dword ptr [eax + 0x79c]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00149CBE mov ecx, dword ptr [eax + 0x79c]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00154334 mov esi, dword ptr [eax + 0x79c]         GameForm::public void DoEvent() { }
+  00154432 mov esi, dword ptr [eax + 0x79c]         GameForm::public void DoEvent() { }
+  00167D60 mov edi, dword ptr [eax + 0x79c]         GameForm::public void LoadGameData(int id) { }
+  001BCDF2 mov ecx, dword ptr [eax + 0x79c]         GameForm::public void SaveGameData(int id) { }
+== HanbaiNinkiLong W 1
+  001CB35C mov dword ptr [ecx + 0x79c], eax         GameForm::private static void .cctor() { }
+== HanbaiTime R 3
+  00149090 mov ecx, dword ptr [eax + 0x78c]         GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+  00167CB8 mov edi, dword ptr [eax + 0x78c]         GameForm::public void LoadGameData(int id) { }
+  001BCD52 mov ecx, dword ptr [eax + 0x78c]         GameForm::public void SaveGameData(int id) { }
+== HanbaiTime W 1
+  001CB2EC mov dword ptr [ecx + 0x78c], eax         GameForm::private static void .cctor() { }

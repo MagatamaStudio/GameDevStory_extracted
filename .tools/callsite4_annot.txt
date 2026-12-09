@@ -1,0 +1,76 @@
+001C2BC0  je       0x101c2bca
+001C2BC2  add      byte ptr [eax], al
+001C2BC4  mov      edi, dword ptr [eax + 0x878]
+001C2BCA  test     ecx, ecx
+001C2BCC  je       0x101c5466
+001C2BD2  push     esi
+001C2BD3  call     0x100021c0    ; [get]
+001C2BD8  test     edi, edi
+001C2BDA  je       0x101c5466
+001C2BE0  push     eax
+001C2BE1  mov      ecx, edi
+001C2BE3  call     0x100021c0    ; [get]
+001C2BE8  mov      edx, dword ptr [0x11096e90]
+001C2BEE  mov      ecx, dword ptr [edx + 0x5c]    ; static_fields_base
+001C2BF1  cmp      eax, dword ptr [ecx + 0x720]    ; MyHardPoint
+001C2BF7  jne      0x101c2c26
+001C2BF9  test     byte ptr [edx + 0xbb], 2
+001C2C00  je       0x101c2c17
+001C2C02  cmp      dword ptr [edx + 0x74], 0
+001C2C06  jne      0x101c2c17
+001C2C08  push     edx
+001C2C09  call     0x100ad560    ; [debug_check]
+001C2C0E  mov      edx, dword ptr [0x11096e90]
+001C2C14  add      esp, 4
+001C2C17  mov      eax, dword ptr [edx + 0x5c]    ; static_fields_base
+001C2C1A  mov      dword ptr [eax + 0xa88], esi    ; StatusX =
+001C2C20  mov      edx, dword ptr [0x11096e90]
+001C2C26  inc      esi
+001C2C27  jmp      0x101c2b70
+001C2C2C  test     byte ptr [edx + 0xbb], 2
+001C2C33  je       0x101c2c4a
+001C2C35  cmp      dword ptr [edx + 0x74], 0
+001C2C39  jne      0x101c2c4a
+001C2C3B  push     edx
+001C2C3C  call     0x100ad560    ; [debug_check]
+001C2C41  mov      edx, dword ptr [0x11096e90]
+001C2C47  add      esp, 4
+001C2C4A  mov      eax, dword ptr [edx + 0x5c]    ; static_fields_base
+001C2C4D  xor      ebx, ebx
+001C2C4F  mov      edi, dword ptr [ebp - 0x1c]
+001C2C52  mov      dword ptr [eax + 0xb0c], 3    ; FormPageNow =
+001C2C5C  mov      eax, dword ptr [0x11096e90]
+001C2C61  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001C2C64  mov      dword ptr [eax + 0xaf4], 0x15    ; ModeForm =
+001C2C6E  mov      dword ptr [edi], 0xdf0
+001C2C74  jmp      0x101c5426
+001C2C79  push     0
+001C2C7B  push     0
+001C2C7D  push     0
+001C2C7F  push     4
+001C2C81  push     ebx
+001C2C82  call     0x10143cd0    ; GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+001C2C87  add      esp, 0x14
+001C2C8A  mov      dword ptr [edi], 0xdf0
+001C2C90  xor      ebx, ebx
+001C2C92  jmp      0x101c5426
+001C2C97  push     0
+001C2C99  push     0
+001C2C9B  push     0
+001C2C9D  push     2
+001C2C9F  push     ebx
+001C2CA0  call     0x10143cd0    ; GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+001C2CA5  mov      eax, dword ptr [0x11096e90]
+001C2CAA  add      esp, 0x14
+001C2CAD  test     byte ptr [eax + 0xbb], 2
+001C2CB4  je       0x101c2cca
+001C2CB6  cmp      dword ptr [eax + 0x74], 0
+001C2CBA  jne      0x101c2cca
+001C2CBC  push     eax
+001C2CBD  call     0x100ad560    ; [debug_check]
+001C2CC2  mov      eax, dword ptr [0x11096e90]
+001C2CC7  add      esp, 4
+001C2CCA  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001C2CCD  xor      esi, esi
+001C2CCF  mov      dword ptr [eax + 0xa88], 0    ; StatusX =
+001C2CD9  nop      dword ptr [eax]    ; MaxExpansionLength

@@ -1,0 +1,207 @@
+00232727  mov      edx, dword ptr [0x11096e90]
+0023272D  mov      al, byte ptr [edx + 0xbb]
+00232733  shr      al, 1
+00232735  and      al, 1
+00232737  movzx    ecx, al
+0023273A  test     ecx, ecx
+0023273C  je       0x10232758
+0023273E  mov      edx, dword ptr [0x11096e90]
+00232744  cmp      dword ptr [edx + 0x74], 0
+00232748  jne      0x10232758
+0023274A  mov      eax, dword ptr [0x11096e90]
+0023274F  push     eax
+00232750  call     0x100ad560    ; [debug_check]
+00232755  add      esp, 4
+00232758  xor      ecx, ecx
+0023275A  jne      0x10232727
+0023275C  mov      edx, dword ptr [0x11096e90]
+00232762  push     edx
+00232763  call     0x10003d80    ; [static_fields]
+00232768  add      esp, 4
+0023276B  mov      ecx, eax
+0023276D  call     0x100026f0
+00232772  mov      dword ptr [ebp - 0x54d0], eax
+00232778  cmp      dword ptr [ebp - 0x54d0], 3
+0023277F  je       0x10232786
+00232781  jmp      0x10232fef
+00232786  mov      eax, dword ptr [0x11096e90]
+0023278B  mov      cl, byte ptr [eax + 0xbb]
+00232791  shr      cl, 1
+00232793  and      cl, 1
+00232796  movzx    edx, cl
+00232799  test     edx, edx
+0023279B  je       0x102327b7
+0023279D  mov      eax, dword ptr [0x11096e90]
+002327A2  cmp      dword ptr [eax + 0x74], 0
+002327A6  jne      0x102327b7
+002327A8  mov      ecx, dword ptr [0x11096e90]
+002327AE  push     ecx
+002327AF  call     0x100ad560    ; [debug_check]
+002327B4  add      esp, 4
+002327B7  xor      edx, edx
+002327B9  jne      0x10232786
+002327BB  mov      eax, dword ptr [0x11096e90]
+002327C0  push     eax
+002327C1  call     0x10003d80    ; [static_fields]
+002327C6  add      esp, 4
+002327C9  mov      ecx, eax
+002327CB  call     0x100031d0    ; get_KeyFlag
+002327D0  mov      dword ptr [ebp - 0x54d4], eax
+002327D6  cmp      dword ptr [ebp - 0x54d4], 7
+002327DD  je       0x102327e4
+002327DF  jmp      0x10233f54
+002327E4  mov      ecx, dword ptr [0x11096e90]
+002327EA  mov      dl, byte ptr [ecx + 0xbb]
+002327F0  shr      dl, 1
+002327F2  and      dl, 1
+002327F5  movzx    eax, dl
+002327F8  test     eax, eax
+002327FA  je       0x10232817
+002327FC  mov      ecx, dword ptr [0x11096e90]
+00232802  cmp      dword ptr [ecx + 0x74], 0
+00232806  jne      0x10232817
+00232808  mov      edx, dword ptr [0x11096e90]
+0023280E  push     edx
+0023280F  call     0x100ad560    ; [debug_check]
+00232814  add      esp, 4
+00232817  xor      eax, eax
+00232819  jne      0x102327e4
+0023281B  mov      ecx, dword ptr [0x11096e90]
+00232821  push     ecx
+00232822  call     0x10003d80    ; [static_fields]
+00232827  add      esp, 4
+0023282A  mov      ecx, eax
+0023282C  call     0x10002710    ; get_FormUnload
+00232831  mov      dword ptr [ebp - 0x54d8], eax
+00232837  cmp      dword ptr [ebp - 0x54d8], 1
+0023283E  je       0x10232845
+00232840  jmp      0x10233f54
+00232845  mov      edx, dword ptr [0x11096e90]
+0023284B  mov      al, byte ptr [edx + 0xbb]
+00232851  shr      al, 1
+00232853  and      al, 1
+00232855  movzx    ecx, al
+00232858  test     ecx, ecx
+0023285A  je       0x10232876
+0023285C  mov      edx, dword ptr [0x11096e90]
+00232862  cmp      dword ptr [edx + 0x74], 0
+00232866  jne      0x10232876
+00232868  mov      eax, dword ptr [0x11096e90]
+0023286D  push     eax
+0023286E  call     0x100ad560    ; [debug_check]
+00232873  add      esp, 4
+00232876  xor      ecx, ecx
+00232878  jne      0x10232845
+0023287A  push     0
+0023287C  mov      edx, dword ptr [0x11096e90]
+00232882  push     edx
+00232883  call     0x10003d80    ; [static_fields]
+00232888  add      esp, 4
+0023288B  mov      ecx, eax
+0023288D  call     0x10003f50    ; set_FormUnload
+00232892  push     0
+00232894  mov      eax, dword ptr [0x11096e90]
+00232899  push     eax
+0023289A  call     0x10003d80    ; [static_fields]
+0023289F  add      esp, 4
+002328A2  mov      ecx, eax
+002328A4  call     0x10003f90    ; set_GaichuUpEnd
+002328A9  mov      ecx, dword ptr [0x11096e90]
+002328AF  push     ecx
+002328B0  call     0x10003d80    ; [static_fields]
+002328B5  add      esp, 4
+002328B8  mov      ecx, eax
+002328BA  call     0x100039a0    ; get_SyainSyurui
+002328BF  mov      dword ptr [ebp - 0x1580], eax
+002328C5  mov      edx, dword ptr [0x11096e90]
+002328CB  push     edx
+002328CC  call     0x10003d80    ; [static_fields]
+002328D1  add      esp, 4
+002328D4  mov      ecx, eax
+002328D6  call     0x100038d0    ; get_SyainIndex
+002328DB  mov      dword ptr [ebp - 0x54dc], eax
+002328E1  mov      eax, dword ptr [ebp - 0x1580]
+002328E7  push     eax
+002328E8  call     0x10002340    ; [nullchk]
+002328ED  add      esp, 4
+002328F0  mov      ecx, dword ptr [ebp - 0x54dc]
+002328F6  mov      dword ptr [ebp - 0x54e0], ecx
+002328FC  mov      edx, dword ptr [ebp - 0x54e0]
+00232902  push     edx
+00232903  mov      ecx, dword ptr [ebp - 0x1580]
+00232909  call     0x100021c0    ; [get]
+0023290E  mov      dword ptr [ebp - 0x54e4], eax
+00232914  cmp      dword ptr [ebp - 0x54e4], 0
+0023291B  jne      0x10232922
+0023291D  jmp      0x10232d5d
+00232922  mov      eax, dword ptr [0x11096e90]
+00232927  mov      cl, byte ptr [eax + 0xbb]
+0023292D  shr      cl, 1
+0023292F  and      cl, 1
+00232932  movzx    edx, cl
+00232935  test     edx, edx
+00232937  je       0x10232953
+00232939  mov      eax, dword ptr [0x11096e90]
+0023293E  cmp      dword ptr [eax + 0x74], 0
+00232942  jne      0x10232953
+00232944  mov      ecx, dword ptr [0x11096e90]
+0023294A  push     ecx
+0023294B  call     0x100ad560    ; [debug_check]
+00232950  add      esp, 4
+00232953  xor      edx, edx
+00232955  jne      0x10232922
+00232957  mov      eax, dword ptr [0x11096e90]
+0023295C  push     eax
+0023295D  call     0x10003d80    ; [static_fields]
+00232962  add      esp, 4
+00232965  mov      ecx, eax
+00232967  call     0x100032e0    ; get_KikakuPara
+0023296C  mov      dword ptr [ebp - 0x1584], eax
+00232972  mov      ecx, dword ptr [ebp - 0x1584]
+00232978  push     ecx
+00232979  call     0x10002340    ; [nullchk]
+0023297E  add      esp, 4
+00232981  push     5
+00232983  mov      ecx, dword ptr [ebp - 0x1584]
+00232989  call     0x10002160    ; [elemaddr]
+0023298E  mov      dword ptr [ebp - 0x1590], eax
+00232994  mov      edx, dword ptr [ebp - 0x1590]
+0023299A  mov      eax, dword ptr [edx]
+0023299C  mov      dword ptr [ebp - 0x54fc], eax
+002329A2  mov      ecx, dword ptr [0x11096e90]
+002329A8  push     ecx
+002329A9  call     0x10003d80    ; [static_fields]
+002329AE  add      esp, 4
+002329B1  mov      ecx, eax
+002329B3  call     0x10002740    ; get_GaichuKitai
+002329B8  mov      dword ptr [ebp - 0x158c], eax
+002329BE  mov      edx, dword ptr [0x11096e90]
+002329C4  push     edx
+002329C5  call     0x10003d80    ; [static_fields]
+002329CA  add      esp, 4
+002329CD  mov      ecx, eax
+002329CF  call     0x10003910    ; get_SyainKyuryo
+002329D4  mov      dword ptr [ebp - 0x1588], eax
+002329DA  mov      eax, dword ptr [0x11096e90]
+002329DF  push     eax
+002329E0  call     0x10003d80    ; [static_fields]
+002329E5  add      esp, 4
+002329E8  mov      ecx, eax
+002329EA  call     0x100038d0    ; get_SyainIndex
+002329EF  mov      dword ptr [ebp - 0x54e8], eax
+002329F5  mov      ecx, dword ptr [ebp - 0x1588]
+002329FB  push     ecx
+002329FC  call     0x10002340    ; [nullchk]
+00232A01  add      esp, 4
+00232A04  mov      edx, dword ptr [ebp - 0x54e8]
+00232A0A  mov      dword ptr [ebp - 0x54ec], edx
+00232A10  mov      eax, dword ptr [ebp - 0x54ec]
+00232A16  push     eax
+00232A17  mov      ecx, dword ptr [ebp - 0x1588]
+00232A1D  call     0x100021c0    ; [get]
+00232A22  mov      dword ptr [ebp - 0x54f0], eax
+00232A28  mov      ecx, dword ptr [ebp - 0x158c]
+00232A2E  push     ecx
+00232A2F  call     0x10002340    ; [nullchk]
+00232A34  add      esp, 4
+00232A37  mov      edx, dword ptr [ebp - 0x54f0]

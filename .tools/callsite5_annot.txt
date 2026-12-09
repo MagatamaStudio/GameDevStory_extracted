@@ -1,0 +1,67 @@
+001FBE60  loopne   0x101fbe61
+001FBE62  add      esp, 4
+001FBE65  push     0
+001FBE67  push     5
+001FBE69  mov      eax, dword ptr [ebp - 0x26d0]
+001FBE6F  neg      eax
+001FBE71  cdq      
+001FBE72  push     edx
+001FBE73  push     eax
+001FBE74  mov      eax, dword ptr [ebp - 0x4c8]
+001FBE7A  push     eax
+001FBE7B  call     0x1013ddc0    ; GameForm::public void Calcu(long TMoney, int TMode) { }
+001FBE80  add      esp, 0x14
+001FBE83  mov      ecx, dword ptr [ebp + 8]
+001FBE86  call     0x10003cd0    ; get_ROOT_FOLDER
+001FBE8B  mov      dword ptr [ebp - 0x4cc], eax
+001FBE91  mov      ecx, dword ptr [ebp - 0x4cc]
+001FBE97  push     ecx
+001FBE98  call     0x10002340    ; [nullchk]
+001FBE9D  add      esp, 4
+001FBEA0  mov      ecx, dword ptr [ebp - 0x4cc]
+001FBEA6  call     0x10003ab0    ; get_ResSetTypeName
+001FBEAB  mov      dword ptr [ebp - 0x4d0], eax
+001FBEB1  mov      edx, dword ptr [0x11096e90]
+001FBEB7  push     edx
+001FBEB8  call     0x10003d80    ; [static_fields]
+001FBEBD  add      esp, 4
+001FBEC0  mov      ecx, eax
+001FBEC2  call     0x10004af0
+001FBEC7  mov      dword ptr [ebp - 0x26d4], eax
+001FBECD  mov      eax, dword ptr [ebp - 0x4d0]
+001FBED3  push     eax
+001FBED4  call     0x10002340    ; [nullchk]
+001FBED9  add      esp, 4
+001FBEDC  push     0
+001FBEDE  push     0
+001FBEE0  mov      ecx, dword ptr [ebp - 0x26d4]
+001FBEE6  push     ecx
+001FBEE7  push     1
+001FBEE9  mov      edx, dword ptr [ebp - 0x4d0]
+001FBEEF  push     edx
+001FBEF0  call     0x10143cd0    ; GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+001FBEF5  add      esp, 0x14
+001FBEF8  mov      eax, dword ptr [0x11096e90]
+001FBEFD  push     eax
+001FBEFE  call     0x10003d80    ; [static_fields]
+001FBF03  add      esp, 4
+001FBF06  mov      ecx, eax
+001FBF08  call     0x10003970    ; get_SyainPoint
+001FBF0D  mov      dword ptr [ebp - 0x4d4], eax
+001FBF13  mov      ecx, dword ptr [0x11096e90]
+001FBF19  push     ecx
+001FBF1A  call     0x10003d80    ; [static_fields]
+001FBF1F  add      esp, 4
+001FBF22  mov      ecx, eax
+001FBF24  call     0x10004af0
+001FBF29  mov      dword ptr [ebp - 0x26d8], eax
+001FBF2F  mov      edx, dword ptr [ebp - 0x4d4]
+001FBF35  push     edx
+001FBF36  call     0x10002340    ; [nullchk]
+001FBF3B  add      esp, 4
+001FBF3E  mov      eax, dword ptr [ebp - 0x26d8]
+001FBF44  mov      dword ptr [ebp - 0x26dc], eax
+001FBF4A  mov      ecx, dword ptr [ebp - 0x26dc]
+001FBF50  push     ecx
+001FBF51  mov      ecx, dword ptr [ebp - 0x4d4]
+001FBF57  call     0x100021c0    ; [get]

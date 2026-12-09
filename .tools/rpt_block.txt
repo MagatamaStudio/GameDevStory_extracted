@@ -1,0 +1,123 @@
+==== Rpt RVA 0x151aa0..0x151c60
+00151AA0  push     0
+00151AA2  push     dword ptr [0x11099760]   ;   [STR "2位でした!!/惜しくもトップは逃しましたが、どこまで売れるか楽しみです!!"]
+00151AA8  jmp      0x10151acf
+00151AAA  mov      eax, dword ptr [0x11096e64]   ;   [MyFormBase_TypeInfo]
+00151AAF  test     byte ptr [eax + 0xbb], 2
+00151AB6  je       0x10151ac7
+00151AB8  cmp      dword ptr [eax + 0x74], 0
+00151ABC  jne      0x10151ac7
+00151ABE  push     eax
+00151ABF  call     0x100ad560   ; -> 0xad560
+00151AC4  add      esp, 4
+00151AC7  push     0
+00151AC9  push     dword ptr [0x11099770]   ;   [STR "1位でした!!/どのくらいまで売れるか楽しみです!!"]
+00151ACF  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+00151AD4  push     0
+00151AD6  push     eax
+00151AD7  push     esi
+00151AD8  call     0x10524820   ; -> String::public static string Concat(string str0, string str1) { }
+00151ADD  add      esp, 0x14
+00151AE0  mov      ebx, dword ptr [ebp + 8]
+00151AE3  push     0
+00151AE5  push     0
+00151AE7  push     eax
+00151AE8  push     ebx
+00151AE9  call     0x1013a2c0   ; -> GameForm::public void AddKaiwa(string TK, int TModori) { }
+00151AEE  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00151AF3  add      esp, 0x10
+00151AF6  test     byte ptr [eax + 0xbb], 2
+00151AFD  je       0x10151b13
+00151AFF  cmp      dword ptr [eax + 0x74], 0
+00151B03  jne      0x10151b13
+00151B05  push     eax
+00151B06  call     0x100ad560   ; -> 0xad560
+00151B0B  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00151B10  add      esp, 4
+00151B13  mov      eax, dword ptr [eax + 0x5c]
+00151B16  mov      esi, dword ptr [ebp - 4]
+00151B19  mov      dword ptr [eax + 0x1ec], 0x12
+00151B23  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00151B28  test     byte ptr [eax + 0xbb], 2
+00151B2F  je       0x10151b45
+00151B31  cmp      dword ptr [eax + 0x74], 0
+00151B35  jne      0x10151b45
+00151B37  push     eax
+00151B38  call     0x100ad560   ; -> 0xad560
+00151B3D  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00151B42  add      esp, 4
+00151B45  mov      eax, dword ptr [eax + 0x5c]
+00151B48  mov      ecx, dword ptr [eax + 0x9e8]
+00151B4E  test     ecx, ecx
+00151B50  je       0x1015cf67
+00151B56  push     esi
+00151B57  call     0x100021c0   ; -> 0x21c0
+00151B5C  cmp      eax, 0xc
+00151B5F  jne      0x10151c4d
+00151B65  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00151B6A  test     byte ptr [eax + 0xbb], 2
+00151B71  je       0x10151b87
+00151B73  cmp      dword ptr [eax + 0x74], 0
+00151B77  jne      0x10151b87
+00151B79  push     eax
+00151B7A  call     0x100ad560   ; -> 0xad560
+00151B7F  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00151B84  add      esp, 4
+00151B87  mov      eax, dword ptr [eax + 0x5c]
+00151B8A  mov      dword ptr [eax + 0x340], 1
+00151B94  mov      eax, dword ptr [0x11096e64]   ;   [MyFormBase_TypeInfo]
+00151B99  test     byte ptr [eax + 0xbb], 2
+00151BA0  je       0x10151bb1
+00151BA2  cmp      dword ptr [eax + 0x74], 0
+00151BA6  jne      0x10151bb1
+00151BA8  push     eax
+00151BA9  call     0x100ad560   ; -> 0xad560
+00151BAE  add      esp, 4
+00151BB1  push     0
+00151BB3  push     dword ptr [0x11099704]   ;   [STR "開発中のゲームのα版が完成しました。これから本格的に絵を入れていきましょう。/キャラクターデザインは誰に頼みましょうか。"]
+00151BB9  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+00151BBE  mov      esi, eax
+00151BC0  add      esp, 8
+00151BC3  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00151BC8  mov      eax, dword ptr [eax + 0x5c]
+00151BCB  cmp      dword ptr [eax + 0x724], 0
+00151BD2  jne      0x10151c0d
+00151BD4  mov      ecx, dword ptr [0x11096e64]   ;   [MyFormBase_TypeInfo]
+00151BDA  test     byte ptr [ecx + 0xbb], 2
+00151BE1  je       0x10151bf2
+00151BE3  cmp      dword ptr [ecx + 0x74], 0
+00151BE7  jne      0x10151bf2
+00151BE9  push     ecx
+00151BEA  call     0x100ad560   ; -> 0xad560
+00151BEF  add      esp, 4
+00151BF2  push     0
+00151BF4  push     dword ptr [0x110996fc]   ;   [STR "/社内のデザイナー経験者か外部の専門家が作れます。"]
+00151BFA  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+00151BFF  push     0
+00151C01  push     eax
+00151C02  push     esi
+00151C03  call     0x10524820   ; -> String::public static string Concat(string str0, string str1) { }
+00151C08  add      esp, 0x14
+00151C0B  mov      esi, eax
+00151C0D  push     0
+00151C0F  push     0
+00151C11  push     esi
+00151C12  push     ebx
+00151C13  call     0x1013a2c0   ; -> GameForm::public void AddKaiwa(string TK, int TModori) { }
+00151C18  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00151C1D  add      esp, 0x10
+00151C20  test     byte ptr [eax + 0xbb], 2
+00151C27  je       0x10151c3d
+00151C29  cmp      dword ptr [eax + 0x74], 0
+00151C2D  jne      0x10151c3d
+00151C2F  push     eax
+00151C30  call     0x100ad560   ; -> 0xad560
+00151C35  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00151C3A  add      esp, 4
+00151C3D  mov      eax, dword ptr [eax + 0x5c]
+00151C40  mov      esi, dword ptr [ebp - 4]
+00151C43  mov      dword ptr [eax + 0x1ec], 0x15
+00151C4D  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00151C52  test     byte ptr [eax + 0xbb], 2
+00151C59  je       0x10151c6f
+00151C5B  cmp      dword ptr [eax + 0x74], 0

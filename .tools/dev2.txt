@@ -1,0 +1,30 @@
+001A62C0  mov     eax, dword ptr [0x11096e90]
+001A62C5  cmp     dword ptr [eax + 0x74], 0
+001A62C9  jne     0x101a62da
+001A62CB  mov     ecx, dword ptr [0x11096e90]
+001A62D1  push    ecx
+001A62D2  call    0x100ad560
+001A62D7  add     esp, 4
+001A62DA  xor     edx, edx
+001A62DC  jne     0x101a62a9
+001A62DE  mov     eax, dword ptr [0x11096e90]
+001A62E3  push    eax
+001A62E4  call    0x10003d80
+001A62E9  add     esp, 4
+001A62EC  mov     ecx, eax
+001A62EE  call    0x10003230
+001A62F3  mov     dword ptr [ebp - 0x5c78], eax
+001A62F9  cmp     dword ptr [ebp - 0x5c78], 0
+001A6300  jg      0x101a630c
+001A6302  jmp     0x101a6582
+001A6307  jmp     0x101a6582
+001A630C  mov     dword ptr [ebp - 0xd8], 0
+001A6316  mov     ecx, dword ptr [0x11096e90]
+001A631C  mov     dl, byte ptr [ecx + 0xbb]
+001A6322  shr     dl, 1
+001A6324  and     dl, 1
+001A6327  movzx   eax, dl
+001A632A  test    eax, eax
+001A632C  je      0x101a6349
+001A632E  .byte   0x8b
+001A632F  .byte   0x0d

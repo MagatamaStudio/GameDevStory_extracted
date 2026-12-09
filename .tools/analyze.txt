@@ -1,0 +1,24 @@
+MonoScript count: 540
+kairolib                               96150  entropy= 7.77  sig=-  head=00 00 04 3b 00 01 73 57 00 00 00 27 00 00 00 07 69 6d 67 2e 69 6e 66 00
+snd                                      231  entropy= 4.35  sig=-  head=6c 65 76 65 6c 31 2e 6f 67 67 0d 0a 6c 65 76 65 6c 32 2e 6f 67 67 0d 0a
+load                                     466  entropy= 7.26  sig=-  head=00 11 22 01 44 55 67 eb 88 99 aa b9 cc dd ee f8 69 7c 45 1d 2d 3b 00 77
+filelist                                 562  entropy= 4.62  sig=-  head=63 6f 6d 2e 62 79 74 65 73 0d 0a 66 69 6c 65 6c 69 73 74 2e 74 78 74 0d
+language                             1614597  entropy= 7.77  sig=-  head=00 11 23 bb 44 4d c7 0e 88 99 aa b7 cc dd ee ec 47 70 4f 56 00 30 10 24
+game                                 1630057  entropy= 7.99  sig=-  head=00 11 2c 88 44 4d b6 dd 88 99 aa 20 cc dd ee f8 69 7c 45 1d 2d 3b 00 77
+system                                650907  entropy= 8.00  sig=-  head=00 11 23 d6 44 5c 8a c5 88 99 aa b7 cc dd ee e6 64 63 43 44 25 37 0a 12
+xls                                   188795  entropy= 7.81  sig=-  head=00 11 20 a6 44 57 b8 95 88 99 aa aa cc dd ee ef 6c 61 4f 6c 37 30 12 03
+language_pack_template_en             107754  entropy= 5.18  sig=-  head=30 2c 74 65 78 74 2c 30 2d 31 2c 4d 6f 72 6e 69 6e 67 21 0d 0a 31 2c 74
+applist.txt                            18353  entropy= 5.42  sig=-  head=62 79 c5 bb 00 00 47 a9 30 2c 31 2c 32 2c 31 30 2c 31 31 2c 31 32 2c 32
+BillingMode                               29  entropy= 3.96  sig=-  head=7b 22 61 6e 64 72 6f 69 64 53 74 6f 72 65 22 3a 22 47 6f 6f 67 6c 65 50
+language_pack_format                      77  entropy= 4.14  sig=-  head=62 6f 6e 75 73 2c 31 30 2c 39 0d 0a 65 76 65 6e 74 6d 65 73 73 61 67 65
+office                               7550014  entropy= 8.00  sig=-  head=00 11 32 9a 44 26 45 e6 88 99 aa 11 cc dd ee f8 69 7c 45 1d 2d 3b 00 77
+language_pack_template_ja             130977  entropy= 5.70  sig=-  head=30 2c 74 65 78 74 2c 30 2d 31 2c e3 81 8a e3 81 af e3 82 88 e3 81 86 0d
+com                                   396996  entropy= 8.00  sig=-  head=00 11 25 bb 44 53 61 4f 88 99 aa ff cc dd ee f8 69 7c 45 1d 2d 3b 00 77
+--- decompress attempts ---
+game no zlib/gzip match
+office no zlib/gzip match
+language no zlib/gzip match
+system no zlib/gzip match
+xls no zlib/gzip match
+com no zlib/gzip match
+load no zlib/gzip match

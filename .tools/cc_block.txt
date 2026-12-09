@@ -1,0 +1,69 @@
+==== Cc RVA 0x1cb360..0x1cb4a0
+001CB360  add      byte ptr [eax], al
+001CB362  push     dword ptr [0x1109d2e4]   ;   [int[]_TypeInfo]
+001CB368  call     0x100acab0   ; -> 0xacab0
+001CB36D  add      esp, 0x40
+001CB370  test     eax, eax
+001CB372  je       0x101cc735
+001CB378  cmp      dword ptr [eax + 0xc], 0
+001CB37C  jbe      0x101cdef1
+001CB382  mov      dword ptr [eax + 0x10], 8
+001CB389  cmp      dword ptr [eax + 0xc], 1
+001CB38D  jbe      0x101cdefe
+001CB393  mov      dword ptr [eax + 0x14], 0x10
+001CB39A  push     dword ptr [0x1109adec]
+001CB3A0  push     eax
+001CB3A1  call     0x104b79d0   ; -> 0x4b79d0
+001CB3A6  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001CB3AC  push     2
+001CB3AE  mov      ecx, dword ptr [ecx + 0x5c]
+001CB3B1  mov      dword ptr [ecx + 0x7a0], eax
+001CB3B7  push     dword ptr [0x1109d2e4]   ;   [int[]_TypeInfo]
+001CB3BD  call     0x100acab0   ; -> 0xacab0
+001CB3C2  add      esp, 0x10
+001CB3C5  test     eax, eax
+001CB3C7  je       0x101cc735
+001CB3CD  cmp      dword ptr [eax + 0xc], 0
+001CB3D1  jbe      0x101cdf0b
+001CB3D7  mov      dword ptr [eax + 0x10], 8
+001CB3DE  cmp      dword ptr [eax + 0xc], 1
+001CB3E2  jbe      0x101cdf18
+001CB3E8  mov      dword ptr [eax + 0x14], 0x10
+001CB3EF  push     dword ptr [0x1109adec]
+001CB3F5  push     eax
+001CB3F6  call     0x104b79d0   ; -> 0x4b79d0
+001CB3FB  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001CB401  push     2
+001CB403  mov      ecx, dword ptr [ecx + 0x5c]
+001CB406  mov      dword ptr [ecx + 0x7a4], eax
+001CB40C  push     dword ptr [0x1109d2e4]   ;   [int[]_TypeInfo]
+001CB412  call     0x100acab0   ; -> 0xacab0
+001CB417  add      esp, 0x10
+001CB41A  test     eax, eax
+001CB41C  je       0x101cc735
+001CB422  cmp      dword ptr [eax + 0xc], 0
+001CB426  jbe      0x101cdf25
+001CB42C  mov      dword ptr [eax + 0x10], 8
+001CB433  cmp      dword ptr [eax + 0xc], 1
+001CB437  jbe      0x101cdf32
+001CB43D  mov      dword ptr [eax + 0x14], 0x10
+001CB444  push     dword ptr [0x1109adec]
+001CB44A  push     eax
+001CB44B  call     0x104b79d0   ; -> 0x4b79d0
+001CB450  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001CB456  push     4
+001CB458  mov      ecx, dword ptr [ecx + 0x5c]
+001CB45B  mov      dword ptr [ecx + 0x7a8], eax
+001CB461  push     dword ptr [0x1109d2e4]   ;   [int[]_TypeInfo]
+001CB467  call     0x100acab0   ; -> 0xacab0
+001CB46C  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001CB472  push     4
+001CB474  mov      ecx, dword ptr [ecx + 0x5c]
+001CB477  mov      dword ptr [ecx + 0x7ac], eax
+001CB47D  push     dword ptr [0x1109d4b0]   ;   [string[]_TypeInfo]
+001CB483  call     0x100acab0   ; -> 0xacab0
+001CB488  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001CB48E  push     2
+001CB490  mov      ecx, dword ptr [ecx + 0x5c]
+001CB493  mov      dword ptr [ecx + 0x7b0], eax
+001CB499  push     dword ptr [0x1109d2e4]   ;   [int[]_TypeInfo]

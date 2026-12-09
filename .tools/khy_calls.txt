@@ -1,0 +1,32 @@
+
+=== HIT CALL 004380 @ 0022D47D  call    0x10004380
+    at public void SubKeyEvent() { } (+0x3ea3d)
+  | 0022D46B  push    ecx
+  | 0022D46C  mov     edx, dword ptr [0x11096e90]
+  | 0022D472  push    edx
+  | 0022D473  call    0x10003d80
+  | 0022D478  add     esp, 4
+  | 0022D47B  mov     ecx, eax
+  > 0022D47D  call    0x10004380
+  + 0022D482  mov     dword ptr [ebp - 0x14], 0
+  + 0022D489  jmp     0x1022d527
+  + 0022D48E  mov     eax, dword ptr [0x11096e90]
+  + 0022D493  mov     cl, byte ptr [eax + 0xbb]
+  + 0022D499  shr     cl, 1
+  + 0022D49B  and     cl, 1
+
+=== HIT CALL 004380 @ 00239751  call    0x10004380
+    at public void SubKeyEvent() { } (+0x4ad11)
+  | 0023973F  push    0
+  | 00239741  mov     eax, dword ptr [0x11096e90]
+  | 00239746  push    eax
+  | 00239747  call    0x10003d80
+  | 0023974C  add     esp, 4
+  | 0023974F  mov     ecx, eax
+  > 00239751  call    0x10004380
+  + 00239756  push    0
+  + 00239758  mov     ecx, dword ptr [0x11096e90]
+  + 0023975E  push    ecx
+  + 0023975F  call    0x10003d80
+  + 00239764  add     esp, 4
+  + 00239767  mov     ecx, eax

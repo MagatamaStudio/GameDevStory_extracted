@@ -1,0 +1,23 @@
+unresolved=16
+AddObjec 0x1ace44 TX=<expr:DeskZahyou[KaishaOffice][1][0]>
+AddObjec 0x1ace44 TY=<expr:DeskZahyou[KaishaOffice][1][1]>
+AddObjec 0x1acf33 TX=<expr:DeskZahyou[KaishaOffice][1][0]>
+AddObjec 0x1acf33 TY=<expr:DeskZahyou[KaishaOffice][1][1]>
+AddObjec 0x1ad022 TX=<expr:DeskZahyou[KaishaOffice][1][0]>
+AddObjec 0x1ad022 TY=<expr:DeskZahyou[KaishaOffice][1][1]>
+AddObjec 0x1ad111 TX=<expr:DeskZahyou[KaishaOffice][1][0]>
+AddObjec 0x1ad111 TY=<expr:DeskZahyou[KaishaOffice][1][1]>
+AddObjec 0x1ad445 TX=<expr:DeskZahyou[KaishaOffice][1][0]>
+AddObjec 0x1ad445 TY=<expr:DeskZahyou[KaishaOffice][1][1]>
+AddObjec 0x1ad534 TX=<expr:DeskZahyou[KaishaOffice][1][0]>
+AddObjec 0x1ad534 TY=<expr:DeskZahyou[KaishaOffice][1][1]>
+AddObjec 0x1ad623 TX=<expr:DeskZahyou[KaishaOffice][1][0]>
+AddObjec 0x1ad623 TY=<expr:DeskZahyou[KaishaOffice][1][1]>
+AddObjec 0x1ad712 TX=<expr:DeskZahyou[KaishaOffice][1][0]>
+AddObjec 0x1ad712 TY=<expr:DeskZahyou[KaishaOffice][1][1]>
+
+sample AddObjec sorted:
+{"site": "0x1ace44", "TSyurui": 2, "TX": "<expr:DeskZahyou[KaishaOffice][1][0]>", "TY": "<expr:DeskZahyou[KaishaOffice][1][1]>", "TCX": 120, "TCY": 0, "TWX": 50, "TWY": 40, "TSY": 25}
+{"site": "0x1acf33", "TSyurui": 2, "TX": "<expr:DeskZahyou[KaishaOffice][1][0]>", "TY": "<expr:DeskZahyou[KaishaOffice][1][1]>", "TCX": 120, "TCY": 0, "TWX": 50, "TWY": 40, "TSY": 25}
+{"site": "0x1ad022", "TSyurui": 2, "TX": "<expr:DeskZahyou[KaishaOffice][1][0]>", "TY": "<expr:DeskZahyou[KaishaOffice][1][1]>", "TCX": 120, "TCY": 0, "TWX": 50, "TWY": 40, "TSY": 25}
+{"site": "0x1ad111", "TSyurui": 2, "TX": "<expr:DeskZahyou[KaishaOffice][1][0]>", "TY": "<expr:DeskZahyou[KaishaOffice][1][1]>", "TCX": 120, "TCY": 0, "TWX": 50, "TWY": 40, "TSY": 25}

@@ -1,0 +1,205 @@
+00212400  jmp      0x14e5a804
+00212405  xor      ecx, ecx
+00212407  jne      0x102123d4
+00212409  mov      edx, dword ptr [0x11096e90]
+0021240F  push     edx
+00212410  call     0x10003d80    ; [static_fields]
+00212415  add      esp, 4
+00212418  mov      ecx, eax
+0021241A  call     0x10003080    ; get_KaishaData
+0021241F  mov      dword ptr [ebp - 0x39c4], eax
+00212425  mov      ecx, dword ptr [ebp + 8]
+00212428  call     0x10003cd0    ; get_ROOT_FOLDER
+0021242D  mov      dword ptr [ebp - 0xc30], eax
+00212433  mov      eax, dword ptr [ebp - 0xc30]
+00212439  push     eax
+0021243A  call     0x10002340    ; [nullchk]
+0021243F  add      esp, 4
+00212442  mov      ecx, dword ptr [ebp - 0xc30]
+00212448  call     0x10003ab0    ; get_ResSetTypeName
+0021244D  mov      dword ptr [ebp - 0xc34], eax
+00212453  mov      ecx, dword ptr [0x11096e90]
+00212459  push     ecx
+0021245A  call     0x10003d80    ; [static_fields]
+0021245F  add      esp, 4
+00212462  mov      ecx, eax
+00212464  call     0x10004a60
+00212469  mov      dword ptr [ebp - 0x39bc], eax
+0021246F  mov      edx, dword ptr [ebp - 0xc34]
+00212475  push     edx
+00212476  call     0x10002340    ; [nullchk]
+0021247B  add      esp, 4
+0021247E  push     0
+00212480  mov      eax, dword ptr [ebp - 0x39bc]
+00212486  push     eax
+00212487  mov      ecx, dword ptr [ebp - 0xc34]
+0021248D  push     ecx
+0021248E  call     0x101419f0    ; GameForm::public int CallItemData(int t) { }
+00212493  add      esp, 0xc
+00212496  mov      dword ptr [ebp - 0x39c0], eax
+0021249C  mov      edx, dword ptr [ebp - 0x39c0]
+002124A2  push     edx
+002124A3  mov      eax, dword ptr [ebp - 0x39c4]
+002124A9  push     eax
+002124AA  call     0x10002060    ; [sub]
+002124AF  add      esp, 8
+002124B2  push     eax
+002124B3  mov      ecx, dword ptr [0x11096e90]
+002124B9  push     ecx
+002124BA  call     0x10003d80    ; [static_fields]
+002124BF  add      esp, 4
+002124C2  mov      ecx, eax
+002124C4  call     0x10004110    ; set_KaishaData
+002124C9  push     2
+002124CB  mov      edx, dword ptr [0x11096e90]
+002124D1  push     edx
+002124D2  call     0x10003d80    ; [static_fields]
+002124D7  add      esp, 4
+002124DA  mov      ecx, eax
+002124DC  call     0x10003f30    ; set_FormPageNow
+002124E1  push     1
+002124E3  mov      eax, dword ptr [0x11096e90]
+002124E8  push     eax
+002124E9  call     0x10003d80    ; [static_fields]
+002124EE  add      esp, 4
+002124F1  mov      ecx, eax
+002124F3  call     0x10003f40    ; set_FormTime
+002124F8  push     0x2b
+002124FA  mov      ecx, dword ptr [0x11096e90]
+00212500  push     ecx
+00212501  call     0x10003d80    ; [static_fields]
+00212506  add      esp, 4
+00212509  mov      ecx, eax
+0021250B  call     0x10004460    ; set_ModeForm
+00212510  mov      edx, dword ptr [0x11096e90]
+00212516  push     edx
+00212517  call     0x10003d80    ; [static_fields]
+0021251C  add      esp, 4
+0021251F  mov      ecx, eax
+00212521  call     0x10002fd0    ; get_ItemPoint
+00212526  mov      dword ptr [ebp - 0xc38], eax
+0021252C  mov      eax, dword ptr [0x11096e90]
+00212531  push     eax
+00212532  call     0x10003d80    ; [static_fields]
+00212537  add      esp, 4
+0021253A  mov      ecx, eax
+0021253C  call     0x10004a60
+00212541  mov      dword ptr [ebp - 0x39c8], eax
+00212547  mov      ecx, dword ptr [ebp - 0xc38]
+0021254D  push     ecx
+0021254E  call     0x10002340    ; [nullchk]
+00212553  add      esp, 4
+00212556  mov      edx, dword ptr [ebp - 0x39c8]
+0021255C  mov      dword ptr [ebp - 0x39cc], edx
+00212562  mov      eax, dword ptr [ebp - 0x39cc]
+00212568  push     eax
+00212569  mov      ecx, dword ptr [ebp - 0xc38]
+0021256F  call     0x100021c0    ; [get]
+00212574  mov      dword ptr [ebp - 0x39d0], eax
+0021257A  mov      ecx, dword ptr [ebp - 0x39d0]
+00212580  push     ecx
+00212581  mov      edx, dword ptr [0x11096e90]
+00212587  push     edx
+00212588  call     0x10003d80    ; [static_fields]
+0021258D  add      esp, 4
+00212590  mov      ecx, eax
+00212592  call     0x10003dd0    ; set_ChosenMode
+00212597  push     1
+00212599  mov      eax, dword ptr [0x11096e90]
+0021259E  push     eax
+0021259F  call     0x10003d80    ; [static_fields]
+002125A4  add      esp, 4
+002125A7  mov      ecx, eax
+002125A9  call     0x10004d50
+002125AE  mov      ecx, dword ptr [0x11096e90]
+002125B4  push     ecx
+002125B5  call     0x10003d80    ; [static_fields]
+002125BA  add      esp, 4
+002125BD  mov      ecx, eax
+002125BF  call     0x10003280    ; get_KikakuItemTimeP
+002125C4  mov      dword ptr [ebp - 0xc40], eax
+002125CA  mov      edx, dword ptr [0x11096e90]
+002125D0  push     edx
+002125D1  call     0x10003d80    ; [static_fields]
+002125D6  add      esp, 4
+002125D9  mov      ecx, eax
+002125DB  call     0x10002fd0    ; get_ItemPoint
+002125E0  mov      dword ptr [ebp - 0xc3c], eax
+002125E6  mov      eax, dword ptr [0x11096e90]
+002125EB  push     eax
+002125EC  call     0x10003d80    ; [static_fields]
+002125F1  add      esp, 4
+002125F4  mov      ecx, eax
+002125F6  call     0x10004a60
+002125FB  mov      dword ptr [ebp - 0x39d4], eax
+00212601  mov      ecx, dword ptr [ebp - 0xc3c]
+00212607  push     ecx
+00212608  call     0x10002340    ; [nullchk]
+0021260D  add      esp, 4
+00212610  mov      edx, dword ptr [ebp - 0x39d4]
+00212616  mov      dword ptr [ebp - 0x39d8], edx
+0021261C  mov      eax, dword ptr [ebp - 0x39d8]
+00212622  push     eax
+00212623  mov      ecx, dword ptr [ebp - 0xc3c]
+00212629  call     0x100021c0    ; [get]
+0021262E  mov      dword ptr [ebp - 0x39dc], eax
+00212634  mov      ecx, dword ptr [ebp - 0xc40]
+0021263A  push     ecx
+0021263B  call     0x10002340    ; [nullchk]
+00212640  add      esp, 4
+00212643  mov      edx, dword ptr [ebp - 0x39dc]
+00212649  push     edx
+0021264A  mov      ecx, dword ptr [ebp - 0xc40]
+00212650  call     0x10002160    ; [elemaddr]
+00212655  mov      dword ptr [ebp - 0xc44], eax
+0021265B  mov      eax, dword ptr [ebp - 0xc44]
+00212661  mov      ecx, dword ptr [eax]
+00212663  mov      dword ptr [ebp - 0x39e0], ecx
+00212669  push     1
+0021266B  mov      edx, dword ptr [ebp - 0x39e0]
+00212671  push     edx
+00212672  call     0x10002000    ; [add]
+00212677  add      esp, 8
+0021267A  mov      ecx, dword ptr [ebp - 0xc44]
+00212680  mov      dword ptr [ecx], eax
+00212682  mov      dword ptr [ebp - 0x14], 0
+00212689  jmp      0x10212728
+0021268E  mov      edx, dword ptr [0x11096e90]
+00212694  mov      al, byte ptr [edx + 0xbb]
+0021269A  shr      al, 1
+0021269C  and      al, 1
+0021269E  movzx    ecx, al
+002126A1  test     ecx, ecx
+002126A3  je       0x102126bf
+002126A5  mov      edx, dword ptr [0x11096e90]
+002126AB  cmp      dword ptr [edx + 0x74], 0
+002126AF  jne      0x102126bf
+002126B1  mov      eax, dword ptr [0x11096e90]
+002126B6  push     eax
+002126B7  call     0x100ad560    ; [debug_check]
+002126BC  add      esp, 4
+002126BF  xor      ecx, ecx
+002126C1  jne      0x1021268e
+002126C3  mov      edx, dword ptr [0x11096e90]
+002126C9  push     edx
+002126CA  call     0x10003d80    ; [static_fields]
+002126CF  add      esp, 4
+002126D2  mov      ecx, eax
+002126D4  call     0x10002750    ; get_GaichuParaPlus
+002126D9  mov      dword ptr [ebp - 0xc48], eax
+002126DF  mov      eax, dword ptr [ebp - 0x14]
+002126E2  mov      dword ptr [ebp - 0x39e4], eax
+002126E8  mov      ecx, dword ptr [ebp - 0xc48]
+002126EE  push     ecx
+002126EF  call     0x10002340    ; [nullchk]
+002126F4  add      esp, 4
+002126F7  push     0
+002126F9  mov      edx, dword ptr [ebp - 0x39e4]
+002126FF  push     edx
+00212700  mov      ecx, dword ptr [ebp - 0xc48]
+00212706  call     0x10002380    ; [set]  GaichuParaPlus[idx]=val
+0021270B  mov      eax, dword ptr [ebp - 0x14]
+0021270E  mov      dword ptr [ebp - 0x39e8], eax
+00212714  push     1
+00212716  mov      ecx, dword ptr [ebp - 0x39e8]
+0021271C  push     ecx

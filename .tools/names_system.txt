@@ -1,0 +1,12 @@
+drawable-hdpi/battery.png
+drawable-hdpi/buttoneffect.png
+drawable-hdpi/keypad01.png
+drawable-hdpi/keypad02.png
+drawable-ldpi/battery.png
+drawable-ldpi/buttoneffect.png
+drawable-ldpi/keypad01.png
+drawable-ldpi/keypad02.png
+drawable-mdpi/battery.png
+drawable-mdpi/buttoneffect.png
+drawable-mdpi/keypad01.png
+drawable-mdpi/keypad02.png

@@ -1,0 +1,11 @@
+00143C90  push     ebp
+00143C91  mov      ebp, esp
+00143C93  push     0
+00143C95  push     0
+00143C97  push     0
+00143C99  push     dword ptr [ebp + 0xc]
+00143C9C  push     dword ptr [ebp + 8]
+00143C9F  call     0x10143cd0    ; GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00143CA4  add      esp, 0x14
+00143CA7  pop      ebp
+00143CA8  ret      

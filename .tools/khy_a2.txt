@@ -1,0 +1,82 @@
+0021A7BD  call    0x100038b0
+0021A7C2  mov     dword ptr [ebp - 0xf38], eax
+0021A7C8  mov     edx, dword ptr [0x11096e90]
+0021A7CE  push    edx
+0021A7CF  call    0x10003d80
+0021A7D4  add     esp, 4
+0021A7D7  mov     ecx, eax
+0021A7D9  call    0x100038d0
+0021A7DE  mov     dword ptr [ebp - 0x4168], eax
+0021A7E4  mov     eax, dword ptr [ebp - 0xf38]
+0021A7EA  push    eax
+0021A7EB  call    0x10002340
+0021A7F0  add     esp, 4
+0021A7F3  mov     ecx, dword ptr [ebp - 0x4168]
+0021A7F9  mov     dword ptr [ebp - 0x416c], ecx
+0021A7FF  mov     edx, dword ptr [ebp - 0x416c]
+0021A805  push    edx
+0021A806  mov     ecx, dword ptr [ebp - 0xf38]
+0021A80C  call    0x100021c0
+0021A811  mov     dword ptr [ebp - 0x4170], eax
+0021A817  mov     eax, dword ptr [ebp - 0xf3c]
+0021A81D  push    eax
+0021A81E  call    0x10002340
+0021A823  add     esp, 4
+0021A826  push    0
+0021A828  push    0
+0021A82A  mov     eax, dword ptr [ebp - 0x4170]
+0021A830  neg     eax
+0021A832  cdq     
+0021A833  push    edx
+0021A834  push    eax
+0021A835  mov     ecx, dword ptr [ebp - 0xf3c]
+0021A83B  push    ecx
+0021A83C  call    0x1013ddc0
+0021A841  add     esp, 0x14
+0021A844  mov     edx, dword ptr [0x11096e90]
+0021A84A  push    edx
+0021A84B  call    0x10003d80
+0021A850  add     esp, 4
+0021A853  mov     ecx, eax
+0021A855  call    0x10003260
+0021A85A  mov     dword ptr [ebp - 0x4180], eax
+0021A860  mov     eax, dword ptr [0x11096e90]
+0021A865  push    eax
+0021A866  call    0x10003d80
+0021A86B  add     esp, 4
+0021A86E  mov     ecx, eax
+0021A870  call    0x100038b0
+0021A875  mov     dword ptr [ebp - 0xf40], eax
+0021A87B  mov     ecx, dword ptr [0x11096e90]
+0021A881  push    ecx
+0021A882  call    0x10003d80
+0021A887  add     esp, 4
+0021A88A  mov     ecx, eax
+0021A88C  call    0x100038d0
+0021A891  mov     dword ptr [ebp - 0x4174], eax
+0021A897  mov     edx, dword ptr [ebp - 0xf40]
+0021A89D  push    edx
+0021A89E  call    0x10002340
+0021A8A3  add     esp, 4
+0021A8A6  mov     eax, dword ptr [ebp - 0x4174]
+0021A8AC  mov     dword ptr [ebp - 0x4178], eax
+0021A8B2  mov     ecx, dword ptr [ebp - 0x4178]
+0021A8B8  push    ecx
+0021A8B9  mov     ecx, dword ptr [ebp - 0xf40]
+0021A8BF  call    0x100021c0
+0021A8C4  mov     dword ptr [ebp - 0x417c], eax
+0021A8CA  mov     edx, dword ptr [ebp - 0x417c]
+0021A8D0  push    edx
+0021A8D1  mov     eax, dword ptr [ebp - 0x4180]
+0021A8D7  push    eax
+0021A8D8  call    0x10002000
+0021A8DD  add     esp, 8
+0021A8E0  push    eax
+0021A8E1  mov     ecx, dword ptr [0x11096e90]
+0021A8E7  push    ecx
+0021A8E8  call    0x10003d80
+0021A8ED  add     esp, 4
+0021A8F0  mov     ecx, eax
+0021A8F2  call    0x10004260
+0021A8F7  mov     edx, dword ptr [0x110981cc]
+0021A8FD  mov     dword ptr [ebp - 0x1c], edx

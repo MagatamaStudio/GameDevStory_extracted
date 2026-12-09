@@ -1,0 +1,77 @@
+00196D00  je      0x10196d0c
+00196D02  jmp     0x1019799b
+00196D07  jmp     0x1019799b
+00196D0C  mov     ecx, dword ptr [0x11096e90]
+00196D12  mov     dl, byte ptr [ecx + 0xbb]
+00196D18  shr     dl, 1
+00196D1A  and     dl, 1
+00196D1D  movzx   eax, dl
+00196D20  test    eax, eax
+00196D22  je      0x10196d3f
+00196D24  mov     ecx, dword ptr [0x11096e90]
+00196D2A  cmp     dword ptr [ecx + 0x74], 0
+00196D2E  jne     0x10196d3f
+00196D30  mov     edx, dword ptr [0x11096e90]
+00196D36  push    edx
+00196D37  call    0x100ad560
+00196D3C  add     esp, 4
+00196D3F  xor     eax, eax
+00196D41  jne     0x10196d0c
+00196D43  mov     ecx, dword ptr [0x11096e90]
+00196D49  push    ecx
+00196D4A  call    0x10003d80
+00196D4F  add     esp, 4
+00196D52  mov     ecx, eax
+00196D54  call    0x10003730
+00196D59  mov     dword ptr [ebp - 0x1448], eax
+00196D5F  mov     edx, dword ptr [0x11096e90]
+00196D65  push    edx
+00196D66  call    0x10003d80
+00196D6B  add     esp, 4
+00196D6E  mov     ecx, eax
+00196D70  call    0x10002bd0
+00196D75  mov     dword ptr [ebp - 0x1444], eax
+00196D7B  mov     eax, dword ptr [ebp - 4]
+00196D7E  mov     dword ptr [ebp - 0x4a94], eax
+00196D84  mov     ecx, dword ptr [ebp - 0x1444]
+00196D8A  push    ecx
+00196D8B  call    0x10002340
+00196D90  add     esp, 4
+00196D93  mov     edx, dword ptr [ebp - 0x4a94]
+00196D99  mov     dword ptr [ebp - 0x4a98], edx
+00196D9F  mov     eax, dword ptr [ebp - 0x4a98]
+00196DA5  push    eax
+00196DA6  mov     ecx, dword ptr [ebp - 0x1444]
+00196DAC  call    0x100021c0
+00196DB1  mov     dword ptr [ebp - 0x4a9c], eax
+00196DB7  mov     ecx, dword ptr [ebp - 0x1448]
+00196DBD  push    ecx
+00196DBE  call    0x10002340
+00196DC3  add     esp, 4
+00196DC6  push    1
+00196DC8  mov     edx, dword ptr [ebp - 0x4a9c]
+00196DCE  push    edx
+00196DCF  mov     ecx, dword ptr [ebp - 0x1448]
+00196DD5  call    0x10002380
+00196DDA  mov     eax, dword ptr [0x11096e90]
+00196DDF  push    eax
+00196DE0  call    0x10003d80
+00196DE5  add     esp, 4
+00196DE8  mov     ecx, eax
+00196DEA  call    0x10002c00
+00196DEF  mov     dword ptr [ebp - 0x144c], eax
+00196DF5  mov     ecx, dword ptr [ebp - 4]
+00196DF8  mov     dword ptr [ebp - 0x4aa0], ecx
+00196DFE  mov     edx, dword ptr [ebp - 0x144c]
+00196E04  push    edx
+00196E05  call    0x10002340
+00196E0A  add     esp, 4
+00196E0D  mov     eax, dword ptr [ebp - 0x4aa0]
+00196E13  mov     dword ptr [ebp - 0x4aa4], eax
+00196E19  mov     ecx, dword ptr [ebp - 0x4aa4]
+00196E1F  push    ecx
+00196E20  mov     ecx, dword ptr [ebp - 0x144c]
+00196E26  call    0x100021c0
+00196E2B  .byte   0x89
+00196E2C  test    dword ptr [eax - 0x4b], ebx
+00196E2F  .byte   0xff

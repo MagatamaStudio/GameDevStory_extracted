@@ -1,0 +1,192 @@
+
+=== HIT CALL 0032D0 @ 00192569  call    0x100032d0
+    at public void MainProcess() { } (+0x26999)
+  | 00192556  jne     0x10192521
+  | 00192558  mov     ecx, dword ptr [0x11096e90]
+  | 0019255E  push    ecx
+  | 0019255F  call    0x10003d80
+  | 00192564  add     esp, 4
+  | 00192567  mov     ecx, eax
+  > 00192569  call    0x100032d0
+  + 0019256E  mov     dword ptr [ebp - 0x120c], eax
+  + 00192574  mov     edx, dword ptr [ebp - 8]
+  + 00192577  mov     dword ptr [ebp - 0x45d4], edx
+  + 0019257D  mov     eax, dword ptr [ebp - 0x120c]
+  + 00192583  push    eax
+  + 00192584  call    0x10002340
+
+=== HIT CALL 0032D0 @ 00192D6F  call    0x100032d0
+    at public void MainProcess() { } (+0x2719f)
+  | 00192D5C  jne     0x10192d27
+  | 00192D5E  mov     ecx, dword ptr [0x11096e90]
+  | 00192D64  push    ecx
+  | 00192D65  call    0x10003d80
+  | 00192D6A  add     esp, 4
+  | 00192D6D  mov     ecx, eax
+  > 00192D6F  call    0x100032d0
+  + 00192D74  mov     dword ptr [ebp - 0x1248], eax
+  + 00192D7A  mov     edx, dword ptr [0x11096e90]
+  + 00192D80  push    edx
+  + 00192D81  call    0x10003d80
+  + 00192D86  add     esp, 4
+  + 00192D89  mov     ecx, eax
+
+=== HIT CALL 0032D0 @ 00192F7B  call    0x100032d0
+    at public void MainProcess() { } (+0x273ab)
+  | 00192F68  jne     0x10192f33
+  | 00192F6A  mov     ecx, dword ptr [0x11096e90]
+  | 00192F70  push    ecx
+  | 00192F71  call    0x10003d80
+  | 00192F76  add     esp, 4
+  | 00192F79  mov     ecx, eax
+  > 00192F7B  call    0x100032d0
+  + 00192F80  mov     dword ptr [ebp - 0x1258], eax
+  + 00192F86  mov     edx, dword ptr [0x11096e90]
+  + 00192F8C  push    edx
+  + 00192F8D  call    0x10003d80
+  + 00192F92  add     esp, 4
+  + 00192F95  mov     ecx, eax
+
+=== HIT CALL 0032D0 @ 001A74DC  call    0x100032d0
+    at public void MainProcess() { } (+0x3b90c)
+  | 001A74C9  jne     0x101a7494
+  | 001A74CB  mov     ecx, dword ptr [0x11096e90]
+  | 001A74D1  push    ecx
+  | 001A74D2  call    0x10003d80
+  | 001A74D7  add     esp, 4
+  | 001A74DA  mov     ecx, eax
+  > 001A74DC  call    0x100032d0
+  + 001A74E1  mov     dword ptr [ebp - 0x1cd0], eax
+  + 001A74E7  mov     edx, dword ptr [ebp - 0x1cd0]
+  + 001A74ED  push    edx
+  + 001A74EE  call    0x10002340
+  + 001A74F3  add     esp, 4
+  + 001A74F6  mov     dword ptr [ebp - 0x5d54], 0
+
+=== HIT CALL 0032D0 @ 001A75C3  call    0x100032d0
+    at public void MainProcess() { } (+0x3b9f3)
+  | 001A75B0  jne     0x101a757d
+  | 001A75B2  mov     edx, dword ptr [0x11096e90]
+  | 001A75B8  push    edx
+  | 001A75B9  call    0x10003d80
+  | 001A75BE  add     esp, 4
+  | 001A75C1  mov     ecx, eax
+  > 001A75C3  call    0x100032d0
+  + 001A75C8  mov     dword ptr [ebp - 0x1cd8], eax
+  + 001A75CE  mov     eax, dword ptr [ebp - 0x1cd8]
+  + 001A75D4  push    eax
+  + 001A75D5  call    0x10002340
+  + 001A75DA  add     esp, 4
+  + 001A75DD  mov     dword ptr [ebp - 0x5d64], 1
+
+=== HIT CALL 0032D0 @ 001A76A9  call    0x100032d0
+    at public void MainProcess() { } (+0x3bad9)
+  | 001A7697  jne     0x101a7664
+  | 001A7699  mov     eax, dword ptr [0x11096e90]
+  | 001A769E  push    eax
+  | 001A769F  call    0x10003d80
+  | 001A76A4  add     esp, 4
+  | 001A76A7  mov     ecx, eax
+  > 001A76A9  call    0x100032d0
+  + 001A76AE  mov     dword ptr [ebp - 0x1ce0], eax
+  + 001A76B4  mov     ecx, dword ptr [ebp - 0x1ce0]
+  + 001A76BA  push    ecx
+  + 001A76BB  call    0x10002340
+  + 001A76C0  add     esp, 4
+  + 001A76C3  mov     dword ptr [ebp - 0x5d74], 2
+
+=== HIT CALL 0032D0 @ 001A7791  call    0x100032d0
+    at public void MainProcess() { } (+0x3bbc1)
+  | 001A777E  jne     0x101a7749
+  | 001A7780  mov     ecx, dword ptr [0x11096e90]
+  | 001A7786  push    ecx
+  | 001A7787  call    0x10003d80
+  | 001A778C  add     esp, 4
+  | 001A778F  mov     ecx, eax
+  > 001A7791  call    0x100032d0
+  + 001A7796  mov     dword ptr [ebp - 0x1ce8], eax
+  + 001A779C  mov     edx, dword ptr [ebp - 0x1ce8]
+  + 001A77A2  push    edx
+  + 001A77A3  call    0x10002340
+  + 001A77A8  add     esp, 4
+  + 001A77AB  mov     dword ptr [ebp - 0x5d84], 3
+
+=== HIT CALL 0032D0 @ 0021417C  call    0x100032d0
+    at public void SubKeyEvent() { } (+0x2573c)
+  | 00214165  mov     dword ptr [ebp - 0x3b98], eax
+  | 0021416B  mov     ecx, dword ptr [0x11096e90]
+  | 00214171  push    ecx
+  | 00214172  call    0x10003d80
+  | 00214177  add     esp, 4
+  | 0021417A  mov     ecx, eax
+  > 0021417C  call    0x100032d0
+  + 00214181  mov     dword ptr [ebp - 0xcf4], eax
+  + 00214187  mov     edx, dword ptr [0x11096e90]
+  + 0021418D  push    edx
+  + 0021418E  call    0x10003d80
+  + 00214193  add     esp, 4
+  + 00214196  mov     ecx, eax
+
+=== HIT CALL 0032D0 @ 0021423F  call    0x100032d0
+    at public void SubKeyEvent() { } (+0x257ff)
+  | 0021422C  jne     0x102141f9
+  | 0021422E  mov     edx, dword ptr [0x11096e90]
+  | 00214234  push    edx
+  | 00214235  call    0x10003d80
+  | 0021423A  add     esp, 4
+  | 0021423D  mov     ecx, eax
+  > 0021423F  call    0x100032d0
+  + 00214244  mov     dword ptr [ebp - 0xcf8], eax
+  + 0021424A  mov     eax, dword ptr [0x11096e90]
+  + 0021424F  push    eax
+  + 00214250  call    0x10003d80
+  + 00214255  add     esp, 4
+  + 00214258  mov     ecx, eax
+
+=== HIT CALL 0032D0 @ 0022A907  call    0x100032d0
+    at public void SubKeyEvent() { } (+0x3bec7)
+  | 0022A8F0  mov     dword ptr [ebp - 0x4e40], eax
+  | 0022A8F6  mov     ecx, dword ptr [0x11096e90]
+  | 0022A8FC  push    ecx
+  | 0022A8FD  call    0x10003d80
+  | 0022A902  add     esp, 4
+  | 0022A905  mov     ecx, eax
+  > 0022A907  call    0x100032d0
+  + 0022A90C  mov     dword ptr [ebp - 0x12f8], eax
+  + 0022A912  mov     edx, dword ptr [0x11096e90]
+  + 0022A918  push    edx
+  + 0022A919  call    0x10003d80
+  + 0022A91E  add     esp, 4
+  + 0022A921  mov     ecx, eax
+
+=== HIT CALL 0032D0 @ 002302AA  call    0x100032d0
+    at public void SubKeyEvent() { } (+0x4186a)
+  | 00230293  mov     dword ptr [ebp - 0x52b8], eax
+  | 00230299  mov     ecx, dword ptr [0x11096e90]
+  | 0023029F  push    ecx
+  | 002302A0  call    0x10003d80
+  | 002302A5  add     esp, 4
+  | 002302A8  mov     ecx, eax
+  > 002302AA  call    0x100032d0
+  + 002302AF  mov     dword ptr [ebp - 0x14d4], eax
+  + 002302B5  mov     edx, dword ptr [0x11096e90]
+  + 002302BB  push    edx
+  + 002302BC  call    0x10003d80
+  + 002302C1  add     esp, 4
+  + 002302C4  mov     ecx, eax
+
+=== HIT CALL 0032D0 @ 0023036D  call    0x100032d0
+    at public void SubKeyEvent() { } (+0x4192d)
+  | 0023035A  jne     0x10230327
+  | 0023035C  mov     edx, dword ptr [0x11096e90]
+  | 00230362  push    edx
+  | 00230363  call    0x10003d80
+  | 00230368  add     esp, 4
+  | 0023036B  mov     ecx, eax
+  > 0023036D  call    0x100032d0
+  + 00230372  mov     dword ptr [ebp - 0x14d8], eax
+  + 00230378  mov     eax, dword ptr [0x11096e90]
+  + 0023037D  push    eax
+  + 0023037E  call    0x10003d80
+  + 00230383  add     esp, 4
+  + 00230386  mov     ecx, eax

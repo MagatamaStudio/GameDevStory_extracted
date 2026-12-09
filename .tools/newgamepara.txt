@@ -1,0 +1,621 @@
+001AC980  push     ebp
+001AC981  mov      ebp, esp
+001AC983  sub      esp, 0xc
+001AC986  cmp      byte ptr [0x11011eb6], 0
+001AC98D  jne      0x101ac9a4
+001AC98F  push     dword ptr [0x10babe48]
+001AC995  call     0x101082a0
+001AC99A  add      esp, 4
+001AC99D  mov      byte ptr [0x11011eb6], 1
+001AC9A4  mov      eax, dword ptr [0x11096ea8]
+001AC9A9  test     byte ptr [eax + 0xbb], 2
+001AC9B0  je       0x101ac9c6
+001AC9B2  cmp      dword ptr [eax + 0x74], 0
+001AC9B6  jne      0x101ac9c6
+001AC9B8  push     eax
+001AC9B9  call     0x100ad560    ; [debug_check]
+001AC9BE  mov      eax, dword ptr [0x11096ea8]
+001AC9C3  add      esp, 4
+001AC9C6  mov      eax, dword ptr [eax + 0x5c]
+001AC9C9  push     ebx
+001AC9CA  push     esi
+001AC9CB  push     edi
+001AC9CC  mov      dword ptr [eax + 0x6c], 1
+001AC9D3  xor      esi, esi
+001AC9D5  nop      word ptr [eax + eax]
+001AC9E0  mov      eax, dword ptr [0x11096e90]
+001AC9E5  test     byte ptr [eax + 0xbb], 2
+001AC9EC  je       0x101aca02
+001AC9EE  cmp      dword ptr [eax + 0x74], 0
+001AC9F2  jne      0x101aca02
+001AC9F4  push     eax
+001AC9F5  call     0x100ad560    ; [debug_check]
+001AC9FA  mov      eax, dword ptr [0x11096e90]
+001AC9FF  add      esp, 4
+001ACA02  mov      ecx, dword ptr [eax + 0x5c]
+001ACA05  mov      ecx, dword ptr [ecx + 0x480]
+001ACA0B  test     ecx, ecx
+001ACA0D  je       0x101b513d
+001ACA13  cmp      esi, dword ptr [ecx + 0xc]
+001ACA16  jge      0x101aca51
+001ACA18  test     byte ptr [eax + 0xbb], 2
+001ACA1F  je       0x101aca35
+001ACA21  cmp      dword ptr [eax + 0x74], 0
+001ACA25  jne      0x101aca35
+001ACA27  push     eax
+001ACA28  call     0x100ad560    ; [debug_check]
+001ACA2D  mov      eax, dword ptr [0x11096e90]
+001ACA32  add      esp, 4
+001ACA35  mov      eax, dword ptr [eax + 0x5c]
+001ACA38  mov      ecx, dword ptr [eax + 0x480]
+001ACA3E  test     ecx, ecx
+001ACA40  je       0x101b513d
+001ACA46  push     -1
+001ACA48  push     esi
+001ACA49  call     0x10002380    ; [set]
+001ACA4E  inc      esi
+001ACA4F  jmp      0x101ac9e0
+001ACA51  xor      esi, esi
+001ACA53  test     byte ptr [eax + 0xbb], 2
+001ACA5A  je       0x101aca70
+001ACA5C  cmp      dword ptr [eax + 0x74], 0
+001ACA60  jne      0x101aca70
+001ACA62  push     eax
+001ACA63  call     0x100ad560    ; [debug_check]
+001ACA68  mov      eax, dword ptr [0x11096e90]
+001ACA6D  add      esp, 4
+001ACA70  mov      ecx, dword ptr [eax + 0x5c]
+001ACA73  mov      ecx, dword ptr [ecx + 0x3e4]
+001ACA79  test     ecx, ecx
+001ACA7B  je       0x101b513d
+001ACA81  cmp      esi, dword ptr [ecx + 0xc]
+001ACA84  jge      0x101acae5
+001ACA86  test     byte ptr [eax + 0xbb], 2
+001ACA8D  je       0x101acaa3
+001ACA8F  cmp      dword ptr [eax + 0x74], 0
+001ACA93  jne      0x101acaa3
+001ACA95  push     eax
+001ACA96  call     0x100ad560    ; [debug_check]
+001ACA9B  mov      eax, dword ptr [0x11096e90]
+001ACAA0  add      esp, 4
+001ACAA3  mov      eax, dword ptr [eax + 0x5c]
+001ACAA6  mov      ecx, dword ptr [eax + 0x3e4]
+001ACAAC  test     ecx, ecx
+001ACAAE  je       0x101b513d
+001ACAB4  push     -1
+001ACAB6  push     esi
+001ACAB7  call     0x10002380    ; [set]
+001ACABC  mov      eax, dword ptr [0x11096e90]
+001ACAC1  mov      eax, dword ptr [eax + 0x5c]
+001ACAC4  mov      ecx, dword ptr [eax + 0x3e8]
+001ACACA  test     ecx, ecx
+001ACACC  je       0x101b513d
+001ACAD2  push     -1
+001ACAD4  push     esi
+001ACAD5  call     0x10002380    ; [set]
+001ACADA  mov      eax, dword ptr [0x11096e90]
+001ACADF  inc      esi
+001ACAE0  jmp      0x101aca53
+001ACAE5  xor      esi, esi
+001ACAE7  test     byte ptr [eax + 0xbb], 2
+001ACAEE  je       0x101acb04
+001ACAF0  cmp      dword ptr [eax + 0x74], 0
+001ACAF4  jne      0x101acb04
+001ACAF6  push     eax
+001ACAF7  call     0x100ad560    ; [debug_check]
+001ACAFC  mov      eax, dword ptr [0x11096e90]
+001ACB01  add      esp, 4
+001ACB04  mov      ecx, dword ptr [eax + 0x5c]
+001ACB07  mov      ecx, dword ptr [ecx + 0x314]
+001ACB0D  test     ecx, ecx
+001ACB0F  je       0x101b513d
+001ACB15  cmp      esi, dword ptr [ecx + 0xc]
+001ACB18  jge      0x101acb58
+001ACB1A  test     byte ptr [eax + 0xbb], 2
+001ACB21  je       0x101acb37
+001ACB23  cmp      dword ptr [eax + 0x74], 0
+001ACB27  jne      0x101acb37
+001ACB29  push     eax
+001ACB2A  call     0x100ad560    ; [debug_check]
+001ACB2F  mov      eax, dword ptr [0x11096e90]
+001ACB34  add      esp, 4
+001ACB37  mov      eax, dword ptr [eax + 0x5c]
+001ACB3A  mov      ecx, dword ptr [eax + 0x314]
+001ACB40  test     ecx, ecx
+001ACB42  je       0x101b513d
+001ACB48  push     -1
+001ACB4A  push     esi
+001ACB4B  call     0x10002380    ; [set]
+001ACB50  mov      eax, dword ptr [0x11096e90]
+001ACB55  inc      esi
+001ACB56  jmp      0x101acae7
+001ACB58  xor      esi, esi
+001ACB5A  nop      word ptr [eax + eax]
+001ACB60  test     byte ptr [eax + 0xbb], 2
+001ACB67  je       0x101acb7d
+001ACB69  cmp      dword ptr [eax + 0x74], 0
+001ACB6D  jne      0x101acb7d
+001ACB6F  push     eax
+001ACB70  call     0x100ad560    ; [debug_check]
+001ACB75  mov      eax, dword ptr [0x11096e90]
+001ACB7A  add      esp, 4
+001ACB7D  mov      ecx, dword ptr [eax + 0x5c]
+001ACB80  mov      ecx, dword ptr [ecx + 0x788]
+001ACB86  test     ecx, ecx
+001ACB88  je       0x101b513d
+001ACB8E  cmp      esi, dword ptr [ecx + 0xc]
+001ACB91  jge      0x101acbd1
+001ACB93  test     byte ptr [eax + 0xbb], 2
+001ACB9A  je       0x101acbb0
+001ACB9C  cmp      dword ptr [eax + 0x74], 0
+001ACBA0  jne      0x101acbb0
+001ACBA2  push     eax
+001ACBA3  call     0x100ad560    ; [debug_check]
+001ACBA8  mov      eax, dword ptr [0x11096e90]
+001ACBAD  add      esp, 4
+001ACBB0  mov      eax, dword ptr [eax + 0x5c]
+001ACBB3  mov      ecx, dword ptr [eax + 0x788]
+001ACBB9  test     ecx, ecx
+001ACBBB  je       0x101b513d
+001ACBC1  push     -1
+001ACBC3  push     esi
+001ACBC4  call     0x10002380    ; [set]
+001ACBC9  mov      eax, dword ptr [0x11096e90]
+001ACBCE  inc      esi
+001ACBCF  jmp      0x101acb60
+001ACBD1  xor      esi, esi
+001ACBD3  test     byte ptr [eax + 0xbb], 2
+001ACBDA  je       0x101acbf0
+001ACBDC  cmp      dword ptr [eax + 0x74], 0
+001ACBE0  jne      0x101acbf0
+001ACBE2  push     eax
+001ACBE3  call     0x100ad560    ; [debug_check]
+001ACBE8  mov      eax, dword ptr [0x11096e90]
+001ACBED  add      esp, 4
+001ACBF0  mov      ecx, dword ptr [eax + 0x5c]
+001ACBF3  mov      ecx, dword ptr [ecx + 0x508]
+001ACBF9  test     ecx, ecx
+001ACBFB  je       0x101b513d
+001ACC01  cmp      esi, dword ptr [ecx + 0xc]
+001ACC04  jge      0x101acc7a
+001ACC06  test     byte ptr [eax + 0xbb], 2
+001ACC0D  je       0x101acc23
+001ACC0F  cmp      dword ptr [eax + 0x74], 0
+001ACC13  jne      0x101acc23
+001ACC15  push     eax
+001ACC16  call     0x100ad560    ; [debug_check]
+001ACC1B  mov      eax, dword ptr [0x11096e90]
+001ACC20  add      esp, 4
+001ACC23  mov      eax, dword ptr [eax + 0x5c]
+001ACC26  mov      edi, dword ptr [eax + 0x504]
+001ACC2C  test     edi, edi
+001ACC2E  je       0x101b513d
+001ACC34  push     dword ptr [0x110981cc]
+001ACC3A  push     edi
+001ACC3B  call     0x100020b0
+001ACC40  add      esp, 8
+001ACC43  mov      ecx, edi
+001ACC45  push     dword ptr [0x110981cc]
+001ACC4B  push     esi
+001ACC4C  call     0x10002380    ; [set]
+001ACC51  mov      eax, dword ptr [0x11096e90]
+001ACC56  mov      eax, dword ptr [eax + 0x5c]
+001ACC59  mov      ecx, dword ptr [eax + 0x50c]
+001ACC5F  test     ecx, ecx
+001ACC61  je       0x101b513d
+001ACC67  push     -1
+001ACC69  push     esi
+001ACC6A  call     0x10002380    ; [set]
+001ACC6F  mov      eax, dword ptr [0x11096e90]
+001ACC74  inc      esi
+001ACC75  jmp      0x101acbd3
+001ACC7A  xor      ebx, ebx
+001ACC7C  nop      dword ptr [eax]
+001ACC80  xor      esi, esi
+001ACC82  test     byte ptr [eax + 0xbb], 2
+001ACC89  je       0x101acc9f
+001ACC8B  cmp      dword ptr [eax + 0x74], 0
+001ACC8F  jne      0x101acc9f
+001ACC91  push     eax
+001ACC92  call     0x100ad560    ; [debug_check]
+001ACC97  mov      eax, dword ptr [0x11096e90]
+001ACC9C  add      esp, 4
+001ACC9F  mov      eax, dword ptr [eax + 0x5c]
+001ACCA2  mov      ecx, dword ptr [eax + 0x6f4]
+001ACCA8  test     ecx, ecx
+001ACCAA  je       0x101b513d
+001ACCB0  push     ebx
+001ACCB1  call     0x100021c0    ; [get]
+001ACCB6  mov      edi, eax
+001ACCB8  test     edi, edi
+001ACCBA  je       0x101b513d
+001ACCC0  push     dword ptr [0x110981cc]
+001ACCC6  push     edi
+001ACCC7  call     0x100020b0
+001ACCCC  add      esp, 8
+001ACCCF  mov      ecx, edi
+001ACCD1  push     dword ptr [0x110981cc]
+001ACCD7  push     esi
+001ACCD8  call     0x10002380    ; [set]
+001ACCDD  inc      esi
+001ACCDE  cmp      esi, 5
+001ACCE1  jge      0x101accea
+001ACCE3  mov      eax, dword ptr [0x11096e90]
+001ACCE8  jmp      0x101acc82
+001ACCEA  inc      ebx
+001ACCEB  cmp      ebx, 5
+001ACCEE  jge      0x101accf7
+001ACCF0  mov      eax, dword ptr [0x11096e90]
+001ACCF5  jmp      0x101acc80
+001ACCF7  mov      eax, dword ptr [0x11096ea8]
+001ACCFC  test     byte ptr [eax + 0xbb], 2
+001ACD03  je       0x101acd19
+001ACD05  cmp      dword ptr [eax + 0x74], 0
+001ACD09  jne      0x101acd19
+001ACD0B  push     eax
+001ACD0C  call     0x100ad560    ; [debug_check]
+001ACD11  mov      eax, dword ptr [0x11096ea8]
+001ACD16  add      esp, 4
+001ACD19  mov      eax, dword ptr [eax + 0x5c]
+001ACD1C  mov      dword ptr [eax + 0x6c], 2
+001ACD23  mov      eax, dword ptr [0x11096e90]
+001ACD28  test     byte ptr [eax + 0xbb], 2
+001ACD2F  je       0x101acd45
+001ACD31  cmp      dword ptr [eax + 0x74], 0
+001ACD35  jne      0x101acd45
+001ACD37  push     eax
+001ACD38  call     0x100ad560    ; [debug_check]
+001ACD3D  mov      eax, dword ptr [0x11096e90]
+001ACD42  add      esp, 4
+001ACD45  mov      eax, dword ptr [eax + 0x5c]
+001ACD48  mov      ebx, dword ptr [ebp + 8]
+001ACD4B  push     0
+001ACD4D  push     0x17
+001ACD4F  mov      esi, dword ptr [eax + 0x31c]
+001ACD55  push     0x1b
+001ACD57  push     0xf
+001ACD59  push     0
+001ACD5B  push     0x1d
+001ACD5D  push     0x31
+001ACD5F  push     0xcc
+001ACD64  push     4
+001ACD66  push     ebx
+001ACD67  call     0x1013b6a0    ; GameForm::public int AddObjec(int TSyurui, int TX, int TY, int TCX, int TCY, int TWX, int TWY, int TSY) { }
+001ACD6C  add      esp, 0x28
+001ACD6F  test     esi, esi
+001ACD71  je       0x101b513d
+001ACD77  push     eax
+001ACD78  push     0
+001ACD7A  mov      ecx, esi
+001ACD7C  call     0x10002380    ; [set]
+001ACD81  mov      eax, dword ptr [0x11096e90]
+001ACD86  mov      eax, dword ptr [eax + 0x5c]
+001ACD89  mov      ecx, dword ptr [eax + 0x24c]
+001ACD8F  test     ecx, ecx
+001ACD91  je       0x101b513d
+001ACD97  push     0
+001ACD99  push     dword ptr [eax + 0x210]
+001ACD9F  call     0x10002380    ; [set]
+001ACDA4  mov      eax, dword ptr [0x11096e90]
+001ACDA9  mov      eax, dword ptr [eax + 0x5c]
+001ACDAC  mov      ecx, dword ptr [eax + 0x328]
+001ACDB2  mov      esi, dword ptr [eax + 0x318]
+001ACDB8  test     ecx, ecx
+001ACDBA  je       0x101b513d
+001ACDC0  push     dword ptr [eax + 0x4c0]
+001ACDC6  call     0x100021c0    ; [get]
+001ACDCB  test     eax, eax
+001ACDCD  je       0x101b513d
+001ACDD3  push     1
+001ACDD5  mov      ecx, eax
+001ACDD7  call     0x100021c0    ; [get]
+001ACDDC  test     eax, eax
+001ACDDE  je       0x101b513d
+001ACDE4  push     0
+001ACDE6  mov      ecx, eax
+001ACDE8  call     0x100021c0    ; [get]
+001ACDED  mov      ecx, dword ptr [0x11096e90]
+001ACDF3  mov      edi, eax
+001ACDF5  mov      edx, dword ptr [ecx + 0x5c]
+001ACDF8  mov      ecx, dword ptr [edx + 0x328]
+001ACDFE  test     ecx, ecx
+001ACE00  je       0x101b513d
+001ACE06  push     dword ptr [edx + 0x4c0]
+001ACE0C  call     0x100021c0    ; [get]
+001ACE11  test     eax, eax
+001ACE13  je       0x101b513d
+001ACE19  push     1
+001ACE1B  mov      ecx, eax
+001ACE1D  call     0x100021c0    ; [get]
+001ACE22  test     eax, eax
+001ACE24  je       0x101b513d
+001ACE2A  push     1
+001ACE2C  mov      ecx, eax
+001ACE2E  call     0x100021c0    ; [get]
+001ACE33  push     0
+001ACE35  push     0x19
+001ACE37  push     0x28
+001ACE39  push     0x32
+001ACE3B  push     0
+001ACE3D  push     0x78
+001ACE3F  push     eax
+001ACE40  push     edi
+001ACE41  push     2
+001ACE43  push     ebx
+001ACE44  call     0x1013b6a0    ; GameForm::public int AddObjec(int TSyurui, int TX, int TY, int TCX, int TCY, int TWX, int TWY, int TSY) { }
+001ACE49  add      esp, 0x28
+001ACE4C  test     esi, esi
+001ACE4E  je       0x101b513d
+001ACE54  push     eax
+001ACE55  push     1
+001ACE57  mov      ecx, esi
+001ACE59  call     0x10002380    ; [set]
+001ACE5E  mov      eax, dword ptr [0x11096e90]
+001ACE63  mov      eax, dword ptr [eax + 0x5c]
+001ACE66  mov      ecx, dword ptr [eax + 0x318]
+001ACE6C  mov      esi, dword ptr [eax + 0x24c]
+001ACE72  test     ecx, ecx
+001ACE74  je       0x101b513d
+001ACE7A  push     1
+001ACE7C  call     0x100021c0    ; [get]
+001ACE81  test     esi, esi
+001ACE83  je       0x101b513d
+001ACE89  push     1
+001ACE8B  push     eax
+001ACE8C  mov      ecx, esi
+001ACE8E  call     0x10002380    ; [set]
+001ACE93  mov      eax, dword ptr [0x11096e90]
+001ACE98  mov      eax, dword ptr [eax + 0x5c]
+001ACE9B  mov      ecx, dword ptr [eax + 0x328]
+001ACEA1  mov      esi, dword ptr [eax + 0x318]
+001ACEA7  test     ecx, ecx
+001ACEA9  je       0x101b513d
+001ACEAF  push     dword ptr [eax + 0x4c0]
+001ACEB5  call     0x100021c0    ; [get]
+001ACEBA  test     eax, eax
+001ACEBC  je       0x101b513d
+001ACEC2  push     2
+001ACEC4  mov      ecx, eax
+001ACEC6  call     0x100021c0    ; [get]
+001ACECB  test     eax, eax
+001ACECD  je       0x101b513d
+001ACED3  push     0
+001ACED5  mov      ecx, eax
+001ACED7  call     0x100021c0    ; [get]
+001ACEDC  mov      ecx, dword ptr [0x11096e90]
+001ACEE2  mov      edi, eax
+001ACEE4  mov      edx, dword ptr [ecx + 0x5c]
+001ACEE7  mov      ecx, dword ptr [edx + 0x328]
+001ACEED  test     ecx, ecx
+001ACEEF  je       0x101b513d
+001ACEF5  push     dword ptr [edx + 0x4c0]
+001ACEFB  call     0x100021c0    ; [get]
+001ACF00  test     eax, eax
+001ACF02  je       0x101b513d
+001ACF08  push     2
+001ACF0A  mov      ecx, eax
+001ACF0C  call     0x100021c0    ; [get]
+001ACF11  test     eax, eax
+001ACF13  je       0x101b513d
+001ACF19  push     1
+001ACF1B  mov      ecx, eax
+001ACF1D  call     0x100021c0    ; [get]
+001ACF22  push     0
+001ACF24  push     0x19
+001ACF26  push     0x28
+001ACF28  push     0x32
+001ACF2A  push     0
+001ACF2C  push     0x78
+001ACF2E  push     eax
+001ACF2F  push     edi
+001ACF30  push     2
+001ACF32  push     ebx
+001ACF33  call     0x1013b6a0    ; GameForm::public int AddObjec(int TSyurui, int TX, int TY, int TCX, int TCY, int TWX, int TWY, int TSY) { }
+001ACF38  add      esp, 0x28
+001ACF3B  test     esi, esi
+001ACF3D  je       0x101b513d
+001ACF43  push     eax
+001ACF44  push     2
+001ACF46  mov      ecx, esi
+001ACF48  call     0x10002380    ; [set]
+001ACF4D  mov      eax, dword ptr [0x11096e90]
+001ACF52  mov      eax, dword ptr [eax + 0x5c]
+001ACF55  mov      ecx, dword ptr [eax + 0x318]
+001ACF5B  mov      esi, dword ptr [eax + 0x24c]
+001ACF61  test     ecx, ecx
+001ACF63  je       0x101b513d
+001ACF69  push     2
+001ACF6B  call     0x100021c0    ; [get]
+001ACF70  test     esi, esi
+001ACF72  je       0x101b513d
+001ACF78  push     2
+001ACF7A  push     eax
+001ACF7B  mov      ecx, esi
+001ACF7D  call     0x10002380    ; [set]
+001ACF82  mov      eax, dword ptr [0x11096e90]
+001ACF87  mov      eax, dword ptr [eax + 0x5c]
+001ACF8A  mov      ecx, dword ptr [eax + 0x328]
+001ACF90  mov      esi, dword ptr [eax + 0x318]
+001ACF96  test     ecx, ecx
+001ACF98  je       0x101b513d
+001ACF9E  push     dword ptr [eax + 0x4c0]
+001ACFA4  call     0x100021c0    ; [get]
+001ACFA9  test     eax, eax
+001ACFAB  je       0x101b513d
+001ACFB1  push     3
+001ACFB3  mov      ecx, eax
+001ACFB5  call     0x100021c0    ; [get]
+001ACFBA  test     eax, eax
+001ACFBC  je       0x101b513d
+001ACFC2  push     0
+001ACFC4  mov      ecx, eax
+001ACFC6  call     0x100021c0    ; [get]
+001ACFCB  mov      ecx, dword ptr [0x11096e90]
+001ACFD1  mov      edi, eax
+001ACFD3  mov      edx, dword ptr [ecx + 0x5c]
+001ACFD6  mov      ecx, dword ptr [edx + 0x328]
+001ACFDC  test     ecx, ecx
+001ACFDE  je       0x101b513d
+001ACFE4  push     dword ptr [edx + 0x4c0]
+001ACFEA  call     0x100021c0    ; [get]
+001ACFEF  test     eax, eax
+001ACFF1  je       0x101b513d
+001ACFF7  push     3
+001ACFF9  mov      ecx, eax
+001ACFFB  call     0x100021c0    ; [get]
+001AD000  test     eax, eax
+001AD002  je       0x101b513d
+001AD008  push     1
+001AD00A  mov      ecx, eax
+001AD00C  call     0x100021c0    ; [get]
+001AD011  push     0
+001AD013  push     0x19
+001AD015  push     0x28
+001AD017  push     0x32
+001AD019  push     0
+001AD01B  push     0x78
+001AD01D  push     eax
+001AD01E  push     edi
+001AD01F  push     2
+001AD021  push     ebx
+001AD022  call     0x1013b6a0    ; GameForm::public int AddObjec(int TSyurui, int TX, int TY, int TCX, int TCY, int TWX, int TWY, int TSY) { }
+001AD027  add      esp, 0x28
+001AD02A  test     esi, esi
+001AD02C  je       0x101b513d
+001AD032  push     eax
+001AD033  push     3
+001AD035  mov      ecx, esi
+001AD037  call     0x10002380    ; [set]
+001AD03C  mov      eax, dword ptr [0x11096e90]
+001AD041  mov      eax, dword ptr [eax + 0x5c]
+001AD044  mov      ecx, dword ptr [eax + 0x318]
+001AD04A  mov      esi, dword ptr [eax + 0x24c]
+001AD050  test     ecx, ecx
+001AD052  je       0x101b513d
+001AD058  push     3
+001AD05A  call     0x100021c0    ; [get]
+001AD05F  test     esi, esi
+001AD061  je       0x101b513d
+001AD067  push     3
+001AD069  push     eax
+001AD06A  mov      ecx, esi
+001AD06C  call     0x10002380    ; [set]
+001AD071  mov      eax, dword ptr [0x11096e90]
+001AD076  mov      eax, dword ptr [eax + 0x5c]
+001AD079  mov      ecx, dword ptr [eax + 0x328]
+001AD07F  mov      esi, dword ptr [eax + 0x318]
+001AD085  test     ecx, ecx
+001AD087  je       0x101b513d
+001AD08D  push     dword ptr [eax + 0x4c0]
+001AD093  call     0x100021c0    ; [get]
+001AD098  test     eax, eax
+001AD09A  je       0x101b513d
+001AD0A0  push     4
+001AD0A2  mov      ecx, eax
+001AD0A4  call     0x100021c0    ; [get]
+001AD0A9  test     eax, eax
+001AD0AB  je       0x101b513d
+001AD0B1  push     0
+001AD0B3  mov      ecx, eax
+001AD0B5  call     0x100021c0    ; [get]
+001AD0BA  mov      ecx, dword ptr [0x11096e90]
+001AD0C0  mov      edi, eax
+001AD0C2  mov      edx, dword ptr [ecx + 0x5c]
+001AD0C5  mov      ecx, dword ptr [edx + 0x328]
+001AD0CB  test     ecx, ecx
+001AD0CD  je       0x101b513d
+001AD0D3  push     dword ptr [edx + 0x4c0]
+001AD0D9  call     0x100021c0    ; [get]
+001AD0DE  test     eax, eax
+001AD0E0  je       0x101b513d
+001AD0E6  push     4
+001AD0E8  mov      ecx, eax
+001AD0EA  call     0x100021c0    ; [get]
+001AD0EF  test     eax, eax
+001AD0F1  je       0x101b513d
+001AD0F7  push     1
+001AD0F9  mov      ecx, eax
+001AD0FB  call     0x100021c0    ; [get]
+001AD100  push     0
+001AD102  push     0x19
+001AD104  push     0x28
+001AD106  push     0x32
+001AD108  push     0
+001AD10A  push     0x78
+001AD10C  push     eax
+001AD10D  push     edi
+001AD10E  push     2
+001AD110  push     ebx
+001AD111  call     0x1013b6a0    ; GameForm::public int AddObjec(int TSyurui, int TX, int TY, int TCX, int TCY, int TWX, int TWY, int TSY) { }
+001AD116  add      esp, 0x28
+001AD119  test     esi, esi
+001AD11B  je       0x101b513d
+001AD121  push     eax
+001AD122  push     4
+001AD124  mov      ecx, esi
+001AD126  call     0x10002380    ; [set]
+001AD12B  mov      eax, dword ptr [0x11096e90]
+001AD130  mov      eax, dword ptr [eax + 0x5c]
+001AD133  mov      ecx, dword ptr [eax + 0x318]
+001AD139  mov      esi, dword ptr [eax + 0x24c]
+001AD13F  test     ecx, ecx
+001AD141  je       0x101b513d
+001AD147  push     4
+001AD149  call     0x100021c0    ; [get]
+001AD14E  test     esi, esi
+001AD150  je       0x101b513d
+001AD156  push     4
+001AD158  push     eax
+001AD159  mov      ecx, esi
+001AD15B  call     0x10002380    ; [set]
+001AD160  mov      eax, dword ptr [0x11096e90]
+001AD165  push     0
+001AD167  push     0x19
+001AD169  push     0x1b
+001AD16B  mov      eax, dword ptr [eax + 0x5c]
+001AD16E  push     0xf
+001AD170  push     0
+001AD172  push     0xe
+001AD174  mov      esi, dword ptr [eax + 0x31c]
+001AD17A  push     0x34
+001AD17C  push     0x39
+001AD17E  push     4
+001AD180  push     ebx
+001AD181  call     0x1013b6a0    ; GameForm::public int AddObjec(int TSyurui, int TX, int TY, int TCX, int TCY, int TWX, int TWY, int TSY) { }
+001AD186  add      esp, 0x28
+001AD189  test     esi, esi
+001AD18B  je       0x101b513d
+001AD191  push     eax
+001AD192  push     1
+001AD194  mov      ecx, esi
+001AD196  call     0x10002380    ; [set]
+001AD19B  mov      eax, dword ptr [0x11096e90]
+001AD1A0  mov      eax, dword ptr [eax + 0x5c]
+001AD1A3  mov      ecx, dword ptr [eax + 0x31c]
+001AD1A9  mov      esi, dword ptr [eax + 0x24c]
+001AD1AF  test     ecx, ecx
+001AD1B1  je       0x101b513d
+001AD1B7  push     1
+001AD1B9  call     0x100021c0    ; [get]
+001AD1BE  test     esi, esi
+001AD1C0  je       0x101b513d
+001AD1C6  push     -1
+001AD1C8  push     eax
+001AD1C9  mov      ecx, esi
+001AD1CB  call     0x10002380    ; [set]
+001AD1D0  mov      eax, dword ptr [0x11096e90]
+001AD1D5  push     0
+001AD1D7  push     0x19
+001AD1D9  push     0x1b
+001AD1DB  mov      eax, dword ptr [eax + 0x5c]
+001AD1DE  push     0xf
+001AD1E0  push     0
+001AD1E2  push     0xe
+001AD1E4  mov      esi, dword ptr [eax + 0x31c]
+001AD1EA  push     0x46
+001AD1EC  push     0x14
+001AD1EE  push     4
+001AD1F0  push     ebx
+001AD1F1  call     0x1013b6a0    ; GameForm::public int AddObjec(int TSyurui, int TX, int TY, int TCX, int TCY, int TWX, int TWY, int TSY) { }
+001AD1F6  add      esp, 0x28
+001AD1F9  test     esi, esi

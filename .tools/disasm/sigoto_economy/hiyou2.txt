@@ -1,0 +1,93 @@
+0021A820  jnp      0x1021a800
+0021A822  inc      dword ptr [ebx + 0x6a04c4]
+0021A828  push     0
+0021A82A  mov      eax, dword ptr [ebp - 0x4170]
+0021A830  neg      eax
+0021A832  cdq      
+0021A833  push     edx
+0021A834  push     eax
+0021A835  mov      ecx, dword ptr [ebp - 0xf3c]
+0021A83B  push     ecx
+0021A83C  call     0x1013ddc0    ; GameForm::public void Calcu(long TMoney, int TMode) { }
+0021A841  add      esp, 0x14
+0021A844  mov      edx, dword ptr [0x11096e90]
+0021A84A  push     edx
+0021A84B  call     0x10003d80    ; [static_fields]
+0021A850  add      esp, 4
+0021A853  mov      ecx, eax
+0021A855  call     0x10003260    ; get_KikakuHiyou
+0021A85A  mov      dword ptr [ebp - 0x4180], eax
+0021A860  mov      eax, dword ptr [0x11096e90]
+0021A865  push     eax
+0021A866  call     0x10003d80    ; [static_fields]
+0021A86B  add      esp, 4
+0021A86E  mov      ecx, eax
+0021A870  call     0x100038b0    ; get_SyainHiyou
+0021A875  mov      dword ptr [ebp - 0xf40], eax
+0021A87B  mov      ecx, dword ptr [0x11096e90]
+0021A881  push     ecx
+0021A882  call     0x10003d80    ; [static_fields]
+0021A887  add      esp, 4
+0021A88A  mov      ecx, eax
+0021A88C  call     0x100038d0    ; get_SyainIndex
+0021A891  mov      dword ptr [ebp - 0x4174], eax
+0021A897  mov      edx, dword ptr [ebp - 0xf40]
+0021A89D  push     edx
+0021A89E  call     0x10002340    ; [nullchk]
+0021A8A3  add      esp, 4
+0021A8A6  mov      eax, dword ptr [ebp - 0x4174]
+0021A8AC  mov      dword ptr [ebp - 0x4178], eax
+0021A8B2  mov      ecx, dword ptr [ebp - 0x4178]
+0021A8B8  push     ecx
+0021A8B9  mov      ecx, dword ptr [ebp - 0xf40]
+0021A8BF  call     0x100021c0    ; [get]
+0021A8C4  mov      dword ptr [ebp - 0x417c], eax
+0021A8CA  mov      edx, dword ptr [ebp - 0x417c]
+0021A8D0  push     edx
+0021A8D1  mov      eax, dword ptr [ebp - 0x4180]
+0021A8D7  push     eax
+0021A8D8  call     0x10002000    ; [add]
+0021A8DD  add      esp, 8
+0021A8E0  push     eax
+0021A8E1  mov      ecx, dword ptr [0x11096e90]
+0021A8E7  push     ecx
+0021A8E8  call     0x10003d80    ; [static_fields]
+0021A8ED  add      esp, 4
+0021A8F0  mov      ecx, eax
+0021A8F2  call     0x10004260    ; set_KikakuHiyou
+0021A8F7  mov      edx, dword ptr [0x110981cc]
+0021A8FD  mov      dword ptr [ebp - 0x1c], edx
+0021A900  mov      eax, dword ptr [0x11096e90]
+0021A905  push     eax
+0021A906  call     0x10003d80    ; [static_fields]
+0021A90B  add      esp, 4
+0021A90E  mov      ecx, eax
+0021A910  call     0x10003300    ; get_KikakuRenzokuSyain
+0021A915  mov      dword ptr [ebp - 0x4184], eax
+0021A91B  cmp      dword ptr [ebp - 0x4184], 2
+0021A922  je       0x1021a926
+0021A924  jmp      0x1021a982
+0021A926  mov      ecx, dword ptr [0x11096e64]
+0021A92C  mov      dl, byte ptr [ecx + 0xbb]
+0021A932  shr      dl, 1
+0021A934  and      dl, 1
+0021A937  movzx    eax, dl
+0021A93A  test     eax, eax
+0021A93C  je       0x1021a959
+0021A93E  mov      ecx, dword ptr [0x11096e64]
+0021A944  cmp      dword ptr [ecx + 0x74], 0
+0021A948  jne      0x1021a959
+0021A94A  mov      edx, dword ptr [0x11096e64]
+0021A950  push     edx
+0021A951  call     0x100ad560    ; [debug_check]
+0021A956  add      esp, 4
+0021A959  xor      eax, eax
+0021A95B  jne      0x1021a926
+0021A95D  push     0
+0021A95F  mov      ecx, dword ptr [0x11097f1c]
+0021A965  push     ecx
+0021A966  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+0021A96B  add      esp, 8
+0021A96E  mov      dword ptr [ebp - 0x4188], eax
+0021A974  mov      edx, dword ptr [ebp - 0x4188]
+0021A97A  mov      dword ptr [ebp - 0x1c], edx

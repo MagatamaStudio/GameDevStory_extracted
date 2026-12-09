@@ -1,0 +1,4 @@
+001FC600  dec      dword ptr [ebx - 0x50b6b]
+001FC606  call     dword ptr [edx - 0x18]
+001FC609  xor      ebx, dword ptr [ebp - 0x20]
+001FC60C  inc      dword ptr [ebx - 0x7274fb3c]

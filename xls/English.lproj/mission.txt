@@ -1,0 +1,7 @@
+0	Outsource development two times	依頼詳細_受注	7
+1	Release a game	依頼詳細_ｹﾞｰﾑ開発	7
+2	Release a game on <0>	依頼詳細_ﾊｰﾄﾞ	7
+3	Release a game in the <0> genre	依頼詳細_ｼﾞｬﾝﾙ	7
+4	Release a game fitting the <0> type	依頼詳細_内容	7
+5	Challenge Complete!	依頼詳細_ﾁｬﾚﾝｼﾞ	7
+6	GAMEDEX Booth	依頼詳細_ｹﾞｰﾑﾃﾞｯｸｽ	7

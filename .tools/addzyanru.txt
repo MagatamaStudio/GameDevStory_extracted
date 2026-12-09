@@ -1,0 +1,232 @@
+0013D510  push     ebp
+0013D511  mov      ebp, esp
+0013D513  cmp      byte ptr [0x11011ecc], 0
+0013D51A  jne      0x1013d531
+0013D51C  push     dword ptr [0x10babc6c]
+0013D522  call     0x101082a0
+0013D527  add      esp, 4
+0013D52A  mov      byte ptr [0x11011ecc], 1
+0013D531  mov      ecx, dword ptr [0x11096e90]
+0013D537  test     byte ptr [ecx + 0xbb], 2
+0013D53E  je       0x1013d555
+0013D540  cmp      dword ptr [ecx + 0x74], 0
+0013D544  jne      0x1013d555
+0013D546  push     ecx
+0013D547  call     0x100ad560    ; [debug_check]
+0013D54C  mov      ecx, dword ptr [0x11096e90]
+0013D552  add      esp, 4
+0013D555  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+0013D558  mov      eax, dword ptr [ecx + 0x7c8]    ; ZyanruMax
+0013D55E  mov      dword ptr [ecx + 0x7cc], eax    ; ZyanruIndex =
+0013D564  mov      eax, dword ptr [0x11096e90]
+0013D569  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D56C  mov      edx, dword ptr [eax + 0x7dc]    ; ZyanruPointIndex
+0013D572  mov      eax, dword ptr [eax + 0x7cc]    ; ZyanruIndex
+0013D578  test     edx, edx
+0013D57A  je       0x1013d807
+0013D580  mov      ecx, dword ptr [ebp + 0xc]
+0013D583  cmp      ecx, dword ptr [edx + 0xc]
+0013D586  jae      0x1013d80c
+0013D58C  mov      dword ptr [edx + ecx*4 + 0x10], eax
+0013D590  mov      eax, dword ptr [0x11096e90]
+0013D595  mov      edx, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D598  mov      eax, dword ptr [edx + 0x7d8]    ; ZyanruPoint
+0013D59E  test     eax, eax
+0013D5A0  je       0x1013d807
+0013D5A6  mov      edx, dword ptr [edx + 0x7cc]    ; ZyanruIndex
+0013D5AC  cmp      edx, dword ptr [eax + 0xc]
+0013D5AF  jae      0x1013d819
+0013D5B5  mov      dword ptr [eax + edx*4 + 0x10], ecx
+0013D5B9  mov      eax, dword ptr [0x11096e90]
+0013D5BE  push     ebx
+0013D5BF  push     esi
+0013D5C0  push     edi
+0013D5C1  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D5C4  mov      esi, dword ptr [eax + 0x7d0]    ; ZyanruName
+0013D5CA  mov      ebx, dword ptr [eax + 0x7cc]    ; ZyanruIndex
+0013D5D0  test     esi, esi
+0013D5D2  je       0x1013d807
+0013D5D8  mov      edi, dword ptr [ebp + 0x14]
+0013D5DB  test     edi, edi
+0013D5DD  je       0x1013d5f5
+0013D5DF  mov      eax, dword ptr [esi]
+0013D5E1  push     dword ptr [eax + 0x20]
+0013D5E4  push     edi
+0013D5E5  call     0x10108000
+0013D5EA  add      esp, 8
+0013D5ED  test     eax, eax
+0013D5EF  je       0x1013d826
+0013D5F5  cmp      ebx, dword ptr [esi + 0xc]
+0013D5F8  jae      0x1013d833
+0013D5FE  mov      dword ptr [esi + ebx*4 + 0x10], edi
+0013D602  mov      eax, dword ptr [0x11096e90]
+0013D607  pop      edi
+0013D608  pop      esi
+0013D609  pop      ebx
+0013D60A  mov      edx, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D60D  mov      ecx, dword ptr [edx + 0x7d4]    ; ZyanruEnabled
+0013D613  test     ecx, ecx
+0013D615  je       0x1013d807
+0013D61B  mov      edx, dword ptr [edx + 0x7cc]    ; ZyanruIndex
+0013D621  cmp      edx, dword ptr [ecx + 0xc]
+0013D624  jae      0x1013d840
+0013D62A  mov      eax, dword ptr [ebp + 0x10]
+0013D62D  mov      dword ptr [ecx + edx*4 + 0x10], eax
+0013D631  mov      eax, dword ptr [0x11096e90]
+0013D636  mov      edx, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D639  mov      ecx, dword ptr [edx + 0x7e0]    ; ZyanruHiyou
+0013D63F  test     ecx, ecx
+0013D641  je       0x1013d807
+0013D647  mov      edx, dword ptr [edx + 0x7cc]    ; ZyanruIndex
+0013D64D  cmp      edx, dword ptr [ecx + 0xc]
+0013D650  jae      0x1013d84d
+0013D656  mov      eax, dword ptr [ebp + 0x18]
+0013D659  mov      dword ptr [ecx + edx*4 + 0x10], eax
+0013D65D  mov      eax, dword ptr [0x11096e90]
+0013D662  mov      ecx, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D665  mov      eax, dword ptr [ecx + 0x7e4]    ; ZyanruNinkiMoto
+0013D66B  test     eax, eax
+0013D66D  je       0x1013d807
+0013D673  mov      ecx, dword ptr [ecx + 0x7cc]    ; ZyanruIndex
+0013D679  cmp      ecx, dword ptr [eax + 0xc]
+0013D67C  jae      0x1013d85a
+0013D682  mov      edx, dword ptr [ebp + 0x1c]
+0013D685  mov      dword ptr [eax + ecx*4 + 0x10], edx
+0013D689  mov      eax, dword ptr [0x11096e90]
+0013D68E  mov      ecx, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D691  mov      eax, dword ptr [ecx + 0x7e8]    ; ZyanruNinkiNow
+0013D697  test     eax, eax
+0013D699  je       0x1013d807
+0013D69F  mov      ecx, dword ptr [ecx + 0x7cc]    ; ZyanruIndex
+0013D6A5  cmp      ecx, dword ptr [eax + 0xc]
+0013D6A8  jae      0x1013d867
+0013D6AE  mov      dword ptr [eax + ecx*4 + 0x10], edx
+0013D6B2  mov      eax, dword ptr [0x11096e90]
+0013D6B7  mov      edx, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D6BA  mov      ecx, dword ptr [edx + 0x7ec]    ; ZyanruSigoto
+0013D6C0  test     ecx, ecx
+0013D6C2  je       0x1013d807
+0013D6C8  mov      edx, dword ptr [edx + 0x7cc]    ; ZyanruIndex
+0013D6CE  cmp      edx, dword ptr [ecx + 0xc]
+0013D6D1  jae      0x1013d874
+0013D6D7  mov      eax, dword ptr [ebp + 0x20]
+0013D6DA  mov      dword ptr [ecx + edx*4 + 0x10], eax
+0013D6DE  mov      eax, dword ptr [0x11096e90]
+0013D6E3  mov      edx, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D6E6  mov      ecx, dword ptr [edx + 0x7f4]    ; ZyanruJobPoint
+0013D6EC  test     ecx, ecx
+0013D6EE  je       0x1013d807
+0013D6F4  mov      edx, dword ptr [edx + 0x7cc]    ; ZyanruIndex
+0013D6FA  cmp      edx, dword ptr [ecx + 0xc]
+0013D6FD  jae      0x1013d881
+0013D703  mov      eax, dword ptr [ebp + 0x24]
+0013D706  mov      dword ptr [ecx + edx*4 + 0x10], eax
+0013D70A  mov      eax, dword ptr [0x11096e90]
+0013D70F  mov      edx, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D712  mov      ecx, dword ptr [edx + 0x7f8]    ; ZyanruJobLevel
+0013D718  test     ecx, ecx
+0013D71A  je       0x1013d807
+0013D720  mov      edx, dword ptr [edx + 0x7cc]    ; ZyanruIndex
+0013D726  cmp      edx, dword ptr [ecx + 0xc]
+0013D729  jae      0x1013d88e
+0013D72F  mov      eax, dword ptr [ebp + 0x28]
+0013D732  mov      dword ptr [ecx + edx*4 + 0x10], eax
+0013D736  mov      eax, dword ptr [0x11096e90]
+0013D73B  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D73E  mov      ecx, dword ptr [eax + 0x800]    ; ZyanruNeedHoukou
+0013D744  test     ecx, ecx
+0013D746  je       0x1013d807
+0013D74C  mov      eax, dword ptr [eax + 0x7cc]    ; ZyanruIndex
+0013D752  cmp      eax, dword ptr [ecx + 0xc]
+0013D755  jae      0x1013d89b
+0013D75B  mov      ecx, dword ptr [ecx + eax*4 + 0x10]
+0013D75F  test     ecx, ecx
+0013D761  je       0x1013d807
+0013D767  cmp      dword ptr [ecx + 0xc], 0
+0013D76B  jbe      0x1013d8a8
+0013D771  mov      eax, dword ptr [ebp + 0x2c]
+0013D774  mov      dword ptr [ecx + 0x10], eax
+0013D777  mov      eax, dword ptr [0x11096e90]
+0013D77C  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D77F  mov      ecx, dword ptr [eax + 0x800]    ; ZyanruNeedHoukou
+0013D785  test     ecx, ecx
+0013D787  je       0x1013d807
+0013D789  mov      eax, dword ptr [eax + 0x7cc]    ; ZyanruIndex
+0013D78F  cmp      eax, dword ptr [ecx + 0xc]
+0013D792  jae      0x1013d8b5
+0013D798  mov      ecx, dword ptr [ecx + eax*4 + 0x10]
+0013D79C  test     ecx, ecx
+0013D79E  je       0x1013d807
+0013D7A0  cmp      dword ptr [ecx + 0xc], 1
+0013D7A4  jbe      0x1013d8c2
+0013D7AA  mov      eax, dword ptr [ebp + 0x30]
+0013D7AD  mov      dword ptr [ecx + 0x14], eax
+0013D7B0  mov      eax, dword ptr [0x11096e90]
+0013D7B5  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D7B8  mov      ecx, dword ptr [eax + 0x800]    ; ZyanruNeedHoukou
+0013D7BE  test     ecx, ecx
+0013D7C0  je       0x1013d807
+0013D7C2  mov      eax, dword ptr [eax + 0x7cc]    ; ZyanruIndex
+0013D7C8  cmp      eax, dword ptr [ecx + 0xc]
+0013D7CB  jae      0x1013d8cf
+0013D7D1  mov      ecx, dword ptr [ecx + eax*4 + 0x10]
+0013D7D5  test     ecx, ecx
+0013D7D7  je       0x1013d807
+0013D7D9  cmp      dword ptr [ecx + 0xc], 2
+0013D7DD  jbe      0x1013d8dc
+0013D7E3  mov      eax, dword ptr [ebp + 0x34]
+0013D7E6  mov      dword ptr [ecx + 0x18], eax
+0013D7E9  mov      eax, dword ptr [0x11096e90]
+0013D7EE  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D7F1  inc      dword ptr [eax + 0x7c8]    ; ZyanruMax
+0013D7F7  mov      eax, dword ptr [0x11096e90]
+0013D7FC  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0013D7FF  mov      eax, dword ptr [eax + 0x7cc]    ; ZyanruIndex
+0013D805  pop      ebp
+0013D806  ret      
+0013D807  call     0x10108410
+0013D80C  push     0
+0013D80E  call     0x10108210
+0013D813  push     eax
+0013D814  call     0x101083e0
+0013D819  push     0
+0013D81B  call     0x10108210
+0013D820  push     eax
+0013D821  call     0x101083e0
+0013D826  push     0
+0013D828  call     0x101081d0
+0013D82D  push     eax
+0013D82E  call     0x101083e0
+0013D833  push     0
+0013D835  call     0x10108210
+0013D83A  push     eax
+0013D83B  call     0x101083e0
+0013D840  push     0
+0013D842  call     0x10108210
+0013D847  push     eax
+0013D848  call     0x101083e0
+0013D84D  push     0
+0013D84F  call     0x10108210
+0013D854  push     eax
+0013D855  call     0x101083e0
+0013D85A  push     0
+0013D85C  call     0x10108210
+0013D861  push     eax
+0013D862  call     0x101083e0
+0013D867  push     0
+0013D869  call     0x10108210
+0013D86E  push     eax
+0013D86F  call     0x101083e0
+0013D874  push     0
+0013D876  call     0x10108210
+0013D87B  push     eax
+0013D87C  call     0x101083e0
+0013D881  push     0
+0013D883  call     0x10108210
+0013D888  push     eax
+0013D889  call     0x101083e0
+0013D88E  push     0
+0013D890  call     0x10108210
+0013D895  push     eax
+0013D896  call     0x101083e0
+0013D89B  push     0

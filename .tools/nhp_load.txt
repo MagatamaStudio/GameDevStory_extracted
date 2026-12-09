@@ -1,0 +1,50 @@
+00166D00  dec     dword ptr [ebx - 0x7e76a3b7]
+00166D06  test    al, 5
+00166D08  add     byte ptr [eax], al
+00166D0A  nop     word ptr [eax + eax]
+00166D10  mov     ecx, dword ptr [0x11096e90]
+00166D16  test    byte ptr [ecx + 0xbb], 2
+00166D1D  je      0x10166d34
+00166D1F  cmp     dword ptr [ecx + 0x74], 0
+00166D23  jne     0x10166d34
+00166D25  push    ecx
+00166D26  call    0x100ad560
+00166D2B  mov     ecx, dword ptr [0x11096e90]
+00166D31  add     esp, 4
+00166D34  mov     eax, dword ptr [ecx + 0x5c]
+00166D37  mov     eax, dword ptr [eax + 0x5ac]
+00166D3D  test    eax, eax
+00166D3F  je      0x101694c4
+00166D45  cmp     edi, dword ptr [eax + 0xc]
+00166D48  jge     0x10166d90
+00166D4A  test    byte ptr [ecx + 0xbb], 2
+00166D51  je      0x10166d68
+00166D53  cmp     dword ptr [ecx + 0x74], 0
+00166D57  jne     0x10166d68
+00166D59  push    ecx
+00166D5A  call    0x100ad560
+00166D5F  mov     ecx, dword ptr [0x11096e90]
+00166D65  add     esp, 4
+00166D68  mov     eax, dword ptr [ecx + 0x5c]
+00166D6B  push    0
+00166D6D  push    esi
+00166D6E  mov     ebx, dword ptr [eax + 0x5ac]
+00166D74  call    0x106217c0
+00166D79  add     esp, 8
+00166D7C  test    ebx, ebx
+00166D7E  je      0x101694c4
+00166D84  push    eax
+00166D85  push    edi
+00166D86  mov     ecx, ebx
+00166D88  call    0x10002380
+00166D8D  inc     edi
+00166D8E  jmp     0x10166d10
+00166D90  xor     edi, edi
+00166D92  test    byte ptr [ecx + 0xbb], 2
+00166D99  je      0x10166db0
+00166D9B  cmp     dword ptr [ecx + 0x74], 0
+00166D9F  jne     0x10166db0
+00166DA1  push    ecx
+00166DA2  call    0x100ad560
+00166DA7  mov     ecx, dword ptr [0x11096e90]
+00166DAD  add     esp, 4

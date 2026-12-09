@@ -1,0 +1,15 @@
+kairolib                             170934  00 00 04 3b 00 01 73 57 00 00 00 27 00 00 00 07 69 6d 67 2e 69 6e 66 00 00 00 07 73 65 62 2e 69 6e 66 00 00 00 0b 62 61 6c 6c 6f 6f 6e 2e 70 6e
+snd                                     231  6c 65 76 65 6c 31 2e 6f 67 67 0d 0a 6c 65 76 65 6c 32 2e 6f 67 67 0d 0a 6c 65 76 65 6c 33 2e 6f 67 67 0d 0a 74 69 74 6c 65 2e 6f 67 67 0d 0a 68
+load                                    896  00 11 22 01 44 55 67 eb 88 99 ed b2 aa ed b2 b9 ed b3 8c ed b3 9d ed b3 ae ed b3 b8 69 7c 45 1d 2d 3b 00 77 ed b2 88 ed b2 99 ed b2 a3 d0 ad ed
+filelist                                562  63 6f 6d 2e 62 79 74 65 73 0d 0a 66 69 6c 65 6c 69 73 74 2e 74 78 74 0d 0a 67 61 6d 65 2e 62 79 74 65 73 0d 0a 6b 61 69 72 6f 6c 69 62 2e 62 79
+language                            2787481  00 11 23 ed b2 bb 44 4d ed b3 87 0e ed b2 88 ed b2 99 ed b2 aa ed b2 b7 ed b3 8c ed b3 9d ed b3 ae ed b3 ac 47 70 4f 56 00 30 10 24 ed b3 bc ed
+game                                3033031  00 11 2c ed b2 88 44 4d ed b2 b6 dd 88 ed b2 99 ed b2 aa 20 ed b3 8c ed b3 9d ed b3 ae ed b3 b8 69 7c 45 1d 2d 3b 00 77 ed b2 88 ed b2 99 ed b2
+system                              1210165  00 11 23 ed b3 96 44 5c ed b2 8a c5 88 ed b2 99 ed b2 aa ed b2 b7 ed b3 8c ed b3 9d ed b3 ae ed b3 a6 64 63 43 44 25 37 0a 12 ed b2 a5 ed b3 b1
+xls                                  318679  00 11 20 ed b2 a6 44 57 ed b2 b8 ed b2 95 ed b2 88 ed b2 99 ed b2 aa ed b2 aa ed b3 8c ed b3 9d ed b3 ae ed b3 af 6c 61 4f 6c 37 30 12 03 ed b3
+language_pack_template_en            107754  30 2c 74 65 78 74 2c 30 2d 31 2c 4d 6f 72 6e 69 6e 67 21 0d 0a 31 2c 74 65 78 74 2c 31 2d 31 2c 42 79 65 21 0d 0a 32 2c 74 65 78 74 2c 32 2d 31
+applist.txt                           18355  62 79 c5 bb 00 00 47 ed b2 a9 30 2c 31 2c 32 2c 31 30 2c 31 31 2c 31 32 2c 32 33 2c 32 30 2c 32 31 2c 32 32 0a 38 2c 65 6e 2c 47 61 6d 65 20 44
+BillingMode                              29  7b 22 61 6e 64 72 6f 69 64 53 74 6f 72 65 22 3a 22 47 6f 6f 67 6c 65 50 6c 61 79 22 7d
+language_pack_format                     77  62 6f 6e 75 73 2c 31 30 2c 39 0d 0a 65 76 65 6e 74 6d 65 73 73 61 67 65 2c 31 30 2c 39 0d 0a 6d 69 73 73 69 6f 6e 2c 31 30 2c 39 0d 0a 6e 65 77
+office                             14018146  00 11 32 ed b2 9a 44 26 45 e6 88 99 ed b2 aa 11 ed b3 8c ed b3 9d ed b3 ae ed b3 b8 69 7c 45 1d 2d 3b 00 77 ed b2 88 ed b2 99 ed b2 ad c8 a9 ed
+language_pack_template_ja            130977  30 2c 74 65 78 74 2c 30 2d 31 2c e3 81 8a e3 81 af e3 82 88 e3 81 86 0d 0a 31 2c 74 65 78 74 2c 31 2d 31 2c e3 81 95 e3 82 88 e3 81 aa e3 82 89
+com                                  735846  00 11 25 ed b2 bb 44 53 61 4f ed b2 88 ed b2 99 ed b2 aa ed b3 bf ed b3 8c ed b3 9d ed b3 ae ed b3 b8 69 7c 45 1d 2d 3b 00 77 ed b2 88 ed b2 99

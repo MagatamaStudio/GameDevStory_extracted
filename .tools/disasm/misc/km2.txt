@@ -1,0 +1,164 @@
+00203D00  jnp      0x198ecd13
+00203D06  adc      dword ptr [ecx - 0x18], edx
+00203D09  push     ebx
+00203D0B  ljmp     0xd233:0x4c483ff
+00203D12  jne      0x10203cdf
+00203D14  mov      eax, dword ptr [0x11096e90]
+00203D19  push     eax
+00203D1A  call     0x10003d80    ; [static_fields]
+00203D1F  add      esp, 4
+00203D22  mov      ecx, eax
+00203D24  call     0x10002a30    ; get_HardGraph
+00203D29  mov      dword ptr [ebp - 0x7f4], eax
+00203D2F  mov      ecx, dword ptr [0x11096e90]
+00203D35  push     ecx
+00203D36  call     0x10003d80    ; [static_fields]
+00203D3B  add      esp, 4
+00203D3E  mov      ecx, eax
+00203D40  call     0x10002a50    ; get_HardIndex
+00203D45  mov      dword ptr [ebp - 0x2dac], eax
+00203D4B  mov      edx, dword ptr [ebp - 0x7f4]
+00203D51  push     edx
+00203D52  call     0x10002340    ; [nullchk]
+00203D57  add      esp, 4
+00203D5A  push     0x1b
+00203D5C  mov      eax, dword ptr [ebp - 0x2dac]
+00203D62  push     eax
+00203D63  mov      ecx, dword ptr [ebp - 0x7f4]
+00203D69  call     0x10002380    ; [set]  HardGraph[idx]=val
+00203D6E  mov      ecx, dword ptr [0x11096e90]
+00203D74  mov      dl, byte ptr [ecx + 0xbb]
+00203D7A  shr      dl, 1
+00203D7C  and      dl, 1
+00203D7F  movzx    eax, dl
+00203D82  test     eax, eax
+00203D84  je       0x10203da1
+00203D86  mov      ecx, dword ptr [0x11096e90]
+00203D8C  cmp      dword ptr [ecx + 0x74], 0
+00203D90  jne      0x10203da1
+00203D92  mov      edx, dword ptr [0x11096e90]
+00203D98  push     edx
+00203D99  call     0x100ad560    ; [debug_check]
+00203D9E  add      esp, 4
+00203DA1  xor      eax, eax
+00203DA3  jne      0x10203d6e
+00203DA5  mov      ecx, dword ptr [0x11096e90]
+00203DAB  push     ecx
+00203DAC  call     0x10003d80    ; [static_fields]
+00203DB1  add      esp, 4
+00203DB4  mov      ecx, eax
+00203DB6  call     0x10002a80    ; get_HardLicenseHave
+00203DBB  mov      dword ptr [ebp - 0x7f8], eax
+00203DC1  mov      edx, dword ptr [0x11096e90]
+00203DC7  push     edx
+00203DC8  call     0x10003d80    ; [static_fields]
+00203DCD  add      esp, 4
+00203DD0  mov      ecx, eax
+00203DD2  call     0x10002a50    ; get_HardIndex
+00203DD7  mov      dword ptr [ebp - 0x2db0], eax
+00203DDD  mov      eax, dword ptr [ebp - 0x7f8]
+00203DE3  push     eax
+00203DE4  call     0x10002340    ; [nullchk]
+00203DE9  add      esp, 4
+00203DEC  push     1
+00203DEE  mov      ecx, dword ptr [ebp - 0x2db0]
+00203DF4  push     ecx
+00203DF5  mov      ecx, dword ptr [ebp - 0x7f8]
+00203DFB  call     0x10002380    ; [set]  HardLicenseHave[idx]=val
+00203E00  mov      edx, dword ptr [0x11096e90]
+00203E06  push     edx
+00203E07  call     0x10003d80    ; [static_fields]
+00203E0C  add      esp, 4
+00203E0F  mov      ecx, eax
+00203E11  call     0x100029f0    ; get_HardDay
+00203E16  mov      dword ptr [ebp - 0x7fc], eax
+00203E1C  mov      eax, dword ptr [0x11096e90]
+00203E21  push     eax
+00203E22  call     0x10003d80    ; [static_fields]
+00203E27  add      esp, 4
+00203E2A  mov      ecx, eax
+00203E2C  call     0x10002a50    ; get_HardIndex
+00203E31  mov      dword ptr [ebp - 0x2db8], eax
+00203E37  mov      ecx, dword ptr [0x11096e90]
+00203E3D  push     ecx
+00203E3E  call     0x10003d80    ; [static_fields]
+00203E43  add      esp, 4
+00203E46  mov      ecx, eax
+00203E48  call     0x10003b00    ; get_TimeDay
+00203E4D  mov      dword ptr [ebp - 0x2db4], eax
+00203E53  mov      edx, dword ptr [ebp - 0x7fc]
+00203E59  push     edx
+00203E5A  call     0x10002340    ; [nullchk]
+00203E5F  add      esp, 4
+00203E62  mov      eax, dword ptr [ebp - 0x2db4]
+00203E68  push     eax
+00203E69  mov      ecx, dword ptr [ebp - 0x2db8]
+00203E6F  push     ecx
+00203E70  mov      ecx, dword ptr [ebp - 0x7fc]
+00203E76  call     0x10002380    ; [set]  HardDay[idx]=val
+00203E7B  mov      edx, dword ptr [0x11096e90]
+00203E81  push     edx
+00203E82  call     0x10003d80    ; [static_fields]
+00203E87  add      esp, 4
+00203E8A  mov      ecx, eax
+00203E8C  call     0x10002b20    ; get_HardSyukka
+00203E91  mov      dword ptr [ebp - 0x800], eax
+00203E97  mov      eax, dword ptr [0x11096e90]
+00203E9C  push     eax
+00203E9D  call     0x10003d80    ; [static_fields]
+00203EA2  add      esp, 4
+00203EA5  mov      ecx, eax
+00203EA7  call     0x10002a50    ; get_HardIndex
+00203EAC  mov      dword ptr [ebp - 0x2dbc], eax
+00203EB2  mov      ecx, dword ptr [ebp - 0x800]
+00203EB8  push     ecx
+00203EB9  call     0x10002340    ; [nullchk]
+00203EBE  add      esp, 4
+00203EC1  push     0
+00203EC3  mov      edx, dword ptr [ebp - 0x2dbc]
+00203EC9  push     edx
+00203ECA  mov      ecx, dword ptr [ebp - 0x800]
+00203ED0  call     0x10002380    ; [set]  HardSyukka[idx]=val
+00203ED5  push     0
+00203ED7  mov      eax, dword ptr [0x11096e90]
+00203EDC  push     eax
+00203EDD  call     0x10003d80    ; [static_fields]
+00203EE2  add      esp, 4
+00203EE5  mov      ecx, eax
+00203EE7  call     0x10004310    ; set_KikakuSigotoNow
+00203EEC  push     0
+00203EEE  mov      ecx, dword ptr [0x11096e90]
+00203EF4  push     ecx
+00203EF5  call     0x10003d80    ; [static_fields]
+00203EFA  add      esp, 4
+00203EFD  mov      ecx, eax
+00203EFF  call     0x100042a0    ; set_KikakuMode
+00203F04  mov      edx, dword ptr [0x11096e90]
+00203F0A  push     edx
+00203F0B  call     0x10003d80    ; [static_fields]
+00203F10  add      esp, 4
+00203F13  mov      ecx, eax
+00203F15  call     0x10002f60    ; get_InfoMode
+00203F1A  mov      dword ptr [ebp - 0x804], eax
+00203F20  mov      eax, dword ptr [0x11096e90]
+00203F25  push     eax
+00203F26  call     0x10003d80    ; [static_fields]
+00203F2B  add      esp, 4
+00203F2E  mov      ecx, eax
+00203F30  call     0x10002f30    ; get_InfoIndex
+00203F35  mov      dword ptr [ebp - 0x2dc0], eax
+00203F3B  mov      ecx, dword ptr [ebp - 0x804]
+00203F41  push     ecx
+00203F42  call     0x10002340    ; [nullchk]
+00203F47  add      esp, 4
+00203F4A  mov      edx, dword ptr [ebp - 0x2dc0]
+00203F50  mov      dword ptr [ebp - 0x2dc4], edx
+00203F56  mov      eax, dword ptr [ebp - 0x2dc4]
+00203F5C  push     eax
+00203F5D  mov      ecx, dword ptr [ebp - 0x804]
+00203F63  call     0x100021c0    ; [get]
+00203F68  mov      dword ptr [ebp - 0x2dc8], eax
+00203F6E  cmp      dword ptr [ebp - 0x2dc8], 0
+00203F75  je       0x10203f79
+00203F77  jmp      0x10203fc8
+00203F79  mov      ecx, dword ptr [0x11096e90]

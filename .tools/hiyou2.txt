@@ -1,0 +1,165 @@
+001FA1FC  xor      edx, edx
+001FA1FE  jne      0x101fa1cb
+001FA200  mov      eax, dword ptr [0x11096e90]
+001FA205  push     eax
+001FA206  call     0x10003d80    ; [static_fields]
+001FA20B  add      esp, 4
+001FA20E  mov      ecx, eax
+001FA210  call     0x10004a50
+001FA215  mov      dword ptr [ebp - 0x2538], eax
+001FA21B  mov      ecx, dword ptr [0x11096e90]
+001FA221  push     ecx
+001FA222  call     0x10003d80    ; [static_fields]
+001FA227  add      esp, 4
+001FA22A  mov      ecx, eax
+001FA22C  call     0x10002b70    ; get_HoukouPoint
+001FA231  mov      dword ptr [ebp - 0x404], eax
+001FA237  mov      edx, dword ptr [ebp - 0x14]
+001FA23A  mov      dword ptr [ebp - 0x252c], edx
+001FA240  mov      eax, dword ptr [ebp - 0x404]
+001FA246  push     eax
+001FA247  call     0x10002340    ; [nullchk]
+001FA24C  add      esp, 4
+001FA24F  mov      ecx, dword ptr [ebp - 0x252c]
+001FA255  mov      dword ptr [ebp - 0x2530], ecx
+001FA25B  mov      edx, dword ptr [ebp - 0x2530]
+001FA261  push     edx
+001FA262  mov      ecx, dword ptr [ebp - 0x404]
+001FA268  call     0x100021c0    ; [get]
+001FA26D  mov      dword ptr [ebp - 0x2534], eax
+001FA273  mov      eax, dword ptr [ebp - 0x2534]
+001FA279  push     eax
+001FA27A  mov      ecx, dword ptr [ebp - 0x2538]
+001FA280  push     ecx
+001FA281  call     0x10002060    ; [sub]
+001FA286  add      esp, 8
+001FA289  push     eax
+001FA28A  mov      edx, dword ptr [0x11096e90]
+001FA290  push     edx
+001FA291  call     0x10003d80    ; [static_fields]
+001FA296  add      esp, 4
+001FA299  mov      ecx, eax
+001FA29B  call     0x10004da0
+001FA2A0  mov      eax, dword ptr [ebp - 0x14]
+001FA2A3  mov      dword ptr [ebp - 0x253c], eax
+001FA2A9  push     1
+001FA2AB  mov      ecx, dword ptr [ebp - 0x253c]
+001FA2B1  push     ecx
+001FA2B2  call     0x10002000    ; [add]
+001FA2B7  add      esp, 8
+001FA2BA  mov      dword ptr [ebp - 0x14], eax
+001FA2BD  mov      edx, dword ptr [ebp - 0x14]
+001FA2C0  mov      dword ptr [ebp - 0x2540], edx
+001FA2C6  mov      eax, dword ptr [0x11096e90]
+001FA2CB  mov      cl, byte ptr [eax + 0xbb]
+001FA2D1  shr      cl, 1
+001FA2D3  and      cl, 1
+001FA2D6  movzx    edx, cl
+001FA2D9  test     edx, edx
+001FA2DB  je       0x101fa2f7
+001FA2DD  mov      eax, dword ptr [0x11096e90]
+001FA2E2  cmp      dword ptr [eax + 0x74], 0
+001FA2E6  jne      0x101fa2f7
+001FA2E8  mov      ecx, dword ptr [0x11096e90]
+001FA2EE  push     ecx
+001FA2EF  call     0x100ad560    ; [debug_check]
+001FA2F4  add      esp, 4
+001FA2F7  xor      edx, edx
+001FA2F9  jne      0x101fa2c6
+001FA2FB  mov      eax, dword ptr [0x11096e90]
+001FA300  push     eax
+001FA301  call     0x10003d80    ; [static_fields]
+001FA306  add      esp, 4
+001FA309  mov      ecx, eax
+001FA30B  call     0x10002b70    ; get_HoukouPoint
+001FA310  mov      dword ptr [ebp - 0x408], eax
+001FA316  mov      ecx, dword ptr [ebp - 0x408]
+001FA31C  push     ecx
+001FA31D  call     0x10002340    ; [nullchk]
+001FA322  add      esp, 4
+001FA325  mov      edx, dword ptr [ebp - 0x408]
+001FA32B  mov      eax, dword ptr [ebp - 0x2540]
+001FA331  cmp      eax, dword ptr [edx + 0xc]
+001FA334  jge      0x101fa33b
+001FA336  jmp      0x101fa1cb
+001FA33B  mov      ecx, dword ptr [0x11096e90]
+001FA341  mov      dl, byte ptr [ecx + 0xbb]
+001FA347  shr      dl, 1
+001FA349  and      dl, 1
+001FA34C  movzx    eax, dl
+001FA34F  test     eax, eax
+001FA351  je       0x101fa36e
+001FA353  mov      ecx, dword ptr [0x11096e90]
+001FA359  cmp      dword ptr [ecx + 0x74], 0
+001FA35D  jne      0x101fa36e
+001FA35F  mov      edx, dword ptr [0x11096e90]
+001FA365  push     edx
+001FA366  call     0x100ad560    ; [debug_check]
+001FA36B  add      esp, 4
+001FA36E  xor      eax, eax
+001FA370  jne      0x101fa33b
+001FA372  push     0
+001FA374  mov      ecx, dword ptr [0x11096e90]
+001FA37A  push     ecx
+001FA37B  call     0x10003d80    ; [static_fields]
+001FA380  add      esp, 4
+001FA383  mov      ecx, eax
+001FA385  call     0x10004550    ; set_StatusY
+001FA38A  push     0x33
+001FA38C  mov      edx, dword ptr [0x11096e90]
+001FA392  push     edx
+001FA393  call     0x10003d80    ; [static_fields]
+001FA398  add      esp, 4
+001FA39B  mov      ecx, eax
+001FA39D  call     0x10004460    ; set_ModeForm
+001FA3A2  jmp      0x1024a932
+001FA3A7  mov      eax, dword ptr [0x11096e90]
+001FA3AC  mov      cl, byte ptr [eax + 0xbb]
+001FA3B2  shr      cl, 1
+001FA3B4  and      cl, 1
+001FA3B7  movzx    edx, cl
+001FA3BA  test     edx, edx
+001FA3BC  je       0x101fa3d8
+001FA3BE  mov      eax, dword ptr [0x11096e90]
+001FA3C3  cmp      dword ptr [eax + 0x74], 0
+001FA3C7  jne      0x101fa3d8
+001FA3C9  mov      ecx, dword ptr [0x11096e90]
+001FA3CF  push     ecx
+001FA3D0  call     0x100ad560    ; [debug_check]
+001FA3D5  add      esp, 4
+001FA3D8  xor      edx, edx
+001FA3DA  jne      0x101fa3a7
+001FA3DC  mov      eax, dword ptr [0x11096e90]
+001FA3E1  push     eax
+001FA3E2  call     0x10003d80    ; [static_fields]
+001FA3E7  add      esp, 4
+001FA3EA  mov      ecx, eax
+001FA3EC  call     0x10003850    ; get_StatusY
+001FA3F1  mov      dword ptr [ebp - 0x69cc], eax
+001FA3F7  jmp      0x1024a932
+001FA3FC  mov      ecx, dword ptr [0x11096e90]
+001FA402  mov      dl, byte ptr [ecx + 0xbb]
+001FA408  shr      dl, 1
+001FA40A  and      dl, 1
+001FA40D  movzx    eax, dl
+001FA410  test     eax, eax
+001FA412  je       0x101fa42f
+001FA414  mov      ecx, dword ptr [0x11096e90]
+001FA41A  cmp      dword ptr [ecx + 0x74], 0
+001FA41E  jne      0x101fa42f
+001FA420  mov      edx, dword ptr [0x11096e90]
+001FA426  push     edx
+001FA427  call     0x100ad560    ; [debug_check]
+001FA42C  add      esp, 4
+001FA42F  xor      eax, eax
+001FA431  jne      0x101fa3fc
+001FA433  mov      ecx, dword ptr [0x11096e90]
+001FA439  push     ecx
+001FA43A  call     0x10003d80    ; [static_fields]
+001FA43F  add      esp, 4
+001FA442  mov      ecx, eax
+001FA444  call     0x100034a0    ; get_ModeForm
+001FA449  mov      dword ptr [ebp - 0x2544], eax
+001FA44F  cmp      dword ptr [ebp - 0x2544], 0xe
+001FA456  je       0x101fa45d
+001FA458  jmp      0x10204379

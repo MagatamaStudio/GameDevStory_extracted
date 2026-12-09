@@ -1,0 +1,37 @@
+00191850  outsb   dx, byte ptr [esi]
+00191851  or      dword ptr [ecx], edx
+00191853  push    eax
+00191854  call    0x100ad560
+00191859  add     esp, 4
+0019185C  xor     ecx, ecx
+0019185E  jne     0x1019182b
+00191860  mov     edx, dword ptr [0x11096e90]
+00191866  push    edx
+00191867  call    0x10003d80
+0019186C  add     esp, 4
+0019186F  mov     ecx, eax
+00191871  call    0x10003230
+00191876  mov     dword ptr [ebp - 0x44fc], eax
+0019187C  push    1
+0019187E  mov     eax, dword ptr [ebp - 0x44fc]
+00191884  push    eax
+00191885  call    0x10002000
+0019188A  add     esp, 8
+0019188D  push    eax
+0019188E  mov     ecx, dword ptr [0x11096e90]
+00191894  push    ecx
+00191895  call    0x10003d80
+0019189A  add     esp, 4
+0019189D  mov     ecx, eax
+0019189F  call    0x10004240
+001918A4  mov     edx, dword ptr [0x11096e90]
+001918AA  push    edx
+001918AB  call    0x10003d80
+001918B0  add     esp, 4
+001918B3  mov     ecx, eax
+001918B5  call    0x10002c00
+001918BA  mov     dword ptr [ebp - 0x11c0], eax
+001918C0  mov     eax, dword ptr [ebp - 4]
+001918C3  mov     dword ptr [ebp - 0x4500], eax
+001918C9  mov     ecx, dword ptr [ebp - 0x11c0]
+001918CF  push    ecx

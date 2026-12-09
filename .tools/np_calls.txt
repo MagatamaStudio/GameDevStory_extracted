@@ -1,0 +1,44 @@
+next method rva 0x1b5180 GameForm::public void NextPoint(int t) { }
+0x0020b0 x13  
+0x0021c0 x93  
+0x002380 x100  
+0x0acab0 x2  
+0x0ad560 x51  
+0x108210 x3  
+0x1082a0 x2  
+0x1083e0 x3  
+0x108410 x1  
+0x136bc0 x16  GameForm::public void AddAnken(int TPoint, string TName, int THousyu, int TData, int TSimekiri, int TNokoriDay, int TNextDay, int TFace, int TBody, int TPara0, int TPara1, int TPara2, int TPara3, int TOffice, string TMemo) { }
+0x137080 x42  GameForm::public void AddBodyFace(int P0, int P1, int P2, int P3, int P4, int P5, int P6, int P7, int P8, int P9, int P10, int P11, int P12, int P13) { }
+0x1375c0 x6  GameForm::public int AddBosyu(int TEnabled, string TName, int THiyou, int TDay, string TMemo) { }
+0x137790 x4  GameForm::public void AddCPU(string TName, int THiyou, int TDevPoint) { }
+0x1378a0 x16  GameForm::public int AddEdu(int TPoint, int TEnabled, string TName, int TGraph, int THiyou, int TSuperRnd, int TPlus0, int TPMax0, int TPlus1, int TPMax1, int TPlus2, int TPMax2, int TPlus3, int TPMax3, int TPlus4, int TPMax4) { }
+0x137f30 x45  GameForm::public void AddFuki(int TCX, int TCY, int TWX) { }
+0x138020 x18  GameForm::public void AddGaichu(int TPoint, int TNinki, string TName, int THiyou, int TKitai, int TTimeido, string TMemo) { }
+0x138a30 x26  GameForm::public int AddHard(int TPoint, int TEnabled, string TName, int TMaker, int TGraph, int TYear, int TMonth, int TEndYear, int TEndMonth, int TNinki, int TSigoto, int TSyukka, int TLicenseNedan, int TKaihatuhi, int THiyouKeisu, int TLSaiko, int TLHatubai, int TLShikin) { }
+0x1390a0 x5  GameForm::public int AddHousin(string TName, int THiyou, string TMemo) { }
+0x139200 x8  GameForm::public int AddItem(int TPoint, int TDevMode, int THeruka, int THiyou, int TData, string TName, string TMemo) { }
+0x139480 x32  GameForm::public void AddJobLevel(int T0, int T1, int T2, int T3) { }
+0x139720 x8  GameForm::public int AddJobType(int TPoint, int TEnabled, string TName, int TLevel0, int TLevel1, int TLevel2, int TLevel3, int TLevel4, int TLevel5, int TPer0, int TPer1, int TPer2, int TPer3) { }
+0x13add0 x2  GameForm::public void AddKeitai(string TName, int THiyou, int TDevPoint) { }
+0x13aee0 x7  GameForm::public void AddMaker(int TPoint, int TEnabled, string TName) { }
+0x13af90 x5  GameForm::public void AddMedia(string TName, int THiyou, int TDevPoint) { }
+0x13b220 x81  GameForm::public int AddNaiyo(int TPoint, int TEnabled, string TName, int THiyou, int TNinki, int TSigoto, int TPara0, int TPara1, int TPara2, int THoukou0, int THoukou1, int THoukou2) { }
+0x13b6a0 x29  GameForm::public int AddObjec(int TSyurui, int TX, int TY, int TCX, int TCY, int TWX, int TWY, int TSY) { }
+0x13bb30 x12  GameForm::public void AddSdKouka(int TIndex, int TPlus00, int TMax00, int TPlus01, int TMax01, int TPlus10, int TMax10, int TPlus11, int TMax11, int TPlus20, int TMax20, int TPlus21, int TMax21, int TPlus30, int TMax30, int TPlus31, int TMax31, int TPlus40, int TMax40, int TPlus41, int TMax41) { }
+0x13c4b0 x12  GameForm::public int AddSenden(int TPoint, int TEnabled, string TName, int THiyou, int TBonusUpPer, int TKikakuTimeiUp, int TKikakuTimeiMax) { }
+0x13c6d0 x66  GameForm::public int AddSyain(int TPoint, int TSyurui, string TName, string TMiniName, int TFaceG, int TBodyG, int TBosyuP, int TKyuryo, int TKeiyaku, int TSpeed, int TTaikyu, int TPara0, int TPara1, int TPara2, int TPara3, int TSuperMax, int TJobType, int TJobMuchP, int TJobLebel0, int TJobLebel1, int TJobLebel2, int TJobLebel3, int TJobLebel4, int TJobLebel5, int TJobLebel6, int TJobLebel7, string TMemo) { }
+0x13d2c0 x54  GameForm::public void AddTaisyoCorp(string TName, string TMaker) { }
+0x13d3d0 x17  GameForm::public void AddTarget(int TIndex, int TX, int TY) { }
+0x13d510 x20  GameForm::public int AddZyanru(int TPoint, int TEnabled, string TName, int THiyou, int TNinki, int TSigoto, int TJobIndex, int TJobLevel, int THoukou0, int THoukou1, int THoukou2) { }
+0x13eb20 x1  GameForm::public void CallChairChange(int TOffice, int TChair) { }
+0x13f520 x1  GameForm::public void CallDeskChange(int TOffice, int TDesk) { }
+0x1400a0 x1  GameForm::public void CallHikkosi(int TOffice, int TMode, bool isLoad = False) { }
+0x141df0 x1  GameForm::public void CallPCChange(int TOffice, int TPC) { }
+0x1421c0 x3  GameForm::public int CallSyain(int TMode, int TIndex, int TSyurui) { }
+0x142e90 x1  GameForm::public void CallZyuchuList() { }
+0x143c90 x1  GameForm::public void CommonCode(int TIndex) { }
+0x1b81a0 x2  GameForm::public void NextTarget(int TPos, int THumanIndex, int TMode) { }
+0x1bab20 x2  GameForm::public int Rndm(int RndInt) { }
+0x1db510 x558  MyFormBase::public static string LT(string text) { }
+0x61e8a0 x1  ConditionalWeakTable.CreateValueCallback<TKey,::public static void InitializeArray(Array array, RuntimeFieldHandle fldHandle) { }

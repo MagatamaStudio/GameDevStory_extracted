@@ -1,0 +1,28 @@
+0	gm008A_LDB_Sales	0	〇
+1	gm008A_LDB_MoneyY20	1	〇
+2	gm008A_LDB_Kusoge	2	〇
+3	gm008A_LDB_Hard00	4	〇
+4	gm008A_LDB_Hard01	5	〇
+5	gm008A_LDB_Hard02	6		
+6	gm008A_LDB_Hard03	7	〇
+7	gm008A_LDB_Hard04	8		
+8	gm008A_LDB_Hard05	9		
+9	gm008A_LDB_Hard06	10		
+10	gm008A_LDB_Hard07	11		
+11	gm008A_LDB_Hard08	12		
+12	gm008A_LDB_Hard09	13	〇
+13	gm008A_LDB_Hard10	14	〇
+14	gm008A_LDB_Hard11	15		
+15	gm008A_LDB_Hard12	16	〇
+16	gm008A_LDB_Hard13	17	〇
+17	gm008A_LDB_Hard14	18		
+18	gm008A_LDB_Hard15	19		
+19	gm008A_LDB_Hard16	20		
+20	gm008A_LDB_Hard17	21	〇
+21	gm008A_LDB_Hard18	22		
+22	gm008A_LDB_Hard19	23		
+23	gm008A_LDB_Hard20	24	〇
+24	gm008A_LDB_Hard21	25		
+25	gm008A_LDB_Hard22	26		
+26	gm008A_LDB_Hard23	27		
+27	gm008A_LDB_GameDex	3	〇

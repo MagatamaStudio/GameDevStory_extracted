@@ -1,0 +1,17 @@
+lpm_settings.inf
+English.lproj/achievement.txt
+English.lproj/bonus.txt
+English.lproj/eventmessage.txt
+English.lproj/Exclusion.txt
+English.lproj/leaderboard.txt
+English.lproj/mission.txt
+English.lproj/news.txt
+English.lproj/talk.txt
+English.lproj/text.txt
+Japanese.lproj/achievement.txt
+Japanese.lproj/bonus.txt
+Japanese.lproj/eventmessage.txt
+Japanese.lproj/leaderboard.txt
+Japanese.lproj/mission.txt
+Japanese.lproj/news.txt
+Japanese.lproj/talk.txt

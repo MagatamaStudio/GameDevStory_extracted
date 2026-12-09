@@ -1,0 +1,62 @@
+0021A6E0  add     esp, 0x28
+0021A6E3  jmp     0x1021c707
+0021A6E8  mov     edx, dword ptr [0x11096e90]
+0021A6EE  mov     al, byte ptr [edx + 0xbb]
+0021A6F4  shr     al, 1
+0021A6F6  and     al, 1
+0021A6F8  movzx   ecx, al
+0021A6FB  test    ecx, ecx
+0021A6FD  je      0x1021a719
+0021A6FF  mov     edx, dword ptr [0x11096e90]
+0021A705  cmp     dword ptr [edx + 0x74], 0
+0021A709  jne     0x1021a719
+0021A70B  mov     eax, dword ptr [0x11096e90]
+0021A710  push    eax
+0021A711  call    0x100ad560
+0021A716  add     esp, 4
+0021A719  xor     ecx, ecx
+0021A71B  jne     0x1021a6e8
+0021A71D  mov     edx, dword ptr [0x11096e90]
+0021A723  push    edx
+0021A724  call    0x10003d80
+0021A729  add     esp, 4
+0021A72C  mov     ecx, eax
+0021A72E  call    0x100026f0
+0021A733  mov     dword ptr [ebp - 0x4164], eax
+0021A739  cmp     dword ptr [ebp - 0x4164], 6
+0021A740  je      0x1021a747
+0021A742  jmp     0x1021b334
+0021A747  mov     ecx, dword ptr [ebp + 8]
+0021A74A  call    0x10003cd0
+0021A74F  mov     dword ptr [ebp - 0xf34], eax
+0021A755  mov     eax, dword ptr [ebp - 0xf34]
+0021A75B  push    eax
+0021A75C  call    0x10002340
+0021A761  add     esp, 4
+0021A764  mov     ecx, dword ptr [ebp - 0xf34]
+0021A76A  call    0x10003ab0
+0021A76F  mov     dword ptr [ebp - 0xf3c], eax
+0021A775  mov     ecx, dword ptr [0x11096e90]
+0021A77B  mov     dl, byte ptr [ecx + 0xbb]
+0021A781  shr     dl, 1
+0021A783  and     dl, 1
+0021A786  movzx   eax, dl
+0021A789  test    eax, eax
+0021A78B  je      0x1021a7a8
+0021A78D  mov     ecx, dword ptr [0x11096e90]
+0021A793  cmp     dword ptr [ecx + 0x74], 0
+0021A797  jne     0x1021a7a8
+0021A799  mov     edx, dword ptr [0x11096e90]
+0021A79F  push    edx
+0021A7A0  call    0x100ad560
+0021A7A5  add     esp, 4
+0021A7A8  xor     eax, eax
+0021A7AA  jne     0x1021a775
+0021A7AC  mov     ecx, dword ptr [0x11096e90]
+0021A7B2  push    ecx
+0021A7B3  call    0x10003d80
+0021A7B8  add     esp, 4
+0021A7BB  mov     ecx, eax
+0021A7BD  .byte   0xe8
+0021A7BE  out     dx, al
+0021A7BF  nop     

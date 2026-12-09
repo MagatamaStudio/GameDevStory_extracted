@@ -1,0 +1,82 @@
+00232A01  add      esp, 4
+00232A04  mov      edx, dword ptr [ebp - 0x54e8]
+00232A0A  mov      dword ptr [ebp - 0x54ec], edx
+00232A10  mov      eax, dword ptr [ebp - 0x54ec]
+00232A16  push     eax
+00232A17  mov      ecx, dword ptr [ebp - 0x1588]
+00232A1D  call     0x100021c0    ; [get]
+00232A22  mov      dword ptr [ebp - 0x54f0], eax
+00232A28  mov      ecx, dword ptr [ebp - 0x158c]
+00232A2E  push     ecx
+00232A2F  call     0x10002340    ; [nullchk]
+00232A34  add      esp, 4
+00232A37  mov      edx, dword ptr [ebp - 0x54f0]
+00232A3D  mov      dword ptr [ebp - 0x54f4], edx
+00232A43  mov      eax, dword ptr [ebp - 0x54f4]
+00232A49  push     eax
+00232A4A  mov      ecx, dword ptr [ebp - 0x158c]
+00232A50  call     0x100021c0    ; [get]
+00232A55  mov      dword ptr [ebp - 0x54f8], eax
+00232A5B  mov      ecx, dword ptr [ebp - 0x54f8]
+00232A61  push     ecx
+00232A62  mov      edx, dword ptr [ebp - 0x54fc]
+00232A68  push     edx
+00232A69  call     0x10002000    ; [add]
+00232A6E  add      esp, 8
+00232A71  mov      ecx, dword ptr [ebp - 0x1590]
+00232A77  mov      dword ptr [ecx], eax
+00232A79  mov      edx, dword ptr [0x11096e90]
+00232A7F  push     edx
+00232A80  call     0x10003d80    ; [static_fields]
+00232A85  add      esp, 4
+00232A88  mov      ecx, eax
+00232A8A  call     0x100032e0    ; get_KikakuPara
+00232A8F  mov      dword ptr [ebp - 0x1594], eax
+00232A95  mov      eax, dword ptr [ebp - 0x1594]
+00232A9B  push     eax
+00232A9C  call     0x10002340    ; [nullchk]
+00232AA1  add      esp, 4
+00232AA4  push     6
+00232AA6  mov      ecx, dword ptr [ebp - 0x1594]
+00232AAC  call     0x10002160    ; [elemaddr]
+00232AB1  mov      dword ptr [ebp - 0x15a0], eax
+00232AB7  mov      ecx, dword ptr [ebp - 0x15a0]
+00232ABD  mov      edx, dword ptr [ecx]
+00232ABF  mov      dword ptr [ebp - 0x5514], edx
+00232AC5  mov      eax, dword ptr [0x11096e90]
+00232ACA  push     eax
+00232ACB  call     0x10003d80    ; [static_fields]
+00232AD0  add      esp, 4
+00232AD3  mov      ecx, eax
+00232AD5  call     0x10002760    ; get_GaichuTimeido
+00232ADA  mov      dword ptr [ebp - 0x159c], eax
+00232AE0  mov      ecx, dword ptr [0x11096e90]
+00232AE6  push     ecx
+00232AE7  call     0x10003d80    ; [static_fields]
+00232AEC  add      esp, 4
+00232AEF  mov      ecx, eax
+00232AF1  call     0x10003910    ; get_SyainKyuryo
+00232AF6  mov      dword ptr [ebp - 0x1598], eax
+00232AFC  mov      edx, dword ptr [0x11096e90]
+00232B02  push     edx
+00232B03  call     0x10003d80    ; [static_fields]
+00232B08  add      esp, 4
+00232B0B  mov      ecx, eax
+00232B0D  call     0x100038d0    ; get_SyainIndex
+00232B12  mov      dword ptr [ebp - 0x5500], eax
+00232B18  mov      eax, dword ptr [ebp - 0x1598]
+00232B1E  push     eax
+00232B1F  call     0x10002340    ; [nullchk]
+00232B24  add      esp, 4
+00232B27  mov      ecx, dword ptr [ebp - 0x5500]
+00232B2D  mov      dword ptr [ebp - 0x5504], ecx
+00232B33  mov      edx, dword ptr [ebp - 0x5504]
+00232B39  push     edx
+00232B3A  mov      ecx, dword ptr [ebp - 0x1598]
+00232B40  call     0x100021c0    ; [get]
+00232B45  mov      dword ptr [ebp - 0x5508], eax
+00232B4B  mov      eax, dword ptr [ebp - 0x159c]
+00232B51  push     eax
+00232B52  call     0x10002340    ; [nullchk]
+00232B57  add      esp, 4
+00232B5A  mov      ecx, dword ptr [ebp - 0x5508]

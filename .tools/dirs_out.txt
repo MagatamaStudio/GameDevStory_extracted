@@ -1,0 +1,48 @@
+
+== kairolib == size=96150 hdr=(1083,95063,39) parsed=39 dir_end=736 tail=95414
+exts: .png:20, .seb:17, .inf:2
+first 40: img.inf, seb.inf, balloon.png, buttons.png, button_cancel.png, button_language.png, button_migration.png, connecting_anim.png, connecting_bg.png, currency_policy1.png, currency_policy2.png, data_transfer.png, iphonex1.png, iphonex2.png, iphonex3.png, linked.png, privacy_policy.png, ranking.png, safearea_bg.png, screen_cursor.png, unlinked.png, window.png, balloon.seb, buttons.seb, button_cancel.seb, button_language.seb, button_migration.seb, connecting_anim.seb, connecting_bg.seb, currency_policy.seb, data_transfer.seb, iphonex.seb, linked.seb, privacy_policy.seb, ranking.seb, safearea_bg.seb, screen_cursor.seb, unlinked.seb, window.seb
+last 10: currency_policy.seb, data_transfer.seb, iphonex.seb, linked.seb, privacy_policy.seb, ranking.seb, safearea_bg.seb, screen_cursor.seb, unlinked.seb, window.seb
+after-dir hex: 00 00 00 00 00 00 01 d8 00 00 03 23 00 00 07 64 00 00 a5 e0 00 00 a7 49 00 00 ba 83 00 00 c3 c7 00 00 d3 3a 00 00 e9 b4 00 00 f0 26 00 00 f5 9e 00 00 fa 0f 00 00 fe 65 00 01 03 1a 00 01 08 08 00 01 11 b5 00 01 14 c2 00 01 1d 81 00 01 1e 99 00 01 30 ac 00 01 3c 16 00 01 68 03 00 01 68 d7
+
+== com == size=396996 hdr=(1928,395064,68) parsed=68 dir_end=1320 tail=395676
+exts: .png:37, .seb:29, .inf:2
+first 40: img.inf, seb.inf, back00_240.png, banana.png, banana_number01.png, base.png, chinpan.png, chinpanlabo_button.png, chinpan_chari.png, chinpan_labo.png, cm.png, cm_amazon.png, cm_amazon_50off.png, delivery_back00.png, kumax.png, lock.png, new.png, office_cover.png, ranking_arrow.png, ranking_back.png, ranking_banner01.png, ranking_banner02.png, ranking_confetti.png, ranking_gamedex.png, ranking_glory.png, ranking_icons.png, ranking_kusoge.png, ranking_moneyY20.png, ranking_myhard.png, ranking_sales.png, ranking_titleback.png, ranking_window01.png, ranking_window02.png, ranking_window03.png, ranking_windowback.png, saveload.png, social.png, socialShare.png, trophyicon.png, back00_240.seb
+last 10: ranking_frame.seb, ranking_glory.seb, ranking_icons.seb, ranking_title_icons.seb, ranking_window.seb, saveload.seb, socialAchievement.seb, socialRanking.seb, socialShare.seb, trophyicon.seb
+after-dir hex: 00 00 00 00 00 00 02 fc 00 00 05 38 00 00 9f 97 00 00 a7 02 00 00 b1 01 00 00 b9 86 00 00 bd 5f 00 01 04 4b 00 01 0c e5 00 01 53 94 00 01 7f 3a 00 01 c9 43 00 02 0d 26 00 02 28 20 00 02 2c de 00 02 2e b8 00 02 34 0a 00 02 61 ef 00 02 65 de 00 02 6f 09 00 02 75 46 00 02 7c c4 00 02 9b 8a
+
+== game == size=1630057 hdr=(3771,1626282,155) parsed=155 dir_end=2380 tail=1627677
+exts: .png:151, .inf:2, .seb:2
+first 40: img.inf, seb.inf, appicon_24.png, backlight.png, body0.png, body1.png, body10.png, body11.png, body12.png, body13.png, body14.png, body15.png, body16.png, body17.png, body18.png, body19.png, body2.png, body20.png, body21.png, body22.png, body23.png, body24.png, body25.png, body3.png, body4.png, body5.png, body6.png, body7.png, body8.png, body9.png, bugbubble.png, buttoneffect.png, cameraman.png, chair0_origin.png, desk0_origin.png, event0.png, event1.png, event2.png, event3.png, event4.png
+last 10: ru/event3.png, ru/main00.png, th/event3.png, th/main00.png, tr/event3.png, tr/main00.png, zh/event3.png, zh/main00.png, zh-CN/event3.png, zh-CN/main00.png
+after-dir hex: 00 00 00 00 00 00 07 8a 00 00 07 ae 00 00 08 fd 00 00 0c 21 00 00 13 78 00 00 1a a2 00 00 22 4c 00 00 29 85 00 00 30 e4 00 00 38 51 00 00 3f 82 00 00 46 44 00 00 4d 93 00 00 55 49 00 00 5c 61 00 00 63 d1 00 00 6b 31 00 00 71 dc 00 00 79 2a 00 00 80 a2 00 00 85 d7 00 00 8b b6 00 00 90 9d
+
+== language == size=1614597 hdr=(392,1614201,12) parsed=12 dir_end=288 tail=1614309
+exts: .csv:12
+first 40: GameDevStory_de.csv, GameDevStory_es.csv, GameDevStory_fr.csv, GameDevStory_hi.csv, GameDevStory_it.csv, GameDevStory_ko.csv, GameDevStory_pt.csv, GameDevStory_ru.csv, GameDevStory_SC.csv, GameDevStory_TC.csv, GameDevStory_TH.csv, GameDevStory_tr.csv
+last 10: GameDevStory_fr.csv, GameDevStory_hi.csv, GameDevStory_it.csv, GameDevStory_ko.csv, GameDevStory_pt.csv, GameDevStory_ru.csv, GameDevStory_SC.csv, GameDevStory_TC.csv, GameDevStory_TH.csv, GameDevStory_tr.csv
+after-dir hex: 00 00 00 00 00 01 ba 6b 00 03 66 6a 00 05 3f 07 00 08 e9 2f 00 0a 86 85 00 0c 4e 48 00 0d f0 46 00 10 87 7c 00 12 06 d6 00 13 84 92 00 16 f6 44 00 01 ba 67 00 01 ab fb 00 01 d8 99 00 03 aa 24 00 01 9d 52 00 01 c7 bf 00 01 a1 fa 00 02 97 32 00 01 7f 56 00 01 7d b8 00 03 71 ae 00 01 ab 31
+
+== load == size=466 hdr=(50,412,2) parsed=2 dir_end=36 tail=430
+exts: .inf:1, .png:1
+first 40: img.inf, kairo.png
+last 10: img.inf, kairo.png
+after-dir hex: 00 00 00 00 00 00 00 0f 00 00 00 0b 00 00 01 89 00 00 00 00 00 0b 30 09 6b 61 69 72 6f 2e 70 6e 67 00 00 01 89 89 50 4e 47 0d 0a 1a 0a 00 00 00 0d 49 48 44 52 00 00 00 0f 00 00 00 1b 04 03 00 00 00 51 bf c8 f4 00 00 00 2d 50 4c 54 45 fd fd 00 d7 d8 04 b9 ba 04 eb eb 06 3a 3a 02 65 65 04
+
+== office == size=7550014 hdr=(4265,7545745,170) parsed=170 dir_end=2739 tail=7547275
+exts: .png:146, .seb:22, .inf:2
+first 40: img.inf, seb.inf, chair_000.png, chair_001.png, chair_002.png, chair_003.png, chair_004.png, chair_005.png, chair_006.png, chair_007.png, chair_008.png, chair_009.png, chair_010.png, chair_011.png, chair_012.png, chair_013.png, chair_014.png, chair_015.png, chair_016.png, chair_017.png, chair_018.png, chair_019.png, chair_020.png, chair_021.png, chair_022.png, chair_023.png, chair_024.png, chair_025.png, chair_026.png, chair_027.png, chair_028.png, chair_029.png, desk_000.png, desk_001.png, desk_002.png, desk_003.png, desk_004.png, desk_005.png, desk_006.png, desk_007.png
+last 10: floor3.seb, floor31.seb, floor33.seb, floor34.seb, floor35.seb, floor36.seb, floor5.seb, floor6.seb, floor7.seb, floor8.seb
+after-dir hex: 00 00 00 00 00 00 08 6f 00 00 09 7a 00 00 12 da 00 00 1c 0c 00 00 25 e1 00 00 2c b2 00 00 30 5c 00 00 33 5a 00 00 3d 77 00 00 47 8f 00 00 51 95 00 00 5b af 00 00 65 c9 00 00 6f cf 00 00 75 24 00 00 7a 88 00 00 7f 60 00 00 83 7f 00 00 88 c8 00 00 8e 62 00 00 93 93 00 00 99 16 00 00 9d 52
+
+== system == size=650907 hdr=(485,650418,12) parsed=12 dir_end=381 tail=650526
+exts: .png:12
+first 40: drawable-hdpi/battery.png, drawable-hdpi/buttoneffect.png, drawable-hdpi/keypad01.png, drawable-hdpi/keypad02.png, drawable-ldpi/battery.png, drawable-ldpi/buttoneffect.png, drawable-ldpi/keypad01.png, drawable-ldpi/keypad02.png, drawable-mdpi/battery.png, drawable-mdpi/buttoneffect.png, drawable-mdpi/keypad01.png, drawable-mdpi/keypad02.png
+last 10: drawable-hdpi/keypad01.png, drawable-hdpi/keypad02.png, drawable-ldpi/battery.png, drawable-ldpi/buttoneffect.png, drawable-ldpi/keypad01.png, drawable-ldpi/keypad02.png, drawable-mdpi/battery.png, drawable-mdpi/buttoneffect.png, drawable-mdpi/keypad01.png, drawable-mdpi/keypad02.png
+after-dir hex: 00 00 00 00 00 00 0b 50 00 00 9b 87 00 04 b8 2b 00 05 37 92 00 05 3f a7 00 05 75 98 00 07 1c a5 00 07 53 b9 00 07 5b ce 00 07 94 d6 00 09 ca 8e 00 00 0b 4c 00 00 90 33 00 04 1c a0 00 00 7f 63 00 00 08 11 00 00 35 ed 00 01 a7 09 00 00 37 10 00 00 08 11 00 00 39 04 00 02 35 b4 00 00 22 20
+
+== xls == size=188795 hdr=(661,188130,17) parsed=17 dir_end=512 tail=188283
+exts: .txt:16, .inf:1
+first 40: lpm_settings.inf, English.lproj/achievement.txt, English.lproj/bonus.txt, English.lproj/eventmessage.txt, English.lproj/Exclusion.txt, English.lproj/leaderboard.txt, English.lproj/mission.txt, English.lproj/news.txt, English.lproj/talk.txt, English.lproj/text.txt, Japanese.lproj/achievement.txt, Japanese.lproj/bonus.txt, Japanese.lproj/eventmessage.txt, Japanese.lproj/leaderboard.txt, Japanese.lproj/mission.txt, Japanese.lproj/news.txt, Japanese.lproj/talk.txt
+last 10: English.lproj/news.txt, English.lproj/talk.txt, English.lproj/text.txt, Japanese.lproj/achievement.txt, Japanese.lproj/bonus.txt, Japanese.lproj/eventmessage.txt, Japanese.lproj/leaderboard.txt, Japanese.lproj/mission.txt, Japanese.lproj/news.txt, Japanese.lproj/talk.txt
+after-dir hex: 00 00 00 00 00 00 00 83 00 00 04 50 00 00 38 7e 00 00 39 59 00 00 3a 20 00 00 3d 1e 00 00 3e b6 00 00 40 bd 00 00 4d f5 00 02 8c 0b 00 02 8f d8 00 02 c5 69 00 02 c6 91 00 02 c9 8f 00 02 cb a8 00 02 ce 56 00 00 00 7f 00 00 03 c9 00 00 34 2a 00 00 00 d7 00 00 00 c3 00 00 02 fa 00 00 01 94

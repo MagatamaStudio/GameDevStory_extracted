@@ -1,0 +1,2436 @@
+@title,Türkçe
+@language,tr
+@scale,auto
+@appli,8 - Do not change
+@version,2.02 - Do not change
+@author,kairosoft
+#00000,Günaydın!
+#00001,Hoşça kal!
+#00002,Vay…
+#00003,Selam!
+#00004,Bak!
+#00005,Hmm…
+#00006,Çalış!
+#00007,Haydi gidelim!
+#00008,Bir bakalım.
+#00009,Anladım!
+#00010,Güzel!
+#00011,Elbette!
+#00012,Yetersiz…
+#00013,Merhaba!
+#00014,Hoş geldin!
+#00015,Sıkıldım!
+#00016,Savaş!
+#00017,Hoşça kal!
+#00018,=#00001
+#00019,Bay bay!
+#00020,Görüşürüz!
+#00021,Evet!
+#00022,Ne!
+#00023,Oh…
+#00024,Ben bir muhabirim.
+#00025,Teşekkürler.
+#00026,Heyecan verici!
+#00027,Vay! İnanılmaz!
+#00028,Sıkıcı…
+#00029,Olağanüstü!
+#00030,Harika!
+#00031,Ah…
+#00032,Haydi gidelim.
+#00033,Eğlenceli!
+#00034,Etkileyici!
+#00035,Raporlama tamamlandı.
+#00036,İyi iş.
+#00037,Sonra görüşürüz.
+#00038,Biraz daha.
+#00039,Neredeyse.
+#00040,Aferin.
+#00041,Güzel iş.
+#00042,Güzel.
+#00043,Hadi be!
+#00044,Tekrar oyna!
+#00045,Yardım
+#00046,Şti.
+#00047,Şirket Adı
+#00048,Oyun Adı
+#00049,Platform
+#00050,Yok
+#00051,Satışta oyun yok
+#00052,Güneşli Stüdyolar
+#00053,Satıcı
+#00054,Sekreter
+#00055,Konsolun
+#00056,Lisans Bulucu
+#00057,Sevimlilik
+#00058,Ulaşılabilirlik
+#00059,Basitlik
+#00060,Oyun Dünyası
+#00061,Gerçekçilik
+#00062,Özel Çekicilik
+#00063,Yenilik
+#00064,Süsleme
+#00065,Eğlence
+#00066,Yaratıcılık  
+#00067,Grafikler  
+#00068,Ses
+#00069,Hatalar
+#00070,Program
+#00071,Senaryo
+#00072,Erkek
+#00073,Kadın
+#00074,5-12
+#00075,13-18
+#00076,19-24
+#00077,25-40
+#00078,41+
+#00079,“<0>” tarzı kilidi açıldı.
+#00080,“<0>” türü kilidi açıldı.
+#00081,=#00080
+#00082,Bu nedir…?
+#00083,Müşteri
+#00084,“<0>” kullandın. 
+#00085,<0> <1> yukarı çıktı!
+#00086,<0> <1> aşağı indi…
+#00087,Hatalar <0> arttı…
+#00088,“<0>”
+#00089,<0> artık satışta.
+#00090,<0> artık piyasaya sürüldü.
+#00091,=#00090
+#00092,<0> adet satıldı.
+#00093,Oyun #<0>
+#00094,Devam
+#00095,=#00049
+#00096,Orijinal Oyun
+#00097,"Merhaba, bayanlar ve baylar"
+#00098,=#00050
+#00099,Intendro
+#00100,Senga
+#00101,Sonny
+#00102,Microx
+#00103,Nipon
+#00104,Karoisoft
+#00105,16 bit Çip
+#00106,32 bit Çip
+#00107,64 bit Çip
+#00108,Patates Çip
+#00109,Kartuş
+#00110,CD-ROM
+#00111,DVD-ROM
+#00112,BD-ROM
+#00113,Delikli Kart
+#00114,Konsol
+#00115,Taşınabilir
+#00116,Bu simülasyon oyununda 
+#00117,bir oyun şirketinin
+#00118,başkanını oynayacaksın.
+#00119,Milyon satış yapan bir oyun
+#00120,yapıp Dünya Oyun Ödüllerinde
+#00121,Büyük Ödülü kazanmak
+#00122,için elinden geleni yap.
+#00123,▼Oyun Akışı
+#00124,Önce işe personel almalısın.
+#00125,Para kazanmak için
+#00126,oyun geliştirebilir veya
+#00127,sözleşmeli işler
+#00128,alıp personelini
+#00129,eğitmeye odaklanabilirsin.
+#00130,▼Araştırma Verisi
+#00131,Sol üstteki disket Araştırma
+#00132,Verisini gösterir. Oyun geliştirip
+#00133,hata ayıklayarak daha çok
+#00134,kazan. Böylece personel
+#00135,seviyesini artırabilir ve
+#00136,takviyeleri kullanabilirsin.
+#00137,▼Sözleşmeler
+#00138,Eğer sözleşmeli bir işi 
+#00139,iyi yaparsan para ve 
+#00140,Araştırma Verisi kazanırsın. 
+#00141,Bu şekilde çok para
+#00142,kazanmak zordur ama
+#00143,sermaye gerektirmez.
+#00144,▼Oyun Geliştirme 1
+#00145,Öncelikle bir oyun tarzı
+#00146,ve türü seçmen gerekir.
+#00147,Bu kombinasyon satışlarını
+#00148,çok etkiler. Bir konsol için
+#00149,oyun geliştirmek istersen
+#00150,lisansa ihtiyacın olacaktır.
+#00151,"=MID(#00144,1,-1)&'2'"
+#00152,Daha sonra bir oyun teklifi
+#00153,gerekir. Senaryo yazma
+#00154,deneyimi olan bir çalışandan
+#00155,bunu isteyebilir ya da dış
+#00156,kaynak kullanabilirsin. Seçimin
+#00157,oyun kalitesini etkiler.
+#00158,"=MID(#00144,1,-1)&'3'"
+#00159,Geliştirme esnasında grafik
+#00160,ve ses de eklemen gerekir.
+#00161,Bunu personeline yaptırabilir
+#00162,veya dış kaynak kullanabilirsin.
+#00163,Ama bir kişiyi sık kullanmak
+#00164,yorulmasına neden olur.
+#00165,▼Daha Fazla Tarz Açma
+#00166,Personelinin iş seviyesi
+#00167,yükseldikçe daha çok tarzda
+#00168,oyun geliştirebilirsin.
+#00169,Geliştirme anında yapacağın
+#00170,seçimlerle daha çok tarzın
+#00171,kilidi açılabilir.
+#00172,▼Daha Fazla Tür Açma
+#00173,"Personelin, işlerine bağlı"
+#00174,"olarak, eğitimleri anında yeni"
+#00175,oyun türlerinin kilidini açabilir.
+#00176,Geliştirme anında yapacağın
+#00177,seçimler tür seviyelerinin
+#00178,yükseltmesini sağlayabilir.
+#00179,▼Oyun Yönelimi 1
+#00180,Oyun geliştirirken bir oyun
+#00181,yönelimi seçmen gerekir.
+#00182,Oyunlar aynı tarz ve türde
+#00183,olsa bile yönelimleri
+#00184,nedeniyle satışları
+#00185,farklı olabilir.
+#00186,"=MID(#00179,1,-1)&'2'"
+#00187,Bu aynı zamanda şirketinin
+#00188,itibarını ve fan kitlesini de
+#00189,"etkiler. Eğer oyunun tarzı,"
+#00190,türü ve yönelimi eşleşirse
+#00191,bu tarzın ya da türün
+#00192,seviyesini yükseltebilirsin.
+#00193,▼Oyun Parametreleri 1
+#00194,Geliştirdiğin oyunların
+#00195,hepsinde bir dizi parametre
+#00196,bulunur: Eğlence satışları
+#00197,etkilerken Yaratıcılık hit bir
+#00198,oyun ortaya çıkarabilir. Grafik
+#00199,ve Ses de çok önemlidir.
+#00200,"=MID(#00193,1,-1)&'2'"
+#00201,Hatalar bir oyun geliştiricinin
+#00202,en kötü düşmanıdır. Hatalarla
+#00203,dolu bir oyun yayınlamak
+#00204,büyük sorunlara yol açabilir.
+#00205,Her düzelttiğin hata ile
+#00206,Araştırma Verisi elde edersin.
+#00207,▼Personel Seviyesi Yükseltme
+#00208,Araştırma Verisi kullanarak
+#00209,personel seviyesi yükseltilebilir.
+#00210,Bu onların tüm yeteneklerini
+#00211,artırır ve yeni tarzların
+#00212,kilidini açabilir ama
+#00213,maaşlarını da yükseltir.
+#00214,▼Personel Parametreleri 1
+#00215,■Programlama
+#00216,Bu önemli ve geniş
+#00217,kapsamlı bir parametredir.
+#00218,Geliştirme puanını etkiler
+#00219,ve hem tekliflere hem de
+#00220,oyun sanatına bonus verir.
+#00221,"=MID(#00214,1,-1)&'2'"
+#00222,■Senaryo
+#00223,Araştırma Verisi elde etmeye
+#00224,"yardımcı olur, daha yaratıcı"
+#00225,oyunlar yapmak kolaylaşır.
+#00226,"=MID(#00214,1,-1)&'3'"
+#00227,■Grafik / Ses
+#00228,Bunlar ne kadar geliştirme
+#00229,puanı aldığını etkiler.
+#00230,■Enerji: Çalışma ve eğitim
+#00231,Enerji tüketir. Sıfır enerjili
+#00232,personel evine gider.
+#00233,▼Personel İşleri
+#00234,Her çalışanın Programcı
+#00235,veya Yönetici gibi bir işi
+#00236,vardır. İşler çalışan
+#00237,parametrelerini ve eğitim
+#00238,esnasında açılabilecek
+#00239,tarzları etkiler.
+#00240,▼İşleri Değiştirme
+#00241,Belirli bir nesneyi
+#00242,kullanmak personelin işlerini
+#00243,değiştirmesine imkân verir.
+#00244,"Ayrıca, sadece seviye 5"
+#00245,ve üzeri personel için
+#00246,gelişmiş işler de vardır.
+#00247,▼Personel Maaşları
+#00248,Bir çalışanı işe aldığında bir
+#00249,sözleşme başlangıç ücreti
+#00250,ödersin. Ayrıca Mart ayı
+#00251,sonunda yıllık ücret de vermen
+#00252,gerekir. Seviye yükseldiğinde
+#00253,personel maaşı da artar.
+#00254,▼Şirket Fanları
+#00255,Fanların yaş gruplarına ayrılır
+#00256,ve oyun satışlarını etkiler.
+#00257,Zaman geçtikçe fanların
+#00258,yaşlanır bu nedenle yeni ve
+#00259,genç oyuncular için cazip
+#00260,olmaya çalışman gerekir.
+#00261,▼Reklam
+#00262,Fan kitleni reklam
+#00263,yoluyla artırabilirsin ama
+#00264,bazı türler zamanla daha
+#00265,az etkin olur. İyi oyunlar
+#00266,çıkarmak daha çok fan
+#00267,kazanmak için en iyi yoldur.
+#00268,▼Nesneler
+#00269,Devam eden oyunları
+#00270,iyileştirebilecek bazı nesneler
+#00271,satan bir satıcı seni ara sıra
+#00272,ziyaret edebilir.
+#00273,Bazı nesneler kullanıldıktan
+#00274,sonra kaybolur.
+#00275,▼Kendi Konsolun
+#00276,Eğer şirketin yeterince
+#00277,büyükse ve bir donanım
+#00278,"mühendisi varsa, kendi"
+#00279,konsolunu piyasaya sürebilirsin.
+#00280,Oyun endüstrisinin kralı olmak
+#00281,için fanlarını kullan!
+#00282,▼Hit Bir Oyun Yapmak İçin
+#00283,Tarz ve tür kombinasyonu
+#00284,"çok önemlidir. Ayrıca, kış"
+#00285,tatillerinde satışlarda
+#00286,"artış eğilimi olur, bu nedenle"
+#00287,piyasaya sürme zamanı da
+#00288,başarıyı etkiler.
+#00289,▼Dünya Oyun Ödülleri
+#00290,Yıllık düzenlenen bu
+#00291,törende pek çok ödül
+#00292,verilir. Eğer Büyük Ödülü
+#00293,alırsan endüstrinin temel
+#00294,direklerinden biri oldun
+#00295,demektir.
+#00296,▼Bitiş
+#00297,20 yıl geçtikten sonra oyun
+#00298,"""biter"". Bu andaki toplam"
+#00299,varlıkların yüksek skorun
+#00300,olarak kaydedilir. Ancak
+#00301,bundan sonra da
+#00302,oynamaya devam edebilirsin.
+#00303,▼Diğer Notlar
+#00304,Her oyun tarzında ve türünde
+#00305,ulaştığın en yüksek seviye
+#00306,bir oyundan diğerine taşınır.
+#00307,"Ayrıca, işe alabileceğin bazı"
+#00308,"gizli karakterler de vardır,"
+#00309,gözünü dört açmalısın...
+#00310,<0> Kabini
+#00311,<0> Kişi
+#00312,Y<0> A<1> H<2>
+#00313,Vade: <0> Hf.
+#00314,<0> Hf.
+#00315,Sıra: --
+#00316,Sıra: U/D
+#00317,Sıra: #<0>
+#00318,<0> Birim
+#00319,El Kitabı <0>/29
+#00320,Personel Listesi <0>/2
+#00321,#<0>
+#00322,-- K Birim
+#00323,<0> puan
+#00324,Çıkış: Y<0> A<1> H<2>
+#00325,#--
+#00326,U/D
+#00327,<0>
+#00328,=#00327
+#00329,Y. Satış
+#00330,Y. Kâr
+#00331,=#00069
+#00332,Alt
+#00333,Vade
+#00334,Yeni
+#00335,=#00094
+#00336,Reklam
+#00337,Şöhret
+#00338,1. Yarı
+#00339,2. Yarı
+#00340,Satışlar Bitti
+#00341,İsim
+#00342,Toplam
+#00343,İş
+#00344,Maaş
+#00345,Enerji
+#00346,Glş. Maliyeti
+#00347,=#00049
+#00348,Yönelim
+#00349,TAMAM
+#00350,<0>:
+#00351,=#00350
+#00352,Beceri 
+#00353,Pop
+#00354,Maliyet  
+#00355,<0> ile kombo
+#00356,İlk Deneme
+#00357,Bitir
+#00358,Ad
+#00359,Gönderilen Miktar
+#00360,İşe Alma Yöntemi
+#00361,Reklam
+#00362,Tasarım Konsolu
+#00363,YENİ
+#00364,C
+#00365,B
+#00366,A
+#00367,Adı Değiştir
+#00368,<0> Devamı
+#00369,Ücretsiz
+#00370,Sözleşme Ücreti
+#00371,Kullan
+#00372,=#00349
+#00373,<0> Çalışma Geçmişi
+#00374,Önck
+#00375,Giriş
+#00376,Çıkış
+#00377,Gelir
+#00378,Harcamalar
+#00379,=#00046
+#00380,Birim
+#00381,Lisans
+#00382,Lisanssız
+#00383,Lisanslı
+#00384,Kullan.
+#00385,<0> Defa
+#00386,Paylaş
+#00387,Yayınlandı
+#00388,=#00005
+#00389,Ürün Ayrıntıları  
+#00390,Değer.
+#00391,=#00354
+#00392,Satışlar 
+#00393,=#00392
+#00394,İlk
+#00395,Etkinlik
+#00396,<0> için İş Değiştir
+#00397,Sv. <1> <0> sonrası
+#00398,Bir Sv. <1> <0> oldu
+#00399,Parametre Değişikliği
+#00400,Yeni İş
+#00401,Maaş +%20: <0> → <1>
+#00402,İş Türü
+#00403,Öde
+#00404,<0> Şirket Bilgisi
+#00405,GAMEDEX Kayıtları
+#00406,Değişiklik Yok
+#00407,Nihayet oyun geliştirmeye başlayabiliriz. İyi şanslar!
+#00408,Bu popüler bir kombinasyon olmalı. Bitmesini sabırsızlıkla bekliyorum.
+#00409,Ne harika bir kombinasyon! Personelin bunun üzerinde çalışmak için çok heyecanlı!
+#00410,Bu biraz değişik bir kombinasyon. Eminim bunu becerebilirsin ama...
+#00411,Tarz ve tür hiç birbirlerine uygun<br>değil... Umarım satar...
+#00412,Bu çok tuhaf bir kombinasyon... Ne olacağını ben de merak ediyorum...
+#00413,Geliştir
+#00414,Personel
+#00415,Eylem
+#00416,Bilgi
+#00417,Sistem
+#00418,Web Sitesi
+#00419,Hafta
+#00420,Ay
+#00421,Yıl
+#00422,Pozisyon değişti.
+#00423,Kimi değiştirmek istiyorsun?
+#00424,Nereye gitsin?
+#00425,<0> birim
+#00426,Kayıt yok
+#00427,Zavallı...
+#00428,Pfff...
+#00429,...
+#00430,Öldür! Onu ateşle öldür!
+#00431,Aman... Tanrım...
+#00432,Elimde olsa sıfır verirdim.
+#00433,Nutkumuz tutuldu...
+#00434,Geri ödeme alabilir miyim?
+#00435,Of...
+#00436,Doğrudan çöpe gitti.
+#00437,Ah...
+#00438,Bu da nesi?!
+#00439,Fikir fena değil ama...
+#00440,Daha çok pratik yapmalılar.
+#00441,Bir sonraki sefer iyi şanslar.
+#00442,Bunu bize neden yapıyorlar?
+#00443,Fena değil. Ama güzel de değil.
+#00444,"Bunu oynamam için para verdiler, yani..."
+#00445,Hala üzerinde çalışılması gerek.
+#00446,Tekrar dene.
+#00447,Bunda ümit var!
+#00448,Kombinasyonu tekrar düşün.
+#00449,Üzerinde çok çalışmışlar.
+#00450,=#00036
+#00451,Teknik olarak çalışılması gerek.
+#00452,Bu tür oyunları severim.
+#00453,Bu ilginç bir fikir!
+#00454,Biraz hayal kırıklığına uğradım...
+#00455,Yaklaşmışsın. Daha iyisini dene.
+#00456,İyi fikir. Beğendim.
+#00457,Genel olarak iyi.
+#00458,Bazı kişiler bunu beğenebilir.
+#00459,Başlık ekranı fena değildi...
+#00460,Devamını heyecanla bekliyorum.
+#00461,Güzel ama çekiciliği sınırlı.
+#00462,Çok kısa.
+#00463,Bu çok güzel!
+#00464,Sadece biraz daha çalışılması gerek.
+#00465,Sert oyuncular için.
+#00466,Biraz süslenmesi gerek.
+#00467,"Oynaması kolay, ama…"
+#00468,Fena değil. Ama harika da değil.
+#00469,Çoğu oyuncuya uygun değil.
+#00470,Eğlenceli göründü.
+#00471,Gerçekten müptela oldum.
+#00472,Çok kaba.
+#00473,Harika yapılmış.
+#00474,Hem çok yakın hem çok uzak…
+#00475,İyi iş çıkarmışlar.
+#00476,Biraz kaba ama yaratıcı.
+#00477,Güzel. Sırada ne var?
+#00478,Çok mesafe kat etmişler.
+#00479,Eğlenceli bir kombinasyon.
+#00480,İçerik güzeldi.
+#00481,Onunla çok eğlendim.
+#00482,Biraz kaba ama güzel.
+#00483,Ona “satın al” oyu veriyorum.
+#00484,Yılın en iyi oyunu.
+#00485,Haftalık seçimim.
+#00486,Güzel. Daha iyi olabilirdi.
+#00487,Bir değişiklik istiyor.
+#00488,Bunu günlerce oynayabilirim.
+#00489,Gerçekten kişilik sahibi.
+#00490,Kesin bir hit!
+#00491,Bununla çok eğlendim!
+#00492,Anında bir klasik oldu!
+#00493,Harika bir iş yapmışlar.
+#00494,Bunu her gün oynuyorum!
+#00495,Herkes onu sevdi!
+#00496,Nadir bir şaheser!!
+#00497,Ağlamak üzereyim!
+#00498,Daha fazla oynamak için sabırsızlanıyorum!
+#00499,Mükemmel!
+#00500,Bu… çok güzel…!
+#00501,İnanılmaz! Etkilendim!
+#00502,Bu tarihe geçecek!
+#00503,Bir şaheser!
+#00504,Asrın oyunu!
+#00505,Kendime 3 kopya aldım.
+#00506,İnanılmaz genişlikte bir oyun!
+#00507,Her yönüyle mükemmel.
+#00508,"Etrafa soracağım, bakalım ne |bulacağım!/Gelecek vaat eden adaylar bulursam sana haber veririm."
+#00509,"Bir oyun dergisine ilan verdim./Yakında birkaç kişi başvurur, sadece biraz beklemelisin."
+#00510,Bir iş sitesine ilan verdim./Yakında sonuçları alırız.
+#00511,Meslek okullarından bazılarına haber yolladım./Bir sonuç alınca sana haber veririm.
+#00512,Apogee Otelinde lüks bir balo salonu kiraladım./Şirketimizin ve oyunlarımızın ayrıntılı tanıtımını yapacağız./Sonrasında sana seçilen adayları tanıtacağım.
+#00513,Bir yetenek avcısıyla buluşmak için Hollywood’a giden bir uçağa biniyorum./Eminim gelecek vaat eden pek çok aday bulabiliriz.
+#00514,Başka bir teklif mi? Bunu en iyi şekilde yapabileceğimden emin değilim…
+#00515,Grafik yine mi bende? Bunu en iyi şekilde yapabileceğimden emin değilim…
+#00516,Yine mi ses? Bunu en iyi şekilde yapabileceğimden emin değilim…
+#00517,Korkarım hiç deneyimi olmayan bir şirkete konsolumuz için lisans veremeyiz./Neden PC oyunları yaparak işe başlamıyorsunuz?
+#00518,Bu çok düşük…|Bir sonraki sefer daha yüksek bir skor yapmayı deneyelim.
+#00519,Bunlar harika skorlar değil…|Belki oyuncular umursamaz. Satar umarım.
+#00520,Bu skorlar çok düşük…|Ama herkes eleştirmenleri dinler. Bakalım satacak mı!
+#00521,Görünüşe göre üzerinde biraz daha çalışmak gerek.|Ama yapacağımız tanıtım sayesinde satışlar iyi olabilir!
+#00522,Bunlar oldukça iyi skorlar!|Bunun satışlarının nasıl olacağını merakla bekliyorum!
+#00523,Bunlar harika skorlar!|Belki de bir sonraki oyunumuz Efsaneler Listesine girer!
+#00524,Neredeyse Efsaneler Listesine girdik!|Böyle skorlar satışlarımızı artıracaktır!
+#00525,Efsaneler Listesine giremedi…|Tahminimce bu serinin sonu olacak…
+#00526,Mevcut oyunun alfa sürümü artık bitti. Grafikler konusunda gerçekten çalışmaya başlama zamanı geldi./Karakter tasarımı işini kime vermeliyiz?
+#00527,Mevcut oyunun beta sürümü artık bitti. Artık ses konusunda çalışmaya başlamalıyız.
+#00528,/Personelinden bir tasarımcı seçebilir ya da harici bir uzmana işi havale edebilirsin.
+#00529,/Personelinden bir mühendis seçebilir ya da harici bir uzmana işi havale edebilirsin.
+#00530,"Merhaba!/Ben <0> içindeki sekreterinim./Uzman ya da yeni başlayan olman fark etmez, seninle çalışmayı hevesle bekliyorum./En iyi satanlar arasına girecek bir oyun yapman için sana elimden gelen yardımı yapacağım.|Belki Dünya Oyun Ödüllerinde Büyük Ödülü bile kazanabiliriz!/Eğer sorun olursa, oyun menüsünde “Sistem” üzerinde dokun ve “Kılavuz” ögesini seç./Öncelikle işe personel almalısın.|Menüyü aç ve “Personel” > “İşe Al” ögelerini seç."
+#00531,"Mali yıl sona erdi. Normalde personel maaşlarını bu sırada ödemen gerekir./Ancak, oyun endüstrisini teşvik etmek için bu yıl maaş ödemelerini devlet yapacak!/Gelecek yıl ödemeye başlayacaksın, bu nedenle kullanabileceğin yeterli miktarda paraya sahip olmalısın."
+#00532,Mali yıl neredeyse bitmek üzere./Mart sonunda personel maaşlarını ödemen gerekir./Kullanabileceğin yeterli miktarda paraya sahip olduğundan emin ol.
+#00533,"Bir personelin seviye atladı./Bir çalışanın seviyesini yükselttiğinde parametreleri artar ve yeni oyun tarzlarını açabilirsin./Ama maaşı da artar, bu nedenle onlara ödeme yapacak kadar paran olduğundan emin olmalısın!"
+#00534,"Bu ekranda geliştirdiğin oyunun yönelimini ayarlayabilirsin./Seçtiğin yönelime göre tarz veya tür seviyesi artabilir./Ayrıca, zaman içinde yapacağın seçimler yeni fanları sana çekebilir."
+#00535,İlk oyununa başladığın için tebrikler!/Oyun teklifimizi kime yazdıralım?/Personelden bir senaryo yazarı kullanabilir veya dışarıdan bir uzman kiralayabilirsin.
+#00536,"/Şimdi hata ayıklama sürecine başlıyorsun./Her düzelttiğin hatada Araştırma Verisi elde edersin ve bunları personel seviyesini artırmak için kullanabilirsin./Ayrıca, oyun bilgisi ekranında oyunu tüm hataları ayıklamadan sevk etme seçeneği de bulunur."
+#00537,/Ciddi sayıda genç fanın var. Eğer bu avantajdan yararlanırsan tüm fan kitleni genişletebilirsin.
+#00538,Fan kitlen yaşlanıyor. Her yaş grubu yukarı doğru gidiyor ve en altta bir genç oyuncu grubu oluşuyor.
+#00539,Gösteriye katılma
+#00540,Kimseyi işe alma
+#00541,Kostüm kullan
+#00542,Stant mankeni kirala
+#00543,Misafir yıldız kirala
+#00544,En İyi Tasarım
+#00545,En İyi Müzik
+#00546,En Kötü Oyun
+#00547,İkinci
+#00548,Büyük Ödül
+#00549,Hiçbir şey.
+#00550,Fena değil.
+#00551,İnanılmaz!
+#00552,=#00005
+#00553,İyi değil.
+#00554,Yaratıcı.
+#00555,Anlıyorum… Senin adını oraya taşımak için bunun iyi bir fırsat olduğunu düşünmüştüm ama…/Umarım gelecek yıl katılabiliriz!
+#00556,Anlaşıldı.|Gidip standımızı hazırlayacağım.
+#00557,Umarım çok insan gelir!
+#00558,/Bazı mükemmel kostümler sipariş ettim. Ebeveynleriyle birlikte çok sayıda çocuğu çekeceğiz!
+#00559,/Standımızda bazı güzel mankenler olması için gereken ayarlamaları yaptım!|Haberlere bile çıkabiliriz!
+#00560,/Ana yetenek ajansıyla konuştum. Bu defa… 
+#00561,Merhaba. Ben Nesneler ve Şeyler temsilcisiyim./Sattığımız nesneler çok kullanışlıdır ve fiyatları da buna göredir./Takviye nesnelerini kullanmak için Araştırma Verisi gerekir ama dilediğin kadar kullanılabilir.
+#00562,Bir Gamedex temsilcisi bizim de gösteride bir stant isteyip istemediğimizi sordu!/Tüm oyun şirketleri oyunlarını sergilemek için Gamedex’i bir fırsat olarak görür./Bence satışlarımızı artırmak için bu büyük bir fırsat!
+#00563,Neredeyse Gamedex zamanı geldi./Adımızı orada göstermek her zaman iyi bir fırsattır.|Bu yıl katılacak mıyız?
+#00564,"Hayır, olamaz.|Elektrik kesintisi oldu! Mevcut oyunumuz puan kaybetti…"
+#00565,"Hayır, olamaz.|Elektrik kesintisi oldu!/Ama geliştirilen bir oyunun olmadığı için herhangi bir etkisi olmadı."
+#00566,"Sermayemiz biraz azaldı…/Görünüşe göre 1500 G’lik acil durum fonumuza gireceğiz./Eğer bir oyun geliştirirken paran biterse projeyi iptal etmek zorunda bile kalabilirsin./Bu sahip olduğumuz tüm paradır, bu nedenle paran azalırsa bir iş almak için “Geliştir” > “Sözleşme” ögelerini seç."
+#00567,Merhaba!/Ben gezgin bir satıcıyım.|Bugün ilgilendiğin bir nesne var mı acaba?
+#00568,"/Artık piyasada olmayan konsollar için oyun geliştiremezsin, dikkat et."
+#00569,Ama-ama bu işe ihtiyacım var…
+#00570,Demek artık bana ihtiyacın yok…
+#00571,Anlıyorum… Fakat…
+#00572,Lütfen bunu tekrar düşün…
+#00573,B-bir dakika bekle…
+#00574,Hala yapacak işlerim var!
+#00575,1 numara!/Bunun ne kadar iyi satacağını görmek için sabırsızlanıyorum!
+#00576,"2 numara!/Bunu ilk sıraya çıkaramamamız çok kötü, ama ne kadar iyi satacağını görmek için sabırsızlanıyorum!"
+#00577,3 numara!/Biraz daha satarsa 1 numara olacağız. Ne kadar iyi satacağını görmek için sabırsızlanıyorum!
+#00578,<0> numara! İlk 10’a girdik! Bu dikkatleri üzerimize çeker ve satışımızı artırır.
+#00579,<0> numara./İlk 10’a giremedik ama yine de iyi satabilir.
+#00580,<0> numara./Adımızı duyurmak için biraz reklam yapmayı dene. Belki sonraki sefer daha iyi olur.
+#00581,<0> numara./Fena değil ama daha iyisini yapabiliriz. En azından hala listelerdeyiz.
+#00582,<0> numara./En azından listelere girdik. Umarım sonraki oyunumuz daha iyisini yapar.
+#00583,Bu kez listelere giremedik.|Ama pes etmemeliyiz. Sonraki sefer daha sıkı çalışalım!
+#00584,"Piyasa araştırması şirketimize göre,"
+#00585,aynı tarz ve türde çok fazla oyun piyasaya sürüyoruz./Fan kitlemiz gerçekten daralıyor…
+#00586,aynı tarzda çok fazla oyun piyasaya sürüyoruz./Fan kitlemiz biraz daralıyor…
+#00587,aynı türde çok fazla oyun piyasaya sürüyoruz./Fan kitlemiz gerçekten daralıyor…
+#00588,Hala başvuru bekliyoruz.|Sonuçları aldığımızda seni bilgilendireceğim.
+#00589,Zaten devam eden bir projen var.
+#00590,Şu anda uygun iş yok.
+#00591,Devamını yapabileceğin Efsaneler Listesine girmiş bir oyunun yok.
+#00592,Hangi oyunun devamını yapmak istiyorsun?
+#00593,Lisans görüşmeleri başarısız oldu… Biraz daha deneyim kazan ve sonra yeniden dene.
+#00594,Tüh! Yapmak zorunda olduğum bir başka satış görüşmesi var./Hoşça kal!|İş için teşekkürler!
+#00595,Ancak fan kitlemiz değişmedi…/Görünüşe göre bu tür reklamlar artık fan kitlemizi genişletmiyor./Fanlarımızın sayısını artırmak için başka bir yöntem kullanman gerek!
+#00596,Oyunumuz Efsaneler Listesine girdi!|Bu kesinlikle satışlarımızı artırır.
+#00597,Efsaneler Listesine girdiğin için tebrikler. Bunun satışa çıkması için sabırsızlanıyorum.|Gelecekte bunun devam oyununu da yapabilirsin.
+#00598,Üzgünüm… tükendim. Dinlenmeme izin vermelisin…
+#00599,Önceki günün <0> sonuçları burada…/
+#00600,0 başvuru var.|Başka bir yöntem denemeliyiz.
+#00601,Vay!| <0> başvurumuz var! Kimi almalıyız?
+#00602,/Geçmiş kayıtları kaydırma çubuğunu aşağı çekerek görebilirsin.
+#00603,Normal  Hızlı
+#00604,Hız
+#00605,Müzik
+#00606,SFX
+#00607,Oyunun hızını
+#00608,değiştir.
+#00609,Oyunun sesini
+#00610,ayarla.
+#00611,Yeni Oyun
+#00612,Devam Et
+#00613,Yüksek Skorlar
+#00614,<0> Yayın Duyurusu
+#00615,Dünya Oyun Ödülleri #<0>
+#00616,Gamedex #<0>
+#00617,|Arkadaşımdan yeni bir <0> ödünç aldım ve denedim.
+#00618,|Bir dergide <0> hakkında bir şeyler okuduğumdan beri bir tane almak için bekliyorum.
+#00619,|Bugün bir <0> almak için sıraya girdim!
+#00620,/Artık ilkokul öğrencilerinden oluşan bir nesil var. 
+#00621,Ama görünüşe göre oyunlarımız onlar arasında pek popüler değil. Bunu düzeltmemiz gerek!
+#00622,Görünüşe göre oyunlarımız onlar arasında biraz popüler. Bu cesaret verici.
+#00623,Duyduğuma göre oyunlarımızı seviyorlar ve sınıfta bile oynuyorlar!
+#00624,"Onlar arasında pek çok fanımız var! Haydi, çaba gösterip daha fazlasını elde edelim!"
+#00625,Oyunlarımız onlar arasında aşırı popüler. Devam edelim!
+#00626,Yeni Intendro IES’in piyasaya çıkmasıyla artık piyasada 4 konsol var.|Yakın zamanda gerçekleştirilen çalışmalar video oyunlarının en çok çocuklar tarafından talep edildiğini gösterdi ve pek çok firma piyasaya girmeye çalışıyor.|Oyun piyasası çok daha kalabalık olacak gibi.
+#00627,"Çok fazla Araştırma Verisi biriktirdin, değil mi?/Sol üstteki disket ikonunun yanındaki sayı Araştırma Verini gösterir./Personel seviyesini yükseltmek veya geliştirdiğin oyunu iyileştirmek için onu kullan."
+#00628,Damdan düşer gibi yazdığım için kusura bakma ama ben büyük bir <0> fanıyım.
+#00629,Merhaba! Ben çok büyük bir <0> fanıyım.
+#00630,Merhaba. Ben uzun süredir bir <0> fanıyım.
+#00631,Selam! Ben her zaman <0> oyunları oynarım!
+#00632,Merhaba! Ben büyük bir <0> fanıyım.
+#00633,İlköğretim öğrencisi
+#00634,Lise öğrencisi
+#00635,Üniversite öğrencisi
+#00636,Bir yetişkin mektubu
+#00637,Yaşlı vatandaş
+#00638,Takviyelerin Sırrı
+#00639,"Oyun ekibimizin yaptığı kapsamlı araştırmalar neticesinde, “Takviye” olarak bilinen nesnelerin sırrını çözdük.|Öncelikle, görünüşe göre Takviyeler yaptığın her satın alma ile daha da pahalı hale gelirler.|Ek olarak, bir Takviye kullanmak için gerekli olan Araştırma Verisi miktarı şirketinin topladığı toplam miktara göre belirlenir.|En başarılı şirketlerin Takviye kullanmada da en başarılı olanlar olduğu söyleniyor, yani eğer hala denemediysen sana bunu yapmanı öneririz."
+#00640,Artık elinin altında çok para var!/Ama yine de fonlarını kullanırken dikkatli olmalısın./Fan kitleni genişletmek ve şirketin geleceğini garanti altına almak için reklam yatırımı yapmayı değerlendir.
+#00641,Görünüşe bakılırsa satın aldığın radyo reklamları popüler olmuş. Fan kitlemiz her grupta biraz arttı!
+#00642,"Artık <0> oyun piyasaya çıkardın./Sonraki oyunu piyasaya sürdüğünde en eskisinden başlayarak geçmiş oyun verilerin silinmeye başlar./Eğer bu şekilde Efsaneler Listesindeki bir oyun silinirse, buna devam oyunu yapamazsın./Ama endişelenme – en yüksek satış rakamları ve toplam satışlar gibi kayıtlar silinmez!"
+#00643,Fanlar şimdiden sıraya giriyor!/Bir sonraki oyununun <0>|haberini almışlar ve şimdiden sıraya giriyorlar!
+#00644,<1> (konsol #<0>) şimdi|sevk edilmeye başlıyor!
+#00645,“<0>” kullandın.
+#00646,Mevcut işi: <0>.
+#00647,Yeni bir ofise taşındın.
+#00648,Artık şirketin daha büyük ve|daha fazla kişiyi işe alabilirsin.
+#00649,Yeni bir ofise taşınmak için|<0> harcansın mı?
+#00650,<0> bir ödül kazandı!
+#00651,Ortaokul ve lise seviyesi|fanlarımızın sayısında|ani bir artış oldu!
+#00652,Yetişkin|fanlarımızın sayısında|ani bir artış oldu!
+#00653,İlk sevkiyatın <0> birim<br>olması planlanıyor!
+#00654,Herkes takipte kalsın!
+#00655,Çok sayıda eğlenceli oyun çıkaracağız!
+#00656,Bugün yeni konsolumuzu<br>duyurmak istiyoruz…
+#00657,<0>!
+#00658,/Oyunun bu Ücretsiz sürümü 4. Yılın Mart ayına kadar oynanabilir. Beğendiğini umarız!
+#00659,Oyunun tam sürümünde bir Yüksek Skor işlevi bulunur!
+#00660,Aferin. Oyunun Ücretsiz sürümünü tamamen oynadın./Tam sürümde dilediğin kadar oynayabilirsin./Sonraki ekranda oyunun tam sürümü için siteye erişebilirsin./Umarız seni yakında tekrar görürüz.
+#00661,Tam Sürüm
+#00662,Hafif Sürüm
+#00663,Belirli hedef kitleye yönelik|oyunlarımız çok popüler oldu./Yani sert oyuncular arasındaki fan kitlemiz genişliyor.
+#00664,Sevimliliği ve estetik özellikleri|ön plana çıkaran oyunlarımız çok popüler oldu./Yani liseli kızlar arasındaki fan kitlemiz genişliyor.
+#00665,Al ve oyna tasarımına|sahip oyunlarımız çok popüler oldu./Yani günlük oyuncular arasındaki fan kitlemiz genişliyor.
+#00666,"Derin, sürükleyici oyun dünyalarına|ve karmaşık hikâyelere sahip oyunlarımız çok popüler oldu./Yani çizgi roman hayranları arasındaki fan kitlemiz genişliyor."
+#00667,Üzerinde çok çalışılmış oyunlarımız çok popüler oldu./Yani oyun endüstrisindeki insanlar arasındaki fan kitlemiz genişliyor.
+#00668,Hafif
+#00669,Eğitim
+#00670,Seviye +
+#00671,İşe Al
+#00672,Kov
+#00673,Kaydet
+#00674,Seçenekler
+#00675,Kılavuz
+#00676,Y. Skorlar
+#00677,Oyundan Çık
+#00678,Oto. Kayıt Verisi Yükle
+#00679,Kayıtlı Oyun Verisi Yükle
+#00680,Kayıtlı Oyun Verisi Seç
+#00681,=#00611
+#00682,=#00094
+#00683,=#00114
+#00684,Ürünler
+#00685,Personel Listesi
+#00686,Araştırma
+#00687,Ödüller
+#00688,Nesne Kullan
+#00689,Pozisyon Değiştir
+#00690,Boş
+#00691,Kullanılan Veri  
+#00692,=#00354
+#00693,Eldeki
+#00694,Stok:
+#00695,Satın Al
+#00696,=#00348
+#00697,Kabul Et
+#00698,<0> Kullanılıyor
+#00699,=#00354
+#00700,=#00357
+#00701,<0> defa
+#00702,Başarı
+#00703,Başarısız…
+#00704,Başarı!
+#00705,Deneniyor…
+#00706,Bitti!
+#00707,--K
+#00708,Önceki
+#00709,Eğitim Yöntemi 
+#00710,Eğitim
+#00711,Eğitim: <0>
+#00712,Yıl <0>
+#00713,Geçmişte ödül <0> kazandın.
+#00714,Mevcut oyunun yönelimi
+#00715,<0> Bitti
+#00716,=#00697
+#00717,Konsol Geliştirme
+#00718,Konsol Bitti
+#00719,Bu veri zaten
+#00720,kaydedilmiş.
+#00721,Lütfen önce
+#00722,sıralamada kaydol.
+#00723,İletişimi etkinleştir ve
+#00724,bağlantını kontrol et.
+#00725,Mevcut yüklenebilir
+#00726,veri yok.
+#00727,Şirketin için bir
+#00728,fan mektubu geldi.
+#00729,Son çalışanını
+#00730,kovamazsın.
+#00731,Oyun Adamı dergisinin
+#00732,son sayısı geldi.
+#00733,Oyun kaydediliyor.
+#00734,Oyun kaydedildi.
+#00735,Yeterli paran yok.
+#00736,İşe alabileceğin kimse yok.
+#00737,Daha fazla kişiyi işe alamazsın.
+#00738,Geliştirme başladı.
+#00739,Bitti.
+#00740,Hata yok.
+#00741,0 oyunla kaydolamazsın.
+#00742,0G ile kaydolamazsın.
+#00743,Şimdi bir konsol geliştiriliyor.
+#00744,Bir fan mektubu aldın.
+#00745,Yüksek Skor
+#00746,Ürün Seç
+#00747,=#00049
+#00748,Tarz Seç 
+#00749,Tür Seç 
+#00750,Proje Listesi 
+#00751,Geçmiş Ürünler 
+#00752,Nasıl aramak istersin?
+#00753,Reklam Yöntemi 
+#00754,Konsol CPU
+#00755,Konsol Medyası
+#00756,Konsol Türü
+#00757,CPU
+#00758,Medya
+#00759,Tür
+#00760,Ad Değiştir
+#00761,Oyun Konsolu #<0>
+#00762,Oyun
+#00763,Sözleşme
+#00764,Ekipman
+#00765,Nesneyle İlgili
+#00766,=#00361
+#00767,Personel Maliyeti
+#00768,Diğer
+#00769,=#00392
+#00770,20 Yılın Sermayesi
+#00771,Bu ödül olağanüstü
+#00772,grafikleri olan oyunlara verilir.
+#00773,=#00771
+#00774,müzikleri olan oyunlara verilir.
+#00775,Bu ödül
+#00776,çok sıkıcı oyunlara verilir.
+#00777,Bu ödül yılın en olağanüstü
+#00778,oyunlarından birine verilir.
+#00779,Bu ödül yılın en iyi
+#00780,oyununa verilir.
+#00781,Aklıma birden bir <0> oyunu için harika bir fikir geldi! Gerçekten de bunda iyi bir iş çıkaracağımı düşünüyorum!
+#00782,Bir <0> oyunu için mükemmel olacağını düşündüğüm bazı eskizler yapıyordum! Gerçekten de bunda iyi bir iş çıkaracağımı düşünüyorum!
+#00783,Bir <0> oyunu için mükemmel olacağını düşündüğüm bazı müzikler yapıyordum! Gerçekten de bunda iyi bir iş çıkaracağımı düşünüyorum!
+#00784,Video oyunlarını seven bir Orta Doğu kralı geliyor!/<0> için dünya çapında ilgi toplayabilir!
+#00785,Robot Kairobot geliyor!/<0> için galaksi çapında ilgi toplayabilir!
+#00786,<0> için ilgi toplayabilir!
+#00787,Video oyunlarını seven meşhur bir yıldız geliyor!/<0> için ülke çapında ilgi toplayabilir!
+#00788,Dünya Oyun Ödülleri zamanı!/Bu yıl çıkan oyunlara bir dizi ödül verecekler.
+#00789,/Ne yazık ki değerlendirmeye alınacak bir oyunumuz yok. Belki gelecek yıl olur.
+#00790,"/<0> firmasının değerlendirmeye girecek <1> oyunu var!|Umarım biz kazanırız!/Haydi, ödül törenine gidelim."
+#00791,Bu ilginç bir konsola benziyor!/Bir lisans almak için elimizden geleni yapmalıyız!
+#00792,Tebrikler!|Artık <0> için oyun geliştirebilirsin!
+#00793,Personelinin morali aniden bozuldu…
+#00794,Fonlardan personel ödemesi alındı.
+#00795,Geliştirilen oyun iptal edildi.
+#00796,Tamamlanmamış bir oyunu sevk edemezsin.
+#00797,Henüz piyasaya bir şey sürmedin.
+#00798,Hiç nesnen yok.
+#00799,Makale nedeniyle tüm ülkedeki <0>|fan kitlesi biraz daralmış gibi görünüyor…
+#00800,Makale sayesinde tüm ülkedeki <0>|fan kitlesi arttı!
+#00801,Yaptığın iş için teşekkürler!
+#00802,Artık yeni bir ofise taşınma ve şirketini büyütme zamanı geldi.
+#00803,Glşt. Bölüm 1
+#00804,"=MID(#00803,1,-1)&'2'"
+#00805,=#00611
+#00806,=#00094
+#00807,Proje Yok
+#00808,Yeni ziyaretçi rekoru!
+#00809,|Bunun kolay bir iş olmadığından eminim ama elinden geleni yap. Hoşça kal.
+#00810,"|Şirketini tüm arkadaşlarıma önerdim, lütfen sonraki oyunlarda sıkı çalış."
+#00811, Oyunda çok <0> olmasına bayıldım!
+#00812,|Genelde <0> oyunlarını severim ve bunun bir <1> oyunu olmasını çok sevdim.
+#00813,|Bir <0> oyununu <0> oyunuyla birleştirmek işe yaramayabilirdi ama çok bağımlılık yapıcı oldu.
+#00814,|Ben <0> gibi oyunları seviyorum ve bir sonraki oyununu heyecanla bekliyorum!
+#00815,|Sanırım sorun yeterince <0> olmaması.
+#00816,Arkadaşlarım çok beğenmedi…
+#00817,|Gerçekten de yeni bir <0> oyunu arıyordum ama çok da eğlenceli değildi… 
+#00818,|Bu oyun çok eğlenceli olmayabilir ama eminim farklı bir kombinasyon kullanırsan bir sonraki daha iyi olacaktır.
+#00819,|Oyunu beğendim ama farklı bir kombinasyon kullanırsan bir sonraki daha iyi olacaktır.
+#00820,"|Arkadaşlarımdan hiçbiri oyunla ne yapacağını bilemedi, umarım sonraki sefere daha iyi bir kombinasyon seçersin. Senin için tezahürat edeceğim!"
+#00821,|Büyük hayal kırıklığına uğradım çünkü diğer oyunlarını beğenmiştim. Artık fanın olmayı düşünmüyorum… Hoşça kal.
+#00822,|Tahminimce pek çok insan bir <0> oyunuyla <0> oyunun kombinasyonundan hoşlanmaz ama bazıları beğenebilir. Umarım gelecekte yapacağın oyunlar beni şaşırtır – iyi yönde yani!
+#00823,|Bence bir <0> oyunuyla <0> oyunun kombinasyonu işe yaramaz…
+#00824,Çalışan Seç 
+#00825,Çalışanı Kov 
+#00826,Yeni Çalışan İşe Al 
+#00827,Kimi kullanacaksın? 
+#00828,Oyun Teklifi 
+#00829,Grafikler 
+#00830,Müzik 
+#00831,Çalışan Bilgisi 
+#00832,Kalan Adam Saat
+#00833,=#00313
+#00834, Yeni Oyun
+#00835,İptal Et
+#00836,Sevk Et
+#00837,Mesaj
+#00838,Diyalog Penceresi
+#00839,=#00611
+#00840,/Bunda <0> yüksek ama geri kalan her şey düşük…
+#00841,/Bu oyunda <0> iyi gibi. Mükemmel.
+#00842,/Böyle güzel <0> sahibi bir oyun gelecek vaat etmeli.
+#00843,/Böyle güzel <0> sahibi bir oyun Efsaneler Listesine girmeli!
+#00844,/Ve böyle güzel bir kombinasyon satışları artırmalı!
+#00845,/Ama bu kombinasyon satışları etkileyecek kadar kötü…
+#00846,/İnsanların böyle tuhaf bir kombinasyonu kabul edeceklerinden emin değilim…
+#00847,Mali yılın sonu geldi.|Personelinin maaşlarını ödemek|için fonlarından <0> kesildi.
+#00848,Donanım Geliştirme
+#00849,Görünüşe göre <0> kendi konsolunu tasarlamaya başladı.|En son bir donanım mühendisini işe almalarıyla endüstrideki dedikodular başladı ve bunlar doğru gibi görünüyor.|Elbette tasarımdan sonra nasıl satacağını belirleyecek olan şirketin fan sayısı ve çalışanların yetenekleri olacaktır.|Bu yeni girişimle önceki başarılarını tekrarlayıp tekrarlamayacaklarını hep birlikte göreceğiz.
+#00850,Anonim
+#00851,Eskiden büyük bir <0> fanıydım. Bu zamana kadar böyleydi…|Piyasaya çıkacak oyununuzu almak için bir çadırda bekliyordum!|Ama son dakikada bunu iptal ettiniz!|Ben artık eski bir fanım! Sonsuza kadar hoşça kalın!
+#00852,=#00349
+#00853,Evet
+#00854,Hayır
+#00855,Konsol Bilgisi 
+#00856,Geliştirilmiş Konsol 
+#00857,Araştırma 
+#00858,Popülerlik
+#00859,Oyunlar
+#00860,Efsaneler List.
+#00861,Fanlar
+#00862,Tarz
+#00863,=#00759
+#00864,En Yüksek Satış
+#00865,Mevcut Kâr
+#00866,Yüksek Skor 
+#00867, Takviye girişimi
+#00868,Sözleşme: Ayrıntılar 
+#00869,Nesne Listesi 
+#00870,Teşekkürler! Elimden geleni yapacağım!
+#00871,<0> için çalışmak |hayalimdi! Buna pişman olmayacaksın!
+#00872,Evet! Deneyimsiz olabilirim ama elimden geleni yapacağım.
+#00873,Teşekkürler. Bana güvenebilirsin.
+#00874,Bir <0> üyesi olduğum için çok mutluyum.
+#00875,Anlaşıldı.|Bir kez ısındığımda eminim harika bir <0> oyunu yapabilirim.
+#00876,Bir <0> oyunu mu? Deneyeceğim ve daha önce hiç yapılmamış bir şey yapacağım!
+#00877,Anlaşıldı.| <0> oyunları benim uzmanlık alanım. Bana bırak bu işi.
+#00878,"Anlıyorum.|Bir <0> oyunu mu?|Tamam, ilginç bir şeyler bulacağım!"
+#00879,Bu benim büyük fırsatım! Harika <1> grafikleri yapacağım! Bu oyunun <0> için büyük bir fırsat olacağından eminim!
+#00880,Bir <0> oyunu mu? Kulağa ilginç geliyor! Etkileyici grafikler çıkarmak için elimden geleni yapacağım.
+#00881,"Demek bu bir <0> oyunu, öyle mi? Satacağını garanti edemem ama iş iştir."
+#00882,Seninle çalışmak bir onur. Bir <0> oyunu için mükemmel bazı tasarımlar çıkaracağıma eminim.
+#00883,Nihayet sıra bana geldi!|Bir <0> oyunu için mükemmel olacak müzikler çıkaracağım.
+#00884,Anlıyorum. Bir <0> oyununa yakışacak müzikler besteleyeceğim.
+#00885,Daha fazla açık pozisyonun yok.|Eğer işe <0> almak istiyorsan başka birini kovman gerekir…/Kimi kovacaksın?
+#00886,Kimin Takviye kullanacağını seç.
+#00887,Kimin iş değiştireceğini seç.
+#00888,Zaten azami seviyede.
+#00889,Sv. artırmak için <0> Araştırma Verisi kullan.
+#00890,Lütfen birini seçmek için TAMAM’a bas.
+#00891,Sözleşmeli işler iptal edilemez.
+#00892,Oyun tamamlandı.
+#00893,<0> devam oyunu tamamlandı
+#00894,Anlıyorum… Bu çok kötü. Artık yarın iş aramam gerekecek./Hoşça kal.
+#00895,Ama senin için en sıkı şekilde çalıştım…!/Bir sonraki işimde hit bir oyun yapacağım. Göreceksin!
+#00896,Zaten ben de ayrılmayı düşünüyordum. Görüşürüz.
+#00897,Her şey için teşekkürler. Burada çalışmaktan keyif aldım. Herkese benim için hoşça kal de lütfen.
+#00898,Burada çalışmama izin verdiğin için teşekkürler…/Artık bana ihtiyacın olmamasına üzüldüm./Ama yine de oyunlarının fanı olacağım.
+#00899,Kendi konsolunu tasarlamaya başlama zamanı!/Geliştirme süreci iki kısımdan oluşur. İlki ön geliştirmedir.|Önümüzde uzun ve zorlu bir yol var!
+#00900,Sözleşme
+#00901,Mevcut Oyun Bilgisi
+#00902,Şirket şöhretini ve fanları etkiler.
+#00903,Son <0> oyunun kaydedilir.
+#00904,Uygulama Tanımına git
+#00905,=#00677
+#00906,Oyundan çık ve
+#00907,Kairosoft internet sitesine git.
+#00908,İşe alımdan çık.
+#00909,Bu oyunun geliştirilmesini
+#00910,durdurmak istediğine emin misin?
+#00911,Bu oyunda hala hatalar var.
+#00912,Sevk etmek istiyor musun?
+#00913,Yeni bir konsol geliştirmeye
+#00914,başlamak istiyor musun?
+#00915,Lisans görüşmelerine başla.
+#00916,Oyun Hakkında
+#00917,Game Dev Story
+#00918,"(C) Kairosoft Co., Ltd."
+#00919,Şirketinde halen çalışanları görüntüle.
+#00920,Sona Erme
+#00921,Geçen yıldan beri büyüme.
+#00922,Fan kitlen yaşlanıyor.
+#00923,<0> fan girişi
+#00924,Fan yaşlanması
+#00925,Araştırma Verisi <0> arttı.
+#00926,Kalan Yönelim Puanı
+#00927,Ödül kazanmadın.
+#00928,Dünya Oyun Ödülleri
+#00929,Kazanılan Ödüller 
+#00930,Değişiklik
+#00931,olmadı.
+#00932,Şirket fan kitlesindeki değişiklikler
+#00933,Fan Kitlesi Yaşlanıyor
+#00934,Parametreler arttı!
+#00935,Parametreler çok arttı!
+#00936,Değişiklik olmadı.
+#00937,Süper parametre güçlendirmesi!
+#00938,Eğitim türünü seç.
+#00939,Enerji neredeyse bitti.
+#00940,Devam Oyunu Teklifi
+#00941,Ziyaretçileri Kaydet
+#00942,Stant Türü
+#00943,Gamedex
+#00944,Mücadeleye Başla
+#00945,Kullanılan Araştırma Verisi
+#00946,Oyun teklifi yazılıyor…
+#00947,Grafikler tasarlanıyor…
+#00948,Müzik besteleniyor…
+#00949,Hangi yönelimi kullanacaksın?
+#00950,Bir kullanım için iyi.
+#00951,Fan Mektubu  
+#00952,Oyun Adamı Dergisi 
+#00953,Mevcut Konsollar  Pazar Payı
+#00954,<0> toplam fanı: <1>
+#00955,Devam oyunu seç
+#00956,Toplam        Puan
+#00957,Dergi İncelemeleri
+#00958,Lisans Görüşmesi
+#00959,Gelir ve Harcamalar 
+#00960,<0> İlk On
+#00961,İşleri değiştirmek için bir nesne kullanabilirsin.
+#00962,Personelin hakkında bilgi.
+#00963,Eğitecek birini seç.
+#00964,Bu çalışan kovulsun mu?
+#00965,Vay be… Bitmesini heyecanla bekliyorum.
+#00966,Sanırım yapabileceğimin hepsi bu…
+#00967,"Fena değil, tabi kendime böyle dersem."
+#00968,Bu nasıl?
+#00969,Vay be. Bunun için sahiden çok çalıştım.
+#00970,Sanırım bu yeterince iyi.
+#00971,Biliyorum! Bunu deneyeceğim!
+#00972,"Ah, o zaman bunu yapmam gerek…"
+#00973,Bunun için güzel bir fikrim var…
+#00974,Sadece bunu yapacağım ve…!
+#00975,Sonra bunu ekleyeceğim.
+#00976,Sadece biraz daha!
+#00977,Evet! Harika bir fikrim var!
+#00978,Bu çok eğlenceli olacak!
+#00979,Şimdi islim üzerindeyim!
+#00980,Olamaz!|Bizimkine çok benzeyen bir|oyun piyasaya sürüldü!/Muhtemelen bu satışlarımızı etkileyecektir…
+#00981,Olamaz!|Bir ekipman arızası var…/İşleri yoluna koyduk ve çalışıyoruz ama|oyun geliştirmemiz biraz puan kaybetti…
+#00982,"Bir <0> oyunu, öyle mi…?"
+#00983,Yani bu bir <0> oyunu…
+#00984,Bir <0> oyunu mu?!
+#00985,Sen buna bir <0> oyunu mu diyorsun?
+#00986,Mevcut oyunumuz|konsol üreticisi tarafından en iyi oyunlarından|biri olarak tanıtılacak!/Bu piyasaya çıkar çıkmaz|satışlarımızı artıracaktır.
+#00987,Bir oyun dergisi mevcut oyunumuz|hakkında büyük bir makale yazdı!/Bu piyasaya çıkar çıkmaz|satışlarımızı artıracaktır.
+#00988,Personele mevcut oyumuz için|tam bir ilham dalgası geldi!/Oyunun puanları|büyük ölçüde arttı!
+#00989,Mevcut oyunumuzun|<0> değeri çok yüksek!/Sanırım <0> değerini daha da|artırmak için çalışmalıyız.
+#00990,Şirketimizin oyunu nihayet satışta!/Fan sayımız tüm ülkede yavaşça artıyor./Adımızı oraya yazdırmak için reklam vermeyi denemeliyiz.
+#00991,Duyduğuma göre 3 ay|içinde <0> durdurulacakmış.
+#00992,"Araştırma firmamıza göre, bir süredir piyasaya oyun|çıkarmadığımız için fanlarımızı kaybediyoruz…"
+#00993,Oyunun yönelimi ve türü|eşleştiği için <0> <1>. Sv.’ye|yükseldi!
+#00994,/Ayrıca bize oyun yönelimine vermek için 2 ek puan kazandıran|bazı yeni numaralar keşfettik!
+#00995,Oyunun yönelimi ve tarzı|eşleştiği için <0> <1>. Sv.’ye|yükseldi!
+#00996,Küçük bir dergi|<0> hakkında bir makale yazdı! Bu satışlarımızı biraz artıracaktır.
+#00997,Bir dergi <0>|hakkında bir makale yazdı! Bu satışlarımızı artıracaktır.
+#00998,Çevrimiçi olan herkes|<0> hakkında konuşuyor! Bu satışlarımızı çok artıracaktır.
+#00999,Saygıdeğer bir dergi|<0> hakkında bir makale yazdı! Bu satışlarımızı çok artıracaktır.
+#01000,Bir TV programı|<0> hakkında bir bölüm yaptı! Bu satışlarımızı çok artıracaktır.
+#01001,Olamaz!| |<0> içinde bir hata bulundu!/Neyse ki çok ciddi değildi|ama popülaritemiz biraz azaldı…
+#01002,"Olamaz!|<0> içinde bir hata bulundu!/Bu büyük bir hata, bu nedenle oyun satışlarını durdurmalı|ve sattıklarımızı geri çağırmak için birim başı 12G ödemeliyiz…"
+#01003,<0> <1>0K|adetten fazla sattı!|Tebrikler!
+#01004,"Yeni oyunumuzu geliştirmeye başladık!/Her bir personelin bilgisayarının üzerindeki ikonlar oyun puanlarını gösterir ve bunlar Eğlence, Yaratıcılık, Hatalar, vb. ögelere eklenir./Bilgi çubuğunu kaydırmak için ana ekranda yukarı ya da aşağı tuşlarına bas ve ayrıntılı bilgiyi görmek için TAMAM’a dokun."
+#01005,Şirketin iyi bir hızla büyüyor./Çok yakında bir oyun konsolu geliştirmek için bir lisans alabilirsin./Bu ucuz değildir ama bilgisayara kıyasla daha çok oyun satabilirsin.
+#01006, ilk hafta satışları şimdi geldi. Toplam satış|
+#01007, adet.|Satış sıralaması…/
+#01008,Özür dilerim…/<0> işimizde <1> ögesini artırmak istiyorum. Deneyebilir miyim?
+#01009,Özür dilerim…/Geliştirme safhasında olan konsolumuzun <0> ögesini artırmak istiyorum. Deneyebilir miyim?
+#01010,Özür dilerim…/Geliştirme safhasında olan oyunumuzun <0> ögesini artırmak istiyorum. Deneyebilir miyim?
+#01011,<0> işi için süre sona erdi.
+#01012,"Vay!|Az önce <0> tarafından yeni bir konsolun duyurulacağını öğrendim!/Haydi, hemen basın toplantısına gidelim!"
+#01013,“<0>” devam oyunu nihayet bitti!
+#01014,Şirketimizin <0>. oyunu nihayet bitti!
+#01015,Şirketimizin ilk oyunu nihayet bitti!
+#01016,"/Artık hata ayıklama sürecine başlayabiliriz, tabi tüm hatalar ayıklanmadan önce oyunu piyasaya sürmek de mümkündür."
+#01017,“<0>” devam oyunu nihayet bitti!
+#01018,Geliştirilen oyun artık bitti.
+#01019,<0> işi için yapılan çalışma bitti. Onu müşteriye göndermeliyiz.
+#01020,Şirket satış rekoru!
+#01021,Bir defada sadece bir konsol seçebilirsin./Eğer yeni bir konsol geliştirirsen <0> otomatik olarak durdurulur.
+#01022,Tamam. <0>. oyun bir <1> <2> oyunu olacak. Teklifi kim yazmak ister?
+#01023,Demek <0> için devam oyunu olmak üzere bir <1> <2> oyunu yapacaksın!/Eğer devam oyunu Efsaneler Listesine giremezse bu seri için başka devam oyunu yapamazsın./Bu nedenle kendinden emin ol ve iyi bir iş çıkar.
+#01024,Ben kötü bir insan değilim.|Sadece yeterince becerikli değilim… Üzgünüm…
+#01025,Çok yaklaşmıştım…|Ama tahminimce yeterince iyi değilim. Sebep olduğun sorun için özür dilerim…
+#01026,Üzgünüm!|Bunu telafi etmek için elimden geleni yapacağım!
+#01027,Teşekkürler!|Bana bir şans verdiğin için minnettarım.
+#01028,|Görünüşe göre bu iş çok çabuk bitecek!
+#01029,|Oyunun bitmesini sabırsızlıkla bekliyorum!
+#01030,Ne yazık ki bir etkisi olmadı…
+#01031,Geliştirme puanı ürettikleri bir sonraki sefer|<0> fazladan motive olacak!
+#01032,Mevcut oyunun hataları <0>|azaldı!
+#01033,Mevcut oyunundaki|hata sayısında bir değişiklik olmadı…
+#01034,<0> değişmedi…
+#01035,<0> takviye etme girişimi|başarısız oldu.|
+#01036,Araştırma Verin yok.
+#01037,=#00735
+#01038,<0> işini aldın. <1> hafta içinde bitmesi gerek.
+#01039,"Ah, evet.|<0>|Teşekkürler."
+#01040,Aha.|Artık bunlardan daha fazla taşıyamazsın.|Üzgünüm.
+#01041,Yeterli Araştırma Verin yok.
+#01042,Şu anda bunu kullanmanın bir etkisi olmaz.
+#01043,Şu anda bir oyun geliştirmiyorsun.
+#01044,Başka birini işe almak ister misin?
+#01045,<0> azami seviyede.
+#01046,=#01041
+#01047,Hem <0> hem de geliştirilen oyunun şöhreti arttı.
+#01048,<0> şöhreti arttı.
+#01049,"Bir oyun piyasaya sürmeden önce reklam yapmanın anlamı yok. Haydi, şimdi oyun geliştirmeye konsantre olalım."
+#01050,/Belki sonra./Hoşça kal.
+#01051,Merhaba.|<0> için geliştirme yapmak amacıyla başvurduğun için teşekkürler.
+#01052,Başka bir şey almak ister misin?
+#01053,Aferin.|Umarım tekrar çalışırız.
+#01054,Teşekkürler! Kesinlikle tekrar çalışacağız!
+#01055,Mükemmel bir iş. Tam da <0> nasıl yaparsa öyle. Tekrar görüşeceğiz.
+#01056,Kendi konsolunu geliştirmek için|en az bir Donanım Mühendisi gerekir.
+#01057,Şimdi yeni bir oyun teklifi önereceğiz. TAMAM tuşuna basarak tarzı ve türü değiştirebilirsin.
+#01058,Tebrikler! Büyük Ödülü kazandın!/Ofise geri dönmeli ve herkese söylemeliyiz!
+#01059,"Hayır, olamaz! En Kötü Oyun ödülünü kazandın!/Bunun bir daha olmaması için çok çalışmalıyız…"
+#01060,<0> ödül kazandın. Bu bizim şöhretimizi gerçekten artırır.
+#01061,Çok kötü. Hiçbir ödül kazanmadın. Ama bu işin gelecek yılı da var! Büyük Ödülü hedefle!
+#01062,"Ara sıra, olağanüstü yeteneklere sahip insanlarla karşılaşırsın – yetenekleri sıradan insanların çok ötesindedir.|Bu insanlardan biri de <0> için çalışan <1>. Arka arkaya çeşitli işlerde ustalaştı.|Bir oyun yaratıcısının kişiliğini genellikle yaptığı oyunlardan anlarsın. Bu nedenle gelecekte neler önereceğini merakla bekliyoruz."
+#01063,Oyun Piyasası Isınıyor
+#01064,Karizmatik Personel
+#01065,1 Milyon Adet Satıldı
+#01066,Yakın zamanda piyasaya çıkan <0> çok popüler oldu ve çok kısa süre içinde 1 milyon adet sattı.|Ama bunun bir başarı olarak değerlendirilmesi için konsolların satılmaya devam etmesi gerekir.|Çoğu durumda hit bir oyun insanları bir sistem almaya sevk eder.|Aslında tek bir hit oyun bile bir konsolun talihini tamamen değiştirebilir.
+#01067,Milyonluk Hit Hala Satılıyor
+#01068,"Popüler oyun <0> 1 milyon adetten fazla sattı.|Bu, uzun süreden beri bu satışa ulaşan ilk <1> oyunu ve oyun endüstrisindeki insanlar arasında bile oldukça popüler oldu. Bir perakende mağazası sahibi rafa oyunu koyarken “Daha rafa yerleştirirken satılıyor. Onu oynayıp neden bu kadar popüler olduğuna bakayım dedim, sonra kendimi kaptırdım. Bu yüzden satışlarım azalıyor…” dedi. Sonunda ne kadar satacağını hepimiz merakla bekliyoruz."
+#01069,2 Milyonluk İnanılmaz Hit
+#01070,"<0> popülerliği hiç hız kesmeden devam ediyor. Gerçeği söylemek gerekirse, kısa süre önce 2 milyon satış adedini geçti! <1> kesinlikle her şeyini bu <2> oyununa vermiş.|Oyunun arzı hala az ve bazı mağaza sahipleri ebeveynlerin gerçek oyunu bulamadıkları için diğer benzer oyunlara yöneldiklerini söylüyorlar."
+#01071,Oyun Endüstrisi Eğilimleri
+#01072,Yeni <0> piyasaya girerken oyun endüstrisindeki rekabet de kızışıyor.|Bizim için mağazalarda yerini alacak oyunları görmek için sabırsızlanıyoruz.|Bu kalabalık piyasada etki sahip olması için oyunun etkileyici olması gerekecek.
+#01073,Daha Büyük Mekâna Taşınıyor
+#01074,"<0> yakın zamanda elde ettiği başarısından faydalanarak daha geniş bir ofise taşınıyor.|Merkez ofislerinin öncekinin iki katı olduğu ve tüm masaların, koltukların ve diğer eşyaların da yepyeni olduğu söyleniyor.|Çalışanlarından <1> yeni mekânları hakkında şöyle dedi: “Burası harika bir ofis. Her gün buraya gelmeyi ve harika oyunlar yapmayı sabırsızlıkla bekliyorum!”"
+#01075,"Büyük Satış, Büyük Ofis"
+#01076,"Çeşitli kaynakların belirttiğine göre, artık her oyun fanı için tanıdık olan <0>, yeni ofisine taşındı.|Yeni ofis tren istasyonun yakınında lüks bir muhitte ve en iyi İran halılarıyla döşenmiş.|Şirket başkanı yorumlarını şöyle aktardı: “Çalışanlarımız için en iyi çalışma ortamını sunmak benim görevim”. Ve gerçekten de bu işe yarıyor gibi. Şirkette çalışmak için başvuru yağıyor."
+#01077,Yeni Oyun Türleri
+#01078,"Oyun Adamı dergisi olarak, kısa süre önce ünlü bir oyun geliştiricisiyle röportaj yapma fırsatını bulduk.|Ona göre kullanabileceğiniz oyun türü sayısını artırmanın en iyi yolu çalışanlarınızı eğitmek.|Çalışanlarınızın iş türleri ve seviyeleri de keşfedebilecekleri oyun türlerini etkiliyor.|Anladığımıza göre, Senaryo Yazarları yeni oyun türleri keşfetmede özellikle başarılı oluyorlar ve bu nedenle siz de kendi Senaryo Yazarınızı eğitmek isteyebilirsiniz."
+#01079,=#00928
+#01080,Geçmişte pek çok defa bahsettiğimiz <0> en son Dünya Oyun Ödüllerinde <1> kazandı!|Hakemler oybirliği ile seçimlerini yaptılar ve oyunun kalitesi hakkında uzun uzun konuştular.|Bu kesinlikle kısa süre içinde şirketin fanlarını ve satışlarını artıracaktır.
+#01081,DOÖ Büyük Ödülü
+#01082,Tüm dünyanın en iyi video oyunlarını belirleyen Dünya Oyun Ödüllerinde <0> Büyük Ödülü almak üzere seçildi.|Törende bulunan pek çok <0> fanı sonuçlar açıklandığında hep bir ağızdan çığlıklar attı.|Tüm endüstri acaba şimdi <0> neyi başaracak diye bekliyor.
+#01083,Maskeli Adam?
+#01084,"Dergimiz tarafından elde edilen bilgilere göre, maskeli ve gizemli bir adam gelip çeşitli video oyunu şirketlerinde iş başvurusunda bulunmuş.|Kaynaklarımız bu kişinin çok çalışan ve maskeli bir adam olduğunu belirttiler, bu nedenle şirketlerin onu ikinci kez değerlendirmesi faydalı olacaktır."
+#01085,Kayıp Kral
+#01086,"Bir Orta Doğu petrol baronu, tüketici elektroniği bölgesine yaptığı son ziyarette kayboldu ve bir daha kendisini gören olmadı.|Hizmetkârlarından biri uzun süredir oynadığı oyundan kafasını kaldırıp bizimle konuştu. “Kralın video oyunlarına takıntısı olduğunu biliyorduk. Hep bir oyun şirketinde çalışmak istediğini söylerdi ama bunu gerçekten deneyip başarabileceğini beklemiyorduk!”"
+#01087,Kaçak Canavar
+#01088,"Muhabirlerimizden birinin bildirdiğine göre, Kairo Park’ın ormanlık alanından vahşi bir hayvan kaçtı.|Bahse konu hayvan sadece uzaktan görülmüş olsa da uzun keskin pençeleri ve saldırgan bir yaradılışı olduğu söyleniyor. Lütfen görürseniz dikkat edin.|Görünüşe göre hayvanın video oyunlarında da ilgisi var ve belki bir şirket yeni personel almaya başlarsa bulunabilir."
+#01089,Chimpan Z için Bir İş
+#01090,Kairo Park’taki adanın sakinlerinden biri olan Bay Chimpan Z’nin iş aradığını öğrendik.|Son yaşanan sıcak hava dalgası nedeniyle adada bakımını yaptığı muz ağaçları telef olmuş ve bu nedenle video oyunu geliştirme sektöründe iş aramaya başlamış.|Çalışan arayan şirketler onunla karşılaşabilir.
+#01091,Kairobot
+#01092,"Kaynaklarımızdan birinin verdiği bilgiye göre, Kairo Park’tan bir Robot bir oyun şirketine katılmaya çalışıyormuş.|Bize yeterli deneyime sahip olduğunu ve artık harekete geçme zamanının geldiğini söyledi. Gelişmiş YZ teknolojisini inanılmaz bir simülasyon oyunu geliştirmek için kullanmak istediğini belirtti. "
+#01093,Bobby Anderson (15)
+#01094,"Merhaba. Ben bir lise öğrencisiyim ve <0> oyunlarını seviyorum. Aslında onları o kadar çok oynuyorum ki son matematik sınavından kaldım!|Şimdi piyasaya ne sürecekseniz onu heyecanla bekliyorum, bu nedenle lütfen sıkı çalışın!|Bu arada en sevdiğim oyun da… <1>."
+#01095,Amy Jackson (21)
+#01096,Selam! Ben pek oyun oynamam ama TV’deki herkes beyin eğitici oyunlarınızdan o kadar bahsediyordu ki en sonunda dayanamayıp bir tane aldım.|Anneanneme denettim ve beyin yaşı 80’den 5’e indi!|Kendim de denedim ve artık Sarmaşık Ligi üniversitelerinden birine gidebilecek kadar zekiyim!|Ömrüm boyunca sizin fanınız olacağım!
+#01097,Hank Wright (28)
+#01098,Ben profesyonel bir yarış arabası şoförüyüm. Bu benim ilk fan mektubum ve zor okunuyorsa beni affedin…|Arabaya binmeden önce yeni bir parkuru test etmek için her zaman sizin yarış oyununuzu kullanıyorum.|Sayenizde en son Chimpan Adası yarışında 16. oldum. Oyununuzu tüm arkadaşlarıma öneriyorum.
+#01099,Jim Hollingsworth (56)
+#01100,Gençlik zamanlarımda ben de bir oyun geliştiricisiydim. Şimdi sadece oynuyorum ama en son nişancılık oyununu ne kadar beğendiğimi yazmak istedim.|Sıradan bir şirket böylesine mükemmel bir oyunun yanına bile yaklaşamaz…|Emekli olmasaydım şirketinize iş için başvurmayı çok isterdim. Ama sanırım sadece oyunlarınızı oynamakla yetinmem gerekecek.
+#01101,Beverly Kane (25)
+#01102,Şirketinizin oyunlarını sürekli oynarım.|Özellikle de en son çıkardığınız basit oyunu çok beğendim. Onu bir <0> ile birleştirince işe yarar bir şey ortaya çıkacağını hiç düşünmezdim ama mükemmel olmuş!|Sonraki sefer çıkaracağınız oyunu sabırsızlıkla bekliyorum.
+#01103,James Bonehill (15)
+#01104,Merhaba. <0> hakkında ilk kez Gamedex’te bir şeyler duydum.|Sizinkiler gibi oyunların yapıldığını görünce etkilendim ve yerel mağazaya gidip oyunlarınızdan birkaç tane aldım.|Artık kasabamdaki en büyük <0> fanı benim diye düşünüyorum. Umarım gelecekte de beni oyunlarınızla şaşırtırsınız.
+#01105,Julie Jameson (29)
+#01106,Gamedex inanılmazdı! Televizyonda o kadar çok yayınlandı ki artık çoğu arkadaşım sizin fanınız olmuştur diye düşünüyorum.|Uzun zamandır <0> oyunları oynarım ama sizin ne kadar ilerlediğinizi görünce çok etkilendim.|Umarım başarınız başınızı döndürmez. Hepimizin seveceği oyunlar yapmaya devam edin! Teşekkürler.
+#01107,İlk önce grafik tasarım açıklanacak.
+#01108,En İyi Tasarım Ödülü<br>1000G ile ödüllendirilir!
+#01109,Ardından 1000G En İyi Müzik Ödülü!
+#01110,Sonrasında 5000G İkincilik ödülü!
+#01111,Büyük Ödülü vermeden önce…
+#01112,3000G cezası olan<br>En Kötü Oyun Ödülünü açıklamalıyız!
+#01113,Bunu bir daha almamaya çalış.
+#01114,Şimdi de sıra<br>Büyük Ödülün açıklanmasında!
+#01115,Bu yılın Dünya Oyun Ödülleri<br>Büyük Ödülünün sahibi…
+#01116,Ayrıca 10000G<br>ödül alacak!
+#01117,Bir ödül alsan da almasan da…
+#01118,Umarız gelecek yıl da bunu muhafaza edersin!
+#01119,Bir daha görüşene kadar iyi şanslar ve iyi oyunlar!
+#01120,Son günü geçirdin!/Bir daha senin şirketini kullanmayacağım!
+#01121,Sözleşmeli işi bitiremedin…/Şirketinin itibarı azaldı…
+#01122,Tüm çalışanlarının Enerjisi tamamlandı./Ayrıca daha fazla Araştırma Verisi alacaksın!
+#01123,/Bu kadar yolu geldiğin için üzgünüm ama korkarım elinde bu kadar az sermayesi olan bir şirkete lisans veremeyiz. Neden biraz daha büyüdüğünde tekrar gelmiyorsun?
+#01124,/Hmm… Görünüşe göre yeterli sermayen var.
+#01125,/Tamam. Sana bir lisans ve geliştirme kiti vereceğim./Umarım konsolumuzu tanıtacak oyunlar çıkarabilirsin./İyi şanslar!
+#01126,Teşekkürler!|Bundan sonra <0> olarak elimden geleni yapacağım!
+#01127,Tüm ülkede <0> fan kitlesi daralıyor…
+#01128,Tüm ülkede <0> fan kitlesi büyüyor!
+#01129,Gamedex artık bitti. 
+#01130,<0> standına gelen ziyaretçi sayısı rekor kırdı: <1>!
+#01131,<0> standına gelen ziyaretçi sayısı <1> oldu.
+#01132,/Eminim bu ziyaretçilerden çoğu sonunda oyunumuzu alacak!/Gelecek yıl da mutlaka fuara gelmeliyiz!
+#01133,Konsol tasarımımızın ilk yarısı tamamlandı!/Şimdi ikinci yarısına başlayacağız.
+#01134,"Konsolumuz nihayet tamamlandı! Artık tek yapılması gereken bir ad verip sevk etmek./Şirketimiz tarafından yapılan bir konsol piyasada kalıcı olacaktır. Ayrıca, onun için oyunlar yapıp piyasaya sürmek konsol satışlarını artırır."
+#01135,"Artık <0> yıl geçti. Oyunun esas bölümü burada sona eriyor./<1> <2> oyun piyasaya sürdü ve toplamda <3> adet sattı./En çok satan oyun <4> oldu ve <5> tane sattı./Oyunu bundan sonra da oynamaya devam edebilirsin. Ancak, yüksek skorun (toplam sermaye) bundan sonra güncellenmez./Eğer yeni bir oyuna başlarsan oyun tarzı ve türü için mevcut seviyelerini kullanabilirsin. Böylece sonraki sefer yüksek skorunu geçmen daha kolay olur."
+#01136,Ama mevcut oyununu oynamaya devam edebilir ve kendi satış rekorunu kırmaya çalışabilirsin!
+#01137,Piyasaya yeni bir konsol sürdüklerini biliyorum. Biraz daha sermaye biriktirmeli ve bir lisans almayı denemeliyiz!
+#01138,Bunlardan çok fazla gönderecekler. Gerçekten de pazara hakim olmaya çalışıyorlar gibi görünüyor. Biz de harekete geçmeliyiz!
+#01139,"Görünüşe bakılırsa, bu popüler IES konsolunun devamı./Kesinlikle çaba göstermeli ve bir lisans almalıyız!"
+#01140,Görünüşe göre bu konsol 3B grafiklere odaklanmış.|Onu tanıtmak için gerçekten çok çaba harcıyorlar. Gelecekte kesinlikle bir gözümüz bunun üzerinde olmalı.
+#01141,Konsolu en çok atari oyunlarıyla tanınan bir firma piyasaya sürüyor. Nasıl satacağını merak ediyorum.
+#01142,"Sanki bu çok iyi satmayacak gibi, lisans fiyatları da çok yüksek.../Ama bu cihaz için göreli olarak az firma oyun yapıyor ve hit bir oyun yapmak daha kolay olabilir."
+#01143,Bu cihaz çok popüler olan PlayStatus konsolunun devamı. TV'de insanların bunu almak için günlerce sırada beklediği söyleniyor.
+#01144,Bu etkileyici bir konsol! Lisans ücretleri yüksek ama bunun için geliştirme yapmayı değerlendirmeliyiz!
+#01145,"Bu konsolda bazı etkileyici teknolojiler var./Aynı anda tüm dünyada satılmaya başlayacak, yani satışlarımızı artırabilir!"
+#01146,Görünüşe bakılırsa bu konsolu uzaktan kumandayla kontrol edebiliyorsun ve internet erişimi olmadan da kullanabiliyorsun.../Bu olağandışı ama oyun piyasasını normalde oyun oynamayan insanlara doğru genişletebilir.
+#01147,"Bu de diğer popüler oyun sistemlerine benziyor ama önemli bir farkı var.../Ayrıca, lisans ve geliştirme maliyetleri de göreli olarak düşük."
+#01148,Hmm... Fena görünmüyor ama satacağından şüpheliyim.../Piyasanın tepkilerine göre belki bu konsol için geliştirme yapmaya değebilir.
+#01149,Bu oldukça olağandışı bir konsol... Ama bundan çok fazla üretip sevk edecekler. Bu nedenle belki bu konsol için geliştirme yapmaya değebilir.
+#01150,Bu benzersiz konsolda pek çok atari oyunu yuvası var.
+#01151,Yani bu gözlüklerden bakınca üç boyutlu bir resim görüyorsun.../Bunun satışlarının iyi olacağından emin değilim...
+#01152,Bu ilk taşınabilir oyun konsolu! Eminim özellikle genç oyuncular arasında popüler olacak!
+#01153,Bu LCD ekranlı taşınabilir bir oyun konsolu./Taşınabilir oyun pazarı genişlemek üzere!
+#01154,Bu son teknoloji oyun konsolu için sıraya giren inanılmaz sayıda geliştirici var!/Biz de onun için oyun geliştirmeyi ciddi şekilde düşünmeliyiz!
+#01155,"Bu konsolun güzel bir LCD ekranı ve yüksek kapasiteli oyun diskleri var./Bunu büyük miktarlarda sevke ediyorlar, dolayısıyla bir lisans almayı denemeni öneriyorum."
+#01156,Bu olağandışı taşınabilir konsolun dokunmatik ekranı ve bir kalemi var./Eğer bu kadar çok sayıda sevkiyat yapmayı planlıyorlarsa hedeflerinde çocuklar ve aileler var demektir.
+#01157,"Bu alet bir oyun konsoluna benzemiyor bile!/İsteğe bağlı sunulan ""TP Denetleyicisi"" çok popüler olmuş gibi görünüyor."
+#01158,Görünüşe bakılırsa bu konsol dış uzayın sınırlarına kadar gidebilir!/Yine bunun nasıl olup da bir oyun konsolu olduğuna akıl erdiremiyorum...
+#01159, birim
+#01160,Kodlayıcı
+#01161,Yazar
+#01162,Tasarımcı
+#01163,Kd. Müh.
+#01164,Müdür
+#01165,Yapımcı
+#01166,Don. Müh.
+#01167,Bilg. Korsanı
+#01168,John Gameson
+#01169,Newb Ownerton
+#01170,S. Presso
+#01171,Dee Coder
+#01172,Sam Ulation
+#01173,Biggs Porkins
+#01174,Ann Deroid
+#01175,Gilly Bates
+#01176,Amy Less
+#01177,Callie Fornia
+#01178,Holly Cow
+#01179,Lady Googoo
+#01180,Chuck Shultz
+#01181,Vincent Vangoo
+#01182,Abraham Malcolm
+#01183,Clementine Jones
+#01184,Marla Sharpovich
+#01185,Shigeto Minamoto
+#01186,Shirley Ugest
+#01187,Dave Lightman
+#01188,Bob Clockwatcher
+#01189,Kitty Pawson
+#01190,Frank Biller
+#01191,Max Torque
+#01192,George Marlin
+#01193,Honey Sweety
+#01194,Jane Dough
+#01195,John Dough
+#01196,Charlize Theory
+#01197,Charles Royal
+#01198,Bubbles Morgan
+#01199,Donny Jepp
+#01200,Sandy Claus
+#01201,Mindy Crawford
+#01202,Stephen Jobson
+#01203,Walt Sidney
+#01204,Sophie Kairo
+#01205,Dexter McPhee
+#01206,Cokie Bottleson
+#01207,Francoise Bloom
+#01208,Josh Slackerville
+#01209,Mark Jersey
+#01210,Sid Hightower
+#01211,Hugh Jative
+#01212,Ima Gamer
+#01213,William Tomato
+#01214,Steve Kingly
+#01215,Jake Kirby
+#01216,Quinn Harley
+#01217,Pablo Piccolo
+#01218,Art Major
+#01219,Kim Poster
+#01220,B. Toven
+#01221,Moe Zart
+#01222,Wolfgang Smith
+#01223,Amadeus Rhodes
+#01224,Muse Icalgenious
+#01225,Milk Puddingsky
+#01226,Mister X
+#01227,King Ackbar
+#01228,Grizzly Bearington
+#01229,Chimpan Z-Force
+#01230,=#01091
+#01231,John
+#01232,Newb
+#01233,S
+#01234,Dee
+#01235,Sam
+#01236,Biggs
+#01237,Ann
+#01238,Gilly
+#01239,Amy
+#01240,Callie
+#01241,Holly
+#01242,Lady
+#01243,Chck
+#01244,Vince
+#01245,Abe
+#01246,Clem
+#01247,Marla
+#01248,Shige
+#01249,Shirl
+#01250,Dave
+#01251,Bob
+#01252,Kitty
+#01253,Frank
+#01254,Max
+#01255,Grge
+#01256,Hny
+#01257,Jane
+#01258,=#01231
+#01259,Chlz
+#01260,Chlrs
+#01261,Bubb
+#01262,Donn
+#01263,Sand
+#01264,Mind
+#01265,Steph
+#01266,Walt
+#01267,Soph
+#01268,Dex
+#01269,Cokie
+#01270,Fran
+#01271,Mr X
+#01272,King
+#01273,Grizz
+#01274,Chim
+#01275,Kairo
+#01276,İş yaparken kendini kaybetmeye yatkındır.
+#01277,Daha önceden mini oyunlar tasarladı.
+#01278,İki eliyle de çizebilir.
+#01279,Oyun tasarım okulu mezunudur.
+#01280,Sistem tasarımının eskilerindendir.
+#01281,Tatlı olarak çörek sever.
+#01282,Mükemmel kulağa sahiptir.
+#01283,Harvard'da veda konuşmasını yapmıştır.
+#01284,MIT'de sınıf ikincisiydi.
+#01285,Liseden beri bir grupta çalar.
+#01286,Genellikle entelektüel edebiyat okur.
+#01287,Çocukluğundan beri piyano çalar.
+#01288,Eskiden çizgi roman sanatçısıydı.
+#01289,Alman usulü programlama kullanır.
+#01290,Genellikle hikâyede kaybolur.
+#01291,Müziği sever. Eskiden şarkıcıydı.
+#01292,Tenis oyunları oynamayı sever.
+#01293,Oyun endüstrisine yeni girdi.
+#01294,Eskiden gümrük müfettişiydi.
+#01295,Eskiden şefti.
+#01296,Oyun yapmak için üniversiteden ayrıldı.
+#01297,Ayrıca dansçılık yapar.
+#01298,Ayda 600 çizgi roman sayfası çizer.
+#01299,Çok nitelikli bir sekreter.
+#01300,Programlama literatürünü sever.
+#01301,Yıllarca oyunlarda çalıştı.
+#01302,İlham veren bir aktördür ama oyunları sever.
+#01303,3B tasarımcı olarak çalışır.
+#01304,Oyunlarla aslında ilgilenmez.
+#01305,İçgüdüleri iyidir ve deneyimlidir.
+#01306,Uzun zaman oyun endüstrisinde çalıştı.
+#01307,Demir Adam yarışlarında yarışır.
+#01308,Çocuklara hediye vermeyi sever.
+#01309,Bir zamanlar model olarak çalıştı.
+#01310,Bir bilgisayar şirketinde çalıştı.
+#01311,Demir Adam yarışlarına katıldı.
+#01312,Meşhur bir müzik stüdyosunda çalıştı.
+#01313,Becerikli bir pop müzik bestecisi.
+#01314,Sabah kahvesi olmadan işe yaramaz.
+#01315,1/4 Fransız. İradesi güçlüdür.
+#01316,Gizeme bürünmüş bir kişi.
+#01317,Orta Doğudan gelen bir petrol baronu.
+#01318,Bal ararken ormandan çıktı.
+#01319,Kabukları dahil muzun tamamını yer.
+#01320,Beni bulduğun için teşekkürler!
+#01321,Oyuncu
+#01322,Planlamacı
+#01323,Çizgi Roman Fanı
+#01324,Çizgi Roman Sanatçısı
+#01325,Çizimci
+#01326,Ressam
+#01327,Müzik Fanı
+#01328,Besteci
+#01329,Müzisyen
+#01330,Meslek okulundan yeni mezun.
+#01331,Oyunları pek iyi satmadı.
+#01332,İyi yapılmış oyunlarda uzmandır.
+#01333,Çok fazla hiti olan meşhur bir tasarımcı.
+#01334,Önemli bir oyun şirketinde çalıştı.
+#01335,Küresel hit olan çok sayıda iş çıkardı.
+#01336,Canlı karakterler uzmanlık alanıdır.
+#01337,Yeni bir yüz ama çok yetenekli.
+#01338,Milyonlarca çizgi roman sattı.
+#01339,30 yıl boyunca Paris'te sanatçılık yaptı.
+#01340,Çocuk dergileri için de çalışır.
+#01341,Sevimli karakterler uzmanlık alanıdır.
+#01342,"Mırıldanabilir, hatta ıslık çalabilir..."
+#01343,Oyun müziklerinde çok az deneyimi vardır.
+#01344,Genellikle klasik müzikle çalışır.
+#01345,Çok sayıda milyonluk satış yapan oyun çıkardı.
+#01346,Meşhur bir müzisyen ve oyun fanı.
+#01347,2 milyondan fazla albüm sattı.
+#01348,PC Oyunu
+#01349,Microx SX
+#01350,Exodus
+#01351,IES
+#01352,Super IES
+#01353,PlayStatus
+#01354,Uranus
+#01355,Playdion
+#01356,PlayStatus 2
+#01357,Game-Box
+#01358,Microx 480
+#01359,Whoops
+#01360,Play Popo X
+#01361,Harpo Drive
+#01362,PCC-FQX
+#01363,Admiral 64
+#01364,NEONGEON
+#01365,Virtual Kid
+#01366,Game Kid
+#01367,Play Gear
+#01368,Game Swan
+#01369,Mini Status
+#01370,Intendro DM
+#01371,GameJohn
+#01372,Jupiter 512
+#01373,=#00055
+#01374,Gezinme
+#01375,Okuma
+#01376,Film
+#01377,Çizgi Film
+#01378,=#00762
+#01379,Konser
+#01380,Net Gezintisi
+#01381,Meditasyon
+#01382,Tilt
+#01383,Kolej
+#01384,Lab. Çalışması
+#01385,Kısa Yolculuk
+#01386,Uzun Yolculuk
+#01387,İnziva
+#01388,Koşu
+#01389,Müze
+#01390,Dergi Reklamları
+#01391,Çevrimiçi Reklamlar
+#01392,Radyo Reklamları
+#01393,Demo Dağıtımı
+#01394,Geçit Bandosu
+#01395,TV Reklamları
+#01396,Hayvan Kostümleri
+#01397,TV Sponsorluğu
+#01398,Yarış Arabası Sponsorluğu
+#01399,Kart Oyunu Yarışması
+#01400,Balon Sponsorluğu
+#01401,Ay Yazısı
+#01402,Ejderha Kasası
+#01403,Son Fantezi
+#01404,Gizlenen Ninja
+#01405,Tıbbi Teçhizat
+#01406,Sosisli Zamanı
+#01407,Kesen Adam
+#01408,Büyük Böcek
+#01409,Eşek Kral
+#01410,Geyik Avı
+#01411,Cadde Temizleyici II
+#01412,Kalıcı Tarafsızlık
+#01413,Kes ve Cevapla
+#01414,Omega Adam
+#01415,Tren-X
+#01416,Aptal Devriye
+#01417,Kesen Kadın
+#01418,Köstebek Pozisyonu
+#01419,Z-Bert
+#01420,SimuVillage 3000DX
+#01421,Çılgın Yıldırım
+#01422,Süleyman'ın Kildi
+#01423,Ejderha Lideri
+#01424,Süslü İşgalciler
+#01425,Top Fırlatma
+#01426,Uzay İni
+#01427,Orman Ağı
+#01428,Çita Kadınlar
+#01429,Çifte Kertenkele
+#01430,Gözlük 13
+#01431,Kasvetli Adam
+#01432,Macera Yarımadası
+#01433,Dr. Sergio
+#01434,Yere Eğil
+#01435,Savaş Kurbağaları
+#01436,Alfa Adam
+#01437,Kule Çılgınlığı
+#01438,Bronz Kılıç
+#01439,Kültüristan
+#01440,Fantastik Yıldız
+#01441,Gök Kulesi G+
+#01442,Suyla Çevrili
+#01443,Süper Sergio Kardeşler
+#01444,Süper Mash Kardeşler
+#01445,Beyin Çeken DX
+#01446,Helga Efsanesi
+#01447,Paket Canavarı Mavi
+#01448,Sanal Arabulucu
+#01449,Uzay Bariyeri
+#01450,Çayır Köpeği Panic
+#01451,Fontana ABD
+#01452,Bunyon Bunyon
+#01453,Korsan Parracka
+#01454,Çılgın Goril
+#01455,Tagamochi
+#01456,Dönen Anka
+#01457,Karoi Soft
+#01458,Campcon
+#01459,Samimi Ahmak
+#01460,Muxxis
+#01461,Chimpan Oyunları
+#01462,Kasırga Oyunları
+#01463,Lame-o Oyunları
+#01464,Cornami Oyunları
+#01465,Budson
+#01466,Ağızdan Çıkan Kelimeler
+#01467,Dergi Reklamı
+#01468,Çevrimiçi Reklam
+#01469,Meslek Okulu
+#01470,Açık Ev
+#01471,Hollywood Ajansı
+#01472,Personelden birini önermelerini iste.
+#01473,Bir oyun dergisine reklam ver.
+#01474,Yenilerden deneyimlilere kadar ara.
+#01475,Gelecek vaat eden genç çocuklar ara.
+#01476,Pahalı ama etkili.
+#01477,Dünya genelinde bir arama yap.
+#01478,Normal
+#01479,=#00604
+#01480,Kalite
+#01481,=#00686
+#01482,Bütçe +
+#01483,Özel bir şey yapma.|Normal geliştirme.
+#01484,Hızlı geliştir.|Kaliteyi kafana takma.
+#01485,Daha yavaş olabilir ama|çığır açma ihtimalin olur.
+#01486,Araştırma Verisine odaklan.|Personel eğitimi için mükemmel.
+#01487,Personel üzerindeki yükü hafifletir.|Hız + kalite.
+#01488,Eğlenceyi Artır
+#01489,Yaratıcılığı Artır
+#01490,Grafiği Artır
+#01491,Sesi Artır
+#01492,Hata Giderici
+#01493,Kişisel Yardım Kitabı
+#01494,Dead Bull
+#01495,Kariyer Değişiklik Kılavuzu
+#01496,Eğlenceyi artırmak için|Araştırma Verisi kullan.
+#01497,Yaratıcılığı artırmak için|Araştırma Verisi kullan.
+#01498,Grafiği artırmak için|Araştırma Verisi kullan.
+#01499,Sesi artırmak için|Araştırma Verisi kullan.
+#01500,Hataları bulmak için|Araştırma Verisi kullan.
+#01501,Motivasyon için|Araştırma Verisi kullan.
+#01502,Personeli şarj eder|ve araştırmayı artırır.
+#01503,Bir personelin|işini değiştir.
+#01504,RYO
+#01505,Simülasyon
+#01506,Masa
+#01507,=#00415
+#01508,Macera
+#01509,Nişancı
+#01510,Aksiyon RYO
+#01511,Yarış
+#01512,Çevrimiçi RYO
+#01513,Çevrimiçi Sim.
+#01514,Basit Oyun
+#01515,Hayat
+#01516,Kutu Oyunu
+#01517,Bulmaca
+#01518,=#00605
+#01519,Sesli Kitap
+#01520,Hareketli
+#01521,Eğitimle İlgili
+#01522,Simülasyon RYO
+#01523,Kart Oyunu
+#01524,Spor
+#01525,Keşif
+#01526,Dövüş Sanatları
+#01527,Fantezi
+#01528,Sanal Pet
+#01529,Samuray
+#01530,Zindan
+#01531,Romans
+#01532,Korsan
+#01533,Komedi
+#01534,Korku
+#01535,Kelime
+#01536,=#00669
+#01537,Hayvan
+#01538,Robot
+#01539,Uzay
+#01540,Uçak
+#01541,Bakkal
+#01542,Tarihi
+#01543,Kitapçı
+#01544,Çizgi Roman
+#01545,Sanat
+#01546,Filmler
+#01547,Oyun Şti.
+#01548,Mısır
+#01549,Kasaba
+#01550,Mimari
+#01551,Avukat
+#01552,Orta Çağ
+#01553,Canavar
+#01554,Av
+#01555,Lise
+#01556,Ortaokul
+#01557,Savaş
+#01558,Ninja
+#01559,Sevimli
+#01560,Dev
+#01561,Moda
+#01562,Dedektif
+#01563,Gizem
+#01564,Kovboy
+#01565,At Nalı
+#01566,Başkan
+#01567,Hisse
+#01568,Çizgi Film
+#01569,Kostüm Oyunu
+#01570,Pop Yıldızı
+#01571,Mayo
+#01572,Mini Etek
+#01573,Mantar
+#01574,Panço
+#01575,Satranç
+#01576,Dama
+#01577,Mahjong
+#01578,Reversi
+#01579,Dans
+#01580,Bateri
+#01581,Fitness
+#01582,Güreş
+#01583,İp Atlama
+#01584,Basketbol
+#01585,Kayak
+#01586,Snowboard
+#01587,Golf
+#01588,Yüzme
+#01589,Voleybol
+#01590,Motor Sporları
+#01591,Futbol
+#01592,Masa Tenisi
+#01593,Sumo
+#01594,Beysbol
+#01595,=#01582
+#01596,Maraton
+#01597,F1 Yarışı
+#01598,=#01382
+#01599,Slot
+#01600,Randevu
+#01601,Liman
+#01602,Zaman Yolculuğu
+#01603,Casus
+#01604,Ünlü
+#01605,Oyun Çizgi Romanı
+#01606,Zil Sesleri
+#01607,Oyun Senaryosu
+#01608,Kasaba Maskotları
+#01609,Karakter Tasarımı
+#01610,Çizgi Film için SFX
+#01611,Tilt Filmi
+#01612,Film CGI
+#01613,Araç Geliştirme
+#01614,Mini Oyunlar
+#01615,Tema Şarkısı
+#01616,Oyun Motoru
+#01617,Film Müziği
+#01618,Oyun Portu
+#01619,Oyun Çevirisi
+#01620,Konsol Analizi
+#01621,Oyunlarımızdan birinin içinde olacağı bir çizgi roman kitabı tasarlaması için bir şirket arıyoruz.
+#01622,Bir taşınabilir müzik sitesi için zil seslerine ihtiyacımız var. Meşhur şarkılardan zil sesleri oluşturmanı istiyoruz.
+#01623,Gelecek oyunumuz için bir senaryo oluşturacak bir şirket arıyoruz.
+#01624,Tüm ülkedeki yerel yönetimler için maskotlar tasarlatmak istiyoruz.
+#01625,Bir video oyunu için yaratıcı karakter tasarımlarına ihtiyacımız var.
+#01626,Animasyon gösterimizde kahramanlar dönüştüğünde kullanılacak özel bir ses efektine ihtiyacımız var.
+#01627,Yeni bir tilt makinesi için bazı videolara ihtiyacımız var. Azami bonus alındığında çalacak.
+#01628,"Bir film setinde orta çağ temalı bir çekim yapmamız gerek, ek olarak son savaş için CGI ihtiyacımız var."
+#01629,Video oyunları oluşturmak için bazı yazılım araçları yapmanı istiyoruz.
+#01630,Kısa süre içinde çok sayıda basit mini oyun geliştirebilecek birine ihtiyacımız var.
+#01631,Kahramanın kötü adamları yendiği bir çocuk animasyon gösterisi için tema şarkısına ihtiyacımız var.
+#01632,Bir oyun motoru oluşturmanı istiyoruz. Bunun için bazı çok yüksek seviyeli beceriler gerekir.
+#01633,Yapım aşamasında olan bir film için notaya aktarma işimiz var. Bunun için müzik konusunda çok yetenekli olman gerekir.
+#01634,Mevcut bir oyunun yeni bir konsola aktarılmasını istiyoruz. İşin son tamamlanma zamanı çok yakın değil.
+#01635,Yabancı menşeli ve karmaşık bir oyunun çevirisini yapacak teknik beceriye sahip bir şirkete ihtiyacımız var.
+#01636,Yeteneklerinden en iyi şekilde faydalanabilmek için oyun konsolumuzun analiz edilmesini istiyoruz.
+#01637,Görüntü Al
+#01638,Game Dev Story oyununda harika ilerliyorum\n#Kairosoft
+#01639,"Haydi, bu ekranın\ngörüntüsünü alıp Twitter\nveya Facebook arkadaşlarınla paylaşalım."
+#01640,Görüntü alanı akışı artık daha geniş ve <co=3366ff>yatay modda</co> görüntülenebilir!
+#01641,Reklamları oyundan başarıyla kaldırdın!
+#01642,"Eğer cihazın destekliyorsa görünümü döndürebilirsin! ""Sistem"" > ""Seçenekler"" üzerinden bunu açıp kapatabilirsin."
+#01643,Belki yeni görünüm oyun için farklı perspektifler sunar! Tadını çıkar!
+#01644,"Lütfen tüm bağlantıların etkin olduğundan emin ol, sinyalini kontrol et ve uygulamayı yeniden başlat. Bağlantılar etkin değilse bazı özelliklere erişilemeyebilir."
+#01645,=#00837
+#01646,=#00837
+#01647,Gönderiliyor
+#01648,=#00349
+#01649,=#00014
+#01650,Tükendi
+#01651,Hehe. Hangisini istersin?
+#01652,Bir iletişim hatası meydana geldi.
+#01653,Nesne Satın Al
+#01654,Kullanım Şartlarını oku (Gereklidir)
+#01655,Şartları kabul et ve ilerle.
+#01656,Nesneleri almak için satın alma sonrası tekrar başlat.
+#01657,İlerle
+#01658,Şartları kabul et ve ilerle
+#01659,Uyarı
+#01661,Bir Mağaza Seç
+#01662,Balkabağı Ürünleri
+#01663,Bilet Mağazası
+#01664,"Ah… Görünüşe göre şirket merkeziyle <co=60,100,200>iletişim kuramıyoruz</co>."
+#01665,Sinyalini ve iletişim durumunu kontrol ettikten sonra mağazaya geri gel.
+#01666,O zaman etkileyici ürün yelpazemiz senin için kullanılabilir olacaktır.
+#01667,Bekliyor olacağız!
+#01668,Burada bilet satarız - bunlar dünyada başka bir yerde bulamayacağın özel nesnelerdir.
+#01669,"Biraz pahalı olabilirler, bu nedenle satın almadan önce dikkatlice düşünmelisin, tamam mı?"
+#01670,Heh heh.
+#01671,=#00014
+#01672,"Ah, ne yazık ki bu <co=60,100,200>tükendi</co> ama diğer tekliflerimize bakabilirsin."
+#01673,<0> bileti geçemezsin.
+#01674,"Ah, mükemmel bir seçim."
+#01675,"Bu harika nesne sadece <co=60,100,200>gerçek, hayatta kullanılan parayla</co> satın alınabilir."
+#01676,"Çocukların satın almadan önce bir <co=60,100,200>ebeveyn veya vasi</co> ile kontrol etmesi gerekir."
+#01677,"Bu mağaza artık hep açık olacaktır, dilediğin zaman uğra."
+#01678,Tekrar gel!
+#01679,=#00327
+#01680,Oynama süresi: <0> sa <1> dak
+#01681,Arkadaş İsteği
+#01682,Azami beş tane arkadaş<br>kaydedebilirsin. Toplam oynama sürelerine <br>bağlı olarak oyuna ilk başladığında<br>bonus kazanırsın. Arkadaşlarını eklemek için<br>ID'lerini iste.
+#01683,Rumuz
+#01684,rumuz
+#01685,Bir rumuz gir.
+#01686,Rumuz içinde boşluk karakteri olamaz.
+#01687,Bir veya daha fazla uygun olmayan karakter içeriyor.
+#01688,Arkadaş ID'si
+#01689,arkadaş ID'si
+#01690,Arkadaşının ID'sini gir.
+#01691,"Tebrikler! Yeni bir <co=60,100,200>arkadaş</co> kaydettiğin için bir bonus aldın!"
+#01692,Eğer ikiniz de oynamaya devam ederseniz gelecekte daha çok bonus kazanırsınız!
+#01693,"Bu arada, <co=255,0,0>uygulamayı silersen</co> tüm arkadaş verilerin silinir."
+#01694,Başlangıç
+#01695,Lütfen rumuzunu gir.
+#01696,Buraya dokun
+#01697,Bunu daha sonra değiştirebilirsin.
+#01698,=#00349
+#01699,Yeni bir rumuz gir.
+#01700,<0>  <1> sa <2> dak
+#01701,Son Oynama
+#01702,Toplam:
+#01703,<0> sa <1> dak
+#01704,sana bir arkadaşlık isteği gönderdi.
+#01705,<0> tane daha
+#01706,Bir arkadaş bul
+#01707,=#00045
+#01708,ID paylaş
+#01709,Senin ID (paylaşmak için dokun)
+#01710,Burada ara
+#01711,Buraya gir
+#01712,Ara
+#01713,=#00837
+#01714,Onay zaman alabilir.
+#01715,İste
+#01716,=#00835
+#01717,Arkadaş isteği gönderildi:
+#01718,Lütfen onaylanmasını bekle.
+#01719,=#00837
+#01720,Kapat
+#01721,Güncellemeler zaman alabilir.
+#01722,Onayla
+#01723,Reddet
+#01724,Arkadaş Eklendi
+#01725,Yeni Arkadaş
+#01726,<co=0070FF><0></co><br>eklendi.
+#01727,Bonuslar alabilirsin.
+#01728,Oyuncuya bilgi verilmeyecek.
+#01729,Sil
+#01730,Geri
+#01731,<br><0> silinsin mi?
+#01732,Arkadaşlar Hakkında
+#01733,Arkadaş Bonusu (<0> dakikada bir)
+#01734,"<co=254,233,1><0></co> sa <co=254,233,1><1></co> dakikalık arkadaş bonusu aldın."
+#01735,(Maks)
+#01736,Al
+#01737,Daha Sonra
+#01738,Arkadaş Bonusu
+#01739,<br><co=0070FF><0> bilet</co> aldın.
+#01740,=#01738
+#01741,"Yeni arkadaşlar: <co=254,233,1><0></co>"
+#01742,"<br><co=0,128,255><0></co> ekledin!"
+#01743,Gönderme başarısız. Ayarlarını kontrol et ve tekrar dene.
+#01744,Lütfen mağaza kodunu gir (sadece müşteri destek için).
+#01745,Mağaza Kodu
+#01746,Kayıt verisini al
+#01747,Lütfen sorgu destek\nkodunu gir.
+#01748,Sorgu destek kodu
+#01749,Önerilen Uygulamalar
+#01750,Başlık Ekranına Git
+#01751,Arkadaşlarını davet et!
+#01752,0 puan kaydedemezsin.
+#01753,<0> kaydedemezsin.
+#01754,Uygulama güncelleniyor...
+#01755,Yetkilendirme başarısız. Lütfen uygulamayı satın alırken kullandığın hesabı kullan ve sinyalini kontrol et.
+#01756,Lütfen uygulamayı satın alırken kullandığın hesabı kullan ve sinyalini kontrol et.
+#01757,Tam sürümde Yatay
+#01758,mod kullanılabilir!
+#01759,Kullanma: <0>
+#01760,Lütfen bir <0> gir.
+#01761,Yükleniyor
+#01762,Yüklenemedi
+#01763,Başla
+#01764,Yuva
+#01765,Sürdür
+#01766,Veri Yükle
+#01767,Otomatik kayıt verisi yok
+#01768,=#00690
+#01769,Yıl <0>
+#01770,Ay <0> Hf <1>
+#01771,Kullanma: / | < > \\
+#01772,Yüklenecek veriyi seç
+#01773,Kayıt verisi bulunamadı
+#01774,Oyun Hakkında
+#01775,Maks. Tamamlama Puanı
+#01776,=#00050
+#01777,=#00050
+#01778,Tam Sürüm
+#01779,Yüksek skorlarını yüklemek için tam sürümü al!
+#01780,Aferin. Hafif sürümü bitirdin.
+#01781,Bundan sonra sitemize yönlendirileceksin.
+#01782,Oynadığın için teşekkürler!
+#01783,En son <0><br>artık satışta.
+#01784,=#00853
+#01785,=#00854
+#01786,=#00417
+#01787,=#00673
+#01788,=#00674
+#01789,=#00045
+#01790,=#00745
+#01791,Çık
+#01792,=#00612
+#01793,=#00611
+#01794,İnşa Et
+#01795,=#00416
+#01796,Nesneler
+#01797,=#00358
+#01798,Alt toplam: <0>
+#01799,Toplam: <0>
+#01800,=#00327
+#01801,=#00327
+#01802,=#00327
+#01803,Oyun kaydediliyor...
+#01804,Konuşma Penceresi
+#01805,=#00395
+#01806,=#00674
+#01807,Öncelik
+#01808,=#00604
+#01809,=#00605
+#01810,=#00606
+#01811,Dönüş
+#01812,=#00067
+#01813,Perf.
+#01814,Hızlı
+#01815,=#01478
+#01816,Otomatik
+#01817,Kilitle
+#01818,"""Perf."" seçimi yaparsan"
+#01819,perf.'ı grafiklere tercih edersin.
+#01820,Oyunun hızını değiştir.
+#01821,(Oyunu bitirdikten sonra kilidi açılır.)
+#01822,Ekranın otomatik dönüp
+#01823,dönmeyeceğini seç.
+#01824,Sesi ayarla.
+#01826,=#00918
+#01827,=#00918
+#01828,Tamamlama Puanı
+#01829,Sayfa
+#01830,Sonraki
+#01831,Bakım
+#01832,Temel
+#01833,Bns
+#01834,=#00342
+#01835,Bonus
+#01836,=#00072
+#01837,=#00073
+#01838,Ay <0>
+#01839,=#01831
+#01840,<0>/ay
+#01841,=#00050
+#01842,Fiyat
+#01843,Stok
+#01844,=#00693
+#01845,Tamam
+#01846,İşlemde
+#01847,<0> tamam
+#01848,<0>: <1> Konu
+#01849,Nesne Listesi
+#01850,=#00693
+#01851,=#01849
+#01852,Kullanım Adedi
+#01853,=#00327
+#01854,=#00327
+#01855,Özet
+#01856,Uzunluk
+#01857,=#00354
+#01858,=#00341
+#01859,Sıra
+#01860,Tesisler
+#01861,Tümü
+#01862,Tüm Tesisler
+#01863,Liste
+#01864,Mevcudun üzerine yazılsın mı?
+#01865,Mevcut ilerleme silinsin mi?
+#01866,Kayıt tamamlandı.
+#01867,Bir konum seçmek için kaydır. İnce ayarları yapmak için kaydırırken parmağını nesne üzerinde tut. İnşa etmek için dokun.
+#01868,Zaten yapılmış.
+#01869,=#00735
+#01870,<co=000080><0></co> aldın.
+#01871,Artık bu konuk izleniyor. Ayrıntılı bilgi için tekrar dokun.
+#01872,<0> inşa ediliyor...
+#01873,Kaldır <0>
+#01874,Nereye kadar kaldırılsın?
+#01875,<0> nerede başlatılsın?
+#01876,Nereye kadar konulsun?
+#01877,Bhr
+#01878,Yaz
+#01879,Güz
+#01880,Kış
+#01881,<co=008000><0></co> tamamlandı.
+#01882,-<0> aylık bakımda.
+#01883,Kairo Haberleri
+#01884,Bizi Kairo Park'ta ziyaret et.
+#01885,Kairo Park Uygulamalarına göz at.
+#01886,Oyundan çık ve şuraya git:
+#01887,Kairo Park'a gidilsin mi?
+#01888,Uygulama giriş sayfamıza gidilsin mi?
+#01889,=#00349
+#01890,Oyundan çıkılsın mı?
+#01891,En son Kairo Park
+#01892,bilgileriyle güncel kal!
+#01893,Para Birimi
+#01894,\\
+#01895,$
+#01896,Para birimini yen/dolar olarak değiştir.
+#01897,Unutma: ￥100 = ＄1.
+#01898,Kairo Park'a gir.
+#01899,=#01761
+#01900,Lütfen bir isim gir.
+#01901,Azami <0> karakter gir.
+#01902,Yıl <0> Ay <1> Hf <2>
+#01903,Yükleme başarısız.
+#01904,Veri okunamadı...
+#01905,Ağa bağlanma iznin olduğundan emin ol ve sinyal gücünü kontrol et.
+#01906,Ağa bağlanma iznin olduğundan emin ol<br>ve sinyal kalitesini kontrol et.
+#01907,Yetkilendirme başarısız.
+#01908,Bir sunucu hatası oluştu.
+#01909,Bir veri hatası meydana geldi.<br>Lütfen uygulamayı tekrar kur.
+#01910,Bir hata meydana geldi.<br>Lütfen uygulamayı tekrar başlat.
+#01911,Oyun başlatılamadı.
+#01912,Otomatik <0>
+#01913,Kaydet <0>
+#01914,Tüm verileri gönder
+#01915,Hata kaydını göster
+#01916,Tüm veri gönderilsin mi?
+#01917,Otomatik Kayıt Verisi <0> gönderilsin mi?
+#01918,Kayıt Verisi <0> gönderilsin mi?
+#01919,Veri gönderildi.<br>İş birliğin için teşekkürler.<br>Bizimle kalacağını umarız!
+#01920,Bir hata meydana geldi.<br>Tekrar deneyelim mi?
+#01921,Kayıt Verisini Gönder
+#01922,Gönderilecek veriyi seç.
+#01923,Veri gönderiliyor
+#01924,Cihazı kapatma.
+#01925,Hata
+#01926,=#00662
+#01927,Bir hata meydana geldi.
+#01928,=#00349
+#01929,"Uygulama ayarları ekranında tüm ""Uygulama İzinlerini"" aç ve uygulamayı tekrar başlat."
+#01930,Lütfen bekle...
+#01931,Yetki: Lütfen depolama izni için tekrar başlat.<br>Oyunu kaydetmen gerekecek.
+#01932,Başlatamazsın.
+#01933,Lütfen içeriği kısalt
+#01934,Onayla
+#01935,=#00357
+#01936,=#01730
+#01937,Kontrol Et
+#01938,Menü
+#01939,Harita
+#01940,=#01478
+#01941,Ayrıl
+#01942,=#00045
+#01943,Kendisi
+#01944,=#00394
+#01945,Site
+#01946,Popüler
+#01947,=#01763
+#01948,Düzenle
+#01949,Uyum
+#01950,Döndür
+#01951,=#00341
+#01952,Bildir
+#01953,D. Aktar
+#01954,İpucu
+#01955,Sipariş
+#01956,Not
+#01957,Varsayılanlar
+#01958,Kaldır
+#01959,=#01478
+#01960,=#00835
+#01961,Sat
+#01962,Y. Adlandır
+#01963,Ayrıntılar
+#01964,Kılavuz
+#01965,=#01950
+#01966,=#00835
+#01967,Kat
+#01968,=#00416
+#01969,=#01816
+#01970,Değiştir
+#01971,=#01958
+#01972,Atla
+#01973,=#01939
+#01974,Durum
+#01975,=#00380
+#01976,Vazgeç
+#01977,Taktik
+#01978,Sırala
+#01979,Teşhis
+#01980,=#00673
+#01981,=#01938
+#01982,Destek
+#01983,Ayar
+#01984,Aşağı
+#01985,Yukarıya
+#01986,Tasfiye
+#01987,Sentez
+#01988,Arkadaş
+#01989,İzleme
+#01990,Azami
+#01991,Ödül
+#01992,Sevk Edilecek
+#01993,Kodes
+#01994,=#00343
+#01995,Parola
+#01996,AL!!
+#01997,Önerilen
+#01998,Kapat
+#01999,=#00415
+#02000,Depo
+#02001,Etki
+#02002,Rıza
+#02003,Anlaşma
+#02004,Karıştır
+#02005,Dur
+#02006,Geçmiş
+#02007,Girdi
+#02008,Tamamlama
+#02009,İşten Atma
+#02010,=#00352
+#02011,Balkabağı
+#02012,Çıkarma
+#02013,Satın Alma
+#02014,Satış
+#02015,SV+
+#02016,Yaklaş
+#02017,Bilgi
+#02018,Kairo’nun yeni oyunları ve satışları hakkında <br>bilgi almak için anlık bilgileri aç.
+#02019,"TapJoy nasıl kullanılır\n- ""Reklam İzlemeyi Sınırlandır"" özelliğini durdur ve oyunu tekrar başlat.\n* Uygulama ayarları> Gizlilik > Reklam > Reklam İzlemeyi Sınırlandır"
+#02020,Reklam Yükleniyor
+#02021,Ödülün burada!
+#02022,Bundan sonra reklam videoları oynatılır.
+#02023,Bunun ardından bir teklif panosu gösterilir.
+#02024,Gerçek parayla\nyapılan bir satışımız var.
+#02025,Geri Yükle
+#02026,Veri Al
+#02027,Kod Gir
+#02028,Son güncelleme <0><br> Kairo hesabınla ilişkili veri bulduk. <br> Bu veriyi geri yüklemek ister misin?
+#02029,KairoLand<br>arkadaşlarından bul.
+#02030,"İşaretçi Moduna geçmek için <btn=10> düğmesine bas.<br><btn=16,1>/<btn=29,0> ile işaretçiyi hareket ettir ve dokunmatik ekrana dokunmaya alternatif olarak <br> <btn=3>/<btn=0> tuşlarına bas.<br>Bu moddan çıkmak için <btn=10> düğmesine tekrar bas."
+#02031,Lütfen yazılımı tekrar başlat.
+#02032,Demo
+#02033,Aferin!<br>Demo sürümü tamamladın.
+#02034,Oyun tekrar başlayacak.
+#02035,Sistem hazırlanıyor...
+#02036,Kayıt verisi bozuk. <br>Geri yükleme denensin mi?
+#02037,Geri yükleme başarısız.
+#02038,Bozuk veri silinip yeni bir<br>oyuna başlansın mı?
+#02039,Lütfen oyunu kapat.
+#02040,Lütfen birini seçmek için TAMAM’a bas.
+#02041,"Yeni oyunumuzu geliştirmeye başladık!/Her bir personelin bilgisayarının üzerindeki ikonlar oyun puanlarını gösterir ve bunlar Eğlence, Yaratıcılık, Hatalar, vb. ögelere eklenir./Bilgi çubuğunu kaydırmak için ana ekranda YUKARI ya da AŞAĞI tuşlarına bas ve ayrıntılı bilgiyi görmek için TAMAM düğmesine bas."
+#02042,Şimdi yeni bir oyun teklifi önereceğiz. TAMAM düğmesine basarak tarzı ve türü değiştirebilirsin.
+#02043,"İşaretçi Moduna geçmek için <btn=10> düğmesine bas.<br><btn=16,1>/<btn=29,0><br> ile işaretçiyi hareket ettir ve seçmek için <btn=3> /<btn=0> tuşlarına bas.<br>Bu moddan çıkmak için <btn=10> düğmesine tekrar bas."
+#02044,Inquiry support code
+#02045,İnanılmaz! Büyük Ödülü kazandın!/Bizim için bir değerlendirme yapmaya ne dersin?
+#02046,Değerlendirme yaptığın için teşekkürler!
+#02047,"Yeni oyunumuzu geliştirmeye başladık!/Her bir personelin bilgisayarının üzerindeki ikonlar oyun puanlarını gösterir ve bunlar Eğlence, Yaratıcılık, Hatalar, vb. ögelere eklenir./Bilgi çubuğunu kaydırmak için ana ekranda yukarı ya da aşağı yön düğmelerine bas ve ayrıntılı bilgiyi görmek için TAMAM düğmesine bas."
+#02048,Küçük Ofis
+#02049,Orta Ofis
+#02050,Büyük Ofis
+#02051,Mükemmel bir çalışma alanı. Bundan âlâsı olamaz!
+#02052,Havalı Ofis
+#02053,En iyi mimarlardan biri tarafından tasarlanmış şık bir çalışma alanı.
+#02054,Zindan Ofis
+#02055,İçinde herkesin kullanabileceği efsanevi bir kılıç var.
+#02056,Kaplıca Ofis
+#02057,Kendi açık hava banyosu var.
+#02058,Basketbol Ofisi
+#02059,Projenle bir smaç yapmanı garanti eder!
+#02060,Köy Ofis
+#02061,Şık üç boyutlu görüntülerle dekore edilmiş bir ofis.
+#02062,Kedinin Miyavladığı Ofis
+#02063,Kedilerin yatıştırıcı gücüyle üreticiliğini artır!
+#02064,Başlangıç Ofisi
+#02065,Kapitone yelek ve yakası düğmeli gömlek giyen tiplerle dolu.
+#02066,Oyuncu Ofisi
+#02067,Her türden oyunları yaratmak ve onları kutlamak için harika bir yer.
+#02068,Dağ Kulübesi Ofis
+#02069,Harika dış mekân havası olan şık çalışma ortamı.
+#02070,Uzay Kolonisi Ofis
+#02071,Sıfır yerçekiminde oyun geliştirmek için bir yer.
+#02072,Temel Ofis
+#02073,Ölçülü dekorlarıyla temiz ve düzenli bir ofis.
+#02074,Parlak Ofis
+#02075,Seçkin meyve tutkunları için rafine bir ofis alanı.
+#02076,Fırın Ofis
+#02077,Lezzetli atıştırmalıkların hep el altında olduğu bir çalışma alanı.
+#02078,Gerçeğe Benzer Kairo Ofisi
+#02079,Kairosoft ofisinin mükemmel bir kopyası.
+#02080,Rüya Gibi Sevimli Ofis
+#02081,Yorgunluğa kapılmamayı sağlayan sevimli ve sakinleştirici etkisi var.
+#02082,Mini Şehir Ofis
+#02083,Minik arabalar ve model binaların arasında çalışmaya başla.
+#02084,Güç Santrali Ofis
+#02085,En iyi yazılımı yapmak için en iyi donanım!
+#02086,Gizemli Ofisi
+#02087,Gizli geçitler ve saklanmış mekanizmalarla dolu bir stüdyo.
+#02088,Su Ofisi
+#02089,Her yerinden yaratıcılık damlayan bir çalışma alanına dal!
+#02090,Orman Kampı Ofis
+#02091,Doğanın ve sakinleştirici kuş cıvıltılarının çevrelediği bir yerde çalış.
+#02092,Korsan Ofisi
+#02093,Demir al ve oyun geliştirme denizlerine doğru yelken aç!
+#02094,Rüya Kairo Ofisi
+#02095,Kairobot'un rüyalarındaki ideal ofis şekli.
+#02096,Sekreter Masası
+#02097,Küçük Danışma Masası
+#02098,Sıradan Danışma Masası
+#02099,Personel her zaman seni neşeli bir gülümsemeyle karşılamak için hazırdır.
+#02100,Lonca Danışma Masası
+#02101,"Görünüşe aldanma, burada görev verilmez."
+#02102,Han Danışma Masası
+#02103,Eski usul konukseverliğin tadını çıkar.
+#02104,Amigo Kıyafeti
+#02105,Takım ruhunu paylaş ve kalabalığı coştur.
+#02106,İnşaat Şirketi
+#02107,Güvenlik parolamızdır!
+#02108,Kedi Kafe Danışma Masası
+#02109,Bariz bir şekilde kedigillere karşı duyulan sevgiyi gösteren bir resepsiyon masası.
+#02110,Havalı Danışma Masası
+#02111,Tarz ve şık bir resepsiyon masası.
+#02112,Temel Danışma Masası
+#02113,Ziyaretçilerini karşılamak için temel bir danışma masası.
+#02114,Parlak Danışma Masası
+#02115,Modern bir ofis için oldukça profesyonel görünen bir masa.
+#02116,Fırın Danışma Masası
+#02117,Kek ve kurabiye dolu bir resepsiyon masası.
+#02118,Ofis Danışma Masası
+#02119,İş yerine düzenli bir görünüm verir.
+#02120,Sıradan Karşılama Masası
+#02121,"Ziyaretçileri rahatlatan, dost canlısı görünüme sahip bir resepsiyon masası."
+#02122,Rüya Gibi Sevimli Danışma Masası
+#02123,Oturduğunda kendini sıcak ve rahat hissedeceğin sevimli bir masa.
+#02124,Tren Danışma Masası
+#02125,Yumuşak bir yolculuk için son kalkış saatlerini öğren.
+#02126,Fabrika Danışma Masası
+#02127,Yaratıcıkla endüstrinin mükemmel bir araya gelişi.
+#02128,Orman Kulübesi Danışma Masası
+#02129,Hafif sonbahar kokusunu hissettiren bir resepsiyon masası.
+#02130,Klasik Danışma Masası
+#02131,Herkesin kullanabileceği türden bir danışma masası - gerçekten!
+#02132,Oyuncu Danışma Masası
+#02133,Süper havalı prizmatik RGB ışıklandırması olan bir resepsiyon masası.
+#02134,Uzay Kolonisi Danışma Masası
+#02135,Gelecekten esintiler taşıyan bir resepsiyon masası.
+#02136,Tatil Yeri Danışma Masası
+#02137,İnanılmaz bir tatile çıkıyormuşsun hissi verir.
+#02138,Orman Danışma Masası
+#02139,Daha sağlıklı bir yaşam tarzı için doğaya geri dön.
+#02140,Korsan Danışma Masası
+#02141,Esas hazine yolda ürettiğimiz oyunlardır.
+#02142,Rüya Kairo Danışma Masası
+#02143,Üzerinde büyülü şekilde beliren güvercinlerle güzel bir danışma masası.
+#02144,Ofis Masası
+#02145,Basit ve kullanımı kolay. Bundan âlâsı olamaz!
+#02146,Yuvarlak Masa
+#02147,Yuvarlak masa toplantıları için mükemmel.
+#02148,Müdür Masası
+#02149,Saygı ve hürmeti hak eden bir masa.
+#02150,Katlanır Masa
+#02151,Paketleyip başka bir yere taşıması kolay bir masa.
+#02152,Kübik Masası
+#02153,Çalışırken ek gizlilik sağlayan bölmeli bir masa.
+#02154,Mukavva Masa
+#02155,Masa! Biraz cömert bir ifade. Aslında o sadece bir kutu.
+#02156,Temel Ahşap Masa
+#02157,"Düz, süslenmemiş ve ağaç damarı efektleri olan bir masa."
+#02158,Temel Masa (Kırmızı)
+#02159,"Daha kişisel bir dokunuş için boyanmış, düz bir masa."
+#02160,Temel Masa (Mavi)
+#02161,Temel Masa (Yeşil)
+#02162,Temel Masa (Sarı)
+#02163,Temel Masa (Pembe)
+#02164,Temel Masa (Mor)
+#02165,Temel Masa (Turuncu)
+#02166,Yuvarlak Köşe Masası (Siyah)
+#02167,Güvenli ve kolay kullanılan tasarım.
+#02168,Yuvarlak Köşe Masası (Mavi)
+#02169,Üstü Camlı Masa
+#02170,O kadar şeffaf ki eşyalarının havada uçtuğunu sanacaksın!
+#02171,Cam Masa
+#02172,Şeffaflığın işte çok önemli olduğunu söylerler.
+#02173,Okul Masası
+#02174,Ödevini unutma!
+#02175,Çalışma Masası
+#02176,Bir sonraki büyük sınavı çözmek için mükemmel bir yer.
+#02177,Ahşap Masa (Koyu)
+#02178,Hafif ve doğal ağaç damarı efektli bir masa.
+#02179,Ahşap Masa (Açık)
+#02180,Güzel ve doğal ağaç damarı efektli bir masa.
+#02181,Yazı Masası
+#02182,Tam da bir sonraki edebi şaheserini yazacağın yer.
+#02183,Kedi Pençesi Masa
+#02184,Zarif bir kedi havası taşıyan bir masa.
+#02185,Uzay Gemisi Masa
+#02186,Gerçekten ihtiyaç duyduğundan çok daha fazla düğmesi olan bir masa.
+#02187,Anti Yerçekimi Masası
+#02188,Bunu ayağına düşürme ihtimalin yok!
+#02189,Metal Masa
+#02190,İpek gibi kaplaması olan ve hiç de saçma olmayan bir masa.
+#02191,Meşgul Çalışan Masası
+#02192,İhtiyaç duyabileceğin her şey için bolca yeri vardır.
+#02193,RGB Masa
+#02194,Çok fazla neon efektli ışığı olan cyberpunk havalı bir masa.
+#02195,Kairobot Masası
+#02196,Kairobot desteğiyle oyunlar geliştir.
+#02197,Temel Sandalye
+#02198,Oldukça konforludur ve paranın karşılığını tam olarak verir.
+#02199,Harikulade Sandalye (Kırmızı)
+#02200,Bütün gün mutlu bir şekilde oturabileceğin bir sandalye.
+#02201,Minderli Sandalye
+#02202,Azami konfor için fazladan dolgulu bir sandalye.
+#02203,Borulu Sandalye
+#02204,Bir teleskop gibi katlanabilen yenilikçi bir sandalye.
+#02205,Denge Topu
+#02206,İşlerini yaparken biraz da güçlen!
+#02207,Mukavva Kutu
+#02208,İnanılmaz konforlu ve %100 geri dönüşebilir.
+#02209,Harikulade Sandalye (Mavi)
+#02210,Harikulade Sandalye (Yeşil)
+#02211,Harikulade Sandalye (Sarı)
+#02212,Harikulade Sandalye (Pembe)
+#02213,Harikulade Sandalye (Mor)
+#02214,Harikulade Sandalye (Turuncu)
+#02215,Sınıf Sandalyesi
+#02216,Sessizce otur - sınıfta konuşulmaz!
+#02217,Katlanır Sandalye
+#02218,Piknik ve diğer dış mekân toplantıları için mükemmeldir.
+#02219,Ahşap Sandalye
+#02220,"Sürdürülebilir keresteden yapılmış sevimli, küçük bir sandalye."
+#02221,Futon Sandalye
+#02222,Seni üzerinde uyumaya çağıran yastık kadar yumuşak bir sandalye.
+#02223,Doğu Tarzı Sandalye
+#02224,Oldukça zarif ve süslü bir sandalye.
+#02225,Kedi Kulaklı Sandalye
+#02226,Üzerinde sevimli kedi kulakları olan bir ofis sandalyesi.
+#02227,Şık Sandalye (Beyaz)
+#02228,Hem moda olan hem de işlevsel bir sandalye.
+#02229,Şık Sandalye (Siyah)
+#02230,Modern Sandalye (Kırmızı)
+#02231,"İnsanın canlandıran, benzersiz bir tasarıma sahip bir sandalye."
+#02232,Modern Sandalye (Sarı)
+#02233,Benzersiz bir modern sanat tasarımına sahip bir sandalye.
+#02234,Oyuncu Koltuğu (Siyah)
+#02235,Azami konfor ve uyum için tasarlandı.
+#02236,Oyuncu Koltuğu (Beyaz)
+#02237,Bar Taburesi
+#02238,Kahve içip uzaklara derin bakışlar atmak için.
+#02239,Fıçı
+#02240,Eski dünyaya ait bir cazibesi olan eğreti bir sandalye.
+#02241,Çamur Sandalye
+#02242,Fantezi bir oyundan çıkmış bir düşman gibi görünüyor.
+#02243,Sekiz Bacaklı Sandalye
+#02244,Dünya dışı teknolojiyle desteklenen bir sandalye.
+#02245,Domuzcuk Sandalye
+#02246,"Domuz şeklinde sevimli bir sandalye. Oink, oink!"
+#02247,Kairobot Sandalyesi
+#02248,Kairobot'a katıl ve birlikte harika oyunlar yapın!
+#02249,Wowdows 96
+#02250,Bu monitörün arkasında tüm dijital dünya seni bekliyor!
+#02251,Wowdows CX
+#02252,32 bit işletim sistemine sahip biraz daha gelişmiş bir bilgisayar.
+#02253,iHack (Mavi)
+#02254,"Kendi entegre monitörü olan, retro tarzı büyüleyici bir bilgisayar."
+#02255,Oyun Bilgisayarı
+#02256,"Pek çok yanıp sönen ışığı olan, özel toplanmış bir sistem."
+#02257,Çok Monitörlü Sistem
+#02258,Artırılmış verimlilik için aynı anda birden fazla ekrana bak.
+#02259,Figürlü Bilgisayar
+#02260,Fazladan motivasyon için etrafında figürler olan bir makine.
+#02261,Şık Bilgisayar
+#02262,"Parlak yüzeyli, ince ve küçük işletmeler için iyi bir model."
+#02263,Süper Üstün Kray Bilgisayar
+#02264,Emsalsiz işlem gücüne sahip en üst seviye bilgisayar.
+#02265,Kairo Dizüstü Bilgisayar
+#02266,Her yere götürebileceğin sevimli ve kompakt bilgisayar.
+#02267,Organik Bilgisayar
+#02268,Gücünü elektrolit ve pozitif enerjiden alır.
+#02269,Sevimli Kedi Bilgisayar
+#02270,Kedi severler için mükemmel makine.
+#02271,Marpple ][
+#02272,"Pek çok kolaylaştırıcı işlevi olan, devrim yaratan bir makine."
+#02273,iHack (Pembe)
+#02274,iHack (Mor)
+#02275,HackBook mini
+#02276,Temel modelle aynı işlevlere sahip ama yarısı ağırlığında!
+#02277,Altın Lezzet
+#02278,Üzerinde elma deseni olan bir masaüstü bilgisayar.
+#02279,Ahşap Bilgisayar
+#02280,"Çevreye saygılı, tamamen doğal bir bilgisayar."
+#02281,Kule Bilgisayar
+#02282,Sıkı geliştiriciler tarafından tercih edilen yüksek performanslı bir bilgisayar.
+#02283,Altın Bilgisayar
+#02284,Sosyetenin üst tabakası için tasarlanmış lüks bir bilgisayar.
+#02285,Siber Çamur Bilgisayar
+#02286,Yüksek teknoloji fanları için robot görünümlü bir bilgisayar.
+#02287,Fütüristik Bilgisayar
+#02288,"Ekran çerçevesi olmayan, oldukça gelişmiş bir bilgisayar."
+#02289,Retro-Gelecek Bilgisayarı
+#02290,Çok fazla kadranı ve manivelası olan ağır bir bilgisayar.
+#02291,Ünlülerin Tercihi Bilgisayar
+#02292,En son ve en özel türden bir bilgisayar.
+#02293,Kairo Aile Bilgisayarı
+#02294,Kairo ailesi seni izlerken rahat şekilde çalış.
+#02295,Tatlı Bilgisayar
+#02296,İş yerinde bir şeyler atıştırmayı sevenler için mükemmel.
+#02297,Daktilo Bilgisayar
+#02298,Tatmin edici kütleli bir klavyesi olan eski bir makine.
+#02299,Doorway 2007
+#02300,Bir süt çiftliğinde tasarlanan ve geliştirilen bir kule bilgisayar.
+#02301,Sanatçı Bilgisayarı
+#02302,Modaya uygun vakum tüpleri olan ve elle yapılmış bir makine.
+#02303,YBM PC-AX
+#02304,Korkunç reklamlarıyla meşhur bir bilgisayar.
+#02305,Bagintosh
+#02306,"Herkesin kullanabileceği, hoş ve erişilebilir bir makine."
+#02307,BETTT 2021
+#02308,"Hesap makinesine benzer bir klavyesi olan, ilginç bir bilgisayar."
+#02309,NeWSTEP
+#02310,Yenilikçi teknolojilerde performans için optimize edildi.
+#02311,PDA Pal
+#02312,Her yere taşıyabileceğin bir avuç içi bilgisayar.
+#02313,Amigo PC
+#02314,Video editörler tarafından tercih edilen yüksek seviye bir makine.
+#02315,FM-W CITIES
+#02316,Entegre CD-ROM sürücüsü olan 32 bit bir bilgisayar.
+#02317,PC 680500
+#02318,"Dikkat çekici, çifte kule bir bilgisayar."
+#02319,Chipman Laboratuvarından Muz x<0> aldın!
+#02320,Yeni <0> Kilidi Açıldı: <1>
+#02321,<co=0c45fb>Bildirim Bonusu</co> olarak Chipman Laboratuvarından Muz x<0> aldın!
+#02322,Geliştirme için iki defa dış kaynak kullan
+#02323,Bir oyun yayınla
+#02324,<0> için bir oyun yayınla
+#02325,<0> tarzında bir oyun yayınla
+#02326,<0> türünde bir oyun yayınla
+#02327,Mücadele Tamamlandı!
+#02328,GAMEDEX Kabini
+#02329,Chimpan PhD İstekleri
+#02330,"　Kardeşim Game Dev Story+ içinde yer aldıktan sonra, oyun geliştirme dünyasında beni nelerin beklediğini keşfetmeye karar verdim."
+#02331,　Laboratuvarımdaki araştırmalarıma yardımcı olarak muz kazanabilirsin. Bu muzları stüdyona yeni eşyalar satın alırken kullanabilirsin.
+#02332,"　Stüdyonun görünümünü değiştirmek oyununu etkilemez, bu nedenle dilediğin şekilde özelleştirebilirsin. Ayrıca her hafta yeni istek olup olmadığını da kontrol et. <br>En İyi Dileklerimle, Chimpan PhD"
+#02333,"Tebrikler, bu haftaki tüm isteklerimi tamamladın."
+,Ödülün - yani muzlar - kısa süre içinde gönderilecek.
+#02334,"Gecikme için özür dilerim, kamyon yolda <0> defa bozuldu. İşte muzların."
+#02335,"Gecikme için özür dilerim, yolda kaybolduk. İşte muzların."
+#02336,"Gecikme için özür dilerim, yolda atıştırmak için durdum. İşte muzların."
+#02337,Yeni istekler için haftaya tekrar gel.
+#02338,"Tanıştığımıza memnun oldum. Ben Chimpan PhD, laboratuvar araştırmalarının başkanıyım."
+,Game Dev Story+ oyunundan daha fazla keyif almana yardımcı olmak için araştırma laboratuvarımın kapılarını sana açtım!
+,Bana yardım edebileceğin bazı kolay görevler hazırladım. Sana karşılığını muzla ödeyeceğim.
+#02339,"Burada ofisinin içini farklı masalar, sandalyeler, bilgisayarlar ve daha fazlasıyla değiştirebilirsin."
+,Eğer istediğin bir şey varsa onu muzla satın alabilirsin.
+,"Stüdyonun görünümünü değiştirmek oyununu etkilemez, bu nedenle dilediğin şekilde özelleştirebilirsin."
+#02340,Üzgünüm ama bunun için yeterli muzun yok.
+#02341,"Farklı stüdyolar hakkında daha fazla veri elde etmeyi çok isterim. Belki başka geliştiricilerle iş birliği yapabilirsin, ne dersin?"
+,İki defa dış kaynak kullanarak geliştirme yaparsan benden fazladan muz alırsın.
+#02342,"İşte kolay bir istek - sadece bir oyun geliştir! Ne türde ya da tarzda olduğu önemli değil, hangi konsol için olduğu da."
+,Satışa çıkar çıkmaz seni muzla ödüllendireceğim.
+#02343,"Bir sonraki isteğim, <0> için bir oyun geliştirmen."
+,Satışa çıkar çıkmaz seni muzla ödüllendireceğim.
+#02344,Haydi biraz daha net olmaya başlayalım. Lütfen <0> tarzına uyan bir oyun geliştir.
+,Satışa çıkar çıkmaz seni muzla ödüllendireceğim.
+#02345,Senden yeni bir isteğim var. Lütfen <0> türünde bir oyun geliştir.
+,Satışa çıkar çıkmaz seni muzla ödüllendireceğim.
+#02346,Geliştirme sürecinin her gün nasıl ilerlediğini görmek beni şaşırtıyor.
+,Bakalım bir oyun üzerinde çalışırken personelinin Eğlenceyi artırmasını sağlayabilecek misin.
+#02347,Diğer şirketlerin faaliyetleri hakkında daha fazla veriye ihtiyacım var. Neden bu yıl Gamedex'e katılmıyorsun?
+#02348,Dekoru mu değiştiriyorsun? Bana bırak.
+#02349,"Vay be... Tamam, güzel görünüyor. İhtiyacın olursan beni yine çağır."
+#02350,Bu eşyayı zaten kullanıyorsun.
+#02351,Çalışma alanını yeniden modellemek için daha büyük bir ofise taşınman gerek.
+,Endüstride daha büyük bir adın olduğunda beni tekrar çağır.
+#02352,Yeni <0> ayarlandı ve hazır.
+#02353,Manzaradaki bu değişiklik herkes için iyi olacak.
+#02354,Belki üreticiliği de artırır.
+#02355,Bu ofis her zamankinden daha şık görünüyor.
+#02356,Ne de güzel bir ofis! Burada çalışmayı çok isterim.
+#02357,Bunu almak için gerekli koşulları karşılamıyorsun.
+#02358,Bu özellik henüz hazır değil. Daha fazla ayrıntı için daha sonra tekrar gel!
+#02359,Chimpan Araştırma Laboratuvarı
+#02360,Bu hafta tüm istekleri <co=0c45fb>tamamladın</co>! Bir sonraki bonus muz teslimatı <co=ff0000>Pazar</co> günü yapılacak.
+#02361,Bu haftaki istekleri tamamladın. Muzların kısa süre içinde sana teslim edilecek.
+#02362,Bu haftaki istekleri tamamladın. Muzların kısa süre içinde sana teslim edilecek.<br>Kalan süre: <0>:<1>
+#02363,Bu Haftaki İstekler
+#02364,İsteği Onayla
+#02365,İçeriyi Değiştir
+#02366,Stüdyo
+#02367,Danışma Masası
+#02368,Bilgisayar
+#02369,Masa
+#02370,Sandalye
+#02371,Tamamlama Oranı
+#02372,Hangi <0> senin olsun istersin?
+#02373,lazım
+#02374,<1><br>satın almak için<br>muz x<0> harcansın mı?
+#02375,Mevcut Çevrimiçi Liderlik Panoları
+#02376,Şu anda hiç liderlik panosu yok.
+#02377,(Oyuncu Adı Yok)
+#02378,%<0>
+#02379,<co=3c64c8>Kalan</co>: <0> Gün
+#02380,<co=3c64c8>Kalan</co>: <0> Saat
+#02381,<co=3c64c8>Kalan</co>: <0> Dak.
+#02382,İşlemde
+#02383,<0> Bitti
+#02384,Skor
+#02385,Sıralaman
+#02386,Dünya Genelinde Oyuncu
+#02387,=#00030
+#02388,=#00040
+#02389,İyi görünüyor.
+#02390,=#00550
+#02391,Sıralama dönemi sona erdi.
+#02392,Kalan: <0> Gün
+#02393,Kalan: <0> Saat
+#02394,=#02382
+#02395,Muzlar Gönderiliyor
+#02396,Muzlar Teslim Ediliyor
+#02397,Kalan: <0>:<1>
+#02398,Sadece biraz daha!
+#02399,Chimpan Laboratuvarı
+#02400,Tanıt
+#02401,Chimpan PhD
+#02402,Bearington İnşaat
+#02403,=#00025
+#02404,Kullanılabilir
+#02405,Yetersiz Muz
+#02406,Muzları almak için dokun. Chimpan Laboratuvarı<br>bu hafta için yeni istekler ekledi.
+#02407,Çok Yakında
+#02408,Chimpan Laboratuvarı ile senkronize edilemedi. Lütfen cihazının Zaman ve Tarih Ayarlarına bak ve tekrar dene.
+#02409,Chimpan Laboratuvarı ile senkronize edilemedi. Lütfen internet bağlantına bak ve tekrar dene.
+#02410,Liderlik panosu verisi getirilemedi.
+#02411,Bu özelliği kullanmak için iOS 14 veya üzeri gereklidir.
+#02412,Bu özelliği kullanmak için Game Center›a giriş yapman gerekir.<br><br>Bunu Ayarlar > Game Center menüsünden yapabilirsin.
+#02413,Oyun içi güncellemeler almak ve daha fazla muz elde etme fırsatı için bildirimleri etkinleştir.
+#02414,"Skorların güncellenmesi zaman alabilir.<br>Bu olursa, uygulamayı kapatıp aç ve tekrar kontrol et."
+#02415,<0> dakika içinde sona erecek
+#02416,Çevrimiçi Liderlik Panoları Açık
+#02417,<0> Adlı Oyuncunun Sıralaması
+#02418,<0> Oyun
+#02419,Y<0> A<1>

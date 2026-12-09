@@ -1,0 +1,213 @@
+==== T2 RVA 0x149850..0x149ba0
+00149850  insb     byte ptr es:[edi], dx
+00149851  mov      ebx, ebp
+00149853  inc      dword ptr [ebx - 0x6f5edb08]
+00149859  outsb    dx, byte ptr [esi]
+0014985A  or       dword ptr [ecx], edx
+0014985C  jle      0x1014997a
+00149862  test     byte ptr [eax + 0xbb], 2
+00149869  je       0x1014987f
+0014986B  cmp      dword ptr [eax + 0x74], 0
+0014986F  jne      0x1014987f
+00149871  push     eax
+00149872  call     0x100ad560   ; -> 0xad560
+00149877  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0014987C  add      esp, 4
+0014987F  mov      eax, dword ptr [eax + 0x5c]
+00149882  mov      ecx, dword ptr [eax + 0x74c]
+00149888  test     ecx, ecx
+0014988A  je       0x1014b5e0
+00149890  push     dword ptr [eax + 0x728]
+00149896  call     0x100021c0   ; -> 0x21c0
+0014989B  cmp      eax, 0x25
+0014989E  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001498A3  jle      0x1014992f
+001498A9  test     byte ptr [eax + 0xbb], 2
+001498B0  je       0x101498c6
+001498B2  cmp      dword ptr [eax + 0x74], 0
+001498B6  jne      0x101498c6
+001498B8  push     eax
+001498B9  call     0x100ad560   ; -> 0xad560
+001498BE  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001498C3  add      esp, 4
+001498C6  mov      eax, dword ptr [eax + 0x5c]
+001498C9  mov      ecx, dword ptr [eax + 0x74c]
+001498CF  test     ecx, ecx
+001498D1  je       0x1014b5e0
+001498D7  push     dword ptr [eax + 0x728]
+001498DD  call     0x100021c0   ; -> 0x21c0
+001498E2  cmp      eax, 0x28
+001498E5  jg       0x10149bd9
+001498EB  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001498F0  test     byte ptr [eax + 0xbb], 2
+001498F7  je       0x1014990d
+001498F9  cmp      dword ptr [eax + 0x74], 0
+001498FD  jne      0x1014990d
+001498FF  push     eax
+00149900  call     0x100ad560   ; -> 0xad560
+00149905  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0014990A  add      esp, 4
+0014990D  mov      eax, dword ptr [eax + 0x5c]
+00149910  mov      ecx, dword ptr [eax + 0x794]
+00149916  test     ecx, ecx
+00149918  je       0x1014b5e0
+0014991E  mov      eax, dword ptr [eax + 0x1a8]
+00149924  lea      eax, [eax + eax*2]
+00149927  shl      eax, 2
+0014992A  jmp      0x10149bd2
+0014992F  test     byte ptr [eax + 0xbb], 2
+00149936  je       0x1014994c
+00149938  cmp      dword ptr [eax + 0x74], 0
+0014993C  jne      0x1014994c
+0014993E  push     eax
+0014993F  call     0x100ad560   ; -> 0xad560
+00149944  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00149949  add      esp, 4
+0014994C  mov      eax, dword ptr [eax + 0x5c]
+0014994F  mov      ecx, dword ptr [eax + 0x794]
+00149955  test     ecx, ecx
+00149957  je       0x1014b5e0
+0014995D  imul     edx, dword ptr [eax + 0x1a8], 0x73
+00149964  mov      eax, 0x66666667
+00149969  imul     edx
+0014996B  sar      edx, 2
+0014996E  mov      eax, edx
+00149970  shr      eax, 0x1f
+00149973  add      eax, edx
+00149975  jmp      0x10149bd2
+0014997A  test     byte ptr [eax + 0xbb], 2
+00149981  je       0x10149997
+00149983  cmp      dword ptr [eax + 0x74], 0
+00149987  jne      0x10149997
+00149989  push     eax
+0014998A  call     0x100ad560   ; -> 0xad560
+0014998F  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00149994  add      esp, 4
+00149997  mov      eax, dword ptr [eax + 0x5c]
+0014999A  mov      ecx, dword ptr [eax + 0x794]
+001499A0  test     ecx, ecx
+001499A2  je       0x1014b5e0
+001499A8  imul     eax, dword ptr [eax + 0x1a8], 0xb
+001499AF  jmp      0x10149bd2
+001499B4  test     byte ptr [eax + 0xbb], 2
+001499BB  je       0x101499d1
+001499BD  cmp      dword ptr [eax + 0x74], 0
+001499C1  jne      0x101499d1
+001499C3  push     eax
+001499C4  call     0x100ad560   ; -> 0xad560
+001499C9  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001499CE  add      esp, 4
+001499D1  mov      eax, dword ptr [eax + 0x5c]
+001499D4  mov      ecx, dword ptr [eax + 0x794]
+001499DA  test     ecx, ecx
+001499DC  je       0x1014b5e0
+001499E2  imul     edx, dword ptr [eax + 0x1a8], 0x69
+001499E9  jmp      0x10149964
+001499EE  test     byte ptr [eax + 0xbb], 2
+001499F5  je       0x10149a0b
+001499F7  cmp      dword ptr [eax + 0x74], 0
+001499FB  jne      0x10149a0b
+001499FD  push     eax
+001499FE  call     0x100ad560   ; -> 0xad560
+00149A03  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00149A08  add      esp, 4
+00149A0B  mov      eax, dword ptr [eax + 0x5c]
+00149A0E  mov      ecx, dword ptr [eax + 0x794]
+00149A14  test     ecx, ecx
+00149A16  je       0x1014b5e0
+00149A1C  mov      eax, dword ptr [eax + 0x1a8]
+00149A22  lea      eax, [eax + eax*4]
+00149A25  jmp      0x10149bd0
+00149A2A  test     byte ptr [eax + 0xbb], 2
+00149A31  je       0x10149a47
+00149A33  cmp      dword ptr [eax + 0x74], 0
+00149A37  jne      0x10149a47
+00149A39  push     eax
+00149A3A  call     0x100ad560   ; -> 0xad560
+00149A3F  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00149A44  add      esp, 4
+00149A47  mov      eax, dword ptr [eax + 0x5c]
+00149A4A  mov      ecx, dword ptr [eax + 0x794]
+00149A50  test     ecx, ecx
+00149A52  je       0x1014b5e0
+00149A58  mov      eax, dword ptr [eax + 0x1a8]
+00149A5E  lea      eax, [eax + eax*8]
+00149A61  jmp      0x10149bd2
+00149A66  test     byte ptr [eax + 0xbb], 2
+00149A6D  je       0x10149a83
+00149A6F  cmp      dword ptr [eax + 0x74], 0
+00149A73  jne      0x10149a83
+00149A75  push     eax
+00149A76  call     0x100ad560   ; -> 0xad560
+00149A7B  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00149A80  add      esp, 4
+00149A83  mov      eax, dword ptr [eax + 0x5c]
+00149A86  mov      ecx, dword ptr [eax + 0x794]
+00149A8C  test     ecx, ecx
+00149A8E  je       0x1014b5e0
+00149A94  imul     edx, dword ptr [eax + 0x1a8], 0x55
+00149A9B  jmp      0x10149964
+00149AA0  test     byte ptr [eax + 0xbb], 2
+00149AA7  je       0x10149abd
+00149AA9  cmp      dword ptr [eax + 0x74], 0
+00149AAD  jne      0x10149abd
+00149AAF  push     eax
+00149AB0  call     0x100ad560   ; -> 0xad560
+00149AB5  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00149ABA  add      esp, 4
+00149ABD  mov      eax, dword ptr [eax + 0x5c]
+00149AC0  mov      ecx, dword ptr [eax + 0x794]
+00149AC6  test     ecx, ecx
+00149AC8  je       0x1014b5e0
+00149ACE  mov      eax, dword ptr [eax + 0x1a8]
+00149AD4  shl      eax, 3
+00149AD7  jmp      0x10149bd2
+00149ADC  test     byte ptr [eax + 0xbb], 2
+00149AE3  je       0x10149af9
+00149AE5  cmp      dword ptr [eax + 0x74], 0
+00149AE9  jne      0x10149af9
+00149AEB  push     eax
+00149AEC  call     0x100ad560   ; -> 0xad560
+00149AF1  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00149AF6  add      esp, 4
+00149AF9  mov      eax, dword ptr [eax + 0x5c]
+00149AFC  mov      ecx, dword ptr [eax + 0x794]
+00149B02  test     ecx, ecx
+00149B04  je       0x1014b5e0
+00149B0A  imul     edx, dword ptr [eax + 0x1a8], 0x4b
+00149B11  jmp      0x10149964
+00149B16  test     byte ptr [eax + 0xbb], 2
+00149B1D  je       0x10149b33
+00149B1F  cmp      dword ptr [eax + 0x74], 0
+00149B23  jne      0x10149b33
+00149B25  push     eax
+00149B26  call     0x100ad560   ; -> 0xad560
+00149B2B  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00149B30  add      esp, 4
+00149B33  mov      eax, dword ptr [eax + 0x5c]
+00149B36  mov      ecx, dword ptr [eax + 0x794]
+00149B3C  test     ecx, ecx
+00149B3E  je       0x1014b5e0
+00149B44  mov      eax, dword ptr [eax + 0x1a8]
+00149B4A  lea      edx, [eax*8]
+00149B51  sub      edx, eax
+00149B53  push     edx
+00149B54  jmp      0x10149bd3
+00149B59  test     byte ptr [eax + 0xbb], 2
+00149B60  je       0x10149b76
+00149B62  cmp      dword ptr [eax + 0x74], 0
+00149B66  jne      0x10149b76
+00149B68  push     eax
+00149B69  call     0x100ad560   ; -> 0xad560
+00149B6E  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00149B73  add      esp, 4
+00149B76  mov      eax, dword ptr [eax + 0x5c]
+00149B79  mov      ecx, dword ptr [eax + 0x794]
+00149B7F  test     ecx, ecx
+00149B81  je       0x1014b5e0
+00149B87  mov      eax, dword ptr [eax + 0x1a8]
+00149B8D  mov      edx, eax
+00149B8F  shl      edx, 6
+00149B92  add      edx, eax
+00149B94  jmp      0x10149964
+00149B99  test     byte ptr [eax + 0xbb], 2

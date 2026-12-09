@@ -1,0 +1,112 @@
+
+=== HIT CALL 003260 @ 002174CD  call    0x10003260
+    at public void SubKeyEvent() { } (+0x28a8d)
+  | 002174B6  mov     dword ptr [ebp - 0x3e30], eax
+  | 002174BC  mov     ecx, dword ptr [0x11096e90]
+  | 002174C2  push    ecx
+  | 002174C3  call    0x10003d80
+  | 002174C8  add     esp, 4
+  | 002174CB  mov     ecx, eax
+  > 002174CD  call    0x10003260
+  + 002174D2  mov     dword ptr [ebp - 0x3e2c], eax
+  + 002174D8  mov     edx, dword ptr [ebp - 0x3e2c]
+  + 002174DE  push    edx
+  + 002174DF  mov     eax, dword ptr [ebp - 0x3e30]
+  + 002174E5  push    eax
+  + 002174E6  call    0x10002000
+
+=== HIT CALL 003260 @ 00218BB4  call    0x10003260
+    at public void SubKeyEvent() { } (+0x2a174)
+  | 00218B9E  mov     dword ptr [ebp - 0x3fb4], eax
+  | 00218BA4  mov     eax, dword ptr [0x11096e90]
+  | 00218BA9  push    eax
+  | 00218BAA  call    0x10003d80
+  | 00218BAF  add     esp, 4
+  | 00218BB2  mov     ecx, eax
+  > 00218BB4  call    0x10003260
+  + 00218BB9  mov     dword ptr [ebp - 0x3fb0], eax
+  + 00218BBF  mov     ecx, dword ptr [ebp - 0x3fb0]
+  + 00218BC5  push    ecx
+  + 00218BC6  mov     edx, dword ptr [ebp - 0x3fb4]
+  + 00218BCC  push    edx
+  + 00218BCD  call    0x10002000
+
+=== HIT CALL 003260 @ 00218C2A  call    0x10003260
+    at public void SubKeyEvent() { } (+0x2a1ea)
+  | 00218C13  mov     dword ptr [ebp - 0xe78], eax
+  | 00218C19  mov     edx, dword ptr [0x11096e90]
+  | 00218C1F  push    edx
+  | 00218C20  call    0x10003d80
+  | 00218C25  add     esp, 4
+  | 00218C28  mov     ecx, eax
+  > 00218C2A  call    0x10003260
+  + 00218C2F  mov     dword ptr [ebp - 0x3fb8], eax
+  + 00218C35  mov     eax, dword ptr [ebp - 0xe78]
+  + 00218C3B  push    eax
+  + 00218C3C  call    0x10002340
+  + 00218C41  add     esp, 4
+  + 00218C44  push    0
+
+=== HIT CALL 003260 @ 0021A855  call    0x10003260
+    at public void SubKeyEvent() { } (+0x2be15)
+  | 0021A841  add     esp, 0x14
+  | 0021A844  mov     edx, dword ptr [0x11096e90]
+  | 0021A84A  push    edx
+  | 0021A84B  call    0x10003d80
+  | 0021A850  add     esp, 4
+  | 0021A853  mov     ecx, eax
+  > 0021A855  call    0x10003260
+  + 0021A85A  mov     dword ptr [ebp - 0x4180], eax
+  + 0021A860  mov     eax, dword ptr [0x11096e90]
+  + 0021A865  push    eax
+  + 0021A866  call    0x10003d80
+  + 0021A86B  add     esp, 4
+  + 0021A86E  mov     ecx, eax
+
+=== HIT CALL 003260 @ 0021B49C  call    0x10003260
+    at public void SubKeyEvent() { } (+0x2ca5c)
+  | 0021B489  add     esp, 0x14
+  | 0021B48C  mov     eax, dword ptr [0x11096e90]
+  | 0021B491  push    eax
+  | 0021B492  call    0x10003d80
+  | 0021B497  add     esp, 4
+  | 0021B49A  mov     ecx, eax
+  > 0021B49C  call    0x10003260
+  + 0021B4A1  mov     dword ptr [ebp - 0x4258], eax
+  + 0021B4A7  mov     ecx, dword ptr [0x11096e90]
+  + 0021B4AD  push    ecx
+  + 0021B4AE  call    0x10003d80
+  + 0021B4B3  add     esp, 4
+  + 0021B4B6  mov     ecx, eax
+
+=== HIT CALL 003260 @ 0023901B  call    0x10003260
+    at public void SubKeyEvent() { } (+0x4a5db)
+  | 00239005  mov     dword ptr [ebp - 0x5abc], eax
+  | 0023900B  mov     eax, dword ptr [0x11096e90]
+  | 00239010  push    eax
+  | 00239011  call    0x10003d80
+  | 00239016  add     esp, 4
+  | 00239019  mov     ecx, eax
+  > 0023901B  call    0x10003260
+  + 00239020  mov     dword ptr [ebp - 0x5ab8], eax
+  + 00239026  mov     ecx, dword ptr [ebp - 0x5ab8]
+  + 0023902C  push    ecx
+  + 0023902D  mov     edx, dword ptr [ebp - 0x5abc]
+  + 00239033  push    edx
+  + 00239034  call    0x10002000
+
+=== HIT CALL 003260 @ 0023DBF0  call    0x10003260
+    at public void SubKeyEvent() { } (+0x4f1b0)
+  | 0023DBD9  mov     dword ptr [ebp - 0x5ed8], eax
+  | 0023DBDF  mov     ecx, dword ptr [0x11096e90]
+  | 0023DBE5  push    ecx
+  | 0023DBE6  call    0x10003d80
+  | 0023DBEB  add     esp, 4
+  | 0023DBEE  mov     ecx, eax
+  > 0023DBF0  call    0x10003260
+  + 0023DBF5  mov     dword ptr [ebp - 0x5edc], eax
+  + 0023DBFB  mov     edx, dword ptr [ebp - 0x5ed8]
+  + 0023DC01  cmp     edx, dword ptr [ebp - 0x5edc]
+  + 0023DC07  jl      0x1023dc0e
+  + 0023DC09  jmp     0x1023dcaf
+  + 0023DC0E  mov     eax, dword ptr [0x11096e90]

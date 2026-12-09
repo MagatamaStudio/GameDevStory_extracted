@@ -1,0 +1,76 @@
+00239680  mov      byte ptr [ebx - 0x30000000], bh
+00239686  jmp      0x1f25780b
+0023968B  mov      dh, 0xd1
+0023968D  test     edx, edx
+0023968F  je       0x102396ab
+00239691  mov      eax, dword ptr [0x11096e90]
+00239696  cmp      dword ptr [eax + 0x74], 0
+0023969A  jne      0x102396ab
+0023969C  mov      ecx, dword ptr [0x11096e90]
+002396A2  push     ecx
+002396A3  call     0x100ad560    ; [debug_check]
+002396A8  add      esp, 4
+002396AB  xor      edx, edx
+002396AD  jne      0x1023967a
+002396AF  mov      eax, dword ptr [0x11096e90]
+002396B4  push     eax
+002396B5  call     0x10003d80    ; [static_fields]
+002396BA  add      esp, 4
+002396BD  mov      ecx, eax
+002396BF  call     0x10003850    ; get_StatusY
+002396C4  mov      dword ptr [ebp - 0x5b08], eax
+002396CA  cmp      dword ptr [ebp - 0x5b08], 8
+002396D1  je       0x102396d8
+002396D3  jmp      0x1023c483
+002396D8  mov      ecx, dword ptr [0x11096e90]
+002396DE  mov      dl, byte ptr [ecx + 0xbb]
+002396E4  shr      dl, 1
+002396E6  and      dl, 1
+002396E9  movzx    eax, dl
+002396EC  test     eax, eax
+002396EE  je       0x1023970b
+002396F0  mov      ecx, dword ptr [0x11096e90]
+002396F6  cmp      dword ptr [ecx + 0x74], 0
+002396FA  jne      0x1023970b
+002396FC  mov      edx, dword ptr [0x11096e90]
+00239702  push     edx
+00239703  call     0x100ad560    ; [debug_check]
+00239708  add      esp, 4
+0023970B  xor      eax, eax
+0023970D  jne      0x102396d8
+0023970F  push     1
+00239711  mov      ecx, dword ptr [0x11096e90]
+00239717  push     ecx
+00239718  call     0x10003d80    ; [static_fields]
+0023971D  add      esp, 4
+00239720  mov      ecx, eax
+00239722  call     0x10004310    ; set_KikakuSigotoNow
+00239727  push     0
+00239729  mov      edx, dword ptr [0x11096e90]
+0023972F  push     edx
+00239730  call     0x10003d80    ; [static_fields]
+00239735  add      esp, 4
+00239738  mov      ecx, eax
+0023973A  call     0x100042a0    ; set_KikakuMode
+0023973F  push     0
+00239741  mov      eax, dword ptr [0x11096e90]
+00239746  push     eax
+00239747  call     0x10003d80    ; [static_fields]
+0023974C  add      esp, 4
+0023974F  mov      ecx, eax
+00239751  call     0x10004380    ; set_KikakuZyuchu
+00239756  push     0
+00239758  mov      ecx, dword ptr [0x11096e90]
+0023975E  push     ecx
+0023975F  call     0x10003d80    ; [static_fields]
+00239764  add      esp, 4
+00239767  mov      ecx, eax
+00239769  call     0x10004330    ; set_KikakuStopTime
+0023976E  mov      dword ptr [ebp - 0x14], 0
+00239775  jmp      0x10239814
+0023977A  mov      edx, dword ptr [0x11096e90]
+00239780  mov      al, byte ptr [edx + 0xbb]
+00239786  shr      al, 1
+00239788  and      al, 1
+0023978A  movzx    ecx, al
+0023978D  test     ecx, ecx

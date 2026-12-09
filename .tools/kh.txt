@@ -1,0 +1,561 @@
+0015A400  inc      eax
+0015A401  pop      esp
+0015A402  mov      dword ptr [eax + 0x1ec], 0x1f
+0015A40C  mov      eax, dword ptr [0x11096e90]
+0015A411  test     byte ptr [eax + 0xbb], 2
+0015A418  je       0x1015a42e
+0015A41A  cmp      dword ptr [eax + 0x74], 0
+0015A41E  jne      0x1015a42e
+0015A420  push     eax
+0015A421  call     0x100ad560    ; [debug_check]
+0015A426  mov      eax, dword ptr [0x11096e90]
+0015A42B  add      esp, 4
+0015A42E  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A431  mov      ecx, dword ptr [eax + 0x9e8]    ; EventMode
+0015A437  test     ecx, ecx
+0015A439  je       0x1015cf67
+0015A43F  push     0
+0015A441  push     esi
+0015A442  call     0x10002380    ; [set]  EventMode[idx]=val
+0015A447  mov      eax, dword ptr [0x11096e90]
+0015A44C  xor      esi, esi
+0015A44E  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A451  mov      dword ptr [eax + 0x9e4], 0    ; EventMax =
+0015A45B  nop      dword ptr [eax + eax]    ; MaxExpansionLength
+0015A460  mov      ecx, dword ptr [0x11096e90]
+0015A466  test     byte ptr [ecx + 0xbb], 2
+0015A46D  je       0x1015a484
+0015A46F  cmp      dword ptr [ecx + 0x74], 0
+0015A473  jne      0x1015a484
+0015A475  push     ecx
+0015A476  call     0x100ad560    ; [debug_check]
+0015A47B  mov      ecx, dword ptr [0x11096e90]
+0015A481  add      esp, 4
+0015A484  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A487  mov      eax, dword ptr [eax + 0x9e8]    ; EventMode
+0015A48D  test     eax, eax
+0015A48F  je       0x1015cf67
+0015A495  cmp      esi, dword ptr [eax + 0xc]
+0015A498  jge      0x1015a504
+0015A49A  test     byte ptr [ecx + 0xbb], 2
+0015A4A1  je       0x1015a4b8
+0015A4A3  cmp      dword ptr [ecx + 0x74], 0
+0015A4A7  jne      0x1015a4b8
+0015A4A9  push     ecx
+0015A4AA  call     0x100ad560    ; [debug_check]
+0015A4AF  mov      ecx, dword ptr [0x11096e90]
+0015A4B5  add      esp, 4
+0015A4B8  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A4BB  mov      ecx, dword ptr [eax + 0x9e8]    ; EventMode
+0015A4C1  test     ecx, ecx
+0015A4C3  je       0x1015cf67
+0015A4C9  push     esi
+0015A4CA  call     0x100021c0    ; [get]
+0015A4CF  test     eax, eax
+0015A4D1  jle      0x1015a4fe
+0015A4D3  mov      eax, dword ptr [0x11096e90]
+0015A4D8  test     byte ptr [eax + 0xbb], 2
+0015A4DF  je       0x1015a4f5
+0015A4E1  cmp      dword ptr [eax + 0x74], 0
+0015A4E5  jne      0x1015a4f5
+0015A4E7  push     eax
+0015A4E8  call     0x100ad560    ; [debug_check]
+0015A4ED  mov      eax, dword ptr [0x11096e90]
+0015A4F2  add      esp, 4
+0015A4F5  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A4F8  inc      dword ptr [eax + 0x9e4]    ; EventMax
+0015A4FE  inc      esi
+0015A4FF  jmp      0x1015a460
+0015A504  test     byte ptr [ecx + 0xbb], 2
+0015A50B  je       0x1015a522
+0015A50D  cmp      dword ptr [ecx + 0x74], 0
+0015A511  jne      0x1015a522
+0015A513  push     ecx
+0015A514  call     0x100ad560    ; [debug_check]
+0015A519  mov      ecx, dword ptr [0x11096e90]
+0015A51F  add      esp, 4
+0015A522  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A525  cmp      dword ptr [eax + 0xaf4], 0x2b    ; ModeForm
+0015A52C  jne      0x1015cf60
+0015A532  test     byte ptr [ecx + 0xbb], 2
+0015A539  je       0x1015a550
+0015A53B  cmp      dword ptr [ecx + 0x74], 0
+0015A53F  jne      0x1015a550
+0015A541  push     ecx
+0015A542  call     0x100ad560    ; [debug_check]
+0015A547  mov      ecx, dword ptr [0x11096e90]
+0015A54D  add      esp, 4
+0015A550  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A553  cmp      dword ptr [eax + 0xb0c], 3    ; FormPageNow
+0015A55A  jne      0x1015c5a5
+0015A560  test     byte ptr [ecx + 0xbb], 2
+0015A567  je       0x1015a57e
+0015A569  cmp      dword ptr [ecx + 0x74], 0
+0015A56D  jne      0x1015a57e
+0015A56F  push     ecx
+0015A570  call     0x100ad560    ; [debug_check]
+0015A575  mov      ecx, dword ptr [0x11096e90]
+0015A57B  add      esp, 4
+0015A57E  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A581  cmp      dword ptr [eax + 0x180], 0    ; FormTime
+0015A588  jne      0x1015ab27
+0015A58E  test     byte ptr [ecx + 0xbb], 2
+0015A595  je       0x1015a5ac
+0015A597  cmp      dword ptr [ecx + 0x74], 0
+0015A59B  jne      0x1015a5ac
+0015A59D  push     ecx
+0015A59E  call     0x100ad560    ; [debug_check]
+0015A5A3  mov      ecx, dword ptr [0x11096e90]
+0015A5A9  add      esp, 4
+0015A5AC  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A5AF  mov      dword ptr [eax + 0x180], 1    ; FormTime =
+0015A5B9  mov      eax, dword ptr [0x11096e90]
+0015A5BE  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A5C1  mov      dword ptr [eax + 0x3c4], 0    ; ChosenBomb =
+0015A5CB  mov      eax, dword ptr [0x11096e90]
+0015A5D0  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A5D3  mov      dword ptr [eax + 0x5e8], 0    ; KikakuUpKaisu =
+0015A5DD  mov      eax, dword ptr [0x11096e90]
+0015A5E2  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A5E5  mov      dword ptr [eax + 0x5e4], 0    ; KikakuUpEnd =
+0015A5EF  mov      eax, dword ptr [0x11096e90]
+0015A5F4  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A5F7  mov      dword ptr [eax + 0x434], 0    ; GaichuUpEnd =
+0015A601  mov      ecx, dword ptr [0x11096e90]
+0015A607  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A60A  cmp      dword ptr [eax + 0xb10], 0    ; FormX
+0015A611  je       0x1015a73a
+0015A617  test     byte ptr [ecx + 0xbb], 2
+0015A61E  je       0x1015a635
+0015A620  cmp      dword ptr [ecx + 0x74], 0
+0015A624  jne      0x1015a635
+0015A626  push     ecx
+0015A627  call     0x100ad560    ; [debug_check]
+0015A62C  mov      ecx, dword ptr [0x11096e90]
+0015A632  add      esp, 4
+0015A635  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A638  cmp      dword ptr [eax + 0xb10], 1    ; FormX
+0015A63F  je       0x1015a6d8
+0015A645  test     byte ptr [ecx + 0xbb], 2
+0015A64C  je       0x1015a663
+0015A64E  cmp      dword ptr [ecx + 0x74], 0
+0015A652  jne      0x1015a663
+0015A654  push     ecx
+0015A655  call     0x100ad560    ; [debug_check]
+0015A65A  mov      ecx, dword ptr [0x11096e90]
+0015A660  add      esp, 4
+0015A663  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A666  cmp      dword ptr [eax + 0xb10], 2    ; FormX
+0015A66D  jne      0x1015a7cc
+0015A673  test     byte ptr [ecx + 0xbb], 2
+0015A67A  je       0x1015a691
+0015A67C  cmp      dword ptr [ecx + 0x74], 0
+0015A680  jne      0x1015a691
+0015A682  push     ecx
+0015A683  call     0x100ad560    ; [debug_check]
+0015A688  mov      ecx, dword ptr [0x11096e90]
+0015A68E  add      esp, 4
+0015A691  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A694  push     0
+0015A696  push     3
+0015A698  push     dword ptr [eax + 0x3cc]    ; SyainIndex
+0015A69E  push     ebx
+0015A69F  call     0x101b83f0    ; GameForm::public int ParaData(int TSyain, int TPara) { }
+0015A6A4  mov      esi, eax
+0015A6A6  mov      eax, dword ptr [0x11096e90]
+0015A6AB  push     0
+0015A6AD  push     0
+0015A6AF  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A6B2  push     dword ptr [eax + 0x3cc]    ; SyainIndex
+0015A6B8  push     ebx
+0015A6B9  call     0x101b83f0    ; GameForm::public int ParaData(int TSyain, int TPara) { }
+0015A6BE  mov      edi, eax
+0015A6C0  lea      ecx, [esi + esi*4]
+0015A6C3  shl      ecx, 4
+0015A6C6  mov      eax, 0x51eb851f
+0015A6CB  imul     ecx
+0015A6CD  lea      ecx, [edi + edi*4]
+0015A6D0  shl      ecx, 2
+0015A6D3  jmp      0x1015a798
+0015A6D8  test     byte ptr [ecx + 0xbb], 2
+0015A6DF  je       0x1015a6f6
+0015A6E1  cmp      dword ptr [ecx + 0x74], 0
+0015A6E5  jne      0x1015a6f6
+0015A6E7  push     ecx
+0015A6E8  call     0x100ad560    ; [debug_check]
+0015A6ED  mov      ecx, dword ptr [0x11096e90]
+0015A6F3  add      esp, 4
+0015A6F6  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A6F9  push     0
+0015A6FB  push     2
+0015A6FD  push     dword ptr [eax + 0x3cc]    ; SyainIndex
+0015A703  push     ebx
+0015A704  call     0x101b83f0    ; GameForm::public int ParaData(int TSyain, int TPara) { }
+0015A709  mov      esi, eax
+0015A70B  mov      eax, dword ptr [0x11096e90]
+0015A710  push     0
+0015A712  push     1
+0015A714  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A717  push     dword ptr [eax + 0x3cc]    ; SyainIndex
+0015A71D  push     ebx
+0015A71E  call     0x101b83f0    ; GameForm::public int ParaData(int TSyain, int TPara) { }
+0015A723  mov      edi, eax
+0015A725  lea      ecx, [esi + esi*4]
+0015A728  shl      ecx, 4
+0015A72B  mov      eax, 0x51eb851f
+0015A730  imul     ecx
+0015A732  lea      ecx, [edi + edi*4]
+0015A735  shl      ecx, 2
+0015A738  jmp      0x1015a798
+0015A73A  test     byte ptr [ecx + 0xbb], 2
+0015A741  je       0x1015a758
+0015A743  cmp      dword ptr [ecx + 0x74], 0
+0015A747  jne      0x1015a758
+0015A749  push     ecx
+0015A74A  call     0x100ad560    ; [debug_check]
+0015A74F  mov      ecx, dword ptr [0x11096e90]
+0015A755  add      esp, 4
+0015A758  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A75B  push     0
+0015A75D  push     0
+0015A75F  push     dword ptr [eax + 0x3cc]    ; SyainIndex
+0015A765  push     ebx
+0015A766  call     0x101b83f0    ; GameForm::public int ParaData(int TSyain, int TPara) { }
+0015A76B  mov      edi, eax
+0015A76D  mov      eax, dword ptr [0x11096e90]
+0015A772  push     0
+0015A774  push     1
+0015A776  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A779  push     dword ptr [eax + 0x3cc]    ; SyainIndex
+0015A77F  push     ebx
+0015A780  call     0x101b83f0    ; GameForm::public int ParaData(int TSyain, int TPara) { }
+0015A785  imul     ecx, eax, 0x46
+0015A788  mov      eax, 0x51eb851f
+0015A78D  imul     ecx
+0015A78F  mov      ecx, edi
+0015A791  shl      ecx, 4
+0015A794  sub      ecx, edi
+0015A796  add      ecx, ecx
+0015A798  sar      edx, 5
+0015A79B  mov      eax, 0x51eb851f
+0015A7A0  mov      esi, edx
+0015A7A2  add      esp, 0x20
+0015A7A5  shr      esi, 0x1f
+0015A7A8  add      esi, edx
+0015A7AA  imul     ecx
+0015A7AC  mov      eax, dword ptr [0x11096e90]
+0015A7B1  sar      edx, 5
+0015A7B4  mov      ecx, edx
+0015A7B6  add      esi, edx
+0015A7B8  shr      ecx, 0x1f
+0015A7BB  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015A7BE  add      ecx, esi
+0015A7C0  mov      dword ptr [eax + 0x5f4], ecx    ; KikakuUpPower =
+0015A7C6  mov      ecx, dword ptr [0x11096e90]
+0015A7CC  test     byte ptr [ecx + 0xbb], 2
+0015A7D3  je       0x1015a7ea
+0015A7D5  cmp      dword ptr [ecx + 0x74], 0
+0015A7D9  jne      0x1015a7ea
+0015A7DB  push     ecx
+0015A7DC  call     0x100ad560    ; [debug_check]
+0015A7E1  mov      ecx, dword ptr [0x11096e90]
+0015A7E7  add      esp, 4
+0015A7EA  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A7ED  cmp      dword ptr [eax + 0x5d0], 1    ; KikakuRenzokuSyain
+0015A7F4  je       0x1015a965
+0015A7FA  test     byte ptr [ecx + 0xbb], 2
+0015A801  je       0x1015a818
+0015A803  cmp      dword ptr [ecx + 0x74], 0
+0015A807  jne      0x1015a818
+0015A809  push     ecx
+0015A80A  call     0x100ad560    ; [debug_check]
+0015A80F  mov      ecx, dword ptr [0x11096e90]
+0015A815  add      esp, 4
+0015A818  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A81B  cmp      dword ptr [eax + 0x5d0], 2    ; KikakuRenzokuSyain
+0015A822  je       0x1015a8e2
+0015A828  test     byte ptr [ecx + 0xbb], 2
+0015A82F  je       0x1015a846
+0015A831  cmp      dword ptr [ecx + 0x74], 0
+0015A835  jne      0x1015a846
+0015A837  push     ecx
+0015A838  call     0x100ad560    ; [debug_check]
+0015A83D  mov      ecx, dword ptr [0x11096e90]
+0015A843  add      esp, 4
+0015A846  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015A849  cmp      dword ptr [eax + 0x5d0], 3    ; KikakuRenzokuSyain
+0015A850  jne      0x1015aa44
+0015A856  push     0
+0015A858  push     2
+0015A85A  push     ebx
+0015A85B  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0015A860  add      esp, 0xc
+0015A863  test     eax, eax
+0015A865  je       0x1015a9f0
+0015A86B  push     0
+0015A86D  push     6
+0015A86F  push     ebx
+0015A870  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0015A875  add      esp, 0xc
+0015A878  mov      esi, dword ptr [0x11096e90]
+0015A87E  test     eax, eax
+0015A880  je       0x1015a8b2
+0015A882  test     byte ptr [esi + 0xbb], 2
+0015A889  je       0x1015a8a0
+0015A88B  cmp      dword ptr [esi + 0x74], 0
+0015A88F  jne      0x1015a8a0
+0015A891  push     esi
+0015A892  call     0x100ad560    ; [debug_check]
+0015A897  mov      esi, dword ptr [0x11096e90]
+0015A89D  add      esp, 4
+0015A8A0  mov      esi, dword ptr [esi + 0x5c]    ; static_fields_base
+0015A8A3  imul     ecx, dword ptr [esi + 0x5f4], 0x82    ; KikakuUpPower
+0015A8AD  jmp      0x1015aa27
+0015A8B2  test     byte ptr [esi + 0xbb], 2
+0015A8B9  je       0x1015a8d0
+0015A8BB  cmp      dword ptr [esi + 0x74], 0    ; appHeight_
+0015A8BF  jne      0x1015a8d0
+0015A8C1  push     esi
+0015A8C2  call     0x100ad560    ; [debug_check]
+0015A8C7  mov      esi, dword ptr [0x11096e90]
+0015A8CD  add      esp, 4
+0015A8D0  mov      esi, dword ptr [esi + 0x5c]    ; static_fields_base
+0015A8D3  imul     ecx, dword ptr [esi + 0x5f4], 0x96    ; KikakuUpPower
+0015A8DD  jmp      0x1015aa27
+0015A8E2  push     0
+0015A8E4  push     2
+0015A8E6  push     ebx
+0015A8E7  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0015A8EC  add      esp, 0xc
+0015A8EF  test     eax, eax
+0015A8F1  je       0x1015a932
+0015A8F3  push     0
+0015A8F5  push     6
+0015A8F7  push     ebx
+0015A8F8  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0015A8FD  add      esp, 0xc
+0015A900  test     eax, eax
+0015A902  jne      0x1015a9c0
+0015A908  mov      ecx, dword ptr [0x11096e90]
+0015A90E  test     byte ptr [ecx + 0xbb], 2
+0015A915  je       0x1015aa44
+0015A91B  cmp      dword ptr [ecx + 0x74], eax
+0015A91E  jne      0x1015aa44
+0015A924  push     ecx
+0015A925  call     0x100ad560    ; [debug_check]
+0015A92A  add      esp, 4
+0015A92D  jmp      0x1015aa3e
+0015A932  mov      esi, dword ptr [0x11096e90]
+0015A938  test     byte ptr [esi + 0xbb], 2
+0015A93F  je       0x1015a956
+0015A941  cmp      dword ptr [esi + 0x74], 0
+0015A945  jne      0x1015a956
+0015A947  push     esi
+0015A948  call     0x100ad560    ; [debug_check]
+0015A94D  mov      esi, dword ptr [0x11096e90]
+0015A953  add      esp, 4
+0015A956  mov      esi, dword ptr [esi + 0x5c]    ; static_fields_base
+0015A959  imul     ecx, dword ptr [esi + 0x5f4], 0x46    ; KikakuUpPower
+0015A960  jmp      0x1015aa27
+0015A965  push     0
+0015A967  push     2
+0015A969  push     ebx
+0015A96A  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0015A96F  add      esp, 0xc
+0015A972  test     eax, eax
+0015A974  je       0x1015a9f0
+0015A97A  push     0
+0015A97C  push     6
+0015A97E  push     ebx
+0015A97F  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0015A984  add      esp, 0xc
+0015A987  test     eax, eax
+0015A989  je       0x1015a9c0
+0015A98B  mov      esi, dword ptr [0x11096e90]
+0015A991  test     byte ptr [esi + 0xbb], 2
+0015A998  je       0x1015a9af
+0015A99A  cmp      dword ptr [esi + 0x74], 0
+0015A99E  jne      0x1015a9af
+0015A9A0  push     esi
+0015A9A1  call     0x100ad560    ; [debug_check]
+0015A9A6  mov      esi, dword ptr [0x11096e90]
+0015A9AC  add      esp, 4
+0015A9AF  mov      esi, dword ptr [esi + 0x5c]    ; static_fields_base
+0015A9B2  mov      eax, dword ptr [esi + 0x5f4]    ; KikakuUpPower
+0015A9B8  lea      ecx, [eax + eax*4]
+0015A9BB  shl      ecx, 4
+0015A9BE  jmp      0x1015aa27
+0015A9C0  mov      esi, dword ptr [0x11096e90]
+0015A9C6  test     byte ptr [esi + 0xbb], 2
+0015A9CD  je       0x1015a9e4
+0015A9CF  cmp      dword ptr [esi + 0x74], 0
+0015A9D3  jne      0x1015a9e4
+0015A9D5  push     esi
+0015A9D6  call     0x100ad560    ; [debug_check]
+0015A9DB  mov      esi, dword ptr [0x11096e90]
+0015A9E1  add      esp, 4
+0015A9E4  mov      esi, dword ptr [esi + 0x5c]    ; static_fields_base
+0015A9E7  imul     ecx, dword ptr [esi + 0x5f4], 0x32    ; KikakuUpPower
+0015A9EE  jmp      0x1015aa27
+0015A9F0  mov      esi, dword ptr [0x11096e90]
+0015A9F6  test     byte ptr [esi + 0xbb], 2
+0015A9FD  je       0x1015aa14
+0015A9FF  cmp      dword ptr [esi + 0x74], 0
+0015AA03  jne      0x1015aa14
+0015AA05  push     esi
+0015AA06  call     0x100ad560    ; [debug_check]
+0015AA0B  mov      esi, dword ptr [0x11096e90]
+0015AA11  add      esp, 4
+0015AA14  mov      esi, dword ptr [esi + 0x5c]    ; static_fields_base
+0015AA17  mov      eax, dword ptr [esi + 0x5f4]    ; KikakuUpPower
+0015AA1D  mov      ecx, eax
+0015AA1F  shl      ecx, 4
+0015AA22  sub      ecx, eax
+0015AA24  shl      ecx, 3
+0015AA27  mov      eax, 0x51eb851f
+0015AA2C  imul     ecx
+0015AA2E  sar      edx, 5
+0015AA31  mov      eax, edx
+0015AA33  shr      eax, 0x1f
+0015AA36  add      eax, edx
+0015AA38  mov      dword ptr [esi + 0x5f4], eax    ; KikakuUpPower =
+0015AA3E  mov      ecx, dword ptr [0x11096e90]
+0015AA44  xor      esi, esi
+0015AA46  test     byte ptr [ecx + 0xbb], 2
+0015AA4D  je       0x1015aa64
+0015AA4F  cmp      dword ptr [ecx + 0x74], 0
+0015AA53  jne      0x1015aa64
+0015AA55  push     ecx
+0015AA56  call     0x100ad560    ; [debug_check]
+0015AA5B  mov      ecx, dword ptr [0x11096e90]
+0015AA61  add      esp, 4
+0015AA64  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AA67  mov      eax, dword ptr [eax + 0x448]    ; GaichuUpY
+0015AA6D  test     eax, eax
+0015AA6F  je       0x1015cf67
+0015AA75  cmp      esi, dword ptr [eax + 0xc]
+0015AA78  jge      0x1015aadb
+0015AA7A  test     byte ptr [ecx + 0xbb], 2
+0015AA81  je       0x1015aa98
+0015AA83  cmp      dword ptr [ecx + 0x74], 0
+0015AA87  jne      0x1015aa98
+0015AA89  push     ecx
+0015AA8A  call     0x100ad560    ; [debug_check]
+0015AA8F  mov      ecx, dword ptr [0x11096e90]
+0015AA95  add      esp, 4
+0015AA98  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AA9B  mov      ecx, dword ptr [eax + 0x44c]    ; GaichuUpTime
+0015AAA1  test     ecx, ecx
+0015AAA3  je       0x1015cf67
+0015AAA9  push     0
+0015AAAB  push     esi
+0015AAAC  call     0x10002380    ; [set]  GaichuUpTime[idx]=val
+0015AAB1  mov      eax, dword ptr [0x11096e90]
+0015AAB6  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015AAB9  mov      ecx, dword ptr [eax + 0x450]    ; GaichuUpMode
+0015AABF  test     ecx, ecx
+0015AAC1  je       0x1015cf67
+0015AAC7  push     0
+0015AAC9  push     esi
+0015AACA  call     0x10002380    ; [set]  GaichuUpMode[idx]=val
+0015AACF  mov      ecx, dword ptr [0x11096e90]
+0015AAD5  inc      esi
+0015AAD6  jmp      0x1015aa46
+0015AADB  test     byte ptr [ecx + 0xbb], 2
+0015AAE2  je       0x1015aaf9
+0015AAE4  cmp      dword ptr [ecx + 0x74], 0
+0015AAE8  jne      0x1015aaf9
+0015AAEA  push     ecx
+0015AAEB  call     0x100ad560    ; [debug_check]
+0015AAF0  mov      ecx, dword ptr [0x11096e90]
+0015AAF6  add      esp, 4
+0015AAF9  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AAFC  push     0
+0015AAFE  mov      dword ptr [eax + 0x984], 6    ; SoundBGM =
+0015AB08  mov      eax, dword ptr [0x11096e90]
+0015AB0D  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015AB10  push     dword ptr [eax + 0x984]    ; SoundBGM
+0015AB16  push     0
+0015AB18  push     ebx
+0015AB19  call     0x101c1600    ; GameForm::public void SoundPlay(int TIndex, int TSound) { }
+0015AB1E  mov      ecx, dword ptr [0x11096e90]
+0015AB24  add      esp, 0x10
+0015AB27  test     byte ptr [ecx + 0xbb], 2
+0015AB2E  je       0x1015ab45
+0015AB30  cmp      dword ptr [ecx + 0x74], 0
+0015AB34  jne      0x1015ab45
+0015AB36  push     ecx
+0015AB37  call     0x100ad560    ; [debug_check]
+0015AB3C  mov      ecx, dword ptr [0x11096e90]
+0015AB42  add      esp, 4
+0015AB45  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AB48  cmp      dword ptr [eax + 0x5ec], 0xa    ; KikakuUpNext
+0015AB4F  jne      0x1015abad
+0015AB51  test     byte ptr [ecx + 0xbb], 2
+0015AB58  je       0x1015ab6f
+0015AB5A  cmp      dword ptr [ecx + 0x74], 0
+0015AB5E  jne      0x1015ab6f
+0015AB60  push     ecx
+0015AB61  call     0x100ad560    ; [debug_check]
+0015AB66  mov      ecx, dword ptr [0x11096e90]
+0015AB6C  add      esp, 4
+0015AB6F  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AB72  cmp      dword ptr [eax + 0x434], 0    ; GaichuUpEnd
+0015AB79  jne      0x1015abad
+0015AB7B  test     byte ptr [ecx + 0xbb], 2
+0015AB82  je       0x1015ab99
+0015AB84  cmp      dword ptr [ecx + 0x74], 0
+0015AB88  jne      0x1015ab99
+0015AB8A  push     ecx
+0015AB8B  call     0x100ad560    ; [debug_check]
+0015AB90  mov      ecx, dword ptr [0x11096e90]
+0015AB96  add      esp, 4
+0015AB99  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AB9C  mov      eax, dword ptr [0x110981cc]
+0015ABA1  mov      dword ptr [ecx + 0x444], eax    ; GaichuComment =
+0015ABA7  mov      ecx, dword ptr [0x11096e90]
+0015ABAD  test     byte ptr [ecx + 0xbb], 2
+0015ABB4  je       0x1015abcb
+0015ABB6  cmp      dword ptr [ecx + 0x74], 0
+0015ABBA  jne      0x1015abcb
+0015ABBC  push     ecx
+0015ABBD  call     0x100ad560    ; [debug_check]
+0015ABC2  mov      ecx, dword ptr [0x11096e90]
+0015ABC8  add      esp, 4
+0015ABCB  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015ABCE  cmp      dword ptr [eax + 0x5ec], 0    ; KikakuUpNext
+0015ABD5  je       0x1015ac03
+0015ABD7  test     byte ptr [ecx + 0xbb], 2
+0015ABDE  je       0x1015abf5
+0015ABE0  cmp      dword ptr [ecx + 0x74], 0
+0015ABE4  jne      0x1015abf5
+0015ABE6  push     ecx
+0015ABE7  call     0x100ad560    ; [debug_check]
+0015ABEC  mov      ecx, dword ptr [0x11096e90]
+0015ABF2  add      esp, 4
+0015ABF5  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015ABF8  dec      dword ptr [eax + 0x5ec]    ; KikakuUpNext
+0015ABFE  jmp      0x1015bbad
+0015AC03  test     byte ptr [ecx + 0xbb], 2
+0015AC0A  je       0x1015ac21
+0015AC0C  cmp      dword ptr [ecx + 0x74], 0
+0015AC10  jne      0x1015ac21
+0015AC12  push     ecx
+0015AC13  call     0x100ad560    ; [debug_check]
+0015AC18  mov      ecx, dword ptr [0x11096e90]
+0015AC1E  add      esp, 4
+0015AC21  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AC24  cmp      dword ptr [eax + 0x434], 1    ; GaichuUpEnd
+0015AC2B  je       0x1015bbb3
+0015AC31  test     byte ptr [ecx + 0xbb], 2
+0015AC38  je       0x1015ac4f
+0015AC3A  cmp      dword ptr [ecx + 0x74], 0
+0015AC3E  jne      0x1015ac4f
+0015AC40  push     ecx
+0015AC41  call     0x100ad560    ; [debug_check]
+0015AC46  mov      ecx, dword ptr [0x11096e90]
+0015AC4C  add      esp, 4
+0015AC4F  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AC52  mov      ecx, dword ptr [eax + 0x7d8]    ; ZyanruPoint
+0015AC58  mov      esi, dword ptr [eax + 0x7b4]    ; KumiZyanruNaiyo
+0015AC5E  test     ecx, ecx

@@ -1,0 +1,32 @@
+002174B0  enter   0x5ae8, -0x3d
+002174B4  fdivp   st(7)
+002174B6  mov     dword ptr [ebp - 0x3e30], eax
+002174BC  mov     ecx, dword ptr [0x11096e90]
+002174C2  push    ecx
+002174C3  call    0x10003d80
+002174C8  add     esp, 4
+002174CB  mov     ecx, eax
+002174CD  call    0x10003260
+002174D2  mov     dword ptr [ebp - 0x3e2c], eax
+002174D8  mov     edx, dword ptr [ebp - 0x3e2c]
+002174DE  push    edx
+002174DF  mov     eax, dword ptr [ebp - 0x3e30]
+002174E5  push    eax
+002174E6  call    0x10002000
+002174EB  add     esp, 8
+002174EE  push    eax
+002174EF  mov     ecx, dword ptr [0x11096e90]
+002174F5  push    ecx
+002174F6  call    0x10003d80
+002174FB  add     esp, 4
+002174FE  mov     ecx, eax
+00217500  call    0x10004520
+00217505  push    0
+00217507  mov     edx, dword ptr [0x11096e90]
+0021750D  push    edx
+0021750E  call    0x10003d80
+00217513  add     esp, 4
+00217516  mov     ecx, eax
+00217518  call    0x10004310
+0021751D  push    0
+0021751F  .byte   0xa1

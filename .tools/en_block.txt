@@ -1,0 +1,137 @@
+RPG	RPG
+ｼﾐｭﾚｰｼｮﾝ	Simulation
+ﾃｰﾌﾞﾙｹﾞｰﾑ	Table
+ｱｸｼｮﾝｹﾞｰﾑ	Action
+ｱﾄﾞﾍﾞﾝﾁｬｰ	Adventure
+ｼｭｰﾃｨﾝｸﾞ	Shooter
+ｱｸｼｮﾝRPG	Action RPG
+ﾚｰｽｹﾞｰﾑ	Racing
+ﾈｯﾄRPG	Online RPG
+ﾈｯﾄSLG	Online Sim
+素材集	Trivia
+育成	Life
+ﾎﾞｰﾄﾞｹﾞｰﾑ	Board
+ﾊﾟｽﾞﾙ	Puzzle
+音楽ｹﾞｰﾑ	Music
+ｻｳﾝﾄﾞﾉﾍﾞﾙ	Audio Novel
+体感ｹﾞｰﾑ	Motion
+教育	Educational
+ｼﾐｭﾚｰｼｮﾝRPG	Sim RPG
+ｶｰﾄﾞｹﾞｰﾑ	Card Game
+ｽﾎﾟｰﾂ	Sports
+冒険物	Exploration
+拳法	Martial Arts
+ﾌｧﾝﾀｼﾞｰ	Fantasy
+競馬	Virtual Pet
+戦国	Samurai
+ﾀﾞﾝｼﾞｮﾝ	Dungeon
+恋愛	Romance
+埋蔵金	Pirate
+お笑い	Comedy
+ﾎﾗｰ	Horror
+脳トレ	Word
+電車	Train
+動物	Animal
+ﾛﾎﾞｯﾄ	Robot
+宇宙	Space
+飛行機	Airplane
+ｺﾝﾋﾞﾆ	Conv. Store
+時代劇	Historical
+古本屋	Bookstore
+漫画家 	Comics
+美術	Art
+映画	Movies
+ｹﾞｰﾑ会社	Game Co.
+ｴｼﾞﾌﾟﾄ	Egypt
+街開発	Town
+ﾋﾞﾙ建築	Architecture
+裁判	Lawyer
+中世欧州	Medieval
+妖怪	Monster
+狩り	Hunting
+高校	High School
+中学校	Junior High
+戦争	War
+忍者	Ninja
+美少女	Cutie
+ぶ少女	Ogre
+美男子	Fashion
+探偵	Detective
+ﾐｽﾃﾘｰ	Mystery
+幕末	Cowboy
+輪投げ	Horseshoes
+総理大臣	President
+株式	Stocks
+ｱﾆﾒ	Cartoon
+ｺｽﾌﾟﾚ	Cosplay
+ｱｲﾄﾞﾙ	Pop Star
+ﾊﾟﾝﾁﾗ	Swimsuit
+ﾌﾞﾗｼﾞｬｰ	Mini-skirt
+ﾏﾂﾀｹ	Mushroom
+ﾎﾟﾝﾁｮ	Poncho
+将棋	Chess
+囲碁	Checkers
+麻雀	Mahjong
+ﾘﾊﾞｰｼ	Reversi
+ﾀﾞﾝｽ	Dance
+ﾄﾞﾗﾑ	Drums
+ﾌｨｯﾄﾈｽ	Fitness
+ﾌﾟﾛﾚｽ	Wrestling
+なわとび	Jumprope
+ﾊﾞｽｹｯﾄ	Basketball
+ｽｷｰ	Skiing
+ｽﾉｰﾎﾞｰﾄﾞ	Snowboard
+ｺﾞﾙﾌ	Golf
+水泳	Swimming
+ﾊﾞﾚｰﾎﾞｰﾙ	Volleyball
+ﾓｰﾀｰｽﾎﾟｰﾂ	Motorsport
+ｻｯｶｰ	Soccer
+卓球	Ping Pong
+相撲	Sumo
+野球	Baseball
+ﾚｽﾘﾝｸﾞ	Wrestling
+ﾏﾗｿﾝ	Marathon
+F1	F1 Racing
+ﾊﾟﾁﾝｺ	Pinball
+ｽﾛｯﾄ	Slots
+萌え	Dating
+港湾	Harbor
+ﾀｲﾑｽﾘｯﾌﾟ	Time Travel
+ｽﾊﾟｲ	Spy
+芸能人	Celebrity
+ゲーム漫画執筆	Game Comic
+着信メロディ	Ringtones
+ゲームシナリオ	Game Scenario
+町内会のﾏｽｺｯﾄ	Town Mascots
+キャラデザイン	Character Design
+アニメの効果音	SFX for Cartoon
+ﾊﾟﾁﾝｺのﾑｰﾋﾞｰ	Pinball Movie
+映画の3Dﾑｰﾋﾞｰ	Movie CGI
+ツール開発	Tool Development
+ﾐﾆｹﾞｰﾑの下請け	Mini-Games
+ﾃｰﾏｿﾝｸﾞ作曲	Theme Song
+ｹﾞｰﾑｴﾝｼﾞﾝ制作	Game Engine
+映画音楽	Movie Music
+ｹﾞｰﾑｿﾌﾄの移植	Game Port
+海外ｹﾞｰﾑの翻訳	Game Translation
+ｹﾞｰﾑ機の分析	Console Analysis
+　パッケージゲームのオマケに付ける漫画を描ける会社を探しています。	We're looking for a company to design a comic book to include with one of our games.
+　携帯向け音楽サイトに提供する作品をお願いします。有名曲の耳コピがメインです。	We need ringtones for a mobile music site. We need you to create ringtones of famous songs.
+　弊社で開発予定のゲームのシナリオ部分を担当してくれる会社を探しています。	We're looking for a company to come up with a scenario for our upcoming game.
+　全国の自治体から注文を受けてマスコットキャラクターを製作しています。	We need mascots designed for local governments around the country.
+　ゲームに使用する独創的なキャラクターのデザインを全体的にお願いします。	We need some creative character designs for a video game.
+　子供向けのアニメ番組を制作しています。変身シーンに最適な効果音をお願いします。	We need a special sound effect for when the heroes transform in our animated show.
+　アイドルが出演するパチンコを制作中です。大当たり中に流れる映像を作って下さい。	We need some video for a new pinball machine. It will play for the maximum bonus.
+　幕末の日本を舞台にした映画を製作中です。決闘シーンのムービーをお願いします。	We're shooting a movie set in the middle ages, and we need CGI for the final battle.
+　ゲームの開発に必要なツールの開発をお願いします。	We would like you to make some software tools for creating video games.
+　簡単なミニゲームなんですけど短期間でいっぱい作れる方を探しています。	We need someone who can create many simple mini-games in a short amount of time.
+　子供向けテレビアニメのテーマ曲をお願いします。ヒーローが悪者を倒していく内容です。	We need a theme song for an animated children's show with the hero defeating the villains.
+　ゲームのエンジン部分の開発をお願いします。高度な技術が必要と思います。	We need you to create a game engine. This requires some very high level skills.
+　現在撮影中の映画音楽の制作です。かなり音楽が得意なスタジオじゃないと難しいと思います。	We need a score for a movie that is in production. You need to be very skilled at music.
+　既に出来てるゲームを他のハードに移植してください。〆切は長めです。	We need an existing game ported over to a new console. The deadline isn't too strict.
+　外国の高性能ゲームソフトを移植できる技術力の高い会社に任せたいです。	We need a company with the technical skill to translate a sophisticated foreign game.
+　ゲーム機の性能を最大限に発揮するための分析作業をお願いします。	We want our game console analyzed in order to make the most of its capabilities.
+撮影	Capture
+ゲーム発展国++でゲームをつくっているんだよ\n#カイロソフト\n	I'm making a wonderful game in Game Dev Story\n#Kairosoft
+この画面を撮影して\nTwitterやfacebookで\n自慢できるよ！	Let's share a screenshot\nof this screen to your\nTwitter or facebook friends.
+プッシュ通知をONにしていると<br>カイロ社の新

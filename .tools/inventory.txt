@@ -1,0 +1,62 @@
+total files=475 bytes=12113415
+by ext: .png:367, .seb:70, .txt:16, .csv:12, .inf:10
+png dims top: 80x30:36, 100x96:36, 80x64:34, 84x32:30, 150x64:30, 102x66:25, 600x800:25, 78x80:25, 233x124:13, 512x512:10, 256x256:6, 60x60:5
+
+[xls files]
+  lpm_settings.inf                               127B rows=10
+  English.lproj\Exclusion.txt                    195B rows=4
+  English.lproj\achievement.txt                  969B rows=35
+  English.lproj\bonus.txt                      13354B rows=145
+  English.lproj\eventmessage.txt                 215B rows=2
+  English.lproj\leaderboard.txt                  762B rows=27
+  English.lproj\mission.txt                      404B rows=6
+  English.lproj\news.txt                         515B rows=0
+  English.lproj\talk.txt                        3380B rows=0
+  English.lproj\text.txt                      146962B rows=1716
+  Japanese.lproj\achievement.txt                 969B rows=35
+  Japanese.lproj\bonus.txt                     13709B rows=145
+  Japanese.lproj\eventmessage.txt                292B rows=2
+  Japanese.lproj\leaderboard.txt                 762B rows=27
+  Japanese.lproj\mission.txt                     533B rows=6
+  Japanese.lproj\news.txt                        682B rows=0
+  Japanese.lproj\talk.txt                       4232B rows=0
+
+[bonus.txt sample]
+0	0	floor0	0	-1	Small Office			〇		 | 1	1	floor1	0	-1	Medium Office			〇		 | 2	2	floor2	0	0	Large Office	A quintessential working space. Can't beat the classics!		〇		 | 3	3	floor3	0	4	Cool Office	A stylish working space designed by a top architect.				 | 4	5	floor4	0	4	Dungeon Office	Contains a legendary sword that anyone can wield.				 | 5	6	floor5	0	4	Hot Springs Office	Comes with its own open-ai
+
+[mission.txt sample]
+0	Outsource development two times	依頼詳細_受注	7 | 1	Release a game	依頼詳細_ｹﾞｰﾑ開発	7 | 2	Release a game on <0>	依頼詳細_ﾊｰﾄﾞ	7 | 3	Release a game in the <0> genre	依頼詳細_ｼﾞｬﾝﾙ	7 | 4	Release a game fitting the <0> type	依頼詳細_内容	7 | 5	Challenge Complete!	依頼詳細_ﾁｬﾚﾝｼﾞ	7 | 6	GAMEDEX Booth	依頼詳細_ｹﾞｰﾑﾃﾞｯｸ�
+
+[text.txt last 300]
+なおしてね	<po=rm>It may take time for scores to update.<br>If this happens, reopen the app and check again. | あと<0>分で終了します	Ends in <0> min | Netﾗﾝｷﾝｸﾞ開催中	Online Leaderboards Open | <0>さんの順位	<0>'s Rank | <0>のゲーム	<0> Games | <0>年<1>月	Y<0> M<1>
+
+[seb / inf]
+  office/floor1.seb            272B entropy=1.01 head=00 07 00 01 00 01 00 01 00 00 00 01 00 00 00 00 02 58 02 58 00 00 00 00 00 00 00 00 00 02 00 00
+  game/backlight.seb            48B entropy=1.28 head=00 01 00 02 00 02 00 02 00 00 00 79 00 00 00 00 00 20 00 20 00 00 00 00 00 00 00 00 00 01 00 79
+  game/img.inf                  32B entropy=4.14 head=30 09 63 61 6d 65 72 61 6d 61 6e 2e 73 65 62 0d 0a 31 09 62 61 63 6b 6c 69 67 68 74 2e 73 65 62
+    text: 0	cameraman.seb | 1	backlight.seb
+  game/seb.inf                1926B entropy=4.76 head=30 09 61 70 70 69 63 6f 6e 5f 32 34 2e 70 6e 67 0d 0a 31 09 62 6f 64 79 30 2e 70 6e 67 0d 0a 32
+    text: 0	appicon_24.png | 1	body0.png | 2	body1.png | 3	body10.png | 4	body11.png | 5	body12.png | 6	body13.png | 7	body14.png | 8	body15.png | 9	body16.png | 10	body17.png | 11	
+
+[KairoLibrary.dll-resources.dat]
+  size=411542 head=5c 00 00 00 02 00 00 00 3f 60 03 00 24 00 00 00 4b 61 69 72 6f 4c 69 62 72 61 72 79 2e 72 65 73
+  PNG@3201
+  ZIP@-1
+  GZIP@87022
+  JSON@96746
+  printable runs:
+    KairoLibrary.resource.kairolib.bytes
+    KairoLibrary.resource.langpack.bytes
+    auto_save.png
+    balloon.png
+    buttons_ps4.png
+    buttons_switch.png
+    button_cancel.png
+    button_gamepad.png
+    button_keyboard.png
+    button_language.png
+    button_migration.png
+    button_review.png
+    connecting_anim.png
+    connecting_bg.png
+    currency_policy1.png

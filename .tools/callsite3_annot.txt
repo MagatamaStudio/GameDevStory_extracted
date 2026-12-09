@@ -1,0 +1,81 @@
+00210800  mov      dword ptr [ebp - 0x3828], eax
+00210806  mov      ecx, dword ptr [ebp - 0xba4]
+0021080C  push     ecx
+0021080D  call     0x10002340    ; [nullchk]
+00210812  add      esp, 4
+00210815  mov      edx, dword ptr [ebp - 0x3828]
+0021081B  mov      dword ptr [ebp - 0x382c], edx
+00210821  mov      eax, dword ptr [ebp - 0x382c]
+00210827  push     eax
+00210828  mov      ecx, dword ptr [ebp - 0xba4]
+0021082E  call     0x100021c0    ; [get]
+00210833  mov      dword ptr [ebp - 0x3830], eax
+00210839  mov      ecx, dword ptr [ebp - 0xba8]
+0021083F  push     ecx
+00210840  call     0x10002340    ; [nullchk]
+00210845  add      esp, 4
+00210848  push     0
+0021084A  push     5
+0021084C  mov      eax, dword ptr [ebp - 0x3830]
+00210852  neg      eax
+00210854  cdq      
+00210855  push     edx
+00210856  push     eax
+00210857  mov      edx, dword ptr [ebp - 0xba8]
+0021085D  push     edx
+0021085E  call     0x1013ddc0    ; GameForm::public void Calcu(long TMoney, int TMode) { }
+00210863  add      esp, 0x14
+00210866  mov      ecx, dword ptr [ebp + 8]
+00210869  call     0x10003cd0    ; get_ROOT_FOLDER
+0021086E  mov      dword ptr [ebp - 0xbac], eax
+00210874  mov      eax, dword ptr [ebp - 0xbac]
+0021087A  push     eax
+0021087B  call     0x10002340    ; [nullchk]
+00210880  add      esp, 4
+00210883  mov      ecx, dword ptr [ebp - 0xbac]
+00210889  call     0x10003ab0    ; get_ResSetTypeName
+0021088E  mov      dword ptr [ebp - 0xbb0], eax
+00210894  mov      ecx, dword ptr [0x11096e90]
+0021089A  push     ecx
+0021089B  call     0x10003d80    ; [static_fields]
+002108A0  add      esp, 4
+002108A3  mov      ecx, eax
+002108A5  call     0x10004af0
+002108AA  mov      dword ptr [ebp - 0x3834], eax
+002108B0  mov      edx, dword ptr [ebp - 0xbb0]
+002108B6  push     edx
+002108B7  call     0x10002340    ; [nullchk]
+002108BC  add      esp, 4
+002108BF  push     0
+002108C1  push     0
+002108C3  mov      eax, dword ptr [ebp - 0x3834]
+002108C9  push     eax
+002108CA  push     1
+002108CC  mov      ecx, dword ptr [ebp - 0xbb0]
+002108D2  push     ecx
+002108D3  call     0x10143cd0    ; GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+002108D8  add      esp, 0x14
+002108DB  mov      edx, dword ptr [0x11096e90]
+002108E1  push     edx
+002108E2  call     0x10003d80    ; [static_fields]
+002108E7  add      esp, 4
+002108EA  mov      ecx, eax
+002108EC  call     0x10003970    ; get_SyainPoint
+002108F1  mov      dword ptr [ebp - 0xbb4], eax
+002108F7  mov      eax, dword ptr [0x11096e90]
+002108FC  push     eax
+002108FD  call     0x10003d80    ; [static_fields]
+00210902  add      esp, 4
+00210905  mov      ecx, eax
+00210907  call     0x10004af0
+0021090C  mov      dword ptr [ebp - 0x3838], eax
+00210912  mov      ecx, dword ptr [ebp - 0xbb4]
+00210918  push     ecx
+00210919  call     0x10002340    ; [nullchk]
+0021091E  add      esp, 4
+00210921  mov      edx, dword ptr [ebp - 0x3838]
+00210927  mov      dword ptr [ebp - 0x383c], edx
+0021092D  mov      eax, dword ptr [ebp - 0x383c]
+00210933  push     eax
+00210934  mov      ecx, dword ptr [ebp - 0xbb4]
+0021093A  call     0x100021c0    ; [get]

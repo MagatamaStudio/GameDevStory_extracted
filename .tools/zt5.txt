@@ -1,0 +1,44 @@
+00190DF0  outsb   dx, byte ptr [esi]
+00190DF1  or      dword ptr [ecx], edx
+00190DF3  mov     cl, byte ptr [eax + 0xbb]
+00190DF9  shr     cl, 1
+00190DFB  and     cl, 1
+00190DFE  movzx   edx, cl
+00190E01  test    edx, edx
+00190E03  je      0x10190e1f
+00190E05  mov     eax, dword ptr [0x11096e90]
+00190E0A  cmp     dword ptr [eax + 0x74], 0
+00190E0E  jne     0x10190e1f
+00190E10  mov     ecx, dword ptr [0x11096e90]
+00190E16  push    ecx
+00190E17  call    0x100ad560
+00190E1C  add     esp, 4
+00190E1F  xor     edx, edx
+00190E21  jne     0x10190dee
+00190E23  mov     eax, dword ptr [0x11096e90]
+00190E28  push    eax
+00190E29  call    0x10003d80
+00190E2E  add     esp, 4
+00190E31  mov     ecx, eax
+00190E33  call    0x10003370
+00190E38  mov     dword ptr [ebp - 0x1170], eax
+00190E3E  mov     ecx, dword ptr [ebp - 0x1170]
+00190E44  push    ecx
+00190E45  call    0x10002340
+00190E4A  add     esp, 4
+00190E4D  push    0
+00190E4F  push    0
+00190E51  mov     ecx, dword ptr [ebp - 0x1170]
+00190E57  call    0x10002380
+00190E5C  mov     edx, dword ptr [0x11096e90]
+00190E62  push    edx
+00190E63  call    0x10003d80
+00190E68  add     esp, 4
+00190E6B  mov     ecx, eax
+00190E6D  call    0x10003270
+00190E72  mov     dword ptr [ebp - 0x4454], eax
+00190E78  cmp     dword ptr [ebp - 0x4454], 3
+00190E7F  je      0x10190e8b
+00190E81  jmp     0x10190f17
+00190E86  jmp     0x10190f17
+00190E8B  mov     eax, dword ptr [0x11096e90]

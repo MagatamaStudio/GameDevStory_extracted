@@ -1,0 +1,133 @@
+## AddZyanru: 21 sites
+  site 0x16a92f | mem:dword ptr [ebp - 0x54] | mem:dword ptr [ebp - 0x58] | mem:dword ptr [ebp - 0x5c] | mem:dword ptr [ebp - 0x60] | mem:dword ptr [ebp - 0x64] | mem:dword ptr [ebp - 0x68] | mem:dword ptr [ebp - 0x6c] | mem:dword ptr [ebp + 0xc] | reg:ebx | reg:edi | reg:eax | this=dword ptr [ebp + 8] mi=0
+  site 0x1b3527 | 0 | 1 | reg:eax | 1300 | 40 | 30 | 1 | 5 | 3 | 4 | 2 | this=ebx mi=0
+  site 0x1b3557 | 1 | 1 | reg:eax | 1000 | 45 | 35 | 0 | 4 | 5 | 6 | 7 | this=ebx mi=0
+  site 0x1b3584 | 18 | 1 | reg:eax | 1500 | 45 | 35 | 4 | 1 | 3 | 6 | 2 | this=ebx mi=0
+  site 0x1b35b4 | 2 | 2 | reg:eax | 200 | 20 | 40 | 0 | 2 | 0 | 1 | 2 | this=ebx mi=0
+  site 0x1b35e4 | 3 | 1 | reg:eax | 1200 | 30 | 45 | 1 | 3 | 2 | 6 | 7 | this=ebx mi=0
+  site 0x1b3611 | 4 | 2 | reg:eax | 500 | 15 | 50 | 0 | 0 | 7 | 3 | 4 | this=ebx mi=0
+  site 0x1b3641 | 5 | 1 | reg:eax | 600 | 20 | 50 | 1 | 3 | 2 | 4 | 6 | this=ebx mi=0
+  site 0x1b3671 | 6 | 1 | reg:eax | 1200 | 45 | 50 | 5 | 3 | 2 | 3 | 7 | this=ebx mi=0
+  site 0x1b369e | 7 | 1 | reg:eax | 800 | 20 | 50 | 3 | 3 | 5 | 4 | 6 | this=ebx mi=0
+  site 0x1b36ce | 8 | 1 | reg:eax | 2000 | 50 | 50 | 5 | 5 | 3 | 6 | 7 | this=ebx mi=0
+  site 0x1b36fe | 9 | 1 | reg:eax | 2500 | 55 | 50 | 7 | 5 | 1 | 5 | 7 | this=ebx mi=0
+  site 0x1b372b | 10 | 2 | reg:eax | 300 | 10 | 50 | 0 | 0 | 3 | 4 | 5 | this=ebx mi=0
+  site 0x1b375b | 11 | 1 | reg:eax | 800 | 25 | 50 | 2 | 3 | 0 | 1 | 5 | this=ebx mi=0
+  site 0x1b378b | 12 | 1 | reg:eax | 500 | 20 | 50 | 5 | 1 | 1 | 6 | -1 | this=ebx mi=0
+  site 0x1b37b8 | 13 | 2 | reg:eax | 300 | 25 | 50 | 1 | 2 | 0 | 2 | 6 | this=ebx mi=0
+  site 0x1b37e8 | 14 | 1 | reg:eax | 2000 | 35 | 50 | 4 | 5 | 2 | 4 | 6 | this=ebx mi=0
+  site 0x1b3818 | 15 | 1 | reg:eax | 700 | 30 | 50 | 4 | 2 | 0 | 3 | 4 | this=ebx mi=0
+  site 0x1b3845 | 16 | 1 | reg:eax | 2500 | 45 | 50 | 6 | 4 | 1 | 4 | 6 | this=ebx mi=0
+  site 0x1b3875 | 17 | 2 | reg:eax | 200 | 20 | 50 | 7 | 5 | 3 | 6 | 7 | this=ebx mi=0
+  site 0x1b38a5 | 19 | 1 | reg:eax | 800 | 45 | 50 | 6 | 3 | 0 | 2 | 6 | this=ebx mi=0
+## AddNaiyo: 82 sites
+  site 0x16aaaf | mem:dword ptr [ebp - 0x50] | mem:dword ptr [ebp - 0x54] | mem:dword ptr [ebp - 0x58] | mem:dword ptr [ebp - 0x5c] | mem:dword ptr [ebp - 0x60] | mem:dword ptr [ebp - 0x64] | mem:dword ptr [ebp - 0x68] | mem:dword ptr [ebp - 0x6c] | mem:dword ptr [ebp + 0xc] | reg:ebx | reg:edi | reg:eax | this=dword ptr [ebp + 8] mi=0
+  site 0x1b38d4 | 0 | 0 | reg:eax | 150 | 10 | 51 | 14 | 0 | 1 | 2 | 4 | 6 | this=ebx mi=0
+  site 0x1b3906 | 1 | 0 | reg:eax | 200 | 15 | 51 | 2 | 0 | 2 | 0 | 1 | 3 | this=ebx mi=0
+  site 0x1b3938 | 2 | 0 | reg:eax | 200 | 15 | 51 | 2 | 4 | 1 | 2 | 4 | 6 | this=ebx mi=0
+  site 0x1b396a | 3 | 0 | reg:eax | 700 | 35 | 51 | 1 | 1 | 2 | 1 | 3 | 4 | this=ebx mi=0
+  site 0x1b399c | 4 | 0 | reg:eax | 750 | 40 | 51 | 8 | 0 | 2 | 2 | 4 | 5 | this=ebx mi=0
+  site 0x1b39ce | 5 | 0 | reg:eax | 400 | 40 | 51 | 2 | 1 | 2 | 3 | 5 | 7 | this=ebx mi=0
+  site 0x1b3a00 | 6 | 0 | reg:eax | 250 | 30 | 51 | 4 | 0 | 2 | 3 | 6 | 7 | this=ebx mi=0
+  site 0x1b3a32 | 7 | 0 | reg:eax | 800 | 45 | 51 | 1 | 1 | 2 | 0 | 1 | 3 | this=ebx mi=0
+  site 0x1b3a61 | 8 | 2 | reg:eax | 100 | 20 | 51 | 0 | 0 | 0 | 4 | 5 | 6 | this=ebx mi=0
+  site 0x1b3a93 | 9 | 0 | reg:eax | 250 | 10 | 51 | 2 | 5 | 1 | 1 | 4 | 6 | this=ebx mi=0
+  site 0x1b3ac2 | 10 | 0 | reg:eax | 100 | 20 | 51 | 6 | 1 | 3 | 3 | 4 | 6 | this=ebx mi=0
+  site 0x1b3af4 | 11 | 0 | reg:eax | 500 | 45 | 51 | 10 | 4 | 3 | 1 | 2 | 6 | this=ebx mi=0
+  site 0x1b3b26 | 12 | 0 | reg:eax | 200 | 20 | 51 | 0 | 2 | 2 | 2 | 3 | 4 | this=ebx mi=0
+  site 0x1b3b58 | 13 | 2 | reg:eax | 150 | 25 | 51 | 6 | 2 | 1 | 0 | 1 | 2 | this=ebx mi=0
+  site 0x1b3b8a | 14 | 2 | reg:eax | 150 | 20 | 51 | 0 | 0 | 0 | 3 | 5 | 6 | this=ebx mi=0
+  site 0x1b3bbc | 15 | 0 | reg:eax | 900 | 50 | 51 | 13 | 2 | 2 | 1 | 3 | 5 | this=ebx mi=0
+  site 0x1b3bee | 16 | 0 | reg:eax | 400 | 25 | 51 | 15 | 0 | 1 | 4 | 4 | 7 | this=ebx mi=0
+  site 0x1b3c20 | 17 | 0 | reg:eax | 500 | 20 | 51 | 0 | 0 | 3 | 1 | 6 | 7 | this=ebx mi=0
+  site 0x1b3c52 | 18 | 2 | reg:eax | 350 | 15 | 51 | 2 | 1 | 3 | 2 | 3 | 5 | this=ebx mi=0
+  site 0x1b3c84 | 19 | 0 | reg:eax | 200 | 40 | 51 | 0 | 3 | 3 | 5 | 5 | 6 | this=ebx mi=0
+  site 0x1b3cb6 | 20 | 0 | reg:eax | 200 | 45 | 51 | 1 | 6 | 1 | 1 | 2 | 5 | this=ebx mi=0
+  site 0x1b3ce8 | 21 | 0 | reg:eax | 550 | 30 | 51 | 2 | 2 | 0 | 3 | 6 | 7 | this=ebx mi=0
+  site 0x1b3d1a | 22 | 0 | reg:eax | 800 | 45 | 51 | 2 | 1 | 1 | 3 | 4 | 5 | this=ebx mi=0
+  site 0x1b3d4c | 23 | 0 | reg:eax | 900 | 50 | 51 | 4 | 0 | 5 | 1 | 5 | 7 | this=ebx mi=0
+  site 0x1b3d7e | 24 | 0 | reg:eax | 200 | 20 | 51 | 12 | 5 | 1 | 1 | 2 | 5 | this=ebx mi=0
+  site 0x1b3db0 | 25 | 0 | reg:eax | 1000 | 50 | 51 | 15 | 5 | 2 | 1 | 5 | 7 | this=ebx mi=0
+  site 0x1b3de2 | 26 | 0 | reg:eax | 1000 | 40 | 51 | 12 | 4 | 1 | 2 | 5 | 6 | this=ebx mi=0
+  site 0x1b3e14 | 27 | 0 | reg:eax | 800 | 40 | 51 | 6 | 4 | 1 | 1 | 2 | 3 | this=ebx mi=0
+  site 0x1b3e46 | 28 | 0 | reg:eax | 150 | 20 | 51 | 2 | 6 | 2 | 3 | 3 | 5 | this=ebx mi=0
+  site 0x1b3e78 | 29 | 0 | reg:eax | 200 | 20 | 51 | 7 | 2 | 1 | 0 | 5 | 6 | this=ebx mi=0
+  site 0x1b3eaa | 30 | 0 | reg:eax | 600 | 40 | 51 | 4 | 2 | 3 | 2 | 5 | 7 | this=ebx mi=0
+  site 0x1b3edc | 31 | 0 | reg:eax | 200 | 30 | 51 | 0 | 0 | 3 | 1 | 3 | 6 | this=ebx mi=0
+  site 0x1b3f0e | 32 | 0 | reg:eax | 200 | 20 | 51 | 9 | 1 | 1 | 1 | 3 | 5 | this=ebx mi=0
+  site 0x1b3f40 | 33 | 0 | reg:eax | 300 | 25 | 51 | 5 | 3 | 1 | 3 | 5 | 5 | this=ebx mi=0
+  site 0x1b3f72 | 34 | 2 | reg:eax | 200 | 30 | 51 | 0 | 0 | 0 | 0 | 1 | 6 | this=ebx mi=0
+  site 0x1b3fa4 | 35 | 0 | reg:eax | 1200 | 40 | 51 | 5 | 2 | 3 | 0 | 1 | 3 | this=ebx mi=0
+  site 0x1b3fd6 | 36 | 0 | reg:eax | 350 | 5 | 51 | 7 | 1 | 2 | 2 | 6 | 6 | this=ebx mi=0
+  site 0x1b4008 | 37 | 0 | reg:eax | 300 | 25 | 51 | 9 | 4 | 2 | 3 | 5 | 6 | this=ebx mi=0
+  site 0x1b403a | 38 | 0 | reg:eax | 200 | 20 | 51 | 1 | 1 | 2 | 1 | 3 | 5 | this=ebx mi=0
+  site 0x1b406c | 39 | 0 | reg:eax | 250 | 25 | 51 | 1 | 1 | 1 | 3 | 3 | 5 | this=ebx mi=0
+  site 0x1b409e | 40 | 0 | reg:eax | 200 | 25 | 51 | 11 | 5 | 1 | 3 | 3 | 1 | this=ebx mi=0
+  site 0x1b40cd | 41 | 0 | reg:eax | 100 | 15 | 51 | 8 | 4 | 2 | 1 | 6 | 7 | this=ebx mi=0
+  site 0x1b40ff | 42 | 0 | reg:eax | 1000 | 35 | 51 | 10 | 6 | 2 | 3 | 4 | 7 | this=ebx mi=0
+  site 0x1b4131 | 43 | 0 | reg:eax | 200 | 15 | 51 | 10 | 0 | 4 | 3 | 4 | 7 | this=ebx mi=0
+  site 0x1b4163 | 44 | 0 | reg:eax | 500 | 30 | 51 | 3 | 1 | 3 | 0 | 3 | 6 | this=ebx mi=0
+  site 0x1b4195 | 45 | 0 | reg:eax | 250 | 25 | 51 | 3 | 1 | 5 | 0 | 3 | 5 | this=ebx mi=0
+  site 0x1b41c7 | 46 | 0 | reg:eax | 350 | 20 | 51 | 15 | 4 | 1 | 0 | 1 | 5 | this=ebx mi=0
+  site 0x1b41f9 | 47 | 0 | reg:eax | 888 | 40 | 51 | 3 | 7 | 2 | 1 | 1 | 6 | this=ebx mi=0
+  site 0x1b422b | 48 | 0 | reg:eax | 1200 | 45 | 51 | 11 | 7 | 5 | 1 | 1 | 6 | this=ebx mi=0
+  site 0x1b425a | 49 | 0 | reg:eax | 100 | 10 | 51 | 11 | 7 | 2 | 5 | 6 | 6 | this=ebx mi=0
+  site 0x1b428c | 50 | 0 | reg:eax | 250 | 20 | 51 | 12 | 7 | 1 | 6 | 6 | 7 | this=ebx mi=0
+  site 0x1b42bb | 51 | 0 | reg:eax | 100 | 10 | 51 | 0 | 0 | 2 | 4 | 7 | 4 | this=ebx mi=0
+  site 0x1b42ea | 52 | 0 | reg:eax | 120 | 20 | 51 | 3 | 3 | 1 | 3 | 4 | 7 | this=ebx mi=0
+  site 0x1b431c | 53 | 0 | reg:eax | 200 | 25 | 51 | 8 | 0 | 1 | 3 | 4 | 7 | this=ebx mi=0
+  site 0x1b434b | 54 | 2 | reg:eax | 100 | 10 | 51 | 0 | 0 | 0 | 0 | 1 | 2 | this=ebx mi=0
+  site 0x1b437d | 55 | 0 | reg:eax | 650 | 30 | 51 | 5 | 1 | 2 | 1 | 6 | 7 | this=ebx mi=0
+  site 0x1b43af | 56 | 0 | reg:eax | 600 | 25 | 51 | 1 | 5 | 0 | 2 | 6 | 7 | this=ebx mi=0
+  site 0x1b43e1 | 57 | 0 | reg:eax | 450 | 40 | 51 | 7 | 3 | 1 | 2 | 2 | 4 | this=ebx mi=0
+  site 0x1b4413 | 58 | 0 | reg:eax | 200 | 15 | 51 | 4 | 1 | 1 | 3 | 3 | 6 | this=ebx mi=0
+  site 0x1b4442 | 59 | 0 | reg:eax | 100 | 15 | 51 | 13 | 0 | 1 | 0 | 2 | 6 | this=ebx mi=0
+  site 0x1b4474 | 60 | 0 | reg:eax | 250 | 20 | 51 | 14 | 1 | 2 | 3 | 4 | 7 | this=ebx mi=0
+  site 0x1b44a6 | 61 | 0 | reg:eax | 200 | 20 | 51 | 14 | 5 | 1 | 2 | 6 | 7 | this=ebx mi=0
+  site 0x1b44d8 | 62 | 0 | reg:eax | 200 | 20 | 51 | 14 | 4 | 1 | 1 | 2 | 4 | this=ebx mi=0
+  site 0x1b450a | 63 | 2 | reg:eax | 250 | 30 | 51 | 14 | 3 | 2 | 1 | 2 | 4 | this=ebx mi=0
+  site 0x1b453c | 64 | 0 | reg:eax | 200 | 20 | 51 | 7 | 3 | 1 | 4 | 6 | 7 | this=ebx mi=0
+  site 0x1b456e | 65 | 0 | reg:eax | 250 | 20 | 51 | 14 | 2 | 2 | 0 | 1 | 2 | this=ebx mi=0
+  site 0x1b45a0 | 66 | 0 | reg:eax | 550 | 24 | 55 | 6 | 1 | 3 | 2 | 3 | 6 | this=ebx mi=0
+  site 0x1b45d2 | 67 | 0 | reg:eax | 600 | 30 | 51 | 14 | 2 | 2 | 2 | 3 | 4 | this=ebx mi=0
+  site 0x1b4604 | 68 | 0 | reg:eax | 200 | 20 | 53 | 14 | 0 | 2 | 1 | 2 | 5 | this=ebx mi=0
+  site 0x1b4636 | 69 | 0 | reg:eax | 500 | 35 | 51 | 0 | 4 | 1 | 3 | 3 | 5 | this=ebx mi=0
+  site 0x1b4668 | 70 | 0 | reg:eax | 850 | 40 | 51 | 0 | 0 | 3 | 2 | 3 | 7 | this=ebx mi=0
+  site 0x1b469a | 71 | 0 | reg:eax | 200 | 10 | 51 | 0 | 3 | 0 | 0 | 4 | 6 | this=ebx mi=0
+  site 0x1b46cc | 72 | 2 | reg:eax | 150 | 15 | 51 | 0 | 0 | 0 | 4 | 6 | 7 | this=ebx mi=0
+  site 0x1b46fe | 73 | 0 | reg:eax | 600 | 30 | 51 | 12 | 0 | 2 | 3 | 6 | 7 | this=ebx mi=0
+  site 0x1b4730 | 74 | 0 | reg:eax | 250 | 20 | 51 | 8 | 1 | 1 | 4 | 4 | 6 | this=ebx mi=0
+  site 0x1b4762 | 75 | 0 | reg:eax | 250 | 20 | 51 | 8 | 1 | 3 | 2 | 4 | 7 | this=ebx mi=0
+  site 0x1b4794 | 76 | 0 | reg:eax | 650 | 50 | 51 | 3 | 2 | 3 | 0 | 1 | 3 | this=ebx mi=0
+  site 0x1b47c6 | 77 | 0 | reg:eax | 250 | 50 | 51 | 11 | 0 | 1 | 2 | 5 | 6 | this=ebx mi=0
+  site 0x1b47f8 | 78 | 0 | reg:eax | 350 | 30 | 51 | 7 | 5 | 1 | 0 | 1 | 2 | this=ebx mi=0
+  site 0x1b482a | 79 | 0 | reg:eax | 500 | 30 | 51 | 12 | 4 | 1 | 3 | 4 | 5 | this=ebx mi=0
+  site 0x1b485c | 80 | 0 | reg:eax | 300 | 35 | 51 | 5 | 0 | 2 | 0 | 1 | 5 | this=ebx mi=0
+## AddHard: 27 sites
+  site 0x169d1e | mem:dword ptr [ebp - 0x4c] | mem:dword ptr [ebp - 0x48] | mem:dword ptr [ebp - 0x44] | mem:dword ptr [ebp - 0x40] | mem:dword ptr [ebp - 0x3c] | mem:dword ptr [ebp - 0x38] | mem:dword ptr [ebp - 0x34] | mem:dword ptr [ebp - 0x30] | mem:dword ptr [ebp - 0x2c] | mem:dword ptr [ebp - 0x28] | mem:dword ptr [ebp - 0x18] | mem:dword ptr [ebp - 0x1c] | mem:dword ptr [ebp - 0x20] | mem:dword ptr [ebp - 0x24] | mem:dword ptr [ebp + 0xc] | reg:ebx | reg:edi | reg:eax | this=ebx mi=0
+  site 0x1b230c | 0 | 2 | reg:eax | 0 | 0 | 1 | 1 | -1 | 0 | 10 | 60 | 500000 | 0 | 100 | 100 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b2356 | 1 | 2 | reg:eax | 5 | 1 | 1 | 1 | 6 | 2 | 30 | 63 | 800000 | 2000 | 500 | 200 | 0 | 0 | 1500 | this=ebx mi=0
+  site 0x1b239d | 2 | 1 | reg:eax | 2 | 2 | 1 | 11 | 6 | 6 | 30 | 63 | 990000 | 4000 | 1800 | 200 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b23e4 | 3 | 1 | reg:eax | 1 | 3 | 3 | 2 | 7 | 7 | 30 | 63 | 1800000 | 8000 | 3000 | 200 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b242b: only 0 pushes
+  site 0x1b2472 | 14 | 1 | reg:eax | 5 | 14 | 6 | 2 | 11 | 2 | 30 | 61 | 2200000 | 6800 | 3000 | 350 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b24b9 | 16 | 1 | reg:eax | 5 | 16 | 7 | 2 | 9 | 4 | 30 | 61 | 3000000 | 22000 | 4000 | 400 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b2500 | 17 | 1 | reg:eax | 1 | 17 | 8 | 8 | 12 | 0 | 30 | 61 | 3000000 | 18000 | 4000 | 500 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b2547 | 5 | 1 | reg:eax | 3 | 5 | 10 | 6 | 18 | 2 | 30 | 64 | 6000000 | 100000 | 6500 | 800 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b258e | 6 | 1 | reg:eax | 2 | 6 | 10 | 11 | 19 | 2 | 30 | 64 | 6500000 | 120000 | 6500 | 850 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b25d5 | 7 | 1 | reg:eax | 5 | 7 | 10 | 8 | 19 | 4 | 30 | 64 | 3100000 | 150000 | 8500 | 1200 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b261c | 9 | 1 | reg:eax | 1 | 9 | 11 | 2 | 18 | 11 | 30 | 64 | 8000000 | 250000 | 8500 | 1200 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b2663 | 8 | 1 | reg:eax | 3 | 8 | 17 | 6 | -1 | 0 | 30 | 64 | 10200000 | 400000 | 10000 | 1800 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b26aa | 10 | 1 | reg:eax | 4 | 10 | 17 | 9 | -1 | 0 | 30 | 64 | 8000000 | 500000 | 12000 | 1800 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b26f1 | 11 | 1 | reg:eax | 1 | 11 | 18 | 5 | -1 | 0 | 30 | 64 | 12000000 | 800000 | 16000 | 2500 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b2738 | 13 | 1 | reg:eax | 2 | 13 | 19 | 7 | -1 | 0 | 30 | 64 | 15000000 | 900000 | 13000 | 2500 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b277f | 12 | 1 | reg:eax | 5 | 12 | 19 | 11 | -1 | 0 | 30 | 64 | 15500000 | 999999 | 15000 | 3000 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b27c6 | 18 | 1 | reg:eax | 1 | 18 | 3 | 11 | 16 | 12 | 30 | 61 | 2500000 | 5500 | 2500 | 150 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b280d | 19 | 1 | reg:eax | 2 | 19 | 5 | 6 | 10 | 6 | 30 | 64 | 2000000 | 10500 | 4500 | 200 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b2854 | 20 | 1 | reg:eax | 4 | 20 | 7 | 6 | 17 | 5 | 30 | 64 | 3500000 | 45000 | 5500 | 300 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b289b | 21 | 1 | reg:eax | 3 | 21 | 12 | 6 | -1 | 0 | 30 | 64 | 6000000 | 200000 | 9500 | 900 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b28e2 | 22 | 1 | reg:eax | 1 | 22 | 16 | 2 | -1 | 0 | 30 | 64 | 8500000 | 350000 | 10000 | 1800 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b2923 | 25 | 3 | reg:eax | -1 | 15 | 1 | 1 | -1 | 0 | 30 | 61 | 0 | 0 | 5000 | 1000 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b296a | 15 | 3 | reg:eax | 5 | 15 | 1 | 1 | -1 | 0 | 30 | 61 | 1000000 | 5000 | 1000 | 250 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b29b1 | 24 | 3 | reg:eax | 6 | 24 | 1 | 1 | -1 | 0 | 30 | 64 | 18000000 | 640000 | 3500 | 5000 | 0 | 0 | 0 | this=ebx mi=0
+  site 0x1b29f8 | 23 | 3 | reg:eax | 6 | 23 | 1 | 1 | -1 | 0 | 30 | 64 | 20000000 | 640000 | 3500 | 5000 | 0 | 0 | 0 | this=ebx mi=0

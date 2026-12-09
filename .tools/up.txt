@@ -1,0 +1,176 @@
+
+=== HIT CALL 003730 @ 001889FA  call    0x10003730
+    at public void MainProcess() { } (+0x1ce2a)
+  | 001889E7  jne     0x101889b2
+  | 001889E9  mov     ecx, dword ptr [0x11096e90]
+  | 001889EF  push    ecx
+  | 001889F0  call    0x10003d80
+  | 001889F5  add     esp, 4
+  | 001889F8  mov     ecx, eax
+  > 001889FA  call    0x10003730
+  + 001889FF  mov     dword ptr [ebp - 0x3a50], eax
+  + 00188A05  cmp     dword ptr [ebp - 0x3a50], 0
+  + 00188A0C  je      0x10188a12
+  + 00188A0E  jmp     0x10188a85
+  + 00188A10  jmp     0x10188a85
+  + 00188A12  push    7
+
+=== HIT CALL 004500 @ 00188A76  call    0x10004500
+    at public void MainProcess() { } (+0x1cea6)
+  | 00188A64  push    eax
+  | 00188A65  mov     ecx, dword ptr [0x11096e90]
+  | 00188A6B  push    ecx
+  | 00188A6C  call    0x10003d80
+  | 00188A71  add     esp, 4
+  | 00188A74  mov     ecx, eax
+  > 00188A76  call    0x10004500
+  + 00188A7B  jmp     0x10188b1c
+  + 00188A80  jmp     0x10188b1c
+  + 00188A85  mov     edx, dword ptr [0x11096e90]
+  + 00188A8B  mov     al, byte ptr [edx + 0xbb]
+  + 00188A91  shr     al, 1
+  + 00188A93  and     al, 1
+
+=== HIT CALL 003730 @ 00188ACB  call    0x10003730
+    at public void MainProcess() { } (+0x1cefb)
+  | 00188AB8  jne     0x10188a85
+  | 00188ABA  mov     edx, dword ptr [0x11096e90]
+  | 00188AC0  push    edx
+  | 00188AC1  call    0x10003d80
+  | 00188AC6  add     esp, 4
+  | 00188AC9  mov     ecx, eax
+  > 00188ACB  call    0x10003730
+  + 00188AD0  mov     dword ptr [ebp - 0x3a58], eax
+  + 00188AD6  mov     eax, dword ptr [0x11096e00]
+  + 00188ADB  mov     cl, byte ptr [eax + 0xbb]
+  + 00188AE1  shr     cl, 1
+  + 00188AE3  and     cl, 1
+  + 00188AE6  movzx   edx, cl
+
+=== HIT CALL 003730 @ 00196D54  call    0x10003730
+    at public void MainProcess() { } (+0x2b184)
+  | 00196D41  jne     0x10196d0c
+  | 00196D43  mov     ecx, dword ptr [0x11096e90]
+  | 00196D49  push    ecx
+  | 00196D4A  call    0x10003d80
+  | 00196D4F  add     esp, 4
+  | 00196D52  mov     ecx, eax
+  > 00196D54  call    0x10003730
+  + 00196D59  mov     dword ptr [ebp - 0x1448], eax
+  + 00196D5F  mov     edx, dword ptr [0x11096e90]
+  + 00196D65  push    edx
+  + 00196D66  call    0x10003d80
+  + 00196D6B  add     esp, 4
+  + 00196D6E  mov     ecx, eax
+
+=== HIT CALL 004340 @ 0023091C  call    0x10004340
+    at public void SubKeyEvent() { } (+0x41edc)
+  | 0023090A  push    ecx
+  | 0023090B  mov     edx, dword ptr [0x11096e90]
+  | 00230911  push    edx
+  | 00230912  call    0x10003d80
+  | 00230917  add     esp, 4
+  | 0023091A  mov     ecx, eax
+  > 0023091C  call    0x10004340
+  + 00230921  mov     eax, dword ptr [0x11096e90]
+  + 00230926  push    eax
+  + 00230927  call    0x10003d80
+  + 0023092C  add     esp, 4
+  + 0023092F  mov     ecx, eax
+  + 00230931  call    0x10004850
+
+=== HIT CALL 004340 @ 00230991  call    0x10004340
+    at public void SubKeyEvent() { } (+0x41f51)
+  | 0023097E  push    4
+  | 00230980  mov     ecx, dword ptr [0x11096e90]
+  | 00230986  push    ecx
+  | 00230987  call    0x10003d80
+  | 0023098C  add     esp, 4
+  | 0023098F  mov     ecx, eax
+  > 00230991  call    0x10004340
+  + 00230996  jmp     0x10230a97
+  + 0023099B  mov     ecx, dword ptr [ebp + 8]
+  + 0023099E  call    0x10003cd0
+  + 002309A3  mov     dword ptr [ebp - 0x14f0], eax
+  + 002309A9  mov     edx, dword ptr [ebp - 0x14f0]
+  + 002309AF  push    edx
+
+=== HIT CALL 004360 @ 00230B00  call    0x10004360
+    at public void SubKeyEvent() { } (+0x420c0)
+  | 00230AEE  push    eax
+  | 00230AEF  mov     ecx, dword ptr [0x11096e90]
+  | 00230AF5  push    ecx
+  | 00230AF6  call    0x10003d80
+  | 00230AFB  add     esp, 4
+  | 00230AFE  mov     ecx, eax
+  > 00230B00  call    0x10004360
+  + 00230B05  push    4
+  + 00230B07  mov     edx, dword ptr [0x11096e90]
+  + 00230B0D  push    edx
+  + 00230B0E  call    0x10003d80
+  + 00230B13  add     esp, 4
+  + 00230B16  mov     ecx, eax
+
+=== HIT CALL 004350 @ 00230B18  call    0x10004350
+    at public void SubKeyEvent() { } (+0x420d8)
+  | 00230B05  push    4
+  | 00230B07  mov     edx, dword ptr [0x11096e90]
+  | 00230B0D  push    edx
+  | 00230B0E  call    0x10003d80
+  | 00230B13  add     esp, 4
+  | 00230B16  mov     ecx, eax
+  > 00230B18  call    0x10004350
+  + 00230B1D  mov     eax, dword ptr [0x11096e90]
+  + 00230B22  push    eax
+  + 00230B23  call    0x10003d80
+  + 00230B28  add     esp, 4
+  + 00230B2B  mov     ecx, eax
+  + 00230B2D  call    0x10004850
+
+=== HIT CALL 004340 @ 00231BD5  call    0x10004340
+    at public void SubKeyEvent() { } (+0x43195)
+  | 00231BC3  push    eax
+  | 00231BC4  mov     ecx, dword ptr [0x11096e90]
+  | 00231BCA  push    ecx
+  | 00231BCB  call    0x10003d80
+  | 00231BD0  add     esp, 4
+  | 00231BD3  mov     ecx, eax
+  > 00231BD5  call    0x10004340
+  + 00231BDA  mov     edx, dword ptr [0x11096e90]
+  + 00231BE0  push    edx
+  + 00231BE1  call    0x10003d80
+  + 00231BE6  add     esp, 4
+  + 00231BE9  mov     ecx, eax
+  + 00231BEB  call    0x10004840
+
+=== HIT CALL 004360 @ 00231C0E  call    0x10004360
+    at public void SubKeyEvent() { } (+0x431ce)
+  | 00231BFC  push    eax
+  | 00231BFD  mov     ecx, dword ptr [0x11096e90]
+  | 00231C03  push    ecx
+  | 00231C04  call    0x10003d80
+  | 00231C09  add     esp, 4
+  | 00231C0C  mov     ecx, eax
+  > 00231C0E  call    0x10004360
+  + 00231C13  push    4
+  + 00231C15  mov     edx, dword ptr [0x11096e90]
+  + 00231C1B  push    edx
+  + 00231C1C  call    0x10003d80
+  + 00231C21  add     esp, 4
+  + 00231C24  mov     ecx, eax
+
+=== HIT CALL 004350 @ 00231C26  call    0x10004350
+    at public void SubKeyEvent() { } (+0x431e6)
+  | 00231C13  push    4
+  | 00231C15  mov     edx, dword ptr [0x11096e90]
+  | 00231C1B  push    edx
+  | 00231C1C  call    0x10003d80
+  | 00231C21  add     esp, 4
+  | 00231C24  mov     ecx, eax
+  > 00231C26  call    0x10004350
+  + 00231C2B  push    0
+  + 00231C2D  mov     eax, dword ptr [0x11096e90]
+  + 00231C32  push    eax
+  + 00231C33  call    0x10003d80
+  + 00231C38  add     esp, 4
+  + 00231C3B  mov     ecx, eax

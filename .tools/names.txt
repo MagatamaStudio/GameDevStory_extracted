@@ -1,0 +1,22 @@
+total literals 9690 japanese 2240
+0x1096EC4 中華民國曆
+0x1096E6C 中華民國
+0x10963E0 時
+0x10963D8 时
+0x10963CC 年
+0x10963AC 月
+0x109639C 日
+0x1096380 分
+0x1096370 秒
+0x1094E60 平成
+0x1094E50 平
+0x1094E34 昭和
+0x1094E2C 昭
+0x1094E10 大正
+0x1094E0C 大
+0x1094E00 明治
+0x1094DEC 明
+0x1091C7C Traceback (most recent call last):
+  File "D:\Gemes\Game.Dev.Story\.tools\find_names.py", line 13, in <module>
+    print(x["address"], x["value"][:60])
+UnicodeEncodeError: 'gbk' codec can't encode character '\u3040' in position 1: illegal multibyte sequence

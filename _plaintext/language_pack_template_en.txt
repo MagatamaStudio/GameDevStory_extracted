@@ -1,0 +1,2028 @@
+0,text,0-1,Morning!
+1,text,1-1,Bye!
+2,text,2-1,Whew...
+3,text,3-1,Hi!
+4,text,4-1,Look!
+5,text,5-1,Hmm...
+6,text,6-1,Work!
+7,text,7-1,Let's go!
+8,text,8-1,Let's see.
+9,text,9-1,I see!
+10,text,10-1,Good!
+11,text,11-1,Of course!
+12,text,12-1,Lame...
+13,text,13-1,Hello!
+14,text,14-1,Welcome!
+15,text,15-1,I'm bored!
+16,text,16-1,Fight!
+17,text,17-1,Goodbye!
+18,text,18-1,Bye!
+19,text,19-1,Bye bye!
+20,text,20-1,See you!
+21,text,21-1,Yay!
+22,text,22-1,Ha!
+23,text,23-1,Aw...
+24,text,24-1,I'm a reporter.
+25,text,25-1,Thanks.
+26,text,26-1,Exciting!
+27,text,27-1,Wow! Amazing!
+28,text,28-1,Boring...
+29,text,29-1,Incredible!
+30,text,30-1,Wonderful!
+32,text,32-1,Let's go.
+33,text,33-1,Fun!
+34,text,34-1,Impressive!
+35,text,35-1,Reporting complete.
+36,text,36-1,Good job.
+37,text,37-1,See you later.
+38,text,38-1,A bit more.
+39,text,39-1,Almost.
+40,text,40-1,Well done.
+41,text,41-1,Nicely done.
+42,text,42-1,Nice.
+43,text,43-1,Yikes!
+44,text,44-1,Play again!
+45,text,45-1,Help
+46,text,46-1,Co.
+47,text,47-1,Company Name
+48,text,48-1,Game Title
+49,text,49-1,Platform
+50,text,50-1,None
+51,text,51-1,No games on sale
+52,text,52-1,Sunny Studios
+53,text,53-1,Salesman
+54,text,54-1,Secretary
+55,text,55-1,Your Console
+56,text,56-1,License Negotiator
+57,text,57-1,Cuteness
+58,text,58-1,Approachability
+59,text,59-1,Simplicity
+60,text,60-1,Game World
+61,text,61-1,Realism
+62,text,62-1,Niche Appeal
+63,text,63-1,Innovation
+64,text,64-1,Polish
+65,text,65-1,Fun
+66,text,66-1,Creativity
+67,text,67-1,Graphics
+68,text,68-1,Sound
+69,text,69-1,Bugs
+70,text,70-1,Program
+71,text,71-1,Scenario
+72,text,72-1,Male
+73,text,73-1,Female
+74,text,74-1,5-12
+75,text,75-1,13-18
+76,text,76-1,19-24
+77,text,77-1,25-40
+78,text,78-1,41+
+79,text,79-1,“<0>” genre unlocked.
+80,text,80-1,“<0>” type unlocked.
+81,text,81-1,“<0>” type unlocked.
+82,text,82-1,What's this...?
+83,text,83-1,Client
+84,text,84-1,You used “<0>.”
+85,text,85-1,<0> went up by <1>!
+86,text,86-1,<0> went down by <1>...
+87,text,87-1,Bugs increased by <0>...
+88,text,88-1,“<0>”
+89,text,89-1,<0> is now on sale.
+90,text,90-1,<0> is now off the market.
+91,text,91-1,<0> is now off the market.
+92,text,92-1,<0> units were sold.
+93,text,93-1,Game #<0>
+94,text,94-1,Sequel
+95,text,95-1,Platform
+96,text,96-1,Original Game
+97,text,97-1,Greetings, ladies and gentlemen.
+98,text,98-1,None
+99,text,99-1&1470-1,Intendro
+100,text,100-1&1471-1,Senga
+101,text,101-1&1472-1,Sonny
+102,text,102-1,Microx
+103,text,103-1,Nipon
+104,text,104-1,Karoisoft
+105,text,105-1,16-bit Chip
+106,text,106-1,32-bit Chip
+107,text,107-1,64-bit Chip
+108,text,108-1,Potato Chip
+109,text,109-1,Cartridge
+110,text,110-1,CD-ROM
+111,text,111-1,DVD-ROM
+112,text,112-1,BD-ROM
+113,text,113-1,Punch Cards
+114,text,114-1,Console
+115,text,115-1,Portable
+116,text,116-1,In this simulation game, you
+117,text,117-1,play the president of a video
+118,text,118-1,game company.
+119,text,119-1,Do your best to create a
+120,text,120-1,million-selling game and
+121,text,121-1,win the Grand Prize in the
+122,text,122-1,Global Game Awards.
+123,text,123-1,▼Game Flow
+124,text,124-1,First, you'll need to hire
+125,text,125-1,some employees. You can
+126,text,126-1,start developing a game
+127,text,127-1,to earn money, or take
+128,text,128-1,contracting jobs and
+129,text,129-1,focus on training your staff.
+130,text,130-1,▼Research Data
+131,text,131-1,The upper left floppy disk
+132,text,132-1,shows your Research Data.
+133,text,133-1,Earn more by developing
+134,text,134-1,and debugging games. This
+135,text,135-1,allows you to level up staff
+136,text,136-1,and use boosts.
+137,text,137-1,▼Contracting
+138,text,138-1,If you do a contracted
+139,text,139-1,job well, you will get money
+140,text,140-1,and Research Data.
+141,text,141-1,It's hard to make a lot of
+142,text,142-1,money this way, but it
+143,text,143-1,doesn't require any capital.
+144,text,144-1,▼Game Development 1
+145,text,145-1,First, you have to select a
+146,text,146-1,game genre and type. The
+147,text,147-1,combination of these will
+148,text,148-1,have a big effect on sales.
+149,text,149-1,You will need a license to
+150,text,150-1,develop for a game console.
+151,text,151-1,▼Game Development 2
+152,text,152-1,Next, you need a game
+153,text,153-1,proposal. You can ask an
+154,text,154-1,employee with scenario
+155,text,155-1,writing experience, or
+156,text,156-1,outsource it. Your choice
+157,text,157-1,affects the game's quality.
+158,text,158-1,▼Game Development 3
+159,text,159-1,During development, you'll
+160,text,160-1,also have to add graphics
+161,text,161-1,and sound. You can use
+162,text,162-1,your own staff or outsource
+163,text,163-1,these, but using someone
+164,text,164-1,too often will tire them out.
+165,text,165-1,▼Unlocking More Genres
+166,text,166-1,The higher your staff's
+167,text,167-1,job level, the more genres
+168,text,168-1,you can develop in.
+169,text,169-1,Genres may also be
+170,text,170-1,unlocked due to the choices
+171,text,171-1,you make in development.
+172,text,172-1,▼Unlocking More Types
+173,text,173-1,Depending on a staff
+174,text,174-1,member's job, they may
+175,text,175-1,unlock new game types
+176,text,176-1,during training. Choices
+177,text,177-1,you make in development
+178,text,178-1,can cause types to level up.
+179,text,179-1,▼Game Direction 1
+180,text,180-1,When developing a game,
+181,text,181-1,you must choose a game
+182,text,182-1,direction. Even games with
+183,text,183-1,the same genre and type
+184,text,184-1,may sell differently due to
+185,text,185-1,their direction.
+186,text,186-1,▼Game Direction 2
+187,text,187-1,This also affects your
+188,text,188-1,company's reputation and
+189,text,189-1,fan base. If a game's genre,
+190,text,190-1,type, and direction match,
+191,text,191-1,you may be able to level up
+192,text,192-1,that genre or type.
+193,text,193-1,▼Game Parameters 1
+194,text,194-1,The games you develop all
+195,text,195-1,have a set of parameters:
+196,text,196-1,Fun affects sales, while
+197,text,197-1,Creativity can help make
+198,text,198-1,a hit. Graphics and Sound
+199,text,199-1,are also very important.
+200,text,200-1,▼Game Parameters 2
+201,text,201-1,Bugs are a game
+202,text,202-1,developer's worst enemy.
+203,text,203-1,Shipping a game with bugs
+204,text,204-1,can lead to big problems.
+205,text,205-1,Each time you fix a bug,
+206,text,206-1,you get Research Data.
+207,text,207-1,▼Leveling Up Your Staff
+208,text,208-1,You can use Research Data
+209,text,209-1,to level up your staff. This
+210,text,210-1,increases their abilities
+211,text,211-1,across the board, and may
+212,text,212-1,unlock new genres, but it
+213,text,213-1,also increases their salary.
+214,text,214-1,▼Staff Parameters 1
+215,text,215-1,■Programming
+216,text,216-1,This is an important all-
+217,text,217-1,around parameter. It affects
+218,text,218-1,development points and
+219,text,219-1,gives bonuses to both
+220,text,220-1,proposals and game art.
+221,text,221-1,▼Staff Parameters 2
+222,text,222-1,■Scenario
+223,text,223-1,Aids in getting Research
+224,text,224-1,Data, and makes it easier to
+225,text,225-1,make creative games.
+226,text,226-1,▼Staff Parameters 3
+227,text,227-1,■Graphics / Sound
+228,text,228-1,These affect the number of
+229,text,229-1,development points you get.
+230,text,230-1,■Energy: Work and training
+231,text,231-1,consume Energy. Staff with
+232,text,232-1,zero Energy will go home.
+233,text,233-1,▼Staff Jobs
+234,text,234-1,Each employee has a job,
+235,text,235-1,such as Programmer or
+236,text,236-1,Director. Jobs affect an
+237,text,237-1,employee's parameters and
+238,text,238-1,the genres that may be
+239,text,239-1,unlocked during training.
+240,text,240-1,▼Changing Jobs
+241,text,241-1,Using a particular item will
+242,text,242-1,make it possible for a staff
+243,text,243-1,member to change jobs.
+244,text,244-1,There are also advanced
+245,text,245-1,jobs that are only open to
+246,text,246-1,staff of level 5 or above.
+247,text,247-1,▼Staff Salaries
+248,text,248-1,When you hire an employee
+249,text,249-1,you must pay an initial
+250,text,250-1,contract fee. You must also
+251,text,251-1,pay them a yearly salary at
+252,text,252-1,the end of March. Leveling
+253,text,253-1,up increases staff salaries.
+254,text,254-1,▼Company Fans
+255,text,255-1,Your fans are divided into
+256,text,256-1,age groups, and can affect
+257,text,257-1,the sales of your games.
+258,text,258-1,Fans age as time passes, so
+259,text,259-1,you'll have to try and appeal
+260,text,260-1,to new young gamers, too.
+261,text,261-1,▼Advertising
+262,text,262-1,You can increase your fan
+263,text,263-1,base by advertising, but
+264,text,264-1,some kinds become less
+265,text,265-1,effective over time. Putting
+266,text,266-1,out good games is the best
+267,text,267-1,way to attract more fans.
+268,text,268-1,▼Items
+269,text,269-1,You will occasionally be
+270,text,270-1,visited by a salesman who
+271,text,271-1,sells various items that can
+272,text,272-1,improve in-progress games.
+273,text,273-1,Some items disappear after
+274,text,274-1,you use them.
+275,text,275-1,▼Your Own Console
+276,text,276-1,If your company is large
+277,text,277-1,enough and has a hardware
+278,text,278-1,engineer, you can release
+279,text,279-1,your own console. Use your
+280,text,280-1,fan base to become the king
+281,text,281-1,of the game industry!
+282,text,282-1,▼The Key to Creating a Hit
+283,text,283-1,The combination of genre
+284,text,284-1,and type are very important.
+285,text,285-1,Also, sales tend to spike
+286,text,286-1,during the winter holidays,
+287,text,287-1,so the timing of a release
+288,text,288-1,also affects its success.
+289,text,289-1,▼Global Game Awards
+290,text,290-1,A number of prizes are
+291,text,291-1,given during these awards,
+292,text,292-1,which are held yearly. If
+293,text,293-1,you get the Grand Prize,
+294,text,294-1,it means that you're one of
+295,text,295-1,the pillars of the industry.
+296,text,296-1,▼Ending
+297,text,297-1,The game “ends” after 20
+298,text,298-1,years have passed. Your
+299,text,299-1,total assets at this point will
+300,text,300-1,be saved as your high
+301,text,301-1,score. However, you can
+302,text,302-1,continue playing after this.
+303,text,303-1,▼Other Notes
+304,text,304-1,The level that you reached
+305,text,305-1,for each game genre and
+306,text,306-1,type are carried over from
+307,text,307-1,one game to the next. Also,
+308,text,308-1,keep an eye out for some
+309,text,309-1,secret characters to hire...
+310,text,310-1,<0> Booth
+311,text,311-1,<0> People
+312,text,312-1,Y<0> M<1> W<2>
+313,text,313-1,Due: <0> Wk.
+314,text,314-1,<0> Wk.
+315,text,315-1,Rank: --
+316,text,316-1,Rank: N/A
+317,text,317-1,Rank: #<0>
+318,text,318-1,<0> Units
+319,text,319-1,Manual <0>/29
+320,text,320-1,Staff List <0>/2
+321,text,321-1,#<0>
+322,text,322-1,-- K units
+323,text,323-1,<0> pts
+324,text,324-1,Released: Y<0> M<1> W<2>
+325,text,325-1,#--
+326,text,326-1,N/A
+327,text,327-1,<0>
+328,text,328-1,<0>
+329,text,329-1,Yr Sales
+330,text,330-1,Yr Profit
+331,text,331-1,Bugs
+332,text,332-1,Sub
+333,text,333-1,Due
+334,text,334-1,New
+335,text,335-1,Sequel
+336,text,336-1,Hype
+337,text,337-1,Fame
+338,text,338-1,1st Half
+339,text,339-1,2nd Half
+340,text,340-1,Sales Finished
+341,text,341-1,Name
+342,text,342-1,Total
+343,text,343-1,Job
+344,text,344-1,Salary
+345,text,345-1,Energy
+346,text,346-1,Dev Cost
+347,text,347-1,Platform
+348,text,348-1,Direction
+349,text,349-1,OK
+350,text,350-1,<0>:
+351,text,351-1,<0>:
+352,text,352-1,Skill
+353,text,353-1,Pop
+354,text,354-1,Cost
+355,text,355-1,Combo with <0>
+356,text,356-1,First Try
+357,text,357-1,Finish
+358,text,358-1,Title
+359,text,359-1,Units Shipped
+360,text,360-1,Hiring Method
+361,text,361-1,Advertising
+362,text,362-1,Design Console
+363,text,363-1,NEW
+364,text,364-1,C
+365,text,365-1,B
+366,text,366-1,A
+367,text,367-1,Change Title
+368,text,368-1,Sequel to <0>
+369,text,369-1,Free
+370,text,370-1,Contract Fee
+371,text,371-1,Use
+372,text,372-1,OK
+373,text,373-1,<0>'s Work History
+374,text,374-1,Prev
+375,text,375-1,In
+376,text,376-1,Out
+377,text,377-1,Income
+378,text,378-1,Expenses
+379,text,379-1,Co.
+380,text,380-1,Units
+381,text,381-1,License
+382,text,382-1,Not Licensed
+383,text,383-1,Licensed
+384,text,384-1,Used
+385,text,385-1,<0> Times
+386,text,386-1,Share
+387,text,387-1,Released
+388,text,31-1&388-1,Hmm...
+389,text,389-1,Product Details
+390,text,390-1,Reviews
+391,text,391-1,Cost
+392,text,392-1,Sales
+393,text,393-1,Sales
+394,text,394-1,Top
+395,text,395-1,Event
+396,text,396-1,Change Job for <0>
+397,text,397-1,From Lvl <1> <0>
+398,text,398-1,Becomes a Lvl <1> <0>
+399,text,399-1,Parameter Changes
+400,text,400-1,New Job
+401,text,401-1,Salary +20%: <0> → <1>
+402,text,402-1,Job Type
+403,text,403-1,Pay
+404,text,404-1,<0> Company Info
+405,text,405-1,GAMEDEX Records
+406,text,406-1,No Change
+407,text,407-1,At last, it's time to start game development. Good luck!
+408,text,408-1,This should be a popular combination. I'm looking forward to seeing it finished.
+409,text,409-1,What a great combination!! Your staff is very excited to get to work on this one!
+410,text,410-1,That's a bit of an odd combination. I'm sure you can pull it off, but...
+411,text,411-1,That genre and type don't go together at all... I hope it sells...
+412,text,412-1,That's a bizarre combination... I wonder how this will turn out...
+413,text,413-1,Develop
+414,text,414-1,Staff
+415,text,415-1,Action
+416,text,416-1,Info
+417,text,417-1,System
+418,text,418-1,Website
+419,text,419-1,Week
+420,text,420-1,Month
+421,text,421-1,Year
+422,text,422-1,Seat changed.
+423,text,423-1,Who do you want to move?
+424,text,424-1,Where should they go?
+425,text,425-1,<0> units
+426,text,426-1,No records
+427,text,427-1,Pathetic...
+428,text,428-1,Pffft...
+429,text,429-1,...
+430,text,430-1,Kill it! Kill it with fire!
+431,text,431-1,Oh... My... God...
+432,text,432-1,I'd give it a zero if I could.
+433,text,433-1,We're all speechless...
+434,text,434-1,Can I get a refund?
+435,text,435-1,Ouch...
+436,text,436-1,It went right to the trash.
+437,text,437-1,Oh dear...
+438,text,438-1,What the heck is this?!
+439,text,439-1,The idea isn't bad, but...
+440,text,440-1,They need more practice.
+441,text,441-1,Better luck next time.
+442,text,442-1,Why'd they do this to us?
+443,text,443-1,Not bad. But not good.
+444,text,444-1,I got paid to play it, so...
+445,text,445-1,Still needs work.
+446,text,446-1,Try again.
+447,text,447-1,This shows promise!
+448,text,448-1,Rethink the combination.
+449,text,449-1,They worked hard on it.
+450,text,450-1,Good job.
+451,text,451-1,Needs work, technically.
+452,text,452-1,I like this kind of game.
+453,text,453-1,It's an interesting idea!
+454,text,454-1,I'm a little disappointed...
+455,text,455-1,Close. Try harder.
+456,text,456-1,Good idea. I enjoyed it.
+457,text,457-1,Good overall.
+458,text,458-1,Some people may like it.
+459,text,459-1,Title screen wasn't bad...
+460,text,460-1,Look forward to a sequel.
+461,text,461-1,Good, but limited appeal.
+462,text,462-1,Too short.
+463,text,463-1,This is pretty good!
+464,text,464-1,It all needs more work.
+465,text,465-1,It's for hardcore gamers.
+466,text,466-1,Needs more polish.
+467,text,467-1,It's easy to play, but...
+468,text,468-1,Not bad. But not great.
+469,text,469-1,Not for most players.
+470,text,470-1,It looked fun.
+471,text,471-1,I got really hooked.
+472,text,472-1,Rough around the edges.
+473,text,473-1,It's pretty well done.
+474,text,474-1,So close and yet so far...
+475,text,475-1,They do good work.
+476,text,476-1,A bit rough, but creative.
+477,text,477-1,Nice. What's next?
+478,text,478-1,They've come a long way.
+479,text,479-1,It's a fun combination.
+480,text,480-1,Its content was good.
+481,text,481-1,I had a lot of fun with it!
+482,text,482-1,A little rough, but good.
+483,text,483-1,I give it a “buy.”
+484,text,484-1,Best game of the year.
+485,text,485-1,My pick of the week.
+486,text,486-1,Good. Could be better.
+487,text,487-1,Needs a twist.
+488,text,488-1,I could play this for days.
+489,text,489-1,Has lots of personality.
+490,text,490-1,A guaranteed hit!
+491,text,491-1,I had a ball with this one!
+492,text,492-1,An instant classic!
+493,text,493-1,They did a great job.
+494,text,494-1,I play this one every day!
+495,text,495-1,Everybody loved it!
+496,text,496-1,A rare masterpiece!!
+497,text,497-1,I was about to cry!
+498,text,498-1,I can't wait to play more!
+499,text,499-1,Perfect!
+500,text,500-1,It's... so beautiful...!
+501,text,501-1,Amazing! I'm impressed!
+502,text,502-1,This'll go down in history!
+503,text,503-1,A masterpiece!!
+504,text,504-1,The game of the century!
+505,text,505-1,I bought 3 copies myself.
+506,text,506-1,An amazingly large game!
+507,text,507-1,Perfect in every way.
+508,text,508-1,I'll ask around and see what I can find!/I'll let you know if I hear of any promising candidates.
+509,text,509-1,I just took out an ad in a game magazine./We should get a number of applicants soon, so just wait a bit.
+510,text,510-1,I took out an ad on an employment website./We should get the results soon.
+511,text,511-1,I sent notices to a number of vocational schools./I'll let you know what the results are once I hear back.
+512,text,512-1,I just rented out a luxurious ballroom at the Apogee Hotel./We'll conduct a detailed explanation of our company and our games./Afterward, I'll introduce the selected applicants to you.
+513,text,513-1,I'm about to jump on a flight to Hollywood to meet with a talent agent./I'm sure we'll be able to find plenty of promising candidates!
+514,text,514-1,Another proposal? I'm not sure I can give this one my best...
+515,text,515-1,I'm doing the graphics again? I'm not sure I can give this one my best...
+516,text,516-1,Another soundtrack? I'm not sure I can give this one my best...
+517,text,517-1,I'm afraid we can't allow a company with no experience to have a license for our console./Why don't you start out by developing some PC games?
+518,text,518-1,That's pretty low...|Let's try to get a better score next time.
+519,text,519-1,Those aren't great scores...|But maybe the players won't mind. Let's hope it sells.
+520,text,520-1,Those scores are pretty low...|But not everybody listens to the critics. Let's just see if it sells!
+521,text,521-1,Looks like it could've used a bit more work.|But it may sell well, depending on how we promote it!
+522,text,522-1,Those are pretty good scores!|I can't wait to see how well this one sells!
+523,text,523-1,Those are great scores!|Maybe our next game will be in the Hall of Fame!
+524,text,524-1,We almost got in the Hall of Fame!|Scores like this should really help our sales!
+525,text,525-1,It didn't make it into the Hall of Fame...|I guess this will be the last entry in the series...
+526,text,526-1,The alpha version of the current game is now finished. It's time to really start working on the graphics./Who should we put in charge of character design?
+527,text,527-1,The beta version of the current game is now complete. We should start paying attention to the sound now.
+528,text,528-1,/You can either choose a designer on your staff, or outsource it to an outside specialist.
+529,text,529-1,/You can either choose a sound engineer on your staff, or outsource it to an outside specialist.
+530,text,530-1,Hello!/I'll be your secretary here at <0>./I look forward to working with you, whether you're an expert or this is your first time./I'll do whatever I can to help you make a best-selling game.|Maybe we can even win the Grand Prize in the Global Game Awards!/If you ever have any questions, just tap “System” on the game menu and select “Manual.”/First of all, you'll need to hire some employees.|Open the menu and select “Staff” > “Hire.”
+531,text,531-1,The fiscal year just ended. Normally, you'd have to pay your staff's salary at this point./However, this year the government is going to pay to encourage development of the game industry!/You'll have to pay starting next year, so make sure you have enough cash available.
+532,text,532-1,The fiscal year is almost over./You will have to pay your staff's salaries at the end of March./You should make sure you have enough money available.
+533,text,533-1,You leveled up one of your staff members./When you level up an employee, their parameters go up and you may unlock new game genres./But their salary also goes up, make sure you have enough money to pay them!
+534,text,534-1,On this screen you can adjust the direction of a game that you are developing./Depending on the direction you choose, the genre or game type my go up in level./Also, the choices that you make over time will help you attract new fans.
+535,text,535-1,Congratulations on starting your first game!/Who should we have write the game proposal?/You can either use a scenario writer on staff, or hire an outside expert.
+536,text,536-1,/Now you will start the debugging process./Each time you fix a bug you will get Research Data, which you can use to level up your staff./Also, on the game information screen you have the option to ship a game without fixing all of the bugs.
+537,text,537-1,/You've got a fair number of younger fans. If you take advantage of this, you may be able to expand your entire fan base.
+538,text,538-1,Your fan base is aging. Each age group moves up, and a new group of young players appears at the bottom.
+539,text,539-1,Don't attend show
+540,text,540-1,Don't hire anyone
+541,text,541-1,Use costumes
+542,text,542-1,Hire booth babes
+543,text,543-1,Hire a guest star
+544,text,544-1,Best Design
+545,text,545-1,Best Music
+546,text,546-1,Worst Game
+547,text,547-1,Runner Up
+548,text,548-1,Grand Prize
+549,text,549-1,Nothing.
+550,text,550-1,Not bad.
+551,text,551-1,Amazing!
+552,text,552-1,Hmm...
+553,text,553-1,Not good.
+554,text,554-1,Creative.
+555,text,555-1,I see... I thought it would be a good chance to get our name out there, but.../I hope we'll be able to attend next year!
+556,text,556-1,Understood.|I'll go ahead and prepare our booth.
+557,text,557-1,I hope a lot of people come!
+558,text,558-1,/I've ordered some adorable costumes. I'm sure we'll attract a lot of parents with kids!
+559,text,559-1,/I've made arrangements to have some beautiful spokesmodels at our booth!|I think we'll even make the news!
+560,text,560-1,/I talked to a major talent agency. This time... 
+561,text,561-1,Hello. I'm a representative of Items & Things./The items we sell are very useful, and they are priced accordingly./Boost items require Research Data to use, but can be used any number of times.
+562,text,562-1,A representative from Gamedex just asked us if we want to have a booth at the show!/Game companies from all over use Gamedex as an opportunity to show off their games./I think it would be a great chance to increase our sales!
+563,text,563-1,It's almost time for Gamedex again./It's always a good chance for us to get our name out there.|Will we be attending this year?
+564,text,564-1,Oh no!|There's been a blackout! Our current game has lost some points...
+565,text,565-1,Oh no!|There's been a blackout!/But since you don't have any games in development, it didn't have any effect.
+566,text,566-1,We're getting a little low on capital.../It looks like we're going to have to dip into our emergency fund of $150K./If you run out of money while developing a game, you may even have to cancel the project./This is all the money we have, so if you find yourself running low, select “Develop” > “Contract” to get a job.
+567,text,567-1,Hello!/I'm a traveling salesman.|Can I interest you in any items today?
+568,text,568-1,/You can't develop games for consoles that are no longer on the market, so be careful.
+569,text,569-1,B-But I need this job...
+570,text,570-1,So you don't need me anymore...
+571,text,571-1,I understand... But...
+572,text,572-1,Please reconsider this...
+573,text,573-1,W-Wait a minute...
+574,text,574-1,I've still got work to do!
+575,text,575-1,#1!/I can't wait to see how well this one will sell!
+576,text,576-1,#2!/It's too bad we didn't make it to the top, but I can't wait to see how well this one sells!
+577,text,577-1,#3!/Just a bit more and we would've been #1. I can't wait to see how this sells!
+578,text,578-1,#<0>!/We made it into the top 10! That should get us some attention and boost our sales.
+579,text,579-1,#<0>./We didn't make it into the top 10, but it may still sell well.
+580,text,580-1,#<0>./Try using some advertising to get our name out there and maybe we'll do better next time.
+581,text,581-1,#<0>./That's not too bad, but we can do better. Still, at least we're on the charts.
+582,text,582-1,#<0>./Well, we made it on the charts at least. Let's hope our next game does better.
+583,text,583-1,We didn't make it on the charts this time.|But we can't let it get to us. Let's try harder next time!
+584,text,584-1,According to our market research company,
+585,text,585-1,we've been releasing too many games of the same genre and type./Our fan base is really shrinking...
+586,text,586-1,we've been releasing too many games of the same genre./Our fan base is shrinking a bit...
+587,text,587-1,we've been releasing too many games of the same type./Our fan base is shrinking a bit...
+588,text,588-1,We're still waiting for applicants.|I'll let you know when we get the results.
+589,text,589-1,You already have a project in progress.
+590,text,590-1,There aren't any jobs available at the moment.
+591,text,591-1,You don't have any Hall of Fame games that you can make sequels for.
+592,text,592-1,Which game are you going to make a sequel for?
+593,text,593-1,The license negotiations failed... Try to build up some experience and try again later.
+594,text,594-1,Oops! I have another sales call to make./Bye!|Thanks for your business!
+595,text,595-1,However, our fan base did not change.../It looks like this kind of advertising won't increase our fan base anymore./You'll have to try using another method to increase our number of fans!
+596,text,596-1,Our game made it into the Hall of Fame!|That should really boost our sales!
+597,text,597-1,Congratulations on making it into the Hall of Fame. I can't wait for this one to go on sale.|You'll be able to make a sequel to this game in the future.
+598,text,598-1,I'm sorry... I'm beat. You'll have to let me rest...
+599,text,599-1,The results of the <0> from the other day are here.../
+600,text,600-1,We got 0 applicants.|We'll have to try another method.
+601,text,601-1,Wow!|We got <0> applicants! Who should we hire?
+602,text,602-1,/You can see past records by moving the scroll bar down.
+603,text,603-1,Normal  Fast
+604,text,604-1,Speed
+605,text,605-1,Music
+606,text,606-1,SFX
+607,text,607-1,Change the pace
+608,text,608-1,of the game.
+609,text,609-1,Adjust the game's
+610,text,610-1,volume.
+611,text,611-1,New Game
+612,text,612-1,Continue
+614,text,614-1,<0> Release Announcement
+615,text,615-1,Global Game Awards #<0>
+616,text,616-1,Gamedex #<0>
+617,text,617-1,|I borrowed a new <0> from a friend and tried it out.
+618,text,618-1,|Ever since I read about the <0> in a magazine, I can't wait to get one.
+619,text,619-1,|I lined up on release day to buy the <0>!
+620,text,620-1,/There's a new generation of elementary schoolers now.
+621,text,621-1,But it looks like our games aren't very popular with them. We'll have to correct that!
+622,text,622-1,It looks like our games are somewhat popular with them. That's encouraging.
+623,text,623-1,From what I hear, they love our games and even play them during class!
+624,text,624-1,We've got a lot of fans among them, too! Let's try and get even more!
+625,text,625-1,Our games are incredibly popular with them. Let's keep it up!
+626,text,626-1,With the release of the new IES from Intendro, there are now 4 game consoles on the market.|Recent studies have shown that video games are the most wanted item among children, and many companies are working to enter the market.|The game market is about to become a lot more crowded.
+627,text,627-1,You've stored up a lot of Research Data, haven't you?/The number next to the floppy disk icon in the upper left is your Research Data./Use it to level up your staff or improve the game you are developing.
+628,text,628-1,Excuse me for writing out of the blue, but I'm a big fan of <0>.
+629,text,629-1,Hello! I'm a huge fan of <0>!
+630,text,630-1,Hello. I've been a fan of <0> for quite some time.
+631,text,631-1,Hi! I play <0> games all the time!
+632,text,632-1,Hello! I'm a big <0> fan!
+633,text,633-1,Elem. school student
+634,text,634-1,High school student
+635,text,635-1,College student
+636,text,636-1,Letter from an adult
+637,text,637-1,Senior citizen
+638,text,638-1,The Secret of Boosts
+639,text,639-1,After an extensive investigation by our game team, we have discovered the secret to the items known as “Boosts.”|First, it seems as though Boosts become progressively more expensive with each one you purchase.|In addition, the amount of Research Data required to use a Boost depends on the total amount of data your company has accumulated.|They say that the most successful companies are also the best at using Boosts, so if you haven't tried it, we suggest you do.
+640,text,640-1,You've got quite a lot of cash at your disposal now!/But you still have to be careful about how you use your funds./Consider investing in advertising to expand your fan base and secure the company's future.
+641,text,641-1,The radio advertisements you purchased seem to have been popular. Our fan base has increased slightly overall!
+642,text,642-1,You have now released <0> games./When you release your next game, your past game data will start to be deleted, starting with the oldest game first./If a Hall of Fame game is deleted in this way, you will no longer be able to make sequels for it./But don't worry--records such as your top sales numbers and cumulative sales will not be deleted!
+643,text,643-1,Fans are lining up already!/They've heard about the <0>|of your next game and are already lining up!
+644,text,644-1,The <1> (console #<0>)|is now starting to ship!
+645,text,645-1,You used the “<0>.”
+646,text,646-1,Their current job is <0>.
+647,text,647-1,You have moved to a new office.
+648,text,648-1,Now that your company is bigger,|you can hire more people!
+649,text,649-1,Will you spend <0>|to move to a new office?
+650,text,650-1,<0> won an award!
+651,text,651-1,There's been a sudden increase|in the number of our fans|in junior high and high school!
+652,text,652-1,There's been a sudden increase| in our number of|adult fans!
+653,text,653-1,The initial shipment is planned<br>to be <0> units!
+654,text,654-1,Stay tuned, everyone!
+655,text,655-1,We will be releasing lots of fun games!
+656,text,656-1,Today, we would like to announce<br>our new console...
+657,text,657-1,The <0>!
+658,text,658-1,/This Free version of the game can be played until March of Year 4. We hope you enjoy it!
+659,text,659-1,The full version of the game includes a High Score function!
+660,text,660-1,Well done. You have played through the Free version of the game./In the full version, you can play as long as you like./On the following screen, you will be able to access the site for the full version of the game./We hope to see you again soon.
+661,text,661-1,Full Version
+662,text,662-1,Lite Version
+663,text,663-1,Our games targeted at|niche audiences have been very popular./This means that our fan base among hardcore gamers is expanding.
+664,text,664-1,Our games featuring|cute aesthetics have been very popular./This means that our fan base among high school girls is expanding.
+665,text,665-1,Our games with|simple, pick-up-and-play design have been quite popular./This means that our fan base among casual gamers is expanding.
+666,text,666-1,Our games with|deep, immersive game worlds and intricate backstory have been very popular./This means that our fan base among comic enthusiasts is expanding.
+667,text,667-1,Our highly|polished games have been very popular./This means that our fan base among people in the game industry is expanding.
+668,text,668-1,Lite
+669,text,669-1,Train
+670,text,670-1,Level Up
+671,text,671-1,Hire
+672,text,672-1,Fire
+673,text,673-1,Save
+674,text,674-1&841-1,Options
+675,text,675-1,Manual
+676,text,613-1&676-1,Hi-Scores
+677,text,677-1,Quit game
+678,text,678-1,Load Autosave Data
+679,text,679-1,Load Saved Game Data
+680,text,680-1,Select Save Game Data
+681,text,681-1,New Game
+682,text,682-1,Sequel
+683,text,683-1,Console
+684,text,684-1,Products
+685,text,685-1,Staff List
+686,text,686-1,Research
+687,text,687-1,Trophies
+688,text,688-1,Use Item
+689,text,689-1,Move Seats
+690,text,690-1,Empty
+691,text,691-1,Data Used
+692,text,692-1,Cost
+693,text,693-1,Owned
+694,text,694-1,Stock:
+695,text,695-1,Buy
+696,text,696-1,Direction
+697,text,697-1,Accept
+698,text,698-1,Using <0>
+699,text,699-1,Cost
+700,text,700-1,Finish
+701,text,701-1,<0> times
+702,text,702-1,Success
+703,text,703-1,Failed...
+704,text,704-1,Success!
+705,text,705-1,Attempting...
+706,text,706-1,Finished!
+707,text,707-1,--K
+708,text,708-1,Previous
+709,text,709-1,Training Method 
+710,text,710-1,Training
+711,text,711-1,Training: <0>
+712,text,712-1,Year <0>
+713,text,713-1,You have won <0> awards in the past.
+714,text,714-1,Direction of current game
+715,text,715-1,<0> Finished
+716,text,716-1,Accept
+717,text,717-1,Console Development
+718,text,718-1,Console Finished
+719,text,719-1,This data has already
+720,text,720-1,been registered.
+721,text,721-1,Please register in the
+722,text,722-1,rankings first.
+723,text,723-1,Enable communications and
+724,text,724-1,check your connection.
+725,text,725-1,There is no loadable data
+726,text,726-1,present.
+727,text,727-1,A fan letter for your
+728,text,728-1,company has arrived.
+729,text,729-1,You cannot fire your
+730,text,730-1,last employee.
+731,text,731-1,The latest issue of Game
+732,text,732-1,Guy magazine has arrived.
+733,text,733-1,Saving game.
+734,text,734-1,Game saved.
+735,text,735-1,You don't have enough money.
+736,text,736-1,There is no one you can hire.
+737,text,737-1,You cannot hire more employees.
+738,text,738-1,Development has started.
+739,text,739-1,Finished.
+740,text,740-1,There are no bugs.
+741,text,741-1,You cannot register with 0 games.
+742,text,742-1,You cannot register with $0.
+743,text,743-1,Now developing a console.
+744,text,744-1,You got a fan letter.
+745,text,745-1,High Score
+746,text,746-1,Select Product
+747,text,747-1,Platform
+748,text,748-1,Select Genre 
+749,text,749-1,Select Type 
+750,text,750-1,Project List 
+751,text,751-1,Past Products 
+752,text,752-1,How do you want to search?
+753,text,753-1,Advertising Method 
+754,text,754-1,Console CPU
+755,text,755-1,Console Media
+756,text,756-1,Console Type
+757,text,757-1,CPU
+758,text,758-1,Media
+759,text,759-1,Type
+760,text,760-1,Change Name
+761,text,761-1,Game Console #<0>
+762,text,762-1,Game
+763,text,763-1,Contract
+764,text,764-1,Equipment
+765,text,765-1,Item-Related
+766,text,766-1,Advertising
+767,text,767-1,Personnel Cost
+768,text,768-1,Other
+769,text,769-1,Sales
+770,text,770-1,Capital Until Year 20
+771,text,771-1,An award given to games with
+772,text,772-1,outstanding graphics.
+773,text,773-1,An award given to games with
+774,text,774-1,outstanding music.
+775,text,775-1,An award given to games that
+776,text,776-1,are very boring.
+777,text,777-1,An award given to one of the
+778,text,778-1,outstanding games of the year.
+779,text,779-1,An award given to the best
+780,text,780-1,game of the year.
+781,text,781-1,I just came up with a great idea for a <0> game! I really think I can do a good job on this one!
+782,text,782-1,I was just doing some sketches that would be perfect for a <0> game! I really think I can do a good job on this one!
+783,text,783-1,I was just composing some music that would be perfect for a <0> game! I really think I can do a good job on this one!
+784,text,784-1,A Middle Eastern king who loves video games is going to be coming!/He should be able to attract global attention to <0>!
+785,text,785-1,Kairobot the Robot is going to be coming!/He should be able to attract attention to <0> throughout the galaxy!
+786,text,786-1,They should be able to attract attention to <0>!
+787,text,787-1,A famous star who loves video games is going to come!/They should be able to attract national attention to <0>!
+788,text,788-1,It's time for the Global Game Awards!/They'll be giving a number of awards to games released this year.
+789,text,789-1,/Unfortunately, we have no games up for consideration. Maybe next year.
+790,text,790-1,/<0> has <1> game(s) up for consideration!|I hope we win!/Let's go to the awards ceremony.
+791,text,791-1,This looks like an interesting console!/We should do our best to get a license!
+792,text,792-1,Congratulations!|You can now develop games for the <0>!
+793,text,793-1,Your staff's morale has suddenly gone down...
+794,text,794-1,Staff pay taken from funds.
+795,text,795-1,The game in progress has been canceled.
+796,text,796-1,You cannot ship an incomplete game.
+797,text,797-1,You have not released anything yet.
+798,text,798-1,You don't have any items.
+799,text,799-1,Because of the article,|<0>'s fan base|throughout the country seems to be shrinking a bit...
+800,text,800-1,Thanks to the article,|<0>'s fan base|throughout the country has increased!
+801,text,801-1,Thank you for your business!
+802,text,802-1,It's about time to move to a different office and expand the size of your company.
+803,text,803-1,Devel. Part 1
+804,text,804-1,Devel. Part 2
+805,text,805-1,New Game
+806,text,806-1,Sequel
+807,text,807-1,No Project
+808,text,808-1,New visitor record!
+809,text,809-1,|I'm sure it's not easy work, but do your best. Goodbye.
+810,text,810-1,|I've recommended your company to all my friends, so please work hard on your next games.
+811,text,811-1,I loved how much <0> the game had!
+812,text,812-1,|I like <0> games in general, and I really enjoyed that this one was a <1> game.
+813,text,813-1,|I thought combining a <0> game with a <0> game might not work, but it was very addictive.
+814,text,814-1,|I like games like <0>, and I'm really looking forward to your next game!
+815,text,815-1,|I think the problem was that it didn't have enough <0>.
+816,text,816-1,My friends didn't seem to like it much...
+817,text,817-1,|I was really looking forward to a new <0> game, but it wasn't that much fun... 
+818,text,818-1,|This game may not have been much fun, but I'm sure the next one will be better if you use a different combination.
+819,text,819-1,|I enjoyed the game, but I think it could have been even better with a different combination.
+820,text,820-1,|None off my friends really knew what to make of the game, so I hope you choose a better combination next time. I'll be cheering for you!
+821,text,821-1,|I was pretty disappointed, because I enjoyed your other games. I'm thinking about not being your fan anymore... Bye.
+822,text,822-1,|I guess most people don't like the combination of a <0> game and a <0> game, but some people really like that kind of thing. I hope the games you make in the future will surprise me--in a good way!
+823,text,823-1,|I think the combination of a <0> game and a <0> game just doesn't work very well...
+824,text,824-1&828-1,Select Employee 
+825,text,825-1,Fire Employee 
+826,text,826-1,Hire New Employees 
+827,text,827-1,Who will you use? 
+828,text,829-1,Game Proposal 
+829,text,830-1,Graphics 
+830,text,831-1,Music 
+831,text,832-1,Employee Info 
+832,text,833-1,Remaining Man Hours
+833,text,834-1,Due: <0> Wk.
+834,text,835-1,New Game
+835,text,836-1,Cancel
+836,text,837-1,Ship
+837,text,838-1,Message
+838,text,839-1,Dialog Window
+839,text,840-1,New Game
+840,text,842-1,/This one has high <0> but is low in everything else...
+841,text,843-1,/This game seems to have good <0>. Excellent.
+842,text,844-1,/A game with such good <0> should be promising.
+843,text,845-1,/A game with <0> like this might make it to the Hall of Fame!
+844,text,846-1,/And a good combination like this should help boost sales!
+845,text,847-1,/But this combination is bad enough that it might affect sales...
+846,text,848-1,/I don't know how well people will accept such a strange combination...
+847,text,849-1,It is now the end of the fiscal year.|<0> has been deducted|from your funds to pay for your staff's salaries.
+848,text,850-1,Hardware Development
+849,text,851-1,It seems that <0> has started development on its own console.|Their recent hire of a hardware engineer had sparked rumors in the industry, and it appears the rumors were right.|Of course, once development is finished, things like the number of the company's fans and the talent of its employees will determine how well it sells.|We'll be waiting to see if they'll be able to replicate their past success with this new venture.
+850,text,852-1,Anonymous
+851,text,853-1,I used to be a big <0> fan. Until recently, that is..|I had been living in a tent waiting for your next game to be released!|And you go and cancel it at the last minute!|You can consider me an ex-fan! Goodbye forever.
+852,text,854-1,OK
+853,text,855-1,Yes
+854,text,856-1,No
+855,text,857-1,Console Info 
+856,text,858-1,Developed Console 
+857,text,859-1,Research 
+858,text,860-1,Popularity
+859,text,861-1,Games
+860,text,862-1,Hall of Fame
+861,text,863-1,Fans
+862,text,864-1,Genre
+863,text,865-1,Type
+864,text,866-1,Top Sales
+865,text,867-1,Current Profits
+866,text,868-1,High Score 
+867,text,869-1,Boost attempt
+868,text,870-1,Contracting: Details 
+869,text,871-1,Item List 
+870,text,872-1,Thank you! I'll do my best!
+871,text,873-1,It's been my dream to work for <0>! I promise you won't regret this!
+872,text,874-1,Yes! I may be inexperienced, but I'll do my best.
+873,text,875-1,Thanks. You can count on me.
+874,text,876-1,I'm happy to be a part of <0>.
+875,text,877-1,Understood.|Once I get warmed up, I'm sure I can make a great <0> game.
+876,text,878-1,A <0> game? I'll try and make something that's never been done before!
+877,text,879-1,Understood.|<0> games are my specialty. Just leave this to me.
+878,text,880-1,I see.|A <0> game?|Okay, I'll think of something interesting!
+879,text,881-1,This is my big chance! I'll make some great <1> graphics! I'm sure this game will be a big success for <0>!
+880,text,882-1,A <0> game? Sounds interesting!/I'll do my best to come up with some impressive graphics.
+881,text,883-1,So it's a <0> game, huh? I can't guarantee it'll sell, but a job's a job.
+882,text,884-1,It's an honor to work for you. I'm sure I can come up with some designs that are just perfect for a <0> game.
+883,text,885-1,It's finally my turn up at bat!|I'll come up with some music that'll be a perfect match for a <0> game.
+884,text,886-1,I understand. I'll try to compose some music that will match a <0> game.
+885,text,887-1,You don't have any more openings.|If you want to hire <0>, you will need to fire someone else.../Who do you want to fire?
+886,text,888-1,Select who will use the Boost.
+887,text,889-1,Select who will change jobs.
+888,text,890-1,Already at the maximum level.
+889,text,891-1,Use <0> Research Data to lvl. up.
+890,text,892-1,Press OK to select someone.
+891,text,893-1,Contracted jobs cannot be canceled.
+892,text,894-1,Game complete
+893,text,895-1,Sequel to <0> complete
+894,text,896-1,I see... That's too bad. I'll have to look for work tomorrow then./Goodbye.
+895,text,897-1,But I worked my hardest for you...!/I'll make a hit game at my next job. You'll see!
+896,text,898-1,I was just thinking of quitting anyway. See you.
+897,text,899-1,Thanks for everything. I enjoyed working here. Say goodbye to everyone for me.
+898,text,900-1,Thank you for letting me work here.../I'm sad that you won't be needing me anymore./But I'll still be a fan of your games.
+899,text,901-1,It's time to start developing your own console!/The development process is divided into two parts. The first is pre-development.|We have a long, hard road ahead!
+900,text,902-1,Contracting
+901,text,903-1,Current Game Info
+902,text,904-1,Affects company fame and fans.
+903,text,905-1,Your last <0> games will be recorded.
+904,text,906-1,go to Application Description
+905,text,907-1,Quit game
+906,text,908-1,Quit the game and
+907,text,909-1,visit the Kairosoft website.
+908,text,910-1,Quit hiring.
+909,text,911-1,Are you sure you want to
+910,text,912-1,stop development of this game?
+911,text,913-1,This game still has bugs.
+912,text,914-1,Do you want to ship it?
+913,text,915-1,Do you want to start development
+914,text,916-1,of a new console?
+915,text,917-1,Starting license negotiations.
+916,text,918-1,About this game
+917,text,919-1,Game Dev Story
+918,text,920-1,(C) Kairosoft Co., Ltd.
+919,text,921-1,Display the staff currently employed at your company.
+920,text,922-1,Ending
+921,text,923-1,Growth since last year.
+922,text,924-1,Your fan base is aging.
+923,text,925-1,Influx of <0> fans
+924,text,926-1,Fan aging
+925,text,927-1,Research Data increased by <0>.
+926,text,928-1,Remaining Direction Points
+927,text,929-1,You haven't won any awards.
+928,text,930-1,Global Game Awards
+929,text,931-1,Trophies Won 
+930,text,932-1,There were no
+931,text,933-1,changes.
+932,text,934-1,Changes to company fan base
+933,text,935-1,Fan Base Aging
+934,text,936-1,Parameters increased!
+935,text,937-1,Parameters greatly increased!
+936,text,938-1,There were no changes.
+937,text,939-1,Super parameter power up!
+938,text,940-1,Choose type of training.
+939,text,941-1&966-1,Energy is almost depleted.
+940,text,942-1,Sequel Proposal
+941,text,943-1,Record Visitors
+942,text,944-1,Booth Type
+943,text,945-1,Gamedex
+944,text,946-1,Start Challenge
+945,text,947-1,Research Data Used
+946,text,948-1,Writing game proposal...
+947,text,949-1,Designing graphics...
+948,text,950-1,Composing music...
+949,text,951-1,What direction will you use?
+950,text,952-1,Good for one use.
+951,text,953-1,Fan Letter
+952,text,954-1,Game Guy Magazine
+953,text,955-1,Current Consoles  Market Share
+954,text,956-1,<0>'s total fans: <1>
+955,text,957-1,Select which sequel
+956,text,958-1,Total        Points
+957,text,959-1,Magazine Reviews
+958,text,960-1,License Negotiation
+959,text,961-1,Income and Expenses 
+960,text,962-1,<0>'s Top Ten
+961,text,963-1,You can use an item to change jobs.
+962,text,964-1,Information about your staff.
+963,text,965-1,Select someone to train.
+964,text,967-1,Fire this employee?
+965,text,968-1,Whew... I can't wait to see it done.
+966,text,969-1,I think that's all I can do...
+967,text,970-1,Not bad, if I do say so myself.
+968,text,971-1,How's that?
+969,text,972-1,Whew. I really worked hard on that.
+970,text,973-1&975-1,I guess that's good enough.
+971,text,974-1,I know! I'll try this!
+972,text,976-1,Ah, then I should do this...
+973,text,977-1,I just got a good idea for this...
+974,text,978-1,I just have to do this and...!
+975,text,979-1,Then I'll add this.
+976,text,980-1,Just a bit more!
+977,text,981-1,Yes! I just got a great idea!
+978,text,982-1,This'll really make it fun!
+979,text,983-1,I'm on a roll now!
+980,text,984-1,Oh no!|A game that's very similar|to ours has been released!/This will probably affect our sales...
+981,text,985-1,Oh no!|We've had an equipment failure.../We're back up and running now,|but our game in development lost some points...
+982,text,986-1,A <0> game, huh...?
+983,text,987-1,So it's a <0> game...
+984,text,988-1,A <0> game?!
+985,text,989-1,You say it's a <0> game?
+986,text,990-1,Our current game|is going to be promoted by the console maker|as one of their top titles!/That should really boost our sales|once it's released.
+987,text,991-1,A game magazine did a big article|about our current game!/That should really boost our sales|once it's released.
+988,text,992-1,The staff has been struck by a|wave of inspiration about our current game!/The game's points|have greatly increased!
+989,text,993-1,The <0>|of our current game is quite high!/I think we should work on increasing its |<0> even further.
+990,text,994-1,Our company's game is finally on sale!/Our fans are slowly increasing around the country./We should try advertising to get our name out there.
+991,text,995-1,I just heard that the|<0> is going to be discontinued in 3 months.
+992,text,996-1,According to our research firm, we're starting to lose our fans|because we haven't put out a game in a while...
+993,text,997-1,Because the game's direction and type match,|<0> has increased to|Lvl <1>!
+994,text,998-1,/We have also discovered some new tricks, giving us an additional|2 points to allocate to the game's direction!
+995,text,999-1,Because the game's direction and genre match,|<0> has increased to|Lvl <1>!
+996,text,1000-1,A minor magazine|wrote an article about <0>! That should slightly increase our sales.
+997,text,1001-1,A magazine wrote|an article about <0>! That should somewhat increase our sales.
+998,text,1002-1,Everybody online|is talking about <0>! That should really boost our sales!
+999,text,1003-1,A respected magazine|wrote an article about <0>! That should really boost our sales.
+1000,text,1004-1,A TV show did a segment|about <0>! That should really boost our sales.
+1001,text,1005-1,Oh no!|A bug has been found in <0>!/Luckily, it's not serious,|but our popularity has taken a bit of a hit...
+1002,text,1006-1,Oh no!|A bug has been found in <0>!/It's a major bug, so we have stop selling the game|and pay $12 apiece to recall each one we sold...
+1003,text,1007-1,<0> has sold over|<1>0K units!|Congratulations!
+1004,text,1008-1,We've started development on our new game!/The icons floating up from each staff member's computer represent game points, which are added to Fun, Creativity, Bugs, etc./Press up or down on the main screen to scroll the information bar, and tap the OK key to display detailed information.
+1005,text,1009-1,Your company is growing at a nice pace./Pretty soon you may want to get a license to develop for one of the game consoles./It's not cheap, but you can sell a lot more games than on the PC.
+1006,text,1010-1,s first week's sales have just come in. Sales totaled|
+1007,text,1011-1, units.|Its sales ranking was.../
+1008,text,1012-1,Excuse me.../I'd like to try increasing the <1> for our <0> job. Could I have your permission to try?
+1009,text,1013-1,Excuse me.../I'd like to try increasing the|<0> of our console in development. Could I have your permission to try?
+1010,text,1014-1,Excuse me.../I'd like to try increasing the|<0> of our game in development. Could I have your permission to try?
+1011,text,1015-1,The deadline for the <0> job is up.
+1012,text,1016-1,Wow!|I've just learned that <0> is going to be announcing a new console!/Let's go to the press conference right away!
+1013,text,1017-1,The sequel to|“<0>”|is finally complete!
+1014,text,1018-1,Our company's game #<0> is finally complete!
+1015,text,1019-1,Our company's first game is finally complete!
+1016,text,1020-1,/Now we will start the debugging process, although it's possible to release a game before all of the bugs are fixed.
+1017,text,1021-1,The sequel to “<0>” is finally complete!
+1018,text,1022-1,The game under development is now complete.
+1019,text,1023-1,The work for the <0> job is now complete. We should submit it to the client.
+1020,text,1024-1,Company sales record!
+1021,text,1025-1,You can only release one console at a time./If you develop a new console, the <0> will automatically be discontinued.
+1022,text,1026-1,Okay. Game #<0> will be a <1> <2> game. Who do you want to write the proposal?
+1023,text,1027-1,So, you're going to make a <1> <2> game as a sequel to <0>!/If the sequel doesn't make it into the Hall of Fame, you won't be able to make any more sequels in this series./So be sure and do a good job on this one.
+1024,text,1028-1,I'm not a bad person.|I'm just not skilled enough... I'm sorry...
+1025,text,1029-1,I was so close...|But I guess I'm just not good enough. I'm sorry for the trouble I caused...
+1026,text,1030-1,I'm sorry!|I'll do my best to make up for this!
+1027,text,1031-1,Thanks!|I appreciate you giving me a chance.
+1028,text,1032-1,|It looks like this job will end pretty quickly!
+1029,text,1033-1,|I can't wait for this game to be finished!
+1030,text,1034-1,Unfortunately, it didn't have any effect...
+1031,text,1035-1,The next time they produce development points,|<0> will be extra motivated!
+1032,text,1036-1,Your current game's bugs have decreased by|<0>!
+1033,text,1037-1,There was no change|in the number of bugs in your current game...
+1034,text,1038-1,<0> did not change...
+1035,text,1039-1&1040-1,The attempt to boost|<0> failed.|
+1036,text,1041-1,You don't have any Research Data.
+1037,text,1042-1,You don't have enough money.
+1038,text,1043-1,You took the <0> job. The deadline is in <1> weeks.
+1039,text,1044-1,Ah yes.|The <0>.|Thank you.
+1040,text,1045-1,Uh-oh.|You can't carry any more of those.|I'm sorry.
+1041,text,1046-1,You don't have enough Research Data.
+1042,text,1047-1,Using that now would have no effect.
+1043,text,1048-1,You are not currently developing a game.
+1044,text,1049-1,Do you want to hire someone else?
+1045,text,1050-1,They are at the maximum level for <0>.
+1046,text,1051-1,You don't have enough Research Data.
+1047,text,1052-1,Fame has increased for both <0> and the game under development.
+1048,text,1053-1,<0>'s fame has increased.
+1049,text,1054-1,There's no point in advertising until you've released a game. Let's concentrate on game development for now!
+1050,text,1055-1,/Maybe next time./Goodbye.
+1051,text,1056-1,Hello.|Thank you for applying to develop for the <0>.
+1052,text,1057-1,Do you want to buy anything else?
+1053,text,1058-1,Well done.|I hope to work with you again.
+1054,text,1059-1,Thank you!|We'll definitely work together again!
+1055,text,1060-1,An excellent job. Just what I would expect from <0>. See you again.
+1056,text,1061-1,To develop your own console,|you will need at least one Hardware Engineer.
+1057,text,1062-1,Now we will come up with a proposal for the new game. You can change the genre and type by pressing the OK key.
+1058,text,1063-1,Congratulations! You won the Grand Prize!/We have to get back to the office and tell everyone!
+1059,text,1064-1,Oh no! You won the Worst Game award!/We'll have to work hard to make sure that never happens again...
+1060,text,1065-1,You won <0> trophies. This should really help boost our fame.
+1061,text,1066-1,Too bad. You didn't win any awards. But there's always next year! Aim for the Grand Prize!
+1062,text,1067-1,From time to time, you encounter people with extraordinary abilities-- abilities that go far beyond those of the average person.|<1> at <0> is one of those people. They have mastered one job after another.|A game creator's personality often shows through in the games that they make, so we look forward to seeing what they can come up with in the future.
+1063,text,1068-1,Game Market Heats Up
+1064,text,1069-1,Charismatic Staff
+1065,text,1070-1,1 Million Units Sold
+1066,text,1071-1,The recently released <0> has proven to be quite popular, reaching 1 million units sold in a very short period of time.|But consoles must continue to sell in order to be considered a success.|In many cases, a hit game prompts people to purchase a system.|Indeed, a single hit game can greatly change a console's fortunes.
+1067,text,1072-1,Million-Hit Still Selling
+1068,text,1073-1,The popular game <0> has now sold more than 1 million units.|This is the first <1> game in some time to reach this mark, and has proved quite popular even with people in the game industry. As one retail store owner put it, “It sells out as soon as we put it on the shelves. I've been playing it to try and discover why it's so popular, and now I'm hooked. Now my sales are suffering...” One can only wonder how many units it will end up selling.
+1069,text,1074-1,Monster Hit At 2 Million
+1070,text,1075-1,The popularity of <0> continues unabated. Indeed, it recently topped 2 million in sales!|<1> certainly put their all into this <2> game.|The game is still in short supply, with some shop owners saying that parents have resorted to buying other, similar games because they can't find the genuine article.
+1071,text,1076-1,Game Industry Trends
+1072,text,1077-1,Competition in the game industry continues to heat up as newcomer <0> enters the market.|We look forward to seeing what they have in store for us.|It will need to be impressive to make an impact in this crowded market.
+1073,text,1078-1,Moving to Bigger Digs
+1074,text,1079-1,<0> is riding the wave of its recent success by moving to larger offices.|Their new headquarters are said to be twice as big as the old ones, and their desks, chairs, and other furnishings are all brand new.|<1>, one of their employees, had this to say about their new digs: “It's a wonderful office. I can't wait to come here every day and start to work making great games!”
+1075,text,1080-1,Big Sales, Big Office
+1076,text,1081-1,Sources say that <0>, which should be a familiar name to any game fan by now, has recently moved to new offices.|The new offices are in a prime location near a train station and are carpeted with the finest Persian rugs.|The president commented that, “It's my job to provide a workplace that brings out the best in our employees.” And indeed, it seems to be working--the company has been flooded with applications for work.
+1077,text,1082-1,New Game Types
+1078,text,1083-1,We here at Game Guy magazine have recently succeeded in interviewing a famous game developer.|According to him, the best way to increase the number of game types you have available is to train your employees.|Your employees' job types and levels also affect the types of games they can discover.|From what we understand, Scenario Writers are particularly good at discovering new game types, so you may want to try training yours.
+1079,text,1084-1,Global Game Awards
+1080,text,1085-1,<0>, which we have covered many times in the past, recently won <1> in the Global Game Awards!|The judges unanimously agreed on their choice and talked at length about the game's quality.|This will no doubt increase the company's fans and sales in the near future.
+1081,text,1086-1,GGA Grand Prize
+1082,text,1087-1,The Global Game Awards, which recognize the best in video games throughout the world, have chosen <0> to receive the Grand Prize.|Many <0> fans were present at the ceremony, and cried out in unison when the results were announced.|The entire industry is waiting to see what <0> will do next.
+1083,text,1088-1,Masked Man?
+1084,text,1089-1,According to information acquired by our magazine, a mysterious masked man has recently been seen trying to apply at various video game companies.|Our sources indicate that he is simply a hardworking guy in a mask, so companies should certainly give him a second look.
+1085,text,1090-1,Missing King
+1086,text,1091-1,A Middle Eastern oil baron disappeared during a recent trip to the consumer electronics district, and hasn't been seen since.|One of his servants looked up from the game he was playing long enough to talk to us. “We knew that the king was obsessed with video games. He kept saying that he wanted to work at a game company, but we didn't think he'd actually try and do it!”
+1087,text,1092-1,Beast On The Loose
+1088,text,1093-1,According to one of our reporters, a dangerous wild animal has recently escaped from a forested area in Kairo Park.|While the animal in question has only been sighted from far away, it is said to have long sharp claws and a vicious temperament. Please use caution if you see it.|The animal apparently has a fondness for video games, and so may be found if a company starts accepting new applicants.
+1089,text,1094-1,A Job For Chimpan Z
+1090,text,1095-1,We have just learned that Mr. Chimpan Z, a resident of an island on Kairo Park, is looking for employment.|The recent heatwave has apparently decimated the crop of bananas he was tending on the island, leading him to seek work in video game development.|Companies looking for employees may encounter him.
+1091,text,1096-1,Kairobot
+1092,text,1097-1,According to one of our sources, Kairobot, a robot from Kairo Park, is trying to join a game company.|He told us that he had gained a large amount of experience, and felt it was time for him to take this step. He said that he wanted to use his advanced AI technology to create an amazing simulation game. 
+1093,text,1098-1,Bobby Anderson (15)
+1094,text,1099-1,Hello. I'm a high school student and I love <0> games. In fact, I've been playing them so much, I failed my last math test!|I'm really looking forward to what you're going to put out in the future, so please work hard on them!|By the way, my favorite game is, um... <1>.
+1095,text,1100-1,Amy Jackson (21)
+1096,text,1101-1,Hi! I don't play games very much, but everybody on TV was talking so much about your brain training games that I finaly broke down and bought one.|I had my grandmother try it out, and the age of her brain went from 80 to 5!|I tried it myself, and now I'm smart enough to get into an Ivy League college!|You've got a fan for life!
+1097,text,1102-1,Hank Wright (28)
+1098,text,1103-1,I'm a professional race car driver. This is my first fan letter, so forgive me if it's hard to read...|I always use your racing game to practice a new track before actually getting into my car.|Thanks to you, I was able to come in 16th in the recent Chimpan Island Race. I recommend your game to all my friends.
+1099,text,1104-1,Jim Hollingsworth (56)
+1100,text,1105-1,I used to be a game developer myself in my younger days. Now I just play them, but I had to write in and say how much I enjoyed your latest shooter.|The average company couldn't come close to replicating that kind of perfection...|If I wasn't retired, I'd love to apply for a job at your company, but I guess I'll have to content myself with playing your games.
+1101,text,1106-1,Beverly Kane (25)
+1102,text,1107-1,I always play your company's games.|I especially enjoyed the trivia game you recently released. I never thought combining it with a <0> would work, but it was perfect!|I can't wait to see what you come up with next.
+1103,text,1108-1,James Bonehill (15)
+1104,text,1109-1,Hello. I first heard of <0> at the recent Gamedex show.|I was very impressed that someone was making games like yours, so I went to my local shop and bought a bunch of your games.|I'm pretty sure I'm the biggest <0> fan in my town now. I hope you'll keep surprising me with your games in the future.
+1105,text,1110-1,Julie Jameson (29)
+1106,text,1111-1,Gamedex was amazing! They really covered it a lot on TV, so I think most of my friends are fans of yours now.|I've been playing <0> games for a long time, and I was very impressed to see how far you've come.|I hope you won't let success go to your heads. Keep putting out the games we all love! Thanks.
+1107,text,1112-1,First up is best graphical design.
+1108,text,1113-1,The Best Design Award,<br>with a reward of $100K!
+1109,text,1114-1,Next is the $100K Best Music Award!
+1110,text,1115-1,Next is the $500K Runner Up Award!
+1111,text,1116-1,Before we award the Grand Prize...
+1112,text,1117-1,We must announce the Worst Game<br> Award, with a penalty of $300K!
+1113,text,1118-1,Try not to receive that one again.
+1114,text,1119-1,Now then, it's finally time<br>to announce the Grand Prize!
+1115,text,1120-1,This year's Global Game<br>Awards Grand Prize goes to...
+1116,text,1121-1,They will also receive<br>an award of $1 million!
+1117,text,1122-1,Whether you received an award or not...
+1118,text,1123-1,We hope you'll keep at it for next year!
+1119,text,1124-1,Until then, good luck and good gaming!
+1120,text,1125-1,You've missed the deadline!/I'm never using your company again!
+1121,text,1126-1,You failed to complete your contracting job.../Your company's reputation has gone down...
+1122,text,1127-1,The Energy of all of your employees has been restored./You will also receive more Research Data!
+1123,text,1128-1,/I'm sorry you had to come all the way out here, but I'm afraid that we can't grant a license to a company with such little capital at hand. Why don't you come back when you've grown a bit more?
+1124,text,1129-1,/Hmm... It looks like you've got enough capital.
+1125,text,1130-1,/All right. I'll give you a license and development kit./I hope you'll develop some games that will help promote our console./Good luck!
+1126,text,1131-1,Thank you!|I'll do my best from now on as a <0>!
+1127,text,1132-1,<0>'s fan base throughout the country is shrinking...
+1128,text,1133-1,<0>'s fan base throughout the country is growing!
+1129,text,1134-1,Gamedex is now over.
+1130,text,1135-1,We had a record number of visitors at the <0> booth: <1>!
+1131,text,1136-1,The number of visitors at the <0> booth was <1>.
+1132,text,1137-1,/I'm sure most of those visitors will end up buying our game!/We should definitely go to the show next year, too!
+1133,text,1138-1,The first half of the development of our console is finished!/Now we will start the second half.
+1134,text,1139-1,Our console is finally finished! Now all we have to do is give it a name and we can ship it./A console made by our company will never go off the market. Plus, you can increase console sales by releasing games for it.
+1135,text,1140-1,<0> years have now passed. This ends the main portion of the game./<1> released <2> games and sold a total of <3> units./The top selling game was|<4>| with total sales of <5>./You can keep playing the game from now on. However, your high score (total capital) will no longer be updated from this point on./If you start a new game, you will be able to start playing using the current levels for game genre and type, which should make it easier to beat your high score next time.
+1136,text,1141-1,But feel free to continue playing your current game to try and beat your top sales record!
+1137,text,1142-1,I see they've released a new console. After we've built up some capital, we should try getting a license!
+1138,text,1143-1,They're going to ship a lot of those. It looks like they're really trying to dominate the market. We should try to get in on the action, too!
+1139,text,1144-1,This seems to be the successor to the popular IES console./We should definitely try and get a license!
+1140,text,1145-1,This console seems to be focusing on 3D graphics.|They seem to be putting a lot of effort into promoting it. We'll definitely want to keep an eye on this one in the future.
+1141,text,1146-1,This console is being put out by a company best known for its arcade games. I wonder how well it will sell.
+1142,text,1147-1,This one doesn't seem like it will sell very well, and the license fees are very high, too.../But with relatively few companies developing for it, it might be easier to create a hit.
+1143,text,1148-1,This is the successor to the wildly popular PlayStatus console. They said on TV that people have been lining up for days to buy it.
+1144,text,1149-1,This is an impressive console! The license fees are high, but we should think about developing for it!
+1145,text,1150-1,This console includes some very impressive technology./It's going on sale at the same time throughout the world, so our sales might get a boost!
+1146,text,1151-1,Apparently you can control this console with a remote, and even use it to access the Internet.../It's unusual, but it might expand the game market to people who wouldn't normally play games!
+1147,text,1152-1,It's pretty similar to other popular game systems, but there's something a little odd about this one.../Still, the license and development costs are relatively low.
+1148,text,1153-1,Hmm... It doesn't look bad, but I'm not sure it will sell.../Depending on how the market reacts, it might be worth developing for this console.
+1149,text,1154-1,This is a pretty unusual console... But they're going to be shipping a lot of them, so it might be worth developing for.
+1150,text,1155-1,This unique console features many ports of arcade games.
+1151,text,1156-1,Apparently you look through those goggles to see a three-dimensional image.../I'm not sure this one will sell very well...
+1152,text,1157-1,This is the first portable game console! I bet it'll be especially popular with younger players!
+1153,text,1158-1,This is a portable console with a color LCD screen./The portable game market is about to expand!
+1154,text,1159-1,This cutting edge portable console has an impressive number of developers lined up!/We should really think about developing for it!
+1155,text,1160-1,This console has a beautiful LCD screen and high capacity game discs./They're shipping it in large numbers, so I would suggest trying to get a license.
+1156,text,1161-1,This unusual portable console has a touch screen and a stylus./They must be targeting children and families if they plan on shipping so many of them.
+1157,text,1162-1,This one doesn't even look like a game console!/The optional “TP Controller” seems quite popular.
+1158,text,1163-1,This console can apparently even explore the reaches of outer space!/I'm not sure how it is as a game console though...
+1159,text,1164-1,units
+1160,text,1165-1,Coder
+1161,text,1166-1,Writer
+1162,text,1167-1,Designer
+1163,text,1168-1,Snd. Eng.
+1164,text,1169-1,Director
+1165,text,1170-1,Producer
+1166,text,1171-1,Hard. Eng.
+1167,text,1172-1,Hacker
+1168,text,1173-1,John Gameson
+1169,text,1174-1,Newb Ownerton
+1170,text,1175-1,S. Presso
+1171,text,1176-1,Dee Coder
+1172,text,1177-1,Sam Ulation
+1173,text,1178-1,Biggs Porkins
+1174,text,1179-1,Ann Deroid
+1175,text,1180-1,Gilly Bates
+1176,text,1181-1,Amy Less
+1177,text,1182-1,Callie Fornia
+1178,text,1183-1,Holly Cow
+1179,text,1184-1,Lady Googoo
+1180,text,1185-1,Chuck Shultz
+1181,text,1186-1,Vincent Vangoo
+1182,text,1187-1,Abraham Malcolm
+1183,text,1188-1,Clementine Jones
+1184,text,1189-1,Marla Sharpovich
+1185,text,1190-1,Shigeto Minamoto
+1186,text,1191-1,Shirley Ugest
+1187,text,1192-1,Dave Lightman
+1188,text,1193-1,Bob Clockwatcher
+1189,text,1194-1,Kitty Pawson
+1190,text,1195-1,Frank Biller
+1191,text,1196-1,Max Torque
+1192,text,1197-1,George Marlin
+1193,text,1198-1,Honey Sweety
+1194,text,1199-1,Jane Dough
+1195,text,1200-1,John Dough
+1196,text,1201-1,Charlize Theory
+1197,text,1202-1,Charles Royal
+1198,text,1203-1,Bubbles Morgan
+1199,text,1204-1,Donny Jepp
+1200,text,1205-1,Sandy Claus
+1201,text,1206-1,Mindy Crawford
+1202,text,1207-1,Stephen Jobson
+1203,text,1208-1,Walt Sidney
+1204,text,1209-1,Sophie Kairo
+1205,text,1210-1,Dexter McPhee
+1206,text,1211-1,Cokie Bottleson
+1207,text,1212-1,Francoise Bloom
+1208,text,1213-1,Josh Slackerville
+1209,text,1214-1,Mark Jersey
+1210,text,1215-1,Sid Hightower
+1211,text,1216-1,Hugh Jative
+1212,text,1217-1,Ima Gamer
+1213,text,1218-1,William Tomato
+1214,text,1219-1,Steve Kingly
+1215,text,1220-1,Jake Kirby
+1216,text,1221-1,Quinn Harley
+1217,text,1222-1,Pablo Piccolo
+1218,text,1223-1,Art Major
+1219,text,1224-1,Kim Poster
+1220,text,1225-1,B. Toven
+1221,text,1226-1,Moe Zart
+1222,text,1227-1,Wolfgang Smith
+1223,text,1228-1,Amadeus Rhodes
+1224,text,1229-1,Muse Icalgenious
+1225,text,1230-1,Milk Puddingsky
+1226,text,1231-1,Mister X
+1227,text,1232-1,King Ackbar
+1228,text,1233-1,Grizzly Bearington
+1229,text,1234-1,Chimpan Z-Force
+1230,text,1235-1,Kairobot
+1231,text,1236-1,John
+1232,text,1237-1,Newb
+1233,text,1238-1,S
+1234,text,1239-1,Dee
+1235,text,1240-1,Sam
+1236,text,1241-1,Biggs
+1237,text,1242-1,Ann
+1238,text,1243-1,Gilly
+1239,text,1244-1,Amy
+1240,text,1245-1,Callie
+1241,text,1246-1,Holly
+1242,text,1247-1,Lady
+1243,text,1248-1,Chck
+1244,text,1249-1,Vince
+1245,text,1250-1,Abe
+1246,text,1251-1,Clem
+1247,text,1252-1,Marla
+1248,text,1253-1,Shige
+1249,text,1254-1,Shirl
+1250,text,1255-1,Dave
+1251,text,1256-1,Bob
+1252,text,1257-1,Kitty
+1253,text,1258-1,Frank
+1254,text,1259-1,Max
+1255,text,1260-1,Grge
+1256,text,1261-1,Hny
+1258,text,1262-1&1263-1,John
+1259,text,1264-1,Chlz
+1260,text,1265-1,Chlrs
+1261,text,1266-1,Bubb
+1262,text,1267-1,Donn
+1263,text,1268-1,Sand
+1264,text,1269-1,Mind
+1265,text,1270-1,Steph
+1266,text,1271-1,Walt
+1267,text,1272-1,Soph
+1268,text,1273-1,Dex
+1269,text,1274-1,Cokie
+1270,text,1275-1,Fran
+1271,text,1276-1,Mr X
+1272,text,1277-1,King
+1273,text,1278-1,Grizz
+1274,text,1279-1,Chim
+1275,text,1280-1,Kairo
+1276,text,1281-1,Tends to get absorbed in work.
+1277,text,1282-1,Previously designed mini-games.
+1278,text,1283-1,Can draw with either hand.
+1279,text,1284-1,Game design school graduate.
+1280,text,1285-1,An old hand at system design.
+1281,text,1286-1,Loves donuts for dessert.
+1282,text,1287-1,Has perfect pitch.
+1283,text,1288-1,Was valedictorian at Harvard.
+1284,text,1289-1,Was second in class at MIT.
+1285,text,1290-1,In a band since high school.
+1286,text,1291-1,Often reads high-brow literature.
+1287,text,1292-1,Has played piano since childhood.
+1288,text,1293-1,Used to be a comic book artist.
+1289,text,1294-1,Uses German-style programming.
+1290,text,1295-1,Often gets lost in a story.
+1291,text,1296-1,Loves music. Used to be a singer.
+1292,text,1297-1,Loves to play tennis games.
+1293,text,1298-1,A game industry newcomer.
+1294,text,1299-1,Used to be a customs inspector.
+1295,text,1300-1,Used to be a chef.
+1296,text,1301-1,Quit tech college to make games.
+1297,text,1302-1,Also works as a dancer.
+1298,text,1303-1,Draws 600 comic pages a month.
+1299,text,1304-1,A well-qualified secretary.
+1300,text,1305-1,Loves literature on programming.
+1301,text,1306-1,Has worked in games for years.
+1302,text,1307-1,An aspiring actor but loves games.
+1303,text,1308-1,Works as a 3D designer.
+1304,text,1309-1,Not really interested in games.
+1305,text,1310-1,Has good instincts and experience.
+1306,text,1311-1,Worked in game industry for ages.
+1308,text,1313-1,Loves giving presents to kids.
+1309,text,1314-1,Once worked as a fashion model.
+1310,text,1315-1,Worked at a computer company.
+1311,text,1312-1&1316-1,Has competed in Iron Man races.
+1312,text,1317-1,Worked at a famous studio.
+1313,text,1318-1,A skilled pop music composer.
+1314,text,1319-1,Is useless without morning coffee.
+1315,text,1320-1,1/4 French. Strong-willed.
+1316,text,1321-1,A figure shrouded in mystery.
+1317,text,1322-1,A Middle Eastern oil baron.
+1318,text,1323-1,Left the woods looking for honey.
+1319,text,1324-1,Eats bananas peels and all.
+1320,text,1325-1,Thanks for finding me!
+1321,text,1326-1,Gamer
+1322,text,1327-1,Planner
+1323,text,1328-1,Comic Fan
+1324,text,1329-1,Comic Artist
+1325,text,1330-1,Illustrator
+1326,text,1331-1,Painter
+1327,text,1332-1,Music Fan
+1328,text,1333-1,Composer
+1329,text,1334-1,Musician
+1330,text,1335-1,A new vocational school graduate.
+1331,text,1336-1,Their games haven't sold well.
+1332,text,1337-1,Specializes in well made games.
+1333,text,1338-1,A famous creator with many hits.
+1334,text,1339-1,Worked at a major game company.
+1335,text,1340-1,Created many global hits.
+1336,text,1341-1,Lively characters are a specialty.
+1337,text,1342-1,A new face, but very talented.
+1338,text,1343-1,Has sold millions of comics.
+1339,text,1344-1,Was an artist in Paris for 30 years.
+1340,text,1345-1,Also works for kids magazines.
+1341,text,1346-1,Specializes in cute characters.
+1342,text,1347-1,Can hum or even whistle...
+1343,text,1348-1,Little experience with game music.
+1344,text,1349-1,Mostly works in classical music.
+1345,text,1350-1,Made many million-selling hits.
+1346,text,1351-1,A famed musician and game fan.
+1347,text,1352-1,Sold more than 2 million albums.
+1348,text,1353-1,PC Game
+1349,text,1354-1,Microx SX
+1350,text,1355-1,Exodus
+1351,text,1356-1,IES
+1352,text,1357-1,Super IES
+1353,text,1358-1,PlayStatus
+1354,text,1359-1,Uranus
+1355,text,1360-1,Playdion
+1356,text,1361-1,PlayStatus 2
+1357,text,1362-1,Game-Box
+1358,text,1363-1,Microx 480
+1359,text,1364-1,Whoops
+1360,text,1365-1,Play Popo X
+1361,text,1366-1,Harpo Drive
+1362,text,1367-1,PCC-FQX
+1363,text,1368-1,Admiral 64
+1364,text,1369-1,NEONGEON
+1365,text,1370-1,Virtual Kid
+1366,text,1371-1,Game Kid
+1367,text,1372-1,Play Gear
+1368,text,1373-1,Game Swan
+1369,text,1374-1,Mini Status
+1370,text,1375-1,Intendro DM
+1371,text,1376-1,GameJohn
+1372,text,1377-1,Jupiter 512
+1373,text,1378-1,Your Console
+1374,text,1379-1,Stroll
+1375,text,1380-1,Reading
+1376,text,1381-1,Movie
+1377,text,1382-1,Anime
+1378,text,1383-1,Game
+1379,text,1384-1,Concert
+1380,text,1385-1,Net Surf
+1381,text,1386-1,Meditate
+1382,text,1387-1,Pinball
+1383,text,1388-1,College
+1384,text,1389-1,Lab Study
+1385,text,1390-1,Short Trip
+1386,text,1391-1,Long Trip
+1387,text,1392-1,Retreat
+1388,text,1393-1,Jogging
+1389,text,1394-1,Museum
+1390,text,1395-1,Magazine Ads
+1391,text,1396-1,Online Ads
+1392,text,1397-1,Radio Ads
+1393,text,1398-1,Demo Distribution
+1394,text,1399-1,Marching Band
+1395,text,1400-1,TV Ads
+1396,text,1401-1,Animal Costumes
+1397,text,1402-1,TV Sponsorship
+1398,text,1403-1,Racecar Sponsorship
+1399,text,1404-1,Card Game Contest
+1400,text,1405-1,Blimp Sponsorship
+1401,text,1406-1,Lunar Writing
+1402,text,1407-1,Dragon Crest
+1403,text,1408-1,Last Fantasy
+1404,text,1409-1,Ninja Hidin'
+1405,text,1410-1,Medical Gear
+1406,text,1411-1,Hot Dog Time
+1407,text,1412-1,Hack Man
+1408,text,1413-1,Big Bug
+1409,text,1414-1,Donkey King
+1410,text,1415-1,Buck Hunt
+1411,text,1416-1,Street Cleaner II
+1412,text,1417-1,Resident Neutrality
+1413,text,1418-1,Hack & Field
+1414,text,1419-1,Omega Man
+1415,text,1420-1,Train-X
+1416,text,1421-1,Goon Patrol
+1417,text,1422-1,Ms. Hack Man
+1418,text,1423-1,Mole Position
+1419,text,1424-1,Z-Bert
+1420,text,1425-1,SimuVillage 3000DX
+1421,text,1426-1,Rolling Lightning
+1422,text,1427-1,Solomon's Lock
+1423,text,1428-1,Dragon Ace
+1424,text,1429-1,Lace Invaders
+1425,text,1430-1,Spitball
+1426,text,1431-1,Space Lair
+1427,text,1432-1,Jungle Bunt
+1428,text,1433-1,Cheetah Women
+1429,text,1434-1,Double Lizard
+1430,text,1435-1,Goggle 13
+1431,text,1436-1,Somberman
+1432,text,1437-1,Adventure Peninsula
+1433,text,1438-1,Dr. Sergio
+1434,text,1439-1,Hunch Out
+1435,text,1440-1,Battlefrogs
+1436,text,1441-1,Alpha Man
+1437,text,1442-1,Towervania
+1438,text,1443-1,Bronze Sword
+1439,text,1444-1,Culturia
+1440,text,1445-1,Phantastic Star
+1441,text,1446-1,Sky Tower G+
+1442,text,1447-1,Waterbound
+1443,text,1448-1,Super Sergio Bros.
+1444,text,1449-1,Super Mash Sisters
+1445,text,1450-1,Brain Strainer DX
+1446,text,1451-1,The Legend of Helga
+1447,text,1452-1,Packet Monster Blue
+1448,text,1453-1,Virtua Negotiator
+1449,text,1454-1,Space Barrier
+1450,text,1455-1,Panic the Prairie Dog
+1451,text,1456-1,Fontana USA
+1452,text,1457-1,Bunyon Bunyon
+1453,text,1458-1,Parracka the Hacker
+1454,text,1459-1,Hot Shots Gorilla
+1455,text,1460-1,Tagamochi
+1456,text,1461-1,Round Phoenix
+1457,text,1462-1,Karoi Soft
+1458,text,1463-1,Campcon
+1459,text,1464-1,Heart Dink
+1460,text,1465-1,Muxxis
+1461,text,1466-1,Chimpan Games
+1462,text,1467-1,Hurricane Games
+1463,text,1468-1,Lame-o Games
+1464,text,1469-1,Cornami Games
+1465,text,1473-1,Budson
+1466,text,1474-1,Word of Mouth
+1467,text,1475-1,Magazine Ad
+1468,text,1476-1,Online Ad
+1469,text,1477-1,Vocational School
+1470,text,1478-1,Open House
+1471,text,1479-1,Hollywood Agent
+1472,text,1480-1,Ask staff to recommend someone.
+1473,text,1481-1,Place an ad in a game magazine.
+1474,text,1482-1,Search from newbies to veterans.
+1475,text,1483-1,Look for young kids with promise.
+1476,text,1484-1,Expensive, but effective.
+1477,text,1485-1,Conduct a worldwide search.
+1478,text,1486-1,Normal
+1479,text,1487-1,Speed
+1480,text,1488-1,Quality
+1481,text,1489-1,Research
+1482,text,1490-1,Budget +
+1483,text,1491-1,Don't do anything special.|Normal development.
+1484,text,1492-1,Emphasize speed.|Don't worry about quality.
+1485,text,1493-1,Can be slower, but break-|throughs are more likely.
+1486,text,1494-1,Focus on Research Data.|Perfect for training staff.
+1487,text,1495-1,Eases burden on staff.|Speed + quality.
+1488,text,1496-1,Fun Boost
+1489,text,1497-1,Creativity Boost
+1490,text,1498-1,Graphics Boost
+1491,text,1499-1,Sound Boost
+1492,text,1500-1,Bug Spray
+1493,text,1501-1,Self-Help Book
+1494,text,1502-1,Dead Bull
+1495,text,1503-1,Career Change Manual
+1496,text,1504-1,Use Research Data|to boost Fun.
+1497,text,1505-1,Use Research Data|to boost Creativity.
+1498,text,1506-1,Use Research Data|to boost Graphics.
+1499,text,1507-1,Use Research Data|to boost Sound.
+1500,text,1508-1,Use Research Data|to find bugs.
+1501,text,1509-1,Use Research Data|to help motivate.
+1502,text,1510-1,Recharges staff|& boosts research.
+1503,text,1511-1,Change one staff|member's job.
+1504,text,1512-1,RPG
+1505,text,1513-1,Simulation
+1506,text,1514-1,Table
+1507,text,1515-1,Action
+1508,text,1516-1,Adventure
+1509,text,1517-1,Shooter
+1510,text,1518-1,Action RPG
+1511,text,1519-1,Racing
+1512,text,1520-1,Online RPG
+1513,text,1521-1,Online Sim
+1514,text,1522-1,Trivia
+1515,text,1523-1,Life
+1516,text,1524-1,Board
+1517,text,1525-1,Puzzle
+1518,text,1526-1,Music
+1519,text,1527-1,Audio Novel
+1520,text,1528-1,Motion
+1521,text,1529-1,Educational
+1522,text,1530-1,Sim RPG
+1523,text,1531-1,Card Game
+1524,text,1532-1,Sports
+1525,text,1533-1,Exploration
+1526,text,1534-1,Martial Arts
+1527,text,1535-1,Fantasy
+1528,text,1536-1,Virtual Pet
+1529,text,1537-1,Samurai
+1530,text,1538-1,Dungeon
+1531,text,1539-1,Romance
+1532,text,1540-1,Pirate
+1533,text,1541-1,Comedy
+1534,text,1542-1,Horror
+1535,text,1543-1,Word
+1536,text,1544-1,Train
+1537,text,1545-1,Animal
+1538,text,1546-1,Robot
+1539,text,1547-1,Space
+1540,text,1548-1,Airplane
+1541,text,1549-1,Conv. Store
+1542,text,1550-1,Historical
+1543,text,1551-1,Bookstore
+1544,text,1552-1,Comics
+1545,text,1553-1,Art
+1546,text,1554-1,Movies
+1547,text,1555-1,Game Co.
+1548,text,1556-1,Egypt
+1549,text,1557-1,Town
+1550,text,1558-1,Architecture
+1551,text,1559-1,Lawyer
+1552,text,1560-1,Medieval
+1553,text,1561-1,Monster
+1554,text,1562-1,Hunting
+1555,text,1563-1,High School
+1556,text,1564-1,Junior High
+1557,text,1565-1,War
+1558,text,1566-1,Ninja
+1559,text,1567-1,Cutie
+1560,text,1568-1,Ogre
+1561,text,1569-1,Fashion
+1562,text,1570-1,Detective
+1563,text,1571-1,Mystery
+1564,text,1572-1,Cowboy
+1565,text,1573-1,Horseshoes
+1566,text,1574-1,President
+1567,text,1575-1,Stocks
+1568,text,1576-1,Cartoon
+1569,text,1577-1,Cosplay
+1570,text,1578-1,Pop Star
+1571,text,1579-1,Swimsuit
+1572,text,1580-1,Mini-skirt
+1573,text,1581-1,Mushroom
+1574,text,1582-1,Poncho
+1575,text,1583-1,Chess
+1576,text,1584-1,Checkers
+1577,text,1585-1,Mahjong
+1578,text,1586-1,Reversi
+1579,text,1587-1,Dance
+1580,text,1588-1,Drums
+1581,text,1589-1,Fitness
+1582,text,1590-1,Wrestling
+1583,text,1591-1,Jumprope
+1584,text,1592-1,Basketball
+1585,text,1593-1,Skiing
+1586,text,1594-1,Snowboard
+1587,text,1595-1,Golf
+1588,text,1596-1,Swimming
+1589,text,1597-1,Volleyball
+1590,text,1598-1,Motorsport
+1591,text,1599-1,Soccer
+1592,text,1600-1,Ping Pong
+1593,text,1601-1,Sumo
+1594,text,1602-1,Baseball
+1595,text,1603-1,Wrestling
+1596,text,1604-1,Marathon
+1597,text,1605-1,F1 Racing
+1598,text,1606-1,Pinball
+1599,text,1607-1,Slots
+1600,text,1608-1,Dating
+1601,text,1609-1,Harbor
+1602,text,1610-1,Time Travel
+1603,text,1611-1,Spy
+1604,text,1612-1,Celebrity
+1605,text,1613-1,Game Comic
+1606,text,1614-1,Ringtones
+1607,text,1615-1,Game Scenario
+1608,text,1616-1,Town Mascots
+1609,text,1617-1,Character Design
+1610,text,1618-1,SFX for Cartoon
+1611,text,1619-1,Pinball Movie
+1612,text,1620-1,Movie CGI
+1613,text,1621-1,Tool Development
+1614,text,1622-1,Mini-Games
+1615,text,1623-1,Theme Song
+1616,text,1624-1,Game Engine
+1617,text,1625-1,Movie Music
+1618,text,1626-1,Game Port
+1619,text,1627-1,Game Translation
+1620,text,1628-1,Console Analysis
+1621,text,1629-1,We're looking for a company to design a comic book to include with one of our games.
+1622,text,1630-1,We need ringtones for a mobile music site. We need you to create ringtones of famous songs.
+1623,text,1631-1,We're looking for a company to come up with a scenario for our upcoming game.
+1624,text,1632-1,We need mascots designed for local governments around the country.
+1625,text,1633-1,We need some creative character designs for a video game.
+1626,text,1634-1,We need a special sound effect for when the heroes transform in our animated show.
+1627,text,1635-1,We need some video for a new pinball machine. It will play for the maximum bonus.
+1628,text,1636-1,We're shooting a movie set in the middle ages, and we need CGI for the final battle.
+1629,text,1637-1,We would like you to make some software tools for creating video games.
+1630,text,1638-1,We need someone who can create many simple mini-games in a short amount of time.
+1631,text,1639-1,We need a theme song for an animated children's show with the hero defeating the villains.
+1632,text,1640-1,We need you to create a game engine. This requires some very high level skills.
+1633,text,1641-1,We need a score for a movie that is in production. You need to be very skilled at music.
+1634,text,1642-1,We need an existing game ported over to a new console. The deadline isn't too strict.
+1635,text,1643-1,We need a company with the technical skill to translate a sophisticated foreign game.
+1636,text,1644-1,We want our game console analyzed in order to make the most of its capabilities.
+1637,text,1645-1,Capture
+1638,text,1646-1,I'm making a wonderful game in Game Dev Story\n#Kairosoft
+1639,text,1647-1,Let's share a screenshot\nof this screen to your\nTwitter or facebook friends.
+2018,text,1648-1,Turn on push notifications <br>To get Kairo's new games and sale information.
+2034,text,1649-1,Game will restart
+2040,text,1650-1,Press OK button to select someone.
+2041,text,1651-1,We've started development on our new game!/The icons floating up from each staff member's computer represent game points, which are added to Fun, Creativity, Bugs, etc./Press UP or DOWN button on the main screen to scroll the information bar, and press OK button to display detailed information.
+2042,text,1652-1,Now we will come up with a proposal for the new game. You can change the genre and type by pressing OK button.
+2045,text,1653-1,Amazing! You won the Grand Prize!/Why not leave us a review?
+2046,text,1654-1,Thanks for leaving a review!
+2047,text,1655-1,We've started development on our new game!/The icons floating up from each staff member's computer represent game points, which are added to Fun, Creativity, Bugs, etc./Press UP or DOWN button on the main screen to scroll the information bar, and press OK button to display detailed information.
+2048,bonus,0-5,Small Office
+2049,bonus,1-5,Medium Office
+2050,bonus,2-5,Large Office
+2051,bonus,2-6,A quintessential working space. Can't beat the classics!
+2052,bonus,3-5,Cool Office
+2053,bonus,3-6,A stylish working space designed by a top architect.
+2054,bonus,4-5,Dungeon Office
+2055,bonus,4-6,Contains a legendary sword that anyone can wield.
+2056,bonus,5-5,Hot Springs Office
+2057,bonus,5-6,Comes with its own open-air bath.
+2058,bonus,6-5,Basketball Office
+2059,bonus,6-6,Guaranteed to make your project a slam dunk!
+2060,bonus,7-5,Village Office
+2061,bonus,7-6,An office decorated with elaborate dioramas.
+2062,bonus,8-5,Cat's Meow Office
+2063,bonus,8-6,Boost your productivity with the soothing power of cats!
+2064,bonus,9-5,Startup Office
+2065,bonus,9-6,Popular with the quilted vest, button-down-shirt types.
+2066,bonus,10-5,Gamer Office
+2067,bonus,10-6,A place to create and celebrate games of all kinds.
+2068,bonus,11-5,Mountain Cabin Office
+2069,bonus,11-6,A stylish work space with the great outdoors vibe.
+2070,bonus,12-5,Space Colony Office
+2071,bonus,12-6,A place to develop games in zero gravity.
+2072,bonus,13-5,Basic Office
+2073,bonus,13-6,A clean-and-tidy office with understated decor.
+2074,bonus,14-5,Brilliant Office
+2075,bonus,14-6,A refined office space for classy fruitophiles.
+2076,bonus,15-5,Bakery Office
+2077,bonus,15-6,A work space where tasty treats are always within reach.
+2078,bonus,16-5,Lifelike Kairo Office
+2079,bonus,16-6,A perfect replica of Kairosoft's office.
+2080,bonus,17-5,Dreamy Cute Office
+2081,bonus,17-6,Cutesy and soothing to help avoid burnout.
+2082,bonus,18-5,Mini City Office
+2083,bonus,18-6,Get to work surrounded by tiny cars and model buildings.
+2084,bonus,19-5,Power Plant Office
+2085,bonus,19-6,The best hardware to help you create the best software!
+2086,bonus,20-5,Mystery Office
+2087,bonus,20-6,A studio full of secret passages and hidden contraptions.
+2088,bonus,21-5,Aquatic Office
+2089,bonus,21-6,Submerge yourself in a workspace dripping with creativity!
+2090,bonus,22-5,Forest Camp Office
+2091,bonus,22-6,Work surrounded by nature and soothing birdsong.
+2092,bonus,23-5,Pirate Office
+2093,bonus,23-6,Hoist anchor and sail the high seas of game development!
+2094,bonus,24-5,Dream Kairo Office
+2095,bonus,24-6,Kairobot's idealized fantasy version of an office.
+2096,bonus,25-5,Secretary's Desk
+2097,bonus,26-5,Small Front Desk
+2098,bonus,27-5,Regular Front Desk
+2099,bonus,27-6,Staff are always ready to greet you with a cheery smile.
+2100,bonus,28-5,Guild Front Desk
+2101,bonus,28-6,Despite appearances, offers no quests.
+2102,bonus,29-5,Inn Front Desk
+2103,bonus,29-6,Enjoy some good old-fashioned hospitality.
+2104,bonus,30-5,Cheerleader Outfit
+2105,bonus,30-6,Share your team spirit and hype up the crowd.
+2106,bonus,31-5,Construction Company
+2107,bonus,31-6,Safety is our watchword!
+2108,bonus,32-5,Cat Cafe Front Desk
+2109,bonus,32-6,A reception counter with a distinctly feline flavor.
+2110,bonus,33-5,Cool Front Desk
+2111,bonus,33-6,A reception counter with style and flair.
+2112,bonus,34-5,Basic Front Desk
+2113,bonus,34-6,A basic front desk to greet your visitors.
+2114,bonus,35-5,Brilliant Front Desk
+2115,bonus,35-6,A highly professional-looking counter for a modern office.
+2116,bonus,36-5,Bakery Front Desk
+2117,bonus,36-6,A reception counter stocked with cakes and pastries.
+2118,bonus,37-5,Office Front Desk
+2119,bonus,37-6,Gives the workplace a slick atmosphere.
+2120,bonus,38-5,Casual Front Desk
+2121,bonus,38-6,A friendly-looking reception counter to put visitors at ease.
+2122,bonus,39-5,Dreamy Cute Front Desk
+2123,bonus,39-6,A cutesy desk to make you feel warm and fuzzy inside.
+2124,bonus,40-5,Train Front Desk
+2125,bonus,40-6,Get all the latest departure times for a smooth journey.
+2126,bonus,41-5,Factory Front Desk
+2127,bonus,41-6,The perfect marriage of creativity and industry.
+2128,bonus,42-5,Mountain Cabin Front Desk
+2129,bonus,42-6,A reception counter with a faint autumn-y smell about it.
+2130,bonus,43-5,Classic Front Desk
+2131,bonus,43-6,The kind of front desk everyone can get behind - literally!
+2132,bonus,44-5,Gamer Front Desk
+2133,bonus,44-6,A reception counter with super-cool prismatic RGB lighting.
+2134,bonus,45-5,Space Colony Front Desk
+2135,bonus,45-6,A reception counter with a futuristic vibe.
+2136,bonus,46-5,Resort Front Desk
+2137,bonus,46-6,Makes you feel like you're checking in for a fabulous vacation.
+2138,bonus,47-5,Forest Front Desk
+2139,bonus,47-6,Get back to nature for a healthier way of life!
+2140,bonus,48-5,Pirate Front Desk
+2141,bonus,48-6,The real treasure is the games we made along the way.
+2142,bonus,49-5,Dream Kairo Front Desk
+2143,bonus,49-6,A fancy front desk complete with magically appearing doves.
+2144,bonus,50-5,Office Desk
+2145,bonus,50-6,Simple and easy to use. Can't beat the classics!
+2146,bonus,51-5,Round Desk
+2147,bonus,51-6,Perfect for round-table talks.
+2148,bonus,52-5,Manager's Desk
+2149,bonus,52-6,A desk that demands reverence and respect.
+2150,bonus,53-5,Folding Desk
+2151,bonus,53-6,A desk that's easy to pack up and move someplace else.
+2152,bonus,54-5,Cubicle Desk
+2153,bonus,54-6,A desk with partitions for added privacy while you work.
+2154,bonus,55-5,Cardboard Desk
+2155,bonus,55-6,"Desk" is a little generous. Really, it's just a box.
+2156,bonus,56-5,Basic Wood Desk
+2157,bonus,56-6,A plain, unadorned desk with a woodgrain effect.
+2158,bonus,57-5,Basic Desk (Red)
+2159,bonus,57-6&58-6&59-6&60-6&61-6&62-6&63-6,A plain desk with a splash of color for that more personal touch.
+2160,bonus,58-5,Basic Desk (Blue)
+2161,bonus,59-5,Basic Desk (Green)
+2162,bonus,60-5,Basic Desk (Yellow)
+2163,bonus,61-5,Basic Desk (Pink)
+2164,bonus,62-5,Basic Desk (Purple)
+2165,bonus,63-5,Basic Desk (Orange)
+2166,bonus,64-5,Round Corner Desk (Black)
+2167,bonus,64-6&65-6,Safe and easy-to-use design.
+2168,bonus,65-5,Round Corner Desk (Blue)
+2169,bonus,66-5,Glass-Topped Desk
+2170,bonus,66-6,It's so clear, you'll think your stuff is floating midair!
+2171,bonus,67-5,Glass Desk
+2172,bonus,67-6,They say transparency is important in business.
+2173,bonus,68-5,School Desk
+2174,bonus,68-6,Don't forget your homework!
+2175,bonus,69-5,Study Desk
+2176,bonus,69-6,A perfect place to cram for the next big test.
+2177,bonus,70-5,Wooden Desk (Dark)
+2178,bonus,70-6,A desk with a subtle natural woodgrain effect.
+2179,bonus,71-5,Wooden Desk (Light)
+2180,bonus,71-6,A desk with a beautiful natural woodgrain effect.
+2181,bonus,72-5,Writing Desk
+2182,bonus,72-6,A place to pen your next literary masterpiece.
+2183,bonus,73-5,Cat Paw Desk
+2184,bonus,73-6,A desk with an elegant, feline vibe.
+2185,bonus,74-5,Spaceship Desk
+2186,bonus,74-6,A desk with far more buttons than it really needs.
+2187,bonus,75-5,Anti-Grav Desk
+2188,bonus,75-6,There's no danger of dropping this on your foot!
+2189,bonus,76-5,Metal Desk
+2190,bonus,76-6,A no-nonsense desk with a sleek finish.
+2191,bonus,77-5,Busy Worker Desk
+2192,bonus,77-6,Has plenty of space for everything you could possibly need.
+2193,bonus,78-5,RGB Desk
+2194,bonus,78-6,A cyberpunk-inspired desk with lots of neon-effect lights.
+2195,bonus,79-5,Kairobot Desk
+2196,bonus,79-6,Develop games with Kairobot's support.
+2197,bonus,80-5,Basic Chair
+2198,bonus,80-6,Pretty comfortable, and good value for money, too.
+2199,bonus,81-5,Stupendous Chair (Red)
+2200,bonus,81-6&86-6&87-6&88-6&89-6&90-6&91-6,The kind of chair you could happily sit in all day long.
+2201,bonus,82-5,Cushioned Chair
+2202,bonus,82-6,A chair with extra padding for maximum comfort.
+2203,bonus,83-5,Pipe Chair
+2204,bonus,83-6,A novelty chair that folds up like a telescope.
+2205,bonus,84-5,Balance Ball
+2206,bonus,84-6,Work on your core strength while getting some work done!
+2207,bonus,85-5,Cardboard Box
+2208,bonus,85-6,Surprisingly comfortable and 100% recyclable.
+2209,bonus,86-5,Stupendous Chair (Blue)
+2210,bonus,87-5,Stupendous Chair (Green)
+2211,bonus,88-5,Stupendous Chair (Yellow)
+2212,bonus,89-5,Stupendous Chair (Pink)
+2213,bonus,90-5,Stupendous Chair (Purple)
+2214,bonus,91-5,Stupendous Chair (Orange)
+2215,bonus,92-5,Classroom Chair
+2216,bonus,92-6,Sit quietly - no talking in class!
+2217,bonus,93-5,Folding Chair
+2218,bonus,93-6,Perfect for picnics and other outdoor gatherings.
+2219,bonus,94-5,Wooden Chair
+2220,bonus,94-6,A cute little chair made from sustainable timber.
+2221,bonus,95-5,Futon Chair
+2222,bonus,95-6,A pillowy-soft chair that's just begging to be slept in.
+2223,bonus,96-5,Eastern-Style Chair
+2224,bonus,96-6,A chair with an air of quiet elegance and grace.
+2225,bonus,97-5,Cat Ears Chair
+2226,bonus,97-6,An office chair topped with cute cat ears.
+2227,bonus,98-5,Stylish Chair (White)
+2228,bonus,98-6&99-6,A chair that's fashionable yet functional.
+2229,bonus,99-5,Stylish Chair (Black)
+2230,bonus,100-5,Modern Chair (Red)
+2231,bonus,100-6,A chair with a refreshingly unique design.
+2232,bonus,101-5,Modern Chair (Yellow)
+2233,bonus,101-6,A chair with a unique, modern art design.
+2234,bonus,102-5,Gamer Chair (Black)
+2235,bonus,102-6&103-6,Designed for maximum comfort and adaptability.
+2236,bonus,103-5,Gamer Chair (White)
+2237,bonus,104-5,Bar Stool
+2238,bonus,104-6,For sipping coffee and staring wistfully into the distance.
+2239,bonus,105-5,Barrel
+2240,bonus,105-6,An improvised chair that has an old-world charm.
+2241,bonus,106-5,Slime Chair
+2242,bonus,106-6,Looks like an enemy from a fantasy game.
+2243,bonus,107-5,Octoman Chair
+2244,bonus,107-6,A chair augmented with extraterrestrial technology.
+2245,bonus,108-5,Piggy Chair
+2246,bonus,108-6,A cute chair in the shape of a pig. Oink, oink!
+2247,bonus,109-5,Kairobot Chair
+2248,bonus,109-6,Join Kairobot and make some great games together!
+2249,bonus,110-5,Wowdows 96
+2250,bonus,110-6,Beyond this monitor, an entire digital world awaits!
+2251,bonus,111-5,Wowdows CX
+2252,bonus,111-6,A slightly more advanced computer with a 32-bit OS.
+2253,bonus,112-5,iHack (Blue)
+2254,bonus,112-6&122-6&123-6,A charming retro-style PC with an integrated monitor.
+2255,bonus,113-5,Gaming PC
+2256,bonus,113-6,A custom-built rig with lots of flashing lights.
+2257,bonus,114-5,Multi-Monitor Setup
+2258,bonus,114-6,Watch multiple screens at once for increased efficiency.
+2259,bonus,115-5,PC With Figures
+2260,bonus,115-6,A machine surrounded by toys for extra motivation.
+2261,bonus,116-5,Stylish PC
+2262,bonus,116-6,A sleek, slimline model that's good for small businesses.
+2263,bonus,117-5,Super Duper Computer Kray
+2264,bonus,117-6,A top-of-the-range PC with unparalleled processing power.
+2265,bonus,118-5,Kairo Notebook
+2266,bonus,118-6,A cute, compact computer you can take anywhere.
+2267,bonus,119-5,Organic PC
+2268,bonus,119-6,Powered by electrolytes and positive energy.
+2269,bonus,120-5,Kitty Cat PC
+2270,bonus,120-6,The purrfect machine for feline fanciers.
+2271,bonus,121-5,Marpple ][
+2272,bonus,121-6,A revolutionary computer with a host of convenient features.
+2273,bonus,122-5,iHack (Pink)
+2274,bonus,123-5,iHack (Purple)
+2275,bonus,124-5,HackBook mini
+2276,bonus,124-6,Same functionality as the base model, at half the weight!
+2277,bonus,125-5,Golden Delicious
+2278,bonus,125-6,A desktop computer with an apple motif.
+2279,bonus,126-5,Wooden PC
+2280,bonus,126-6,An all-natural PC that's kind to the environment.
+2281,bonus,127-5,Tower PC
+2282,bonus,127-6,A high performance machine favored by hotshot developers.
+2283,bonus,128-5,Golden PC
+2284,bonus,128-6,A luxury PC designed for use in society's upper echelons.
+2285,bonus,129-5,Cyberslime PC
+2286,bonus,129-6,A PC with a robotic look that's a hit with sci-fi fans.
+2287,bonus,130-5,Futuristic PC
+2288,bonus,130-6,A highly advanced machine with a bezel-less display.
+2289,bonus,131-5,Retro-Future PC
+2290,bonus,131-6,A clunky computer with lots of chunky dials and levers.
+2291,bonus,132-5,Celeb-Endorsed PC
+2292,bonus,132-6,A PC from the latest and most exclusive range.
+2293,bonus,133-5,Kairo Family PC
+2294,bonus,133-6,Work in comfort with the Kairo family watching over you.
+2295,bonus,134-5,Sweet PC
+2296,bonus,134-6,The perfect PC for those who like to snack at work.
+2297,bonus,135-5,Typewriter PC
+2298,bonus,135-6,A retro machine with a satisfyingly chunky keyboard.
+2299,bonus,136-5,Doorway 2007
+2300,bonus,136-6,A tower PC designed and developed on a dairy farm.
+2301,bonus,137-5,Artisanal PC
+2302,bonus,137-6,A hand-crafted machine with snazzy vacuum tubes.
+2303,bonus,138-5,YBM PC-AX
+2304,bonus,138-6,A PC mostly famous for its hilarious commercials.
+2305,bonus,139-5,Bagintosh
+2306,bonus,139-6,A nice, accessible machine that anyone can use.
+2307,bonus,140-5,BETTT 2021
+2308,bonus,140-6,An eccentric computer with a calculator-style keyboard.
+2309,bonus,141-5,NeWSTEP
+2310,bonus,141-6,Optimized for performance with innovative new tech.
+2311,bonus,142-5,PDA Pal
+2312,bonus,142-6,A palmtop PC you can carry with you anywhere.
+2313,bonus,143-5,Amigo PC
+2314,bonus,143-6,A high-grade machine favored by video editors.
+2315,bonus,144-5,FM-W CITIES
+2316,bonus,144-6,A 32-bit computer with built-in CD-ROM drive.
+2317,bonus,145-5,PC 680500
+2318,bonus,145-6,A dual tower PC that demands attention.
+2319,eventmessage,0-2,Received Bananas x<0> from the Chimpan Lab!
+2320,eventmessage,1-2,New <0> Unlocked: <1>
+2321,eventmessage,2-2,Received Bananas x<0> from the Chimpan Lab as a <co=0c45fb>Notification Bonus</co>!
+2322,mission,0-1,Outsource development two times
+2323,mission,1-1,Release a game
+2324,mission,2-1,Release a game on <0>
+2325,mission,3-1,Release a game in the <0> genre
+2326,mission,4-1,Release a game fitting the <0> type
+2327,mission,5-1,Challenge Complete!
+2328,mission,6-1,GAMEDEX Booth
+2329,news,0-1,Chimpan PhD's Requests
+2330,news,0-2,　After my brother appeared in Game Dev Story+, I decided to see what new discoveries might await me in the world of game development.
+2331,news,0-3,　Here at my lab, you can earn bananas for helping me out with my research. These can be used to purchase new gear for your studio.
+2332,news,0-4,　Changing the look of your studio won't affect the gameplay, so feel free to customize it however you like. You can also check back every week for new requests.<br>Best Wishes, Chimpan PhD.
+2333,talk,0-2,Congratulations, you've completed all my requests for this week.
+,,,Your reward - that is to say, the bananas - will be delivered shortly.
+2334,talk,1-2,Sorry for the delay, the truck broke down <0> times on the way here. Here are your bananas.
+2335,talk,2-2,Sorry for the delay, we got lost on the way. Here are your bananas.
+2336,talk,3-2,Sorry for the delay, I stopped for a snack on the way. Here are your bananas.
+2337,talk,4-2,Check back again next week for some new requests.
+2338,talk,5-2,Nice to meet you. I am Chimpan PhD, head of research at this lab.
+,,,I've opened the doors of my research lab to help you all get even more out of Game Dev Story+!
+,,,I've prepared some simple tasks for you to help me out with. I'll pay you handsomely, in bananas.
+2339,talk,6-2,From here, you can change the interior of your office with different desks, computers, and more.
+,,,If there's something you've got your eye on, you can purchase it with bananas.
+,,,Changing the look of your studio won't affect the gameplay, so feel free to customize it however you like.
+2340,talk,7-2,Sorry, but you don't have enough bananas for that.
+2341,talk,8-2,I'd love to get more data on different studios. Maybe you could collaborate with some other devs?
+,,,Outsource development successfully two times, and you'll get some extra bananas from me.
+2342,talk,9-2,Here's a simple request - just develop a game! I don't mind what type or genre it is, or what console it's for.
+,,,Once it goes on sale, I'll reward you with bananas.
+2343,talk,10-2,For my next request, I want you to develop a game for <0>.
+,,,Once it goes on sale, I'll reward you with bananas.
+2344,talk,11-2,Let's start getting more specific. Please develop a game that fits into the <0>genre.
+,,,Once it goes on sale, I'll reward you with bananas.
+2345,talk,12-2,I've a new request for you. Please develop a game fitting the <0> type.
+,,,Once it goes on sale, I'll reward you with bananas.
+2346,talk,13-2,I'm fascinated by how the development process goes from day to day.
+,,,Let's see if you can challenge your staff to create a boost in Fun while working on a game.
+2347,talk,14-2,I need more data on other companies' activities. Why don't you join Gamedex this year?
+2348,talk,15-2,Changin' up the decor, huh? Leave it to me.
+2349,talk,16-2,Phew... Okay, looking good. Call me if you need me again.
+2350,talk,17-2,You're already using that fixture.
+2351,talk,18-2,You need to move to a bigger office to remodel your workspace.
+,,,Call me again once you become a bigger name in the industry!
+2352,talk,19-2,Your new <0> is all set up and ready.
+2353,talk,20-2,This change of scenery will do everybody some good.
+2354,talk,21-2,Maybe it'll boost productivity, too.
+2355,talk,22-2,This office is looking more stylish than ever.
+2356,talk,23-2,What a lovely office! I wouldn't mind working here myself.
+2357,talk,24-2,You haven't met the conditions to purchase this yet.
+2358,talk,25-2,This feature isn't ready yet. Check back later for more details!
+2359,text,1656-1,Chimpan Research Lab
+2360,text,1657-1,You have <co=0c45fb>completed</co> all the requests for this week! The next batch of bonus bananas will be delivered on <co=ff0000>Sunday</co>.
+2361,text,1658-1,You've completed this week's requests. Your bananas will be delivered to you shortly.
+2362,text,1659-1,You've completed this week's requests. Your bananas will be delivered shortly.<br>Time left: <0>:<1>
+2363,text,1660-1,This Week's Requests
+2364,text,1661-1,Confirm Request
+2365,text,1662-1,Change Interior
+2366,text,1663-1,Studio
+2367,text,1664-1,Front Desk
+2368,text,1665-1,PC
+2369,text,1666-1,Desk
+2370,text,1667-1,Chair
+2371,text,1668-1,Completion Rate
+2372,text,1669-1,Which <0> do you want?
+2373,text,1670-1,needed
+2374,text,1671-1,Spend bananas x<0> to purchase <1>?
+2375,text,1672-1,Current Online Leaderboards
+2376,text,1673-1,There are currently no leaderboards.
+2377,text,1674-1,(No Player Name)
+2378,text,1675-1,<0>%
+2379,text,1676-1,<co=3c64c8>Remaining</co>: <0> Day(s)
+2380,text,1677-1,<co=3c64c8>Remaining</co>: <0> Hr(s)
+2381,text,1678-1,<co=3c64c8>Remaining</co>: <0> Min(s)
+2382,text,1679-1,In Progress
+2383,text,1680-1,Out of <0>
+2384,text,1681-1,Score
+2385,text,1682-1,Your Rank
+2386,text,1683-1,Players Worldwide
+2387,text,1684-1,Wonderful!
+2388,text,1685-1,Well done.
+2389,text,1686-1,Looking good.
+2390,text,1687-1,Not bad.
+2391,text,1688-1,The ranking period has now ended.
+2392,text,1689-1,Remaining: <0> Day(s)
+2393,text,1690-1,Remaining: <0> Hr(s)
+2394,text,1691-1,In Progress
+2395,text,1692-1,Sending Bananas
+2396,text,1693-1,Delivering Bananas
+2397,text,1694-1,Left: <0>:<1>
+2398,text,1695-1,Just a little more!
+2399,text,1696-1,Chimpan Lab
+2400,text,1697-1,Introduce
+2401,text,1698-1,Chimpan PhD
+2402,text,1699-1,Bearington Construction
+2403,text,1700-1,Thanks.
+2404,text,1701-1,Available
+2405,text,1702-1,Not Enough Bananas
+2406,text,1703-1,Tap to claim bananas! The Chimpan Lab<br>added new requests for this week.
+2407,text,1704-1,Coming Soon
+2408,text,1705-1,Failed to sync with the Chimpan Lab. Please check your device's Time & Date Settings and try again.
+2409,text,1706-1,Failed to sync with the Chimpan Lab. Please check your internet connection and try again.
+2410,text,1707-1,Failed to retrieve lederboard data.
+2411,text,1708-1,iOS 14 or newer is required to use this feature.
+2412,text,1709-1,<po=rm>You must sign in to Game Center to use this feature.<br><br>This can be done from Settings > Game Center.
+2413,text,1710-1,Enable notifications to get in-game updates and more chances to get bananas!
+2414,text,1711-1,<po=rm>It may take time for scores to update.<br>If this happens, reopen the app and check again.
+2415,text,1712-1,Ends in <0> min
+2416,text,1713-1,Online Leaderboards Open
+2417,text,1714-1,<0>'s Rank
+2418,text,1715-1,<0> Games
+2419,text,1716-1,Y<0> M<1>

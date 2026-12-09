@@ -1,0 +1,173 @@
+001DCB6F  test     al, al
+001DCB71  je       0x101dcd84
+001DCB77  mov      eax, dword ptr [0x110990f0]
+001DCB7C  test     byte ptr [eax + 0xbb], 2
+001DCB83  je       0x101dcb94
+001DCB85  cmp      dword ptr [eax + 0x74], 0
+001DCB89  jne      0x101dcb94
+001DCB8B  push     eax
+001DCB8C  call     0x100ad560    ; [debug_check]
+001DCB91  add      esp, 4
+001DCB94  push     0
+001DCB96  call     0x10290840    ; Language::public static string GetLanguageCode() { }
+001DCB9B  push     0
+001DCB9D  push     dword ptr [0x11096db4]
+001DCBA3  push     eax
+001DCBA4  call     0x1052b380    ; String::public static bool op_Inequality(string a, string b) { }
+001DCBA9  add      esp, 0x10
+001DCBAC  test     al, al
+001DCBAE  je       0x101dcd84
+001DCBB4  test     esi, esi
+001DCBB6  je       0x101dd297
+001DCBBC  push     0
+001DCBBE  push     dword ptr [0x1109bd40]
+001DCBC4  push     esi
+001DCBC5  call     0x105261f0    ; String::public bool Equals(string value) { }
+001DCBCA  add      esp, 0xc
+001DCBCD  test     al, al
+001DCBCF  jne      0x101dcd11
+001DCBD5  push     0
+001DCBD7  push     dword ptr [0x1109bd24]
+001DCBDD  push     esi
+001DCBDE  call     0x105261f0    ; String::public bool Equals(string value) { }
+001DCBE3  add      esp, 0xc
+001DCBE6  test     al, al
+001DCBE8  jne      0x101dcd11
+001DCBEE  push     0
+001DCBF0  push     dword ptr [0x1109c5c4]
+001DCBF6  push     esi
+001DCBF7  call     0x105261f0    ; String::public bool Equals(string value) { }
+001DCBFC  add      esp, 0xc
+001DCBFF  test     al, al
+001DCC01  jne      0x101dcd11
+001DCC07  push     0
+001DCC09  push     dword ptr [0x1109e300]
+001DCC0F  push     esi
+001DCC10  call     0x105261f0    ; String::public bool Equals(string value) { }
+001DCC15  add      esp, 0xc
+001DCC18  test     al, al
+001DCC1A  jne      0x101dcc53
+001DCC1C  push     0
+001DCC1E  push     dword ptr [0x110992fc]
+001DCC24  push     esi
+001DCC25  call     0x105261f0    ; String::public bool Equals(string value) { }
+001DCC2A  add      esp, 0xc
+001DCC2D  test     al, al
+001DCC2F  je       0x101dcd84
+001DCC35  cmp      byte ptr [ebp + 0x14], 0
+001DCC39  jne      0x101dcd17
+001DCC3F  mov      eax, dword ptr [ebp + 0xc]
+001DCC42  mov      dword ptr [ebp - 8], eax
+001DCC45  mov      eax, dword ptr [ebp + 0x10]
+001DCC48  mov      dword ptr [ebp - 4], eax
+001DCC4B  lea      eax, [ebp - 8]
+001DCC4E  jmp      0x101dcd55
+001DCC53  cmp      byte ptr [ebp + 0x14], 0
+001DCC57  je       0x101dcc96
+001DCC59  mov      eax, dword ptr [0x11096e64]
+001DCC5E  test     byte ptr [eax + 0xbb], 2
+001DCC65  je       0x101dcc76
+001DCC67  cmp      dword ptr [eax + 0x74], 0
+001DCC6B  jne      0x101dcc76
+001DCC6D  push     eax
+001DCC6E  call     0x100ad560    ; [debug_check]
+001DCC73  add      esp, 4
+001DCC76  push     0
+001DCC78  push     0
+001DCC7A  push     0x64
+001DCC7C  push     dword ptr [ebp + 0x10]
+001DCC7F  push     dword ptr [ebp + 0xc]
+001DCC82  call     0x101084f0    ; [div64]
+001DCC87  push     edx
+001DCC88  push     eax
+001DCC89  call     0x101d9f10    ; MyFormBase::internal static string Comma(long value) { }
+001DCC8E  add      esp, 0xc
+001DCC91  jmp      0x101dcd6c
+001DCC96  mov      edi, dword ptr [ebp + 0x10]
+001DCC99  mov      esi, dword ptr [ebp + 0xc]
+001DCC9C  push     0
+001DCC9E  push     0x64
+001DCCA0  push     edi
+001DCCA1  push     esi
+001DCCA2  call     0x101084f0    ; [div64]
+001DCCA7  mov      dword ptr [ebp - 8], eax
+001DCCAA  lea      eax, [ebp - 8]
+001DCCAD  push     eax
+001DCCAE  push     dword ptr [0x1109d4ec]
+001DCCB4  mov      dword ptr [ebp - 4], edx
+001DCCB7  call     0x100add10
+001DCCBC  push     0
+001DCCBE  push     edi
+001DCCBF  push     esi
+001DCCC0  mov      ebx, eax
+001DCCC2  call     0x10624550    ; JMath::public static long Abs(long a) { }
+001DCCC7  add      esp, 0x14
+001DCCCA  mov      edi, edx
+001DCCCC  mov      esi, eax
+001DCCCE  push     0
+001DCCD0  push     0x64
+001DCCD2  push     edi
+001DCCD3  push     esi
+001DCCD4  call     0x101084f0    ; [div64]
+001DCCD9  push     0
+001DCCDB  push     0x64
+001DCCDD  push     edx
+001DCCDE  push     eax
+001DCCDF  call     0x101085a0
+001DCCE4  sub      esi, eax
+001DCCE6  lea      eax, [ebp - 0x10]
+001DCCE9  push     eax
+001DCCEA  push     dword ptr [0x1109d4ec]
+001DCCF0  sbb      edi, edx
+001DCCF2  mov      dword ptr [ebp - 0x10], esi
+001DCCF5  mov      dword ptr [ebp - 0xc], edi
+001DCCF8  call     0x100add10
+001DCCFD  push     0
+001DCCFF  push     eax
+001DCD00  push     dword ptr [0x110980a8]
+001DCD06  push     ebx
+001DCD07  call     0x10524720    ; String::public static string Concat(object arg0, object arg1, object arg2) { }
+001DCD0C  add      esp, 0x18
+001DCD0F  jmp      0x101dcd6c
+001DCD11  cmp      byte ptr [ebp + 0x14], 0
+001DCD15  je       0x101dcd46
+001DCD17  mov      eax, dword ptr [0x11096e64]
+001DCD1C  test     byte ptr [eax + 0xbb], 2
+001DCD23  je       0x101dcd34
+001DCD25  cmp      dword ptr [eax + 0x74], 0
+001DCD29  jne      0x101dcd34
+001DCD2B  push     eax
+001DCD2C  call     0x100ad560    ; [debug_check]
+001DCD31  add      esp, 4
+001DCD34  push     0
+001DCD36  push     dword ptr [ebp + 0x10]
+001DCD39  push     dword ptr [ebp + 0xc]
+001DCD3C  call     0x101d9f10    ; MyFormBase::internal static string Comma(long value) { }
+001DCD41  add      esp, 0xc
+001DCD44  jmp      0x101dcd6c
+001DCD46  mov      eax, dword ptr [ebp + 0xc]
+001DCD49  mov      dword ptr [ebp - 0x10], eax
+001DCD4C  mov      eax, dword ptr [ebp + 0x10]
+001DCD4F  mov      dword ptr [ebp - 0xc], eax
+001DCD52  lea      eax, [ebp - 0x10]
+001DCD55  push     eax
+001DCD56  push     dword ptr [0x1109d4ec]
+001DCD5C  call     0x100add10
+001DCD61  push     0
+001DCD63  push     eax
+001DCD64  call     0x105247d0    ; String::public static string Concat(object arg0) { }
+001DCD69  add      esp, 0x10
+001DCD6C  push     0
+001DCD6E  push     dword ptr [0x1109842c]
+001DCD74  push     eax
+001DCD75  call     0x10524820    ; String::public static string Concat(string str0, string str1) { }
+001DCD7A  add      esp, 0xc
+001DCD7D  pop      edi
+001DCD7E  pop      esi
+001DCD7F  pop      ebx
+001DCD80  mov      esp, ebp
+001DCD82  pop      ebp
+001DCD83  ret      
+001DCD84  test     esi, esi
+001DCD86  je       0x101dd297
+001DCD8C  push     0

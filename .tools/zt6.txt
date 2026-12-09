@@ -1,0 +1,44 @@
+00195FE0  mov     byte ptr [ebx - 0x30000000], bh
+00195FE6  jmp     0x1f1b416b
+00195FEB  mov     dh, 0xd1
+00195FED  test    edx, edx
+00195FEF  je      0x1019600b
+00195FF1  mov     eax, dword ptr [0x11096e90]
+00195FF6  cmp     dword ptr [eax + 0x74], 0
+00195FFA  jne     0x1019600b
+00195FFC  mov     ecx, dword ptr [0x11096e90]
+00196002  push    ecx
+00196003  call    0x100ad560
+00196008  add     esp, 4
+0019600B  xor     edx, edx
+0019600D  jne     0x10195fda
+0019600F  mov     eax, dword ptr [0x11096e90]
+00196014  push    eax
+00196015  call    0x10003d80
+0019601A  add     esp, 4
+0019601D  mov     ecx, eax
+0019601F  call    0x10003370
+00196024  mov     dword ptr [ebp - 0x13cc], eax
+0019602A  mov     ecx, dword ptr [ebp - 0x13cc]
+00196030  push    ecx
+00196031  call    0x10002340
+00196036  add     esp, 4
+00196039  push    0
+0019603B  push    1
+0019603D  mov     ecx, dword ptr [ebp - 0x13cc]
+00196043  call    0x10002380
+00196048  jmp     0x10196b5a
+0019604D  jmp     0x10196b5a
+00196052  mov     edx, dword ptr [0x11096e90]
+00196058  mov     al, byte ptr [edx + 0xbb]
+0019605E  shr     al, 1
+00196060  and     al, 1
+00196062  movzx   ecx, al
+00196065  test    ecx, ecx
+00196067  je      0x10196083
+00196069  mov     edx, dword ptr [0x11096e90]
+0019606F  cmp     dword ptr [edx + 0x74], 0
+00196073  jne     0x10196083
+00196075  mov     eax, dword ptr [0x11096e90]
+0019607A  push    eax
+0019607B  call    0x100ad560

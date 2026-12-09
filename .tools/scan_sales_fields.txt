@@ -1,0 +1,224 @@
+=== disp 0x73c  (15 hits) ===
+  EncodingTable::cctor  x1
+      006C8B25  mov dword ptr [esi + 0x73c], eax
+  GameForm::CommonCode  x1
+      00146C34  mov ecx, dword ptr [eax + 0x73c]
+  GameForm::DoEvent  x1
+      00153A6A  mov ecx, dword ptr [eax + 0x73c]
+  GameForm::HiScoreSave  x2
+      00164C51  mov ecx, dword ptr [ecx + 0x73c]
+      00164CD2  mov ecx, dword ptr [eax + 0x73c]
+  GameForm::LoadGameData  x1
+      00167836  mov ebx, dword ptr [eax + 0x73c]
+  GameForm::SaveGameData  x1
+      001BC910  mov ecx, dword ptr [eax + 0x73c]
+  GameForm::_draw  x2
+      001D279E  mov ecx, dword ptr [eax + 0x73c]
+      001D2823  mov ecx, dword ptr [eax + 0x73c]
+  GameForm::cctor  x1
+      001CB07A  mov dword ptr [ecx + 0x73c], eax
+  SubForm::_draw3  x3
+      00257C32  mov ecx, dword ptr [eax + 0x73c]
+      00257CA3  mov ecx, dword ptr [eax + 0x73c]
+      00257D14  mov ecx, dword ptr [eax + 0x73c]
+  SubForm::_draw4  x2
+      00264506  mov ecx, dword ptr [eax + 0x73c]
+      00264554  mov ecx, dword ptr [eax + 0x73c]
+=== disp 0x744  (7 hits) ===
+  EncodingTable::cctor  x1
+      006C8B54  mov dword ptr [esi + 0x744], eax
+  GameForm::CommonCode  x1
+      00146C57  mov ecx, dword ptr [eax + 0x744]
+  GameForm::LoadGameData  x1
+      0016788A  mov ebx, dword ptr [eax + 0x744]
+  GameForm::SaveGameData  x1
+      001BC960  mov ecx, dword ptr [eax + 0x744]
+  GameForm::cctor  x1
+      001CB0B5  mov dword ptr [ecx + 0x744], eax
+  SubForm::_draw4  x2
+      0026468E  mov ecx, dword ptr [eax + 0x744]
+      00264F86  mov ecx, dword ptr [eax + 0x744]
+=== disp 0x748  (22 hits) ===
+  EncodingTable::cctor  x1
+      006C8B75  mov dword ptr [esi + 0x748], eax
+  GameForm::CommonCode  x1
+      0014904C  mov ecx, dword ptr [eax + 0x748]
+  GameForm::DoEvent  x3
+      00153D9E  mov ecx, dword ptr [eax + 0x748]
+      0015432E  mov ecx, dword ptr [eax + 0x748]
+      0015442C  mov ecx, dword ptr [eax + 0x748]
+  GameForm::LoadGameData  x1
+      001678B4  mov ebx, dword ptr [eax + 0x748]
+  GameForm::SaveGameData  x1
+      001BC988  mov ecx, dword ptr [eax + 0x748]
+  GameForm::_draw  x14
+      001D2BAF  mov ecx, dword ptr [eax + 0x748]
+      001D2C64  mov ecx, dword ptr [eax + 0x748]
+      001D2DAE  mov ecx, dword ptr [eax + 0x748]
+      001D2E78  mov ecx, dword ptr [eax + 0x748]
+      001D2F08  mov edx, dword ptr [ecx + 0x748]
+      001D2FC2  mov ecx, dword ptr [eax + 0x748]
+      001D3076  mov ecx, dword ptr [eax + 0x748]
+      001D31DE  mov ecx, dword ptr [eax + 0x748]
+      001D3266  mov ecx, dword ptr [eax + 0x748]
+      001D32F4  mov eax, dword ptr [ecx + 0x748]
+      001D3637  mov ecx, dword ptr [eax + 0x748]
+      001D37A7  mov ecx, dword ptr [eax + 0x748]
+      001D389A  mov ecx, dword ptr [eax + 0x748]
+      001D39C8  mov edx, dword ptr [ecx + 0x748]
+  GameForm::cctor  x1
+      001CB0D1  mov dword ptr [ecx + 0x748], eax
+=== disp 0x78c  (5 hits) ===
+  EncodingTable::cctor  x1
+      006C8CF1  mov dword ptr [esi + 0x78c], eax
+  GameForm::CommonCode  x1
+      00149090  mov ecx, dword ptr [eax + 0x78c]
+  GameForm::LoadGameData  x1
+      00167CB8  mov edi, dword ptr [eax + 0x78c]
+  GameForm::SaveGameData  x1
+      001BCD52  mov ecx, dword ptr [eax + 0x78c]
+  GameForm::cctor  x1
+      001CB2EC  mov dword ptr [ecx + 0x78c], eax
+=== disp 0x798  (4 hits) ===
+  EncodingTable::cctor  x1
+      006C8D41  mov dword ptr [esi + 0x798], eax
+  GameForm::LoadGameData  x1
+      00167D36  mov edi, dword ptr [eax + 0x798]
+  GameForm::SaveGameData  x1
+      001BCDCA  mov ecx, dword ptr [eax + 0x798]
+  GameForm::cctor  x1
+      001CB340  mov dword ptr [ecx + 0x798], eax
+=== disp 0x790  (11 hits) ===
+  EncodingTable::cctor  x1
+      006C8D12  mov dword ptr [esi + 0x790], eax
+  GameForm::AddHanbaiSendenNinki  x3
+      0013828B  mov eax, dword ptr [eax + 0x790]
+      00138465  mov ecx, dword ptr [ecx + 0x790]
+      001384FA  mov eax, dword ptr [eax + 0x790]
+  GameForm::AddHanbaiSyokaiNinki  x3
+      0013869B  mov eax, dword ptr [eax + 0x790]
+      00138875  mov ecx, dword ptr [ecx + 0x790]
+      0013890A  mov eax, dword ptr [eax + 0x790]
+  GameForm::CommonCode  x1
+      00149C04  mov esi, dword ptr [eax + 0x790]
+  GameForm::LoadGameData  x1
+      00167CE2  mov edi, dword ptr [eax + 0x790]
+  GameForm::SaveGameData  x1
+      001BCD7A  mov ecx, dword ptr [eax + 0x790]
+  GameForm::cctor  x1
+      001CB308  mov dword ptr [ecx + 0x790], eax
+=== disp 0x794  (19 hits) ===
+  EncodingTable::cctor  x1
+      006C8D20  mov dword ptr [esi + 0x794], eax
+  GameForm::CommonCode  x15
+      00149910  mov ecx, dword ptr [eax + 0x794]
+      0014994F  mov ecx, dword ptr [eax + 0x794]
+      0014999A  mov ecx, dword ptr [eax + 0x794]
+      001499D4  mov ecx, dword ptr [eax + 0x794]
+      00149A0E  mov ecx, dword ptr [eax + 0x794]
+      00149A4A  mov ecx, dword ptr [eax + 0x794]
+      00149A86  mov ecx, dword ptr [eax + 0x794]
+      00149AC0  mov ecx, dword ptr [eax + 0x794]
+      00149AFC  mov ecx, dword ptr [eax + 0x794]
+      00149B36  mov ecx, dword ptr [eax + 0x794]
+      00149B79  mov ecx, dword ptr [eax + 0x794]
+      00149BB9  mov ecx, dword ptr [eax + 0x794]
+      00149BFE  mov ecx, dword ptr [eax + 0x794]
+      00149C4B  mov ecx, dword ptr [eax + 0x794]
+      00149D24  mov ecx, dword ptr [eax + 0x794]
+  GameForm::LoadGameData  x1
+      00167D0C  mov edi, dword ptr [eax + 0x794]
+  GameForm::SaveGameData  x1
+      001BCDA2  mov ecx, dword ptr [eax + 0x794]
+  GameForm::cctor  x1
+      001CB324  mov dword ptr [ecx + 0x794], eax
+=== disp 0x79c  (9 hits) ===
+  EncodingTable::cctor  x1
+      006C8D4A  mov dword ptr [esi + 0x79c], eax
+  GameForm::CommonCode  x3
+      00149C51  mov esi, dword ptr [eax + 0x79c]
+      00149C81  mov ecx, dword ptr [eax + 0x79c]
+      00149CBE  mov ecx, dword ptr [eax + 0x79c]
+  GameForm::DoEvent  x2
+      00154334  mov esi, dword ptr [eax + 0x79c]
+      00154432  mov esi, dword ptr [eax + 0x79c]
+  GameForm::LoadGameData  x1
+      00167D60  mov edi, dword ptr [eax + 0x79c]
+  GameForm::SaveGameData  x1
+      001BCDF2  mov ecx, dword ptr [eax + 0x79c]
+  GameForm::cctor  x1
+      001CB35C  mov dword ptr [ecx + 0x79c], eax
+=== disp 0x7ac  (30 hits) ===
+  GameForm::CommonCode  x27
+      00146346  mov esi, dword ptr [eax + 0x7ac]
+      0014638A  mov esi, dword ptr [eax + 0x7ac]
+      001463DE  mov esi, dword ptr [eax + 0x7ac]
+      00146422  mov esi, dword ptr [eax + 0x7ac]
+      00146466  mov esi, dword ptr [eax + 0x7ac]
+      001464AA  mov esi, dword ptr [eax + 0x7ac]
+      001464EE  mov esi, dword ptr [eax + 0x7ac]
+      00146532  mov esi, dword ptr [eax + 0x7ac]
+      00146573  mov esi, dword ptr [eax + 0x7ac]
+      001465AF  mov esi, dword ptr [eax + 0x7ac]
+      00146647  mov ecx, dword ptr [eax + 0x7ac]
+      00146666  mov ecx, dword ptr [eax + 0x7ac]
+      00146685  mov ecx, dword ptr [eax + 0x7ac]
+      001466A4  mov ecx, dword ptr [eax + 0x7ac]
+      001466E2  mov ecx, dword ptr [eax + 0x7ac]
+      0014670F  mov ecx, dword ptr [ecx + 0x7ac]
+      00146730  mov ecx, dword ptr [ecx + 0x7ac]
+      00146750  mov ecx, dword ptr [ecx + 0x7ac]
+      00149D9A  mov ecx, dword ptr [eax + 0x7ac]
+      00149DDC  mov ecx, dword ptr [eax + 0x7ac]
+      00149E1E  mov ecx, dword ptr [eax + 0x7ac]
+      00149E60  mov ecx, dword ptr [eax + 0x7ac]
+      00149EA2  mov ecx, dword ptr [eax + 0x7ac]
+      00149EE4  mov ecx, dword ptr [eax + 0x7ac]
+      00149F26  mov ecx, dword ptr [eax + 0x7ac]
+      00149F68  mov ecx, dword ptr [eax + 0x7ac]
+      00149FAA  mov ecx, dword ptr [eax + 0x7ac]
+  GameForm::cctor  x1
+      001CB477  mov dword ptr [ecx + 0x7ac], eax
+  SubForm::_draw4  x2
+      0026325F  mov ecx, dword ptr [eax + 0x7ac]
+      00263367  mov ecx, dword ptr [eax + 0x7ac]
+=== disp 0x768  (18 hits) ===
+  EncodingTable::cctor  x1
+      006C8C27  mov dword ptr [esi + 0x768], eax
+  GameForm::CommonCode  x3
+      00146C0B  mov ecx, dword ptr [edx + 0x768]
+      0014AF8E  mov edi, dword ptr [eax + 0x768]
+      0014AFBE  mov ebx, dword ptr [ecx + 0x768]
+  GameForm::DoEvent  x3
+      0014BDFE  mov edi, dword ptr [eax + 0x768]
+      0014BE33  mov ebx, dword ptr [eax + 0x768]
+      0014D2A1  mov ecx, dword ptr [eax + 0x768]
+  GameForm::LoadGameData  x1
+      00167A13  mov ebx, dword ptr [eax + 0x768]
+  GameForm::SaveGameData  x1
+      001BCAC8  mov ecx, dword ptr [eax + 0x768]
+  GameForm::_draw  x1
+      001D3710  mov ecx, dword ptr [eax + 0x768]
+  GameForm::cctor  x1
+      001CB1B4  mov dword ptr [ecx + 0x768], eax
+  LeaderboardData::SetSaveData  x1
+      001D90F3  mov ecx, dword ptr [edi + 0x768]
+  SubForm::MainProcess  x2
+      001ECAF6  mov ebx, dword ptr [eax + 0x768]
+      001ECB3C  mov edi, dword ptr [ecx + 0x768]
+  SubForm::_draw4  x4
+      00264771  mov ecx, dword ptr [eax + 0x768]
+      00264800  mov ecx, dword ptr [eax + 0x768]
+      00264823  mov ecx, dword ptr [edx + 0x768]
+      002648BC  mov ecx, dword ptr [eax + 0x768]
+=== disp 0x4e0  (5 hits) ===
+  EncodingTable::cctor  x1
+      006C7D8E  mov dword ptr [esi + 0x4e0], eax
+  GameForm::DoEvent  x1
+      00159E56  mov esi, dword ptr [eax + 0x4e0]
+  GameForm::LoadGameData  x1
+      00166897  mov dword ptr [ecx + 0x4e0], eax
+  GameForm::SaveGameData  x1
+      001BBA2F  push dword ptr [eax + 0x4e0]
+  KInput::Update  x1
+      003BE858  mov dword ptr [eax + 0x4e0], 0xa4

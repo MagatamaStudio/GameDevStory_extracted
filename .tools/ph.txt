@@ -1,0 +1,126 @@
+00188980  call    0x100021c0
+00188985  mov     dword ptr [ebp - 0x3a4c], eax
+0018898B  mov     eax, dword ptr [ebp - 0x1c]
+0018898E  mov     dword ptr [ebp - 0x3a48], eax
+00188994  push    0
+00188996  push    0
+00188998  mov     ecx, dword ptr [ebp - 0x3a48]
+0018899E  push    ecx
+0018899F  mov     edx, dword ptr [ebp - 0x3a4c]
+001889A5  push    edx
+001889A6  mov     eax, dword ptr [ebp + 8]
+001889A9  push    eax
+001889AA  call    0x101b81a0
+001889AF  add     esp, 0x14
+001889B2  mov     ecx, dword ptr [0x11096e90]
+001889B8  mov     dl, byte ptr [ecx + 0xbb]
+001889BE  shr     dl, 1
+001889C0  and     dl, 1
+001889C3  movzx   eax, dl
+001889C6  test    eax, eax
+001889C8  je      0x101889e5
+001889CA  mov     ecx, dword ptr [0x11096e90]
+001889D0  cmp     dword ptr [ecx + 0x74], 0
+001889D4  jne     0x101889e5
+001889D6  mov     edx, dword ptr [0x11096e90]
+001889DC  push    edx
+001889DD  call    0x100ad560
+001889E2  add     esp, 4
+001889E5  xor     eax, eax
+001889E7  jne     0x101889b2
+001889E9  mov     ecx, dword ptr [0x11096e90]
+001889EF  push    ecx
+001889F0  call    0x10003d80
+001889F5  add     esp, 4
+001889F8  mov     ecx, eax
+001889FA  call    0x10003730
+001889FF  mov     dword ptr [ebp - 0x3a50], eax
+00188A05  cmp     dword ptr [ebp - 0x3a50], 0
+00188A0C  je      0x10188a12
+00188A0E  jmp     0x10188a85
+00188A10  jmp     0x10188a85
+00188A12  push    7
+00188A14  mov     edx, dword ptr [0x1109d2e4]
+00188A1A  push    edx
+00188A1B  call    0x100acab0
+00188A20  add     esp, 8
+00188A23  mov     dword ptr [ebp - 0x3a54], eax
+00188A29  mov     eax, dword ptr [0x11096e90]
+00188A2E  mov     cl, byte ptr [eax + 0xbb]
+00188A34  shr     cl, 1
+00188A36  and     cl, 1
+00188A39  movzx   edx, cl
+00188A3C  test    edx, edx
+00188A3E  je      0x10188a5a
+00188A40  mov     eax, dword ptr [0x11096e90]
+00188A45  cmp     dword ptr [eax + 0x74], 0
+00188A49  jne     0x10188a5a
+00188A4B  mov     ecx, dword ptr [0x11096e90]
+00188A51  push    ecx
+00188A52  call    0x100ad560
+00188A57  add     esp, 4
+00188A5A  xor     edx, edx
+00188A5C  jne     0x10188a29
+00188A5E  mov     eax, dword ptr [ebp - 0x3a54]
+00188A64  push    eax
+00188A65  mov     ecx, dword ptr [0x11096e90]
+00188A6B  push    ecx
+00188A6C  call    0x10003d80
+00188A71  add     esp, 4
+00188A74  mov     ecx, eax
+00188A76  call    0x10004500
+00188A7B  jmp     0x10188b1c
+00188A80  jmp     0x10188b1c
+00188A85  mov     edx, dword ptr [0x11096e90]
+00188A8B  mov     al, byte ptr [edx + 0xbb]
+00188A91  shr     al, 1
+00188A93  and     al, 1
+00188A95  movzx   ecx, al
+00188A98  test    ecx, ecx
+00188A9A  je      0x10188ab6
+00188A9C  mov     edx, dword ptr [0x11096e90]
+00188AA2  cmp     dword ptr [edx + 0x74], 0
+00188AA6  jne     0x10188ab6
+00188AA8  mov     eax, dword ptr [0x11096e90]
+00188AAD  push    eax
+00188AAE  call    0x100ad560
+00188AB3  add     esp, 4
+00188AB6  xor     ecx, ecx
+00188AB8  jne     0x10188a85
+00188ABA  mov     edx, dword ptr [0x11096e90]
+00188AC0  push    edx
+00188AC1  call    0x10003d80
+00188AC6  add     esp, 4
+00188AC9  mov     ecx, eax
+00188ACB  call    0x10003730
+00188AD0  mov     dword ptr [ebp - 0x3a58], eax
+00188AD6  mov     eax, dword ptr [0x11096e00]
+00188ADB  mov     cl, byte ptr [eax + 0xbb]
+00188AE1  shr     cl, 1
+00188AE3  and     cl, 1
+00188AE6  movzx   edx, cl
+00188AE9  test    edx, edx
+00188AEB  je      0x10188b07
+00188AED  mov     eax, dword ptr [0x11096e00]
+00188AF2  cmp     dword ptr [eax + 0x74], 0
+00188AF6  jne     0x10188b07
+00188AF8  mov     ecx, dword ptr [0x11096e00]
+00188AFE  push    ecx
+00188AFF  call    0x100ad560
+00188B04  add     esp, 4
+00188B07  xor     edx, edx
+00188B09  jne     0x10188ad6
+00188B0B  push    0
+00188B0D  mov     eax, dword ptr [ebp - 0x3a58]
+00188B13  push    eax
+00188B14  call    0x102ce940
+00188B19  add     esp, 8
+00188B1C  mov     dword ptr [ebp - 4], 0
+00188B23  jmp     0x101a4c87
+00188B28  jmp     0x101a4c87
+00188B2D  mov     ecx, dword ptr [0x11096e90]
+00188B33  mov     dl, byte ptr [ecx + 0xbb]
+00188B39  shr     dl, 1
+00188B3B  and     dl, 1
+00188B3E  .byte   0x0f
+00188B3F  .byte   0xb6

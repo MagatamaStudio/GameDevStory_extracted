@@ -1,0 +1,76 @@
+001863A0  mov     cl, byte ptr [eax + 0xbb]
+001863A6  shr     cl, 1
+001863A8  and     cl, 1
+001863AB  movzx   edx, cl
+001863AE  test    edx, edx
+001863B0  je      0x101863cc
+001863B2  mov     eax, dword ptr [0x11096e90]
+001863B7  cmp     dword ptr [eax + 0x74], 0
+001863BB  jne     0x101863cc
+001863BD  mov     ecx, dword ptr [0x11096e90]
+001863C3  push    ecx
+001863C4  call    0x100ad560
+001863C9  add     esp, 4
+001863CC  xor     edx, edx
+001863CE  jne     0x1018639b
+001863D0  mov     eax, dword ptr [0x11096e90]
+001863D5  push    eax
+001863D6  call    0x10003d80
+001863DB  add     esp, 4
+001863DE  mov     ecx, eax
+001863E0  call    0x10003240
+001863E5  mov     dword ptr [ebp - 0xbd0], eax
+001863EB  mov     ecx, dword ptr [ebp - 0xbd0]
+001863F1  push    ecx
+001863F2  call    0x10002340
+001863F7  add     esp, 4
+001863FA  push    1
+001863FC  push    7
+001863FE  mov     ecx, dword ptr [ebp - 0xbd0]
+00186404  call    0x10002380
+00186409  mov     edx, dword ptr [0x11096e90]
+0018640F  push    edx
+00186410  call    0x10003d80
+00186415  add     esp, 4
+00186418  mov     ecx, eax
+0018641A  call    0x100032e0
+0018641F  mov     dword ptr [ebp - 0xbd4], eax
+00186425  mov     eax, dword ptr [ebp - 0xbd4]
+0018642B  push    eax
+0018642C  call    0x10002340
+00186431  add     esp, 4
+00186434  push    5
+00186436  mov     ecx, dword ptr [ebp - 0xbd4]
+0018643C  call    0x10002160
+00186441  mov     dword ptr [ebp - 0xbd8], eax
+00186447  mov     ecx, dword ptr [ebp - 0xbd8]
+0018644D  mov     edx, dword ptr [ecx]
+0018644F  mov     dword ptr [ebp - 0x381c], edx
+00186455  push    0xa
+00186457  mov     eax, dword ptr [ebp - 0x381c]
+0018645D  push    eax
+0018645E  call    0x10002060
+00186463  add     esp, 8
+00186466  mov     ecx, dword ptr [ebp - 0xbd8]
+0018646C  mov     dword ptr [ecx], eax
+0018646E  mov     edx, dword ptr [0x11096e90]
+00186474  push    edx
+00186475  call    0x10003d80
+0018647A  add     esp, 4
+0018647D  mov     ecx, eax
+0018647F  call    0x100032e0
+00186484  mov     dword ptr [ebp - 0xbdc], eax
+0018648A  mov     eax, dword ptr [ebp - 0xbdc]
+00186490  push    eax
+00186491  call    0x10002340
+00186496  add     esp, 4
+00186499  mov     dword ptr [ebp - 0x3820], 5
+001864A3  mov     ecx, dword ptr [ebp - 0x3820]
+001864A9  push    ecx
+001864AA  mov     ecx, dword ptr [ebp - 0xbdc]
+001864B0  call    0x100021c0
+001864B5  mov     dword ptr [ebp - 0x3824], eax
+001864BB  .byte   0x83
+001864BC  .byte   0xbd
+001864BD  fadd    st(7), st(0)
+001864BF  .byte   0xff

@@ -1,0 +1,797 @@
+
+########## AddZyanru call sites: 21 ##########
+RVAs: 0x16a92f, 0x1b3527, 0x1b3557, 0x1b3584, 0x1b35b4, 0x1b35e4, 0x1b3611, 0x1b3641, 0x1b3671, 0x1b369e, 0x1b36ce, 0x1b36fe, 0x1b372b, 0x1b375b, 0x1b378b, 0x1b37b8, 0x1b37e8, 0x1b3818, 0x1b3845, 0x1b3875, 0x1b38a5
+
+--- window before call @ RVA 0x16a92f ---
+0016a87b  cmp      dword ptr [esi + 0xc], 6
+0016a87f  push     0
+0016a881  jbe      0x1016b5d9
+0016a887  push     dword ptr [esi + 0x28]
+0016a88a  call     0x105551e0
+0016a88f  add      esp, 8
+0016a892  mov      dword ptr [ebp - 0x68], eax
+0016a895  cmp      dword ptr [esi + 0xc], 7
+0016a899  push     0
+0016a89b  jbe      0x1016b5d9
+0016a8a1  push     dword ptr [esi + 0x2c]
+0016a8a4  call     0x105551e0
+0016a8a9  add      esp, 8
+0016a8ac  mov      dword ptr [ebp - 0x6c], eax
+0016a8af  cmp      dword ptr [esi + 0xc], 8
+0016a8b3  push     0
+0016a8b5  jbe      0x1016b5d9
+0016a8bb  push     dword ptr [esi + 0x30]
+0016a8be  call     0x105551e0
+0016a8c3  add      esp, 8
+0016a8c6  mov      dword ptr [ebp + 0xc], eax
+0016a8c9  cmp      dword ptr [esi + 0xc], 9
+0016a8cd  push     0
+0016a8cf  jbe      0x1016b5d9
+0016a8d5  push     dword ptr [esi + 0x34]
+0016a8d8  call     0x105551e0
+0016a8dd  add      esp, 8
+0016a8e0  mov      ebx, eax
+0016a8e2  cmp      dword ptr [esi + 0xc], 0xa
+0016a8e6  push     0
+0016a8e8  jbe      0x1016b5d9
+0016a8ee  push     dword ptr [esi + 0x38]
+0016a8f1  call     0x105551e0
+0016a8f6  add      esp, 8
+0016a8f9  mov      edi, eax
+0016a8fb  cmp      dword ptr [esi + 0xc], 0xb
+0016a8ff  push     0
+0016a901  jbe      0x1016b5d9
+0016a907  push     dword ptr [esi + 0x3c]
+0016a90a  call     0x105551e0
+0016a90f  push     0
+0016a911  push     eax
+0016a912  push     edi
+0016a913  push     ebx
+0016a914  push     dword ptr [ebp + 0xc]
+0016a917  push     dword ptr [ebp - 0x6c]
+0016a91a  push     dword ptr [ebp - 0x68]
+0016a91d  push     dword ptr [ebp - 0x64]
+0016a920  push     dword ptr [ebp - 0x60]
+0016a923  push     dword ptr [ebp - 0x5c]
+0016a926  push     dword ptr [ebp - 0x58]
+0016a929  push     dword ptr [ebp - 0x54]
+0016a92c  push     dword ptr [ebp + 8]
+0016a92f  call     0x1013d510  <== CALL
+
+--- window before call @ RVA 0x1b3527 ---
+001b3473  out      3, eax
+001b3475  add      byte ptr [eax], al
+001b3477  push     0x14
+001b3479  push     0x3e7
+001b347e  push     0x18
+001b3480  push     0x3e7
+001b3485  push     0x17
+001b3487  push     0xb
+001b3489  push     ebx
+001b348a  call     0x1013bb30
+001b348f  mov      eax, dword ptr [0x11096e90]
+001b3494  add      esp, 0xb8
+001b349a  mov      eax, dword ptr [eax + 0x5c]
+001b349d  mov      ecx, dword ptr [eax + 0x87c]
+001b34a3  mov      esi, dword ptr [eax + 0x88c]
+001b34a9  test     ecx, ecx
+001b34ab  je       0x101b513d
+001b34b1  push     0
+001b34b3  call     0x100021c0
+001b34b8  test     esi, esi
+001b34ba  je       0x101b513d
+001b34c0  push     1
+001b34c2  push     eax
+001b34c3  mov      ecx, esi
+001b34c5  call     0x10002380
+001b34ca  mov      eax, dword ptr [0x11096e90]
+001b34cf  mov      eax, dword ptr [eax + 0x5c]
+001b34d2  mov      ecx, dword ptr [eax + 0x87c]
+001b34d8  mov      esi, dword ptr [eax + 0x88c]
+001b34de  test     ecx, ecx
+001b34e0  je       0x101b513d
+001b34e6  push     2
+001b34e8  call     0x100021c0
+001b34ed  test     esi, esi
+001b34ef  je       0x101b513d
+001b34f5  push     0
+001b34f7  push     eax
+001b34f8  mov      ecx, esi
+001b34fa  call     0x10002380
+001b34ff  push     0
+001b3501  push     dword ptr [0x1109aacc]
+001b3507  call     0x101db510
+001b350c  push     0
+001b350e  push     2
+001b3510  push     4
+001b3512  push     3
+001b3514  push     5
+001b3516  push     1
+001b3518  push     0x1e
+001b351a  push     0x28
+001b351c  push     0x514
+001b3521  push     eax
+001b3522  push     1
+001b3524  push     0
+001b3526  push     ebx
+001b3527  call     0x1013d510  <== CALL
+
+--- window before call @ RVA 0x1b3557 ---
+001b34a3  mov      esi, dword ptr [eax + 0x88c]
+001b34a9  test     ecx, ecx
+001b34ab  je       0x101b513d
+001b34b1  push     0
+001b34b3  call     0x100021c0
+001b34b8  test     esi, esi
+001b34ba  je       0x101b513d
+001b34c0  push     1
+001b34c2  push     eax
+001b34c3  mov      ecx, esi
+001b34c5  call     0x10002380
+001b34ca  mov      eax, dword ptr [0x11096e90]
+001b34cf  mov      eax, dword ptr [eax + 0x5c]
+001b34d2  mov      ecx, dword ptr [eax + 0x87c]
+001b34d8  mov      esi, dword ptr [eax + 0x88c]
+001b34de  test     ecx, ecx
+001b34e0  je       0x101b513d
+001b34e6  push     2
+001b34e8  call     0x100021c0
+001b34ed  test     esi, esi
+001b34ef  je       0x101b513d
+001b34f5  push     0
+001b34f7  push     eax
+001b34f8  mov      ecx, esi
+001b34fa  call     0x10002380
+001b34ff  push     0
+001b3501  push     dword ptr [0x1109aacc]
+001b3507  call     0x101db510
+001b350c  push     0
+001b350e  push     2
+001b3510  push     4
+001b3512  push     3
+001b3514  push     5
+001b3516  push     1
+001b3518  push     0x1e
+001b351a  push     0x28
+001b351c  push     0x514
+001b3521  push     eax
+001b3522  push     1
+001b3524  push     0
+001b3526  push     ebx
+001b3527  call     0x1013d510
+001b352c  push     0
+001b352e  push     dword ptr [0x1109aac0]
+001b3534  call     0x101db510
+001b3539  add      esp, 0x44
+001b353c  push     0
+001b353e  push     7
+001b3540  push     6
+001b3542  push     5
+001b3544  push     4
+001b3546  push     0
+001b3548  push     0x23
+001b354a  push     0x2d
+001b354c  push     0x3e8
+001b3551  push     eax
+001b3552  push     1
+001b3554  push     1
+001b3556  push     ebx
+001b3557  call     0x1013d510  <== CALL
+
+--- window before call @ RVA 0x1b3584 ---
+001b34d0  inc      eax
+001b34d1  pop      esp
+001b34d2  mov      ecx, dword ptr [eax + 0x87c]
+001b34d8  mov      esi, dword ptr [eax + 0x88c]
+001b34de  test     ecx, ecx
+001b34e0  je       0x101b513d
+001b34e6  push     2
+001b34e8  call     0x100021c0
+001b34ed  test     esi, esi
+001b34ef  je       0x101b513d
+001b34f5  push     0
+001b34f7  push     eax
+001b34f8  mov      ecx, esi
+001b34fa  call     0x10002380
+001b34ff  push     0
+001b3501  push     dword ptr [0x1109aacc]
+001b3507  call     0x101db510
+001b350c  push     0
+001b350e  push     2
+001b3510  push     4
+001b3512  push     3
+001b3514  push     5
+001b3516  push     1
+001b3518  push     0x1e
+001b351a  push     0x28
+001b351c  push     0x514
+001b3521  push     eax
+001b3522  push     1
+001b3524  push     0
+001b3526  push     ebx
+001b3527  call     0x1013d510
+001b352c  push     0
+001b352e  push     dword ptr [0x1109aac0]
+001b3534  call     0x101db510
+001b3539  add      esp, 0x44
+001b353c  push     0
+001b353e  push     7
+001b3540  push     6
+001b3542  push     5
+001b3544  push     4
+001b3546  push     0
+001b3548  push     0x23
+001b354a  push     0x2d
+001b354c  push     0x3e8
+001b3551  push     eax
+001b3552  push     1
+001b3554  push     1
+001b3556  push     ebx
+001b3557  call     0x1013d510
+001b355c  push     0
+001b355e  push     dword ptr [0x1109aab0]
+001b3564  call     0x101db510
+001b3569  push     0
+001b356b  push     2
+001b356d  push     6
+001b356f  push     3
+001b3571  push     1
+001b3573  push     4
+001b3575  push     0x23
+001b3577  push     0x2d
+001b3579  push     0x5dc
+001b357e  push     eax
+001b357f  push     1
+001b3581  push     0x12
+001b3583  push     ebx
+001b3584  call     0x1013d510  <== CALL
+
+########## AddNaiyo call sites: 82 ##########
+RVAs: 0x16aaaf, 0x1b38d4, 0x1b3906, 0x1b3938, 0x1b396a, 0x1b399c, 0x1b39ce, 0x1b3a00, 0x1b3a32, 0x1b3a61, 0x1b3a93, 0x1b3ac2, 0x1b3af4, 0x1b3b26, 0x1b3b58, 0x1b3b8a, 0x1b3bbc, 0x1b3bee, 0x1b3c20, 0x1b3c52, 0x1b3c84, 0x1b3cb6, 0x1b3ce8, 0x1b3d1a, 0x1b3d4c, 0x1b3d7e, 0x1b3db0, 0x1b3de2, 0x1b3e14, 0x1b3e46, 0x1b3e78, 0x1b3eaa, 0x1b3edc, 0x1b3f0e, 0x1b3f40, 0x1b3f72, 0x1b3fa4, 0x1b3fd6, 0x1b4008, 0x1b403a, 0x1b406c, 0x1b409e, 0x1b40cd, 0x1b40ff, 0x1b4131, 0x1b4163, 0x1b4195, 0x1b41c7, 0x1b41f9, 0x1b422b, 0x1b425a, 0x1b428c, 0x1b42bb, 0x1b42ea, 0x1b431c, 0x1b434b, 0x1b437d, 0x1b43af, 0x1b43e1, 0x1b4413, 0x1b4442, 0x1b4474, 0x1b44a6, 0x1b44d8, 0x1b450a, 0x1b453c, 0x1b456e, 0x1b45a0, 0x1b45d2, 0x1b4604, 0x1b4636, 0x1b4668, 0x1b469a, 0x1b46cc, 0x1b46fe, 0x1b4730, 0x1b4762, 0x1b4794, 0x1b47c6, 0x1b47f8, 0x1b482a, 0x1b485c
+
+--- window before call @ RVA 0x16aaaf ---
+0016a9fb  pop      es
+0016a9fc  push     0
+0016a9fe  jbe      0x1016b5d9
+0016aa04  push     dword ptr [esi + 0x2c]
+0016aa07  call     0x105551e0
+0016aa0c  add      esp, 8
+0016aa0f  mov      dword ptr [ebp - 0x68], eax
+0016aa12  cmp      dword ptr [esi + 0xc], 8
+0016aa16  push     0
+0016aa18  jbe      0x1016b5d9
+0016aa1e  push     dword ptr [esi + 0x30]
+0016aa21  call     0x105551e0
+0016aa26  add      esp, 8
+0016aa29  mov      dword ptr [ebp - 0x6c], eax
+0016aa2c  cmp      dword ptr [esi + 0xc], 9
+0016aa30  push     0
+0016aa32  jbe      0x1016b5d9
+0016aa38  push     dword ptr [esi + 0x34]
+0016aa3b  call     0x105551e0
+0016aa40  add      esp, 8
+0016aa43  mov      dword ptr [ebp + 0xc], eax
+0016aa46  cmp      dword ptr [esi + 0xc], 0xa
+0016aa4a  push     0
+0016aa4c  jbe      0x1016b5d9
+0016aa52  push     dword ptr [esi + 0x38]
+0016aa55  call     0x105551e0
+0016aa5a  add      esp, 8
+0016aa5d  mov      ebx, eax
+0016aa5f  cmp      dword ptr [esi + 0xc], 0xb
+0016aa63  push     0
+0016aa65  jbe      0x1016b5d9
+0016aa6b  push     dword ptr [esi + 0x3c]
+0016aa6e  call     0x105551e0
+0016aa73  add      esp, 8
+0016aa76  mov      edi, eax
+0016aa78  cmp      dword ptr [esi + 0xc], 0xc
+0016aa7c  push     0
+0016aa7e  jbe      0x1016b5d9
+0016aa84  push     dword ptr [esi + 0x40]
+0016aa87  call     0x105551e0
+0016aa8c  push     0
+0016aa8e  push     eax
+0016aa8f  push     edi
+0016aa90  push     ebx
+0016aa91  push     dword ptr [ebp + 0xc]
+0016aa94  push     dword ptr [ebp - 0x6c]
+0016aa97  push     dword ptr [ebp - 0x68]
+0016aa9a  push     dword ptr [ebp - 0x64]
+0016aa9d  push     dword ptr [ebp - 0x60]
+0016aaa0  push     dword ptr [ebp - 0x5c]
+0016aaa3  push     dword ptr [ebp - 0x58]
+0016aaa6  push     dword ptr [ebp - 0x54]
+0016aaa9  push     dword ptr [ebp - 0x50]
+0016aaac  push     dword ptr [ebp + 8]
+0016aaaf  call     0x1013b220  <== CALL
+
+--- window before call @ RVA 0x1b38d4 ---
+001b3820  xor      eax, 0x1109aa00
+001b3825  call     0x101db510
+001b382a  push     0
+001b382c  push     6
+001b382e  push     4
+001b3830  push     1
+001b3832  push     4
+001b3834  push     6
+001b3836  push     0x32
+001b3838  push     0x2d
+001b383a  push     0x9c4
+001b383f  push     eax
+001b3840  push     1
+001b3842  push     0x10
+001b3844  push     ebx
+001b3845  call     0x1013d510
+001b384a  add      esp, 0x70
+001b384d  push     0
+001b384f  push     dword ptr [0x1109a9f4]
+001b3855  call     0x101db510
+001b385a  push     0
+001b385c  push     7
+001b385e  push     6
+001b3860  push     3
+001b3862  push     5
+001b3864  push     7
+001b3866  push     0x32
+001b3868  push     0x14
+001b386a  push     0xc8
+001b386f  push     eax
+001b3870  push     2
+001b3872  push     0x11
+001b3874  push     ebx
+001b3875  call     0x1013d510
+001b387a  push     0
+001b387c  push     dword ptr [0x1109a9e8]
+001b3882  call     0x101db510
+001b3887  add      esp, 0x44
+001b388a  push     0
+001b388c  push     6
+001b388e  push     2
+001b3890  push     0
+001b3892  push     3
+001b3894  push     6
+001b3896  push     0x32
+001b3898  push     0x2d
+001b389a  push     0x320
+001b389f  push     eax
+001b38a0  push     1
+001b38a2  push     0x13
+001b38a4  push     ebx
+001b38a5  call     0x1013d510
+001b38aa  push     0
+001b38ac  push     dword ptr [0x1109a9d8]
+001b38b2  call     0x101db510
+001b38b7  push     0
+001b38b9  push     6
+001b38bb  push     4
+001b38bd  push     2
+001b38bf  push     1
+001b38c1  push     0
+001b38c3  push     0xe
+001b38c5  push     0x33
+001b38c7  push     0xa
+001b38c9  push     0x96
+001b38ce  push     eax
+001b38cf  push     0
+001b38d1  push     0
+001b38d3  push     ebx
+001b38d4  call     0x1013b220  <== CALL
+
+--- window before call @ RVA 0x1b3906 ---
+001b3852  test     eax, 0xb6e81109
+001b3857  jl       0x101b385b
+001b3859  add      byte ptr [edx], ch
+001b385c  push     7
+001b385e  push     6
+001b3860  push     3
+001b3862  push     5
+001b3864  push     7
+001b3866  push     0x32
+001b3868  push     0x14
+001b386a  push     0xc8
+001b386f  push     eax
+001b3870  push     2
+001b3872  push     0x11
+001b3874  push     ebx
+001b3875  call     0x1013d510
+001b387a  push     0
+001b387c  push     dword ptr [0x1109a9e8]
+001b3882  call     0x101db510
+001b3887  add      esp, 0x44
+001b388a  push     0
+001b388c  push     6
+001b388e  push     2
+001b3890  push     0
+001b3892  push     3
+001b3894  push     6
+001b3896  push     0x32
+001b3898  push     0x2d
+001b389a  push     0x320
+001b389f  push     eax
+001b38a0  push     1
+001b38a2  push     0x13
+001b38a4  push     ebx
+001b38a5  call     0x1013d510
+001b38aa  push     0
+001b38ac  push     dword ptr [0x1109a9d8]
+001b38b2  call     0x101db510
+001b38b7  push     0
+001b38b9  push     6
+001b38bb  push     4
+001b38bd  push     2
+001b38bf  push     1
+001b38c1  push     0
+001b38c3  push     0xe
+001b38c5  push     0x33
+001b38c7  push     0xa
+001b38c9  push     0x96
+001b38ce  push     eax
+001b38cf  push     0
+001b38d1  push     0
+001b38d3  push     ebx
+001b38d4  call     0x1013b220
+001b38d9  add      esp, 0x74
+001b38dc  push     0
+001b38de  push     dword ptr [0x1109a9d0]
+001b38e4  call     0x101db510
+001b38e9  push     0
+001b38eb  push     3
+001b38ed  push     1
+001b38ef  push     0
+001b38f1  push     2
+001b38f3  push     0
+001b38f5  push     2
+001b38f7  push     0x33
+001b38f9  push     0xf
+001b38fb  push     0xc8
+001b3900  push     eax
+001b3901  push     0
+001b3903  push     1
+001b3905  push     ebx
+001b3906  call     0x1013b220  <== CALL
+
+--- window before call @ RVA 0x1b3938 ---
+001b3884  jl       0x101b3888
+001b3886  add      byte ptr [ebx + 0x6a44c4], al
+001b388c  push     6
+001b388e  push     2
+001b3890  push     0
+001b3892  push     3
+001b3894  push     6
+001b3896  push     0x32
+001b3898  push     0x2d
+001b389a  push     0x320
+001b389f  push     eax
+001b38a0  push     1
+001b38a2  push     0x13
+001b38a4  push     ebx
+001b38a5  call     0x1013d510
+001b38aa  push     0
+001b38ac  push     dword ptr [0x1109a9d8]
+001b38b2  call     0x101db510
+001b38b7  push     0
+001b38b9  push     6
+001b38bb  push     4
+001b38bd  push     2
+001b38bf  push     1
+001b38c1  push     0
+001b38c3  push     0xe
+001b38c5  push     0x33
+001b38c7  push     0xa
+001b38c9  push     0x96
+001b38ce  push     eax
+001b38cf  push     0
+001b38d1  push     0
+001b38d3  push     ebx
+001b38d4  call     0x1013b220
+001b38d9  add      esp, 0x74
+001b38dc  push     0
+001b38de  push     dword ptr [0x1109a9d0]
+001b38e4  call     0x101db510
+001b38e9  push     0
+001b38eb  push     3
+001b38ed  push     1
+001b38ef  push     0
+001b38f1  push     2
+001b38f3  push     0
+001b38f5  push     2
+001b38f7  push     0x33
+001b38f9  push     0xf
+001b38fb  push     0xc8
+001b3900  push     eax
+001b3901  push     0
+001b3903  push     1
+001b3905  push     ebx
+001b3906  call     0x1013b220
+001b390b  add      esp, 0x40
+001b390e  push     0
+001b3910  push     dword ptr [0x1109a9c0]
+001b3916  call     0x101db510
+001b391b  push     0
+001b391d  push     6
+001b391f  push     4
+001b3921  push     2
+001b3923  push     1
+001b3925  push     4
+001b3927  push     2
+001b3929  push     0x33
+001b392b  push     0xf
+001b392d  push     0xc8
+001b3932  push     eax
+001b3933  push     0
+001b3935  push     2
+001b3937  push     ebx
+001b3938  call     0x1013b220  <== CALL
+
+########## AddHard call sites: 27 ##########
+RVAs: 0x169d1e, 0x1b230c, 0x1b2356, 0x1b239d, 0x1b23e4, 0x1b242b, 0x1b2472, 0x1b24b9, 0x1b2500, 0x1b2547, 0x1b258e, 0x1b25d5, 0x1b261c, 0x1b2663, 0x1b26aa, 0x1b26f1, 0x1b2738, 0x1b277f, 0x1b27c6, 0x1b280d, 0x1b2854, 0x1b289b, 0x1b28e2, 0x1b2923, 0x1b296a, 0x1b29b1, 0x1b29f8
+
+--- window before call @ RVA 0x169d1e ---
+00169c6a  or       byte ptr [ecx + 0x7e83e045], cl
+00169c70  or       al, 0xe
+00169c72  push     0
+00169c74  jbe      0x1016b5d9
+00169c7a  push     dword ptr [esi + 0x48]
+00169c7d  call     0x105551e0
+00169c82  add      esp, 8
+00169c85  mov      dword ptr [ebp - 0x24], eax
+00169c88  cmp      dword ptr [esi + 0xc], 0xf
+00169c8c  push     0
+00169c8e  jbe      0x1016b5d9
+00169c94  push     dword ptr [esi + 0x4c]
+00169c97  call     0x105551e0
+00169c9c  add      esp, 8
+00169c9f  mov      dword ptr [ebp + 0xc], eax
+00169ca2  cmp      dword ptr [esi + 0xc], 0x10
+00169ca6  push     0
+00169ca8  jbe      0x1016b5d9
+00169cae  push     dword ptr [esi + 0x50]
+00169cb1  call     0x105551e0
+00169cb6  add      esp, 8
+00169cb9  mov      ebx, eax
+00169cbb  cmp      dword ptr [esi + 0xc], 0x11
+00169cbf  push     0
+00169cc1  jbe      0x1016b5d9
+00169cc7  push     dword ptr [esi + 0x54]
+00169cca  call     0x105551e0
+00169ccf  add      esp, 8
+00169cd2  mov      edi, eax
+00169cd4  cmp      dword ptr [esi + 0xc], 0x12
+00169cd8  push     0
+00169cda  jbe      0x1016b5d9
+00169ce0  push     dword ptr [esi + 0x58]
+00169ce3  call     0x105551e0
+00169ce8  push     0
+00169cea  push     eax
+00169ceb  push     edi
+00169cec  push     ebx
+00169ced  push     dword ptr [ebp + 0xc]
+00169cf0  mov      ebx, dword ptr [ebp + 8]
+00169cf3  push     dword ptr [ebp - 0x24]
+00169cf6  push     dword ptr [ebp - 0x20]
+00169cf9  push     dword ptr [ebp - 0x1c]
+00169cfc  push     dword ptr [ebp - 0x18]
+00169cff  push     dword ptr [ebp - 0x28]
+00169d02  push     dword ptr [ebp - 0x2c]
+00169d05  push     dword ptr [ebp - 0x30]
+00169d08  push     dword ptr [ebp - 0x34]
+00169d0b  push     dword ptr [ebp - 0x38]
+00169d0e  push     dword ptr [ebp - 0x3c]
+00169d11  push     dword ptr [ebp - 0x40]
+00169d14  push     dword ptr [ebp - 0x44]
+00169d17  push     dword ptr [ebp - 0x48]
+00169d1a  push     dword ptr [ebp - 0x4c]
+00169d1d  push     ebx
+00169d1e  call     0x10138a30  <== CALL
+
+--- window before call @ RVA 0x1b230c ---
+001b2258  xchg     edx, eax
+001b2259  add      al, byte ptr [eax]
+001b225b  push     0
+001b225d  push     eax
+001b225e  push     1
+001b2260  push     2
+001b2262  push     ebx
+001b2263  call     0x1013aee0
+001b2268  push     0
+001b226a  push     dword ptr [0x1109af80]
+001b2270  call     0x101db510
+001b2275  push     0
+001b2277  push     eax
+001b2278  push     1
+001b227a  push     3
+001b227c  push     ebx
+001b227d  call     0x1013aee0
+001b2282  push     0
+001b2284  push     dword ptr [0x1109ae34]
+001b228a  call     0x101db510
+001b228f  add      esp, 0x40
+001b2292  push     0
+001b2294  push     eax
+001b2295  push     1
+001b2297  push     4
+001b2299  push     ebx
+001b229a  call     0x1013aee0
+001b229f  push     0
+001b22a1  push     dword ptr [0x1109ae30]
+001b22a7  call     0x101db510
+001b22ac  push     0
+001b22ae  push     eax
+001b22af  push     1
+001b22b1  push     5
+001b22b3  push     ebx
+001b22b4  call     0x1013aee0
+001b22b9  push     0
+001b22bb  push     dword ptr [0x1109ae20]
+001b22c1  call     0x101db510
+001b22c6  push     0
+001b22c8  push     eax
+001b22c9  push     1
+001b22cb  push     6
+001b22cd  push     ebx
+001b22ce  call     0x1013aee0
+001b22d3  add      esp, 0x4c
+001b22d6  push     0
+001b22d8  push     dword ptr [0x1109ae18]
+001b22de  call     0x101db510
+001b22e3  push     0
+001b22e5  push     0
+001b22e7  push     0
+001b22e9  push     0
+001b22eb  push     0x64
+001b22ed  push     0x64
+001b22ef  push     0
+001b22f1  push     0x7a120
+001b22f6  push     0x3c
+001b22f8  push     0xa
+001b22fa  push     0
+001b22fc  push     -1
+001b22fe  push     1
+001b2300  push     1
+001b2302  push     0
+001b2304  push     0
+001b2306  push     eax
+001b2307  push     2
+001b2309  push     0
+001b230b  push     ebx
+001b230c  call     0x10138a30  <== CALL
+
+--- window before call @ RVA 0x1b2356 ---
+001b22a2  xor      eax, 0x1109ae30
+001b22a7  call     0x101db510
+001b22ac  push     0
+001b22ae  push     eax
+001b22af  push     1
+001b22b1  push     5
+001b22b3  push     ebx
+001b22b4  call     0x1013aee0
+001b22b9  push     0
+001b22bb  push     dword ptr [0x1109ae20]
+001b22c1  call     0x101db510
+001b22c6  push     0
+001b22c8  push     eax
+001b22c9  push     1
+001b22cb  push     6
+001b22cd  push     ebx
+001b22ce  call     0x1013aee0
+001b22d3  add      esp, 0x4c
+001b22d6  push     0
+001b22d8  push     dword ptr [0x1109ae18]
+001b22de  call     0x101db510
+001b22e3  push     0
+001b22e5  push     0
+001b22e7  push     0
+001b22e9  push     0
+001b22eb  push     0x64
+001b22ed  push     0x64
+001b22ef  push     0
+001b22f1  push     0x7a120
+001b22f6  push     0x3c
+001b22f8  push     0xa
+001b22fa  push     0
+001b22fc  push     -1
+001b22fe  push     1
+001b2300  push     1
+001b2302  push     0
+001b2304  push     0
+001b2306  push     eax
+001b2307  push     2
+001b2309  push     0
+001b230b  push     ebx
+001b230c  call     0x10138a30
+001b2311  add      esp, 0x58
+001b2314  push     0
+001b2316  push     dword ptr [0x1109ae04]
+001b231c  call     0x101db510
+001b2321  push     0
+001b2323  push     0x5dc
+001b2328  push     0
+001b232a  push     0
+001b232c  push     0xc8
+001b2331  push     0x1f4
+001b2336  push     0x7d0
+001b233b  push     0xc3500
+001b2340  push     0x3f
+001b2342  push     0x1e
+001b2344  push     2
+001b2346  push     6
+001b2348  push     1
+001b234a  push     1
+001b234c  push     1
+001b234e  push     5
+001b2350  push     eax
+001b2351  push     2
+001b2353  push     1
+001b2355  push     ebx
+001b2356  call     0x10138a30  <== CALL
+
+--- window before call @ RVA 0x1b239d ---
+001b22e9  push     0
+001b22eb  push     0x64
+001b22ed  push     0x64
+001b22ef  push     0
+001b22f1  push     0x7a120
+001b22f6  push     0x3c
+001b22f8  push     0xa
+001b22fa  push     0
+001b22fc  push     -1
+001b22fe  push     1
+001b2300  push     1
+001b2302  push     0
+001b2304  push     0
+001b2306  push     eax
+001b2307  push     2
+001b2309  push     0
+001b230b  push     ebx
+001b230c  call     0x10138a30
+001b2311  add      esp, 0x58
+001b2314  push     0
+001b2316  push     dword ptr [0x1109ae04]
+001b231c  call     0x101db510
+001b2321  push     0
+001b2323  push     0x5dc
+001b2328  push     0
+001b232a  push     0
+001b232c  push     0xc8
+001b2331  push     0x1f4
+001b2336  push     0x7d0
+001b233b  push     0xc3500
+001b2340  push     0x3f
+001b2342  push     0x1e
+001b2344  push     2
+001b2346  push     6
+001b2348  push     1
+001b234a  push     1
+001b234c  push     1
+001b234e  push     5
+001b2350  push     eax
+001b2351  push     2
+001b2353  push     1
+001b2355  push     ebx
+001b2356  call     0x10138a30
+001b235b  add      esp, 0x58
+001b235e  push     0
+001b2360  push     dword ptr [0x1109adf8]
+001b2366  call     0x101db510
+001b236b  push     0
+001b236d  push     0
+001b236f  push     0
+001b2371  push     0
+001b2373  push     0xc8
+001b2378  push     0x708
+001b237d  push     0xfa0
+001b2382  push     0xf1b30
+001b2387  push     0x3f
+001b2389  push     0x1e
+001b238b  push     6
+001b238d  push     6
+001b238f  push     0xb
+001b2391  push     1
+001b2393  push     2
+001b2395  push     2
+001b2397  push     eax
+001b2398  push     1
+001b239a  push     2
+001b239c  push     ebx
+001b239d  call     0x10138a30  <== CALL

@@ -1,0 +1,40 @@
+001CA640  outsb   dx, byte ptr [esi]
+001CA641  or      dword ptr [ecx], edx
+001CA643  push    6
+001CA645  mov     ecx, dword ptr [ecx + 0x5c]
+001CA648  mov     dword ptr [ecx + 0x558], eax
+001CA64E  push    dword ptr [0x1109d2e4]
+001CA654  call    0x100acab0
+001CA659  mov     ecx, dword ptr [0x11096e90]
+001CA65F  add     esp, 0x40
+001CA662  mov     ecx, dword ptr [ecx + 0x5c]
+001CA665  push    6
+001CA667  mov     dword ptr [ecx + 0x55c], eax
+001CA66D  push    dword ptr [0x1109d2e4]
+001CA673  call    0x100acab0
+001CA678  mov     ecx, dword ptr [0x11096e90]
+001CA67E  push    4
+001CA680  mov     ecx, dword ptr [ecx + 0x5c]
+001CA683  mov     dword ptr [ecx + 0x560], eax
+001CA689  mov     eax, dword ptr [0x11096e90]
+001CA68E  mov     eax, dword ptr [eax + 0x5c]
+001CA691  mov     dword ptr [eax + 0x588], 1
+001CA69B  push    dword ptr [0x1109d2e4]
+001CA6A1  call    0x100acab0
+001CA6A6  mov     ecx, dword ptr [0x11096e90]
+001CA6AC  mov     ecx, dword ptr [ecx + 0x5c]
+001CA6AF  mov     dword ptr [ecx + 0x5ac], eax
+001CA6B5  push    0x14
+001CA6B7  push    dword ptr [0x1109d2e4]
+001CA6BD  call    0x100acab0
+001CA6C2  mov     ecx, dword ptr [0x11096e90]
+001CA6C8  push    0x14
+001CA6CA  mov     ecx, dword ptr [ecx + 0x5c]
+001CA6CD  mov     dword ptr [ecx + 0x5b0], eax
+001CA6D3  push    dword ptr [0x1109d2e4]
+001CA6D9  call    0x100acab0
+001CA6DE  mov     ecx, dword ptr [0x11096e90]
+001CA6E4  push    0x10
+001CA6E6  mov     ecx, dword ptr [ecx + 0x5c]
+001CA6E9  mov     dword ptr [ecx + 0x5b4], eax
+001CA6EF  .byte   0xff

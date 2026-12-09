@@ -1,0 +1,1358 @@
+00208914  mov      ecx, dword ptr [0x11096e90]
+0020891A  mov      dl, byte ptr [ecx + 0xbb]
+00208920  shr      dl, 1
+00208922  and      dl, 1
+00208925  movzx    eax, dl
+00208928  test     eax, eax
+0020892A  je       0x10208947
+0020892C  mov      ecx, dword ptr [0x11096e90]
+00208932  cmp      dword ptr [ecx + 0x74], 0
+00208936  jne      0x10208947
+00208938  mov      edx, dword ptr [0x11096e90]
+0020893E  push     edx
+0020893F  call     0x100ad560    ; [debug_check]
+00208944  add      esp, 4
+00208947  xor      eax, eax
+00208949  jne      0x10208914
+0020894B  mov      ecx, dword ptr [0x11096e90]
+00208951  push     ecx
+00208952  call     0x10003d80    ; [static_fields]
+00208957  add      esp, 4
+0020895A  mov      ecx, eax
+0020895C  call     0x10003800    ; get_SendenZinkoPlus
+00208961  mov      dword ptr [ebp - 0x940], eax
+00208967  mov      edx, dword ptr [0x11096e90]
+0020896D  push     edx
+0020896E  call     0x10003d80    ; [static_fields]
+00208973  add      esp, 4
+00208976  mov      ecx, eax
+00208978  call     0x10004b90
+0020897D  mov      dword ptr [ebp - 0x3138], eax
+00208983  mov      eax, dword ptr [ebp - 0x940]
+00208989  push     eax
+0020898A  call     0x10002340    ; [nullchk]
+0020898F  add      esp, 4
+00208992  mov      ecx, dword ptr [ebp - 0x3138]
+00208998  mov      dword ptr [ebp - 0x313c], ecx
+0020899E  mov      edx, dword ptr [ebp - 0x313c]
+002089A4  push     edx
+002089A5  mov      ecx, dword ptr [ebp - 0x940]
+002089AB  call     0x100021c0    ; [get]
+002089B0  mov      dword ptr [ebp - 0x944], eax
+002089B6  mov      eax, dword ptr [ebp - 0x14]
+002089B9  mov      dword ptr [ebp - 0x3140], eax
+002089BF  mov      ecx, dword ptr [ebp - 0x944]
+002089C5  push     ecx
+002089C6  call     0x10002340    ; [nullchk]
+002089CB  add      esp, 4
+002089CE  mov      edx, dword ptr [ebp - 0x3140]
+002089D4  mov      dword ptr [ebp - 0x3144], edx
+002089DA  mov      eax, dword ptr [ebp - 0x3144]
+002089E0  push     eax
+002089E1  mov      ecx, dword ptr [ebp - 0x944]
+002089E7  call     0x100021c0    ; [get]
+002089EC  mov      dword ptr [ebp - 0x948], eax
+002089F2  mov      ecx, dword ptr [ebp - 0x18]
+002089F5  mov      dword ptr [ebp - 0x3148], ecx
+002089FB  mov      edx, dword ptr [ebp - 0x948]
+00208A01  push     edx
+00208A02  call     0x10002340    ; [nullchk]
+00208A07  add      esp, 4
+00208A0A  mov      eax, dword ptr [ebp - 0x3148]
+00208A10  mov      dword ptr [ebp - 0x314c], eax
+00208A16  mov      ecx, dword ptr [ebp - 0x314c]
+00208A1C  push     ecx
+00208A1D  mov      ecx, dword ptr [ebp - 0x948]
+00208A23  call     0x100021c0    ; [get]
+00208A28  mov      dword ptr [ebp - 0x3150], eax
+00208A2E  cmp      dword ptr [ebp - 0x3150], 0
+00208A35  jg       0x10208a3c
+00208A37  jmp      0x10209d97
+00208A3C  mov      edx, dword ptr [0x11096e90]
+00208A42  mov      al, byte ptr [edx + 0xbb]
+00208A48  shr      al, 1
+00208A4A  and      al, 1
+00208A4C  movzx    ecx, al
+00208A4F  test     ecx, ecx
+00208A51  je       0x10208a6d
+00208A53  mov      edx, dword ptr [0x11096e90]
+00208A59  cmp      dword ptr [edx + 0x74], 0
+00208A5D  jne      0x10208a6d
+00208A5F  mov      eax, dword ptr [0x11096e90]
+00208A64  push     eax
+00208A65  call     0x100ad560    ; [debug_check]
+00208A6A  add      esp, 4
+00208A6D  xor      ecx, ecx
+00208A6F  jne      0x10208a3c
+00208A71  mov      edx, dword ptr [0x11096e90]
+00208A77  push     edx
+00208A78  call     0x10003d80    ; [static_fields]
+00208A7D  add      esp, 4
+00208A80  mov      ecx, eax
+00208A82  call     0x10002950    ; get_GameZinko
+00208A87  mov      dword ptr [ebp - 0x94c], eax
+00208A8D  mov      eax, dword ptr [ebp - 0x14]
+00208A90  mov      dword ptr [ebp - 0x3154], eax
+00208A96  mov      ecx, dword ptr [ebp - 0x94c]
+00208A9C  push     ecx
+00208A9D  call     0x10002340    ; [nullchk]
+00208AA2  add      esp, 4
+00208AA5  mov      edx, dword ptr [ebp - 0x3154]
+00208AAB  mov      dword ptr [ebp - 0x3158], edx
+00208AB1  mov      eax, dword ptr [ebp - 0x3158]
+00208AB7  push     eax
+00208AB8  mov      ecx, dword ptr [ebp - 0x94c]
+00208ABE  call     0x100021c0    ; [get]
+00208AC3  mov      dword ptr [ebp - 0x950], eax
+00208AC9  mov      ecx, dword ptr [ebp - 0x18]
+00208ACC  mov      dword ptr [ebp - 0x315c], ecx
+00208AD2  mov      edx, dword ptr [ebp - 0x950]
+00208AD8  push     edx
+00208AD9  call     0x10002340    ; [nullchk]
+00208ADE  add      esp, 4
+00208AE1  mov      eax, dword ptr [ebp - 0x315c]
+00208AE7  mov      dword ptr [ebp - 0x3160], eax
+00208AED  mov      ecx, dword ptr [ebp - 0x3160]
+00208AF3  push     ecx
+00208AF4  mov      ecx, dword ptr [ebp - 0x950]
+00208AFA  call     0x100021c0    ; [get]
+00208AFF  mov      dword ptr [ebp - 0x317c], eax
+00208B05  mov      edx, dword ptr [0x11096e90]
+00208B0B  push     edx
+00208B0C  call     0x10003d80    ; [static_fields]
+00208B11  add      esp, 4
+00208B14  mov      ecx, eax
+00208B16  call     0x100037f0    ; get_SendenZinkoMax
+00208B1B  mov      dword ptr [ebp - 0x954], eax
+00208B21  mov      eax, dword ptr [0x11096e90]
+00208B26  push     eax
+00208B27  call     0x10003d80    ; [static_fields]
+00208B2C  add      esp, 4
+00208B2F  mov      ecx, eax
+00208B31  call     0x10004b90
+00208B36  mov      dword ptr [ebp - 0x3164], eax
+00208B3C  mov      ecx, dword ptr [ebp - 0x954]
+00208B42  push     ecx
+00208B43  call     0x10002340    ; [nullchk]
+00208B48  add      esp, 4
+00208B4B  mov      edx, dword ptr [ebp - 0x3164]
+00208B51  mov      dword ptr [ebp - 0x3168], edx
+00208B57  mov      eax, dword ptr [ebp - 0x3168]
+00208B5D  push     eax
+00208B5E  mov      ecx, dword ptr [ebp - 0x954]
+00208B64  call     0x100021c0    ; [get]
+00208B69  mov      dword ptr [ebp - 0x958], eax
+00208B6F  mov      ecx, dword ptr [ebp - 0x14]
+00208B72  mov      dword ptr [ebp - 0x316c], ecx
+00208B78  mov      edx, dword ptr [ebp - 0x958]
+00208B7E  push     edx
+00208B7F  call     0x10002340    ; [nullchk]
+00208B84  add      esp, 4
+00208B87  mov      eax, dword ptr [ebp - 0x316c]
+00208B8D  mov      dword ptr [ebp - 0x3170], eax
+00208B93  mov      ecx, dword ptr [ebp - 0x3170]
+00208B99  push     ecx
+00208B9A  mov      ecx, dword ptr [ebp - 0x958]
+00208BA0  call     0x100021c0    ; [get]
+00208BA5  mov      dword ptr [ebp - 0x95c], eax
+00208BAB  mov      edx, dword ptr [ebp - 0x18]
+00208BAE  mov      dword ptr [ebp - 0x3174], edx
+00208BB4  mov      eax, dword ptr [ebp - 0x95c]
+00208BBA  push     eax
+00208BBB  call     0x10002340    ; [nullchk]
+00208BC0  add      esp, 4
+00208BC3  mov      ecx, dword ptr [ebp - 0x3174]
+00208BC9  mov      dword ptr [ebp - 0x3178], ecx
+00208BCF  mov      edx, dword ptr [ebp - 0x3178]
+00208BD5  push     edx
+00208BD6  mov      ecx, dword ptr [ebp - 0x95c]
+00208BDC  call     0x100021c0    ; [get]
+00208BE1  mov      dword ptr [ebp - 0x3180], eax
+00208BE7  push     0x64
+00208BE9  mov      eax, dword ptr [ebp - 0x317c]
+00208BEF  push     eax
+00208BF0  call     0x10002030    ; [mul]
+00208BF5  add      esp, 8
+00208BF8  cdq      
+00208BF9  idiv     dword ptr [ebp - 0x3180]
+00208BFF  cmp      eax, 0x46
+00208C02  jl       0x10208c09
+00208C04  jmp      0x10209244
+00208C09  mov      ecx, dword ptr [0x11096e90]
+00208C0F  mov      dl, byte ptr [ecx + 0xbb]
+00208C15  shr      dl, 1
+00208C17  and      dl, 1
+00208C1A  movzx    eax, dl
+00208C1D  test     eax, eax
+00208C1F  je       0x10208c3c
+00208C21  mov      ecx, dword ptr [0x11096e90]
+00208C27  cmp      dword ptr [ecx + 0x74], 0
+00208C2B  jne      0x10208c3c
+00208C2D  mov      edx, dword ptr [0x11096e90]
+00208C33  push     edx
+00208C34  call     0x100ad560    ; [debug_check]
+00208C39  add      esp, 4
+00208C3C  xor      eax, eax
+00208C3E  jne      0x10208c09
+00208C40  mov      ecx, dword ptr [0x11096e90]
+00208C46  push     ecx
+00208C47  call     0x10003d80    ; [static_fields]
+00208C4C  add      esp, 4
+00208C4F  mov      ecx, eax
+00208C51  call     0x10003800    ; get_SendenZinkoPlus
+00208C56  mov      dword ptr [ebp - 0x960], eax
+00208C5C  mov      edx, dword ptr [0x11096e90]
+00208C62  push     edx
+00208C63  call     0x10003d80    ; [static_fields]
+00208C68  add      esp, 4
+00208C6B  mov      ecx, eax
+00208C6D  call     0x10004b90
+00208C72  mov      dword ptr [ebp - 0x3184], eax
+00208C78  mov      eax, dword ptr [ebp - 0x960]
+00208C7E  push     eax
+00208C7F  call     0x10002340    ; [nullchk]
+00208C84  add      esp, 4
+00208C87  mov      ecx, dword ptr [ebp - 0x3184]
+00208C8D  mov      dword ptr [ebp - 0x3188], ecx
+00208C93  mov      edx, dword ptr [ebp - 0x3188]
+00208C99  push     edx
+00208C9A  mov      ecx, dword ptr [ebp - 0x960]
+00208CA0  call     0x100021c0    ; [get]
+00208CA5  mov      dword ptr [ebp - 0x964], eax
+00208CAB  mov      eax, dword ptr [ebp - 0x14]
+00208CAE  mov      dword ptr [ebp - 0x318c], eax
+00208CB4  mov      ecx, dword ptr [ebp - 0x964]
+00208CBA  push     ecx
+00208CBB  call     0x10002340    ; [nullchk]
+00208CC0  add      esp, 4
+00208CC3  mov      edx, dword ptr [ebp - 0x318c]
+00208CC9  mov      dword ptr [ebp - 0x3190], edx
+00208CCF  mov      eax, dword ptr [ebp - 0x3190]
+00208CD5  push     eax
+00208CD6  mov      ecx, dword ptr [ebp - 0x964]
+00208CDC  call     0x100021c0    ; [get]
+00208CE1  mov      dword ptr [ebp - 0x968], eax
+00208CE7  mov      ecx, dword ptr [ebp - 0x18]
+00208CEA  mov      dword ptr [ebp - 0x3194], ecx
+00208CF0  mov      edx, dword ptr [ebp - 0x968]
+00208CF6  push     edx
+00208CF7  call     0x10002340    ; [nullchk]
+00208CFC  add      esp, 4
+00208CFF  mov      eax, dword ptr [ebp - 0x3194]
+00208D05  mov      dword ptr [ebp - 0x3198], eax
+00208D0B  mov      ecx, dword ptr [ebp - 0x3198]
+00208D11  push     ecx
+00208D12  mov      ecx, dword ptr [ebp - 0x968]
+00208D18  call     0x100021c0    ; [get]
+00208D1D  mov      dword ptr [ebp - 0x319c], eax
+00208D23  cmp      dword ptr [ebp - 0x319c], 5
+00208D2A  jl       0x10208d31
+00208D2C  jmp      0x10208f3c
+00208D31  mov      edx, dword ptr [0x11096e90]
+00208D37  mov      al, byte ptr [edx + 0xbb]
+00208D3D  shr      al, 1
+00208D3F  and      al, 1
+00208D41  movzx    ecx, al
+00208D44  test     ecx, ecx
+00208D46  je       0x10208d62
+00208D48  mov      edx, dword ptr [0x11096e90]
+00208D4E  cmp      dword ptr [edx + 0x74], 0
+00208D52  jne      0x10208d62
+00208D54  mov      eax, dword ptr [0x11096e90]
+00208D59  push     eax
+00208D5A  call     0x100ad560    ; [debug_check]
+00208D5F  add      esp, 4
+00208D62  xor      ecx, ecx
+00208D64  jne      0x10208d31
+00208D66  mov      edx, dword ptr [0x11096e90]
+00208D6C  push     edx
+00208D6D  call     0x10003d80    ; [static_fields]
+00208D72  add      esp, 4
+00208D75  mov      ecx, eax
+00208D77  call     0x10003b80    ; get_ZinkoHenka
+00208D7C  mov      dword ptr [ebp - 0x96c], eax
+00208D82  mov      eax, dword ptr [ebp - 0x14]
+00208D85  mov      dword ptr [ebp - 0x31a0], eax
+00208D8B  mov      ecx, dword ptr [ebp - 0x96c]
+00208D91  push     ecx
+00208D92  call     0x10002340    ; [nullchk]
+00208D97  add      esp, 4
+00208D9A  mov      edx, dword ptr [ebp - 0x31a0]
+00208DA0  mov      dword ptr [ebp - 0x31a4], edx
+00208DA6  mov      eax, dword ptr [ebp - 0x31a4]
+00208DAC  push     eax
+00208DAD  mov      ecx, dword ptr [ebp - 0x96c]
+00208DB3  call     0x100021c0    ; [get]
+00208DB8  mov      dword ptr [ebp - 0x984], eax
+00208DBE  mov      ecx, dword ptr [ebp - 0x18]
+00208DC1  mov      dword ptr [ebp - 0x31c8], ecx
+00208DC7  mov      edx, dword ptr [0x11096e90]
+00208DCD  push     edx
+00208DCE  call     0x10003d80    ; [static_fields]
+00208DD3  add      esp, 4
+00208DD6  mov      ecx, eax
+00208DD8  call     0x10003800    ; get_SendenZinkoPlus
+00208DDD  mov      dword ptr [ebp - 0x970], eax
+00208DE3  mov      eax, dword ptr [0x11096e90]
+00208DE8  push     eax
+00208DE9  call     0x10003d80    ; [static_fields]
+00208DEE  add      esp, 4
+00208DF1  mov      ecx, eax
+00208DF3  call     0x10004b90
+00208DF8  mov      dword ptr [ebp - 0x31a8], eax
+00208DFE  mov      ecx, dword ptr [ebp - 0x970]
+00208E04  push     ecx
+00208E05  call     0x10002340    ; [nullchk]
+00208E0A  add      esp, 4
+00208E0D  mov      edx, dword ptr [ebp - 0x31a8]
+00208E13  mov      dword ptr [ebp - 0x31ac], edx
+00208E19  mov      eax, dword ptr [ebp - 0x31ac]
+00208E1F  push     eax
+00208E20  mov      ecx, dword ptr [ebp - 0x970]
+00208E26  call     0x100021c0    ; [get]
+00208E2B  mov      dword ptr [ebp - 0x974], eax
+00208E31  mov      ecx, dword ptr [ebp - 0x14]
+00208E34  mov      dword ptr [ebp - 0x31b0], ecx
+00208E3A  mov      edx, dword ptr [ebp - 0x974]
+00208E40  push     edx
+00208E41  call     0x10002340    ; [nullchk]
+00208E46  add      esp, 4
+00208E49  mov      eax, dword ptr [ebp - 0x31b0]
+00208E4F  mov      dword ptr [ebp - 0x31b4], eax
+00208E55  mov      ecx, dword ptr [ebp - 0x31b4]
+00208E5B  push     ecx
+00208E5C  mov      ecx, dword ptr [ebp - 0x974]
+00208E62  call     0x100021c0    ; [get]
+00208E67  mov      dword ptr [ebp - 0x978], eax
+00208E6D  mov      edx, dword ptr [ebp - 0x18]
+00208E70  mov      dword ptr [ebp - 0x31b8], edx
+00208E76  mov      eax, dword ptr [ebp - 0x978]
+00208E7C  push     eax
+00208E7D  call     0x10002340    ; [nullchk]
+00208E82  add      esp, 4
+00208E85  mov      ecx, dword ptr [ebp - 0x31b8]
+00208E8B  mov      dword ptr [ebp - 0x31bc], ecx
+00208E91  mov      edx, dword ptr [ebp - 0x31bc]
+00208E97  push     edx
+00208E98  mov      ecx, dword ptr [ebp - 0x978]
+00208E9E  call     0x100021c0    ; [get]
+00208EA3  mov      dword ptr [ebp - 0x31c4], eax
+00208EA9  mov      ecx, dword ptr [ebp + 8]
+00208EAC  call     0x10003cd0    ; get_ROOT_FOLDER
+00208EB1  mov      dword ptr [ebp - 0x97c], eax
+00208EB7  mov      eax, dword ptr [ebp - 0x97c]
+00208EBD  push     eax
+00208EBE  call     0x10002340    ; [nullchk]
+00208EC3  add      esp, 4
+00208EC6  mov      ecx, dword ptr [ebp - 0x97c]
+00208ECC  call     0x10003ab0    ; get_ResSetTypeName
+00208ED1  mov      dword ptr [ebp - 0x980], eax
+00208ED7  mov      ecx, dword ptr [ebp - 0x980]
+00208EDD  push     ecx
+00208EDE  call     0x10002340    ; [nullchk]
+00208EE3  add      esp, 4
+00208EE6  push     0
+00208EE8  push     2
+00208EEA  mov      edx, dword ptr [ebp - 0x980]
+00208EF0  push     edx
+00208EF1  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+00208EF6  add      esp, 0xc
+00208EF9  mov      dword ptr [ebp - 0x31c0], eax
+00208EFF  mov      eax, dword ptr [ebp - 0x984]
+00208F05  push     eax
+00208F06  call     0x10002340    ; [nullchk]
+00208F0B  add      esp, 4
+00208F0E  mov      ecx, dword ptr [ebp - 0x31c0]
+00208F14  push     ecx
+00208F15  mov      edx, dword ptr [ebp - 0x31c4]
+00208F1B  push     edx
+00208F1C  call     0x10002000    ; [add]
+00208F21  add      esp, 8
+00208F24  push     eax
+00208F25  mov      eax, dword ptr [ebp - 0x31c8]
+00208F2B  push     eax
+00208F2C  mov      ecx, dword ptr [ebp - 0x984]
+00208F32  call     0x10002380    ; [set]
+00208F37  jmp      0x10209f3a
+00208F3C  mov      ecx, dword ptr [0x11096e90]
+00208F42  mov      dl, byte ptr [ecx + 0xbb]
+00208F48  shr      dl, 1
+00208F4A  and      dl, 1
+00208F4D  movzx    eax, dl
+00208F50  test     eax, eax
+00208F52  je       0x10208f6f
+00208F54  mov      ecx, dword ptr [0x11096e90]
+00208F5A  cmp      dword ptr [ecx + 0x74], 0
+00208F5E  jne      0x10208f6f
+00208F60  mov      edx, dword ptr [0x11096e90]
+00208F66  push     edx
+00208F67  call     0x100ad560    ; [debug_check]
+00208F6C  add      esp, 4
+00208F6F  xor      eax, eax
+00208F71  jne      0x10208f3c
+00208F73  mov      ecx, dword ptr [0x11096e90]
+00208F79  push     ecx
+00208F7A  call     0x10003d80    ; [static_fields]
+00208F7F  add      esp, 4
+00208F82  mov      ecx, eax
+00208F84  call     0x10003b80    ; get_ZinkoHenka
+00208F89  mov      dword ptr [ebp - 0x988], eax
+00208F8F  mov      edx, dword ptr [ebp - 0x14]
+00208F92  mov      dword ptr [ebp - 0x31cc], edx
+00208F98  mov      eax, dword ptr [ebp - 0x988]
+00208F9E  push     eax
+00208F9F  call     0x10002340    ; [nullchk]
+00208FA4  add      esp, 4
+00208FA7  mov      ecx, dword ptr [ebp - 0x31cc]
+00208FAD  mov      dword ptr [ebp - 0x31d0], ecx
+00208FB3  mov      edx, dword ptr [ebp - 0x31d0]
+00208FB9  push     edx
+00208FBA  mov      ecx, dword ptr [ebp - 0x988]
+00208FC0  call     0x100021c0    ; [get]
+00208FC5  mov      dword ptr [ebp - 0x9ac], eax
+00208FCB  mov      eax, dword ptr [ebp - 0x18]
+00208FCE  mov      dword ptr [ebp - 0x3210], eax
+00208FD4  mov      ecx, dword ptr [0x11096e90]
+00208FDA  push     ecx
+00208FDB  call     0x10003d80    ; [static_fields]
+00208FE0  add      esp, 4
+00208FE3  mov      ecx, eax
+00208FE5  call     0x10003800    ; get_SendenZinkoPlus
+00208FEA  mov      dword ptr [ebp - 0x98c], eax
+00208FF0  mov      edx, dword ptr [0x11096e90]
+00208FF6  push     edx
+00208FF7  call     0x10003d80    ; [static_fields]
+00208FFC  add      esp, 4
+00208FFF  mov      ecx, eax
+00209001  call     0x10004b90
+00209006  mov      dword ptr [ebp - 0x31d4], eax
+0020900C  mov      eax, dword ptr [ebp - 0x98c]
+00209012  push     eax
+00209013  call     0x10002340    ; [nullchk]
+00209018  add      esp, 4
+0020901B  mov      ecx, dword ptr [ebp - 0x31d4]
+00209021  mov      dword ptr [ebp - 0x31d8], ecx
+00209027  mov      edx, dword ptr [ebp - 0x31d8]
+0020902D  push     edx
+0020902E  mov      ecx, dword ptr [ebp - 0x98c]
+00209034  call     0x100021c0    ; [get]
+00209039  mov      dword ptr [ebp - 0x990], eax
+0020903F  mov      eax, dword ptr [ebp - 0x14]
+00209042  mov      dword ptr [ebp - 0x31dc], eax
+00209048  mov      ecx, dword ptr [ebp - 0x990]
+0020904E  push     ecx
+0020904F  call     0x10002340    ; [nullchk]
+00209054  add      esp, 4
+00209057  mov      edx, dword ptr [ebp - 0x31dc]
+0020905D  mov      dword ptr [ebp - 0x31e0], edx
+00209063  mov      eax, dword ptr [ebp - 0x31e0]
+00209069  push     eax
+0020906A  mov      ecx, dword ptr [ebp - 0x990]
+00209070  call     0x100021c0    ; [get]
+00209075  mov      dword ptr [ebp - 0x994], eax
+0020907B  mov      ecx, dword ptr [ebp - 0x18]
+0020907E  mov      dword ptr [ebp - 0x31e4], ecx
+00209084  mov      edx, dword ptr [ebp - 0x994]
+0020908A  push     edx
+0020908B  call     0x10002340    ; [nullchk]
+00209090  add      esp, 4
+00209093  mov      eax, dword ptr [ebp - 0x31e4]
+00209099  mov      dword ptr [ebp - 0x31e8], eax
+0020909F  mov      ecx, dword ptr [ebp - 0x31e8]
+002090A5  push     ecx
+002090A6  mov      ecx, dword ptr [ebp - 0x994]
+002090AC  call     0x100021c0    ; [get]
+002090B1  mov      dword ptr [ebp - 0x320c], eax
+002090B7  mov      ecx, dword ptr [ebp + 8]
+002090BA  call     0x10003cd0    ; get_ROOT_FOLDER
+002090BF  mov      dword ptr [ebp - 0x998], eax
+002090C5  mov      edx, dword ptr [ebp - 0x998]
+002090CB  push     edx
+002090CC  call     0x10002340    ; [nullchk]
+002090D1  add      esp, 4
+002090D4  mov      ecx, dword ptr [ebp - 0x998]
+002090DA  call     0x10003ab0    ; get_ResSetTypeName
+002090DF  mov      dword ptr [ebp - 0x9a8], eax
+002090E5  mov      eax, dword ptr [0x11096e90]
+002090EA  push     eax
+002090EB  call     0x10003d80    ; [static_fields]
+002090F0  add      esp, 4
+002090F3  mov      ecx, eax
+002090F5  call     0x10003800    ; get_SendenZinkoPlus
+002090FA  mov      dword ptr [ebp - 0x99c], eax
+00209100  mov      ecx, dword ptr [0x11096e90]
+00209106  push     ecx
+00209107  call     0x10003d80    ; [static_fields]
+0020910C  add      esp, 4
+0020910F  mov      ecx, eax
+00209111  call     0x10004b90
+00209116  mov      dword ptr [ebp - 0x31ec], eax
+0020911C  mov      edx, dword ptr [ebp - 0x99c]
+00209122  push     edx
+00209123  call     0x10002340    ; [nullchk]
+00209128  add      esp, 4
+0020912B  mov      eax, dword ptr [ebp - 0x31ec]
+00209131  mov      dword ptr [ebp - 0x31f0], eax
+00209137  mov      ecx, dword ptr [ebp - 0x31f0]
+0020913D  push     ecx
+0020913E  mov      ecx, dword ptr [ebp - 0x99c]
+00209144  call     0x100021c0    ; [get]
+00209149  mov      dword ptr [ebp - 0x9a0], eax
+0020914F  mov      edx, dword ptr [ebp - 0x14]
+00209152  mov      dword ptr [ebp - 0x31f4], edx
+00209158  mov      eax, dword ptr [ebp - 0x9a0]
+0020915E  push     eax
+0020915F  call     0x10002340    ; [nullchk]
+00209164  add      esp, 4
+00209167  mov      ecx, dword ptr [ebp - 0x31f4]
+0020916D  mov      dword ptr [ebp - 0x31f8], ecx
+00209173  mov      edx, dword ptr [ebp - 0x31f8]
+00209179  push     edx
+0020917A  mov      ecx, dword ptr [ebp - 0x9a0]
+00209180  call     0x100021c0    ; [get]
+00209185  mov      dword ptr [ebp - 0x9a4], eax
+0020918B  mov      eax, dword ptr [ebp - 0x18]
+0020918E  mov      dword ptr [ebp - 0x31fc], eax
+00209194  mov      ecx, dword ptr [ebp - 0x9a4]
+0020919A  push     ecx
+0020919B  call     0x10002340    ; [nullchk]
+002091A0  add      esp, 4
+002091A3  mov      edx, dword ptr [ebp - 0x31fc]
+002091A9  mov      dword ptr [ebp - 0x3200], edx
+002091AF  mov      eax, dword ptr [ebp - 0x3200]
+002091B5  push     eax
+002091B6  mov      ecx, dword ptr [ebp - 0x9a4]
+002091BC  call     0x100021c0    ; [get]
+002091C1  mov      dword ptr [ebp - 0x3204], eax
+002091C7  mov      ecx, dword ptr [ebp - 0x9a8]
+002091CD  push     ecx
+002091CE  call     0x10002340    ; [nullchk]
+002091D3  add      esp, 4
+002091D6  push     0
+002091D8  mov      eax, dword ptr [ebp - 0x3204]
+002091DE  cdq      
+002091DF  mov      ecx, 5
+002091E4  idiv     ecx
+002091E6  push     eax
+002091E7  mov      edx, dword ptr [ebp - 0x9a8]
+002091ED  push     edx
+002091EE  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+002091F3  add      esp, 0xc
+002091F6  mov      dword ptr [ebp - 0x3208], eax
+002091FC  mov      eax, dword ptr [ebp - 0x9ac]
+00209202  push     eax
+00209203  call     0x10002340    ; [nullchk]
+00209208  add      esp, 4
+0020920B  mov      ecx, dword ptr [ebp - 0x3208]
+00209211  push     ecx
+00209212  push     1
+00209214  mov      edx, dword ptr [ebp - 0x320c]
+0020921A  push     edx
+0020921B  call     0x10002060    ; [sub]
+00209220  add      esp, 8
+00209223  push     eax
+00209224  call     0x10002000    ; [add]
+00209229  add      esp, 8
+0020922C  push     eax
+0020922D  mov      eax, dword ptr [ebp - 0x3210]
+00209233  push     eax
+00209234  mov      ecx, dword ptr [ebp - 0x9ac]
+0020923A  call     0x10002380    ; [set]
+0020923F  jmp      0x10209f3a
+00209244  mov      ecx, dword ptr [0x11096e90]
+0020924A  mov      dl, byte ptr [ecx + 0xbb]
+00209250  shr      dl, 1
+00209252  and      dl, 1
+00209255  movzx    eax, dl
+00209258  test     eax, eax
+0020925A  je       0x10209277
+0020925C  mov      ecx, dword ptr [0x11096e90]
+00209262  cmp      dword ptr [ecx + 0x74], 0
+00209266  jne      0x10209277
+00209268  mov      edx, dword ptr [0x11096e90]
+0020926E  push     edx
+0020926F  call     0x100ad560    ; [debug_check]
+00209274  add      esp, 4
+00209277  xor      eax, eax
+00209279  jne      0x10209244
+0020927B  mov      ecx, dword ptr [0x11096e90]
+00209281  push     ecx
+00209282  call     0x10003d80    ; [static_fields]
+00209287  add      esp, 4
+0020928A  mov      ecx, eax
+0020928C  call     0x10002950    ; get_GameZinko
+00209291  mov      dword ptr [ebp - 0x9b0], eax
+00209297  mov      edx, dword ptr [ebp - 0x14]
+0020929A  mov      dword ptr [ebp - 0x3214], edx
+002092A0  mov      eax, dword ptr [ebp - 0x9b0]
+002092A6  push     eax
+002092A7  call     0x10002340    ; [nullchk]
+002092AC  add      esp, 4
+002092AF  mov      ecx, dword ptr [ebp - 0x3214]
+002092B5  mov      dword ptr [ebp - 0x3218], ecx
+002092BB  mov      edx, dword ptr [ebp - 0x3218]
+002092C1  push     edx
+002092C2  mov      ecx, dword ptr [ebp - 0x9b0]
+002092C8  call     0x100021c0    ; [get]
+002092CD  mov      dword ptr [ebp - 0x9b4], eax
+002092D3  mov      eax, dword ptr [ebp - 0x18]
+002092D6  mov      dword ptr [ebp - 0x321c], eax
+002092DC  mov      ecx, dword ptr [ebp - 0x9b4]
+002092E2  push     ecx
+002092E3  call     0x10002340    ; [nullchk]
+002092E8  add      esp, 4
+002092EB  mov      edx, dword ptr [ebp - 0x321c]
+002092F1  mov      dword ptr [ebp - 0x3220], edx
+002092F7  mov      eax, dword ptr [ebp - 0x3220]
+002092FD  push     eax
+002092FE  mov      ecx, dword ptr [ebp - 0x9b4]
+00209304  call     0x100021c0    ; [get]
+00209309  mov      dword ptr [ebp - 0x323c], eax
+0020930F  mov      ecx, dword ptr [0x11096e90]
+00209315  push     ecx
+00209316  call     0x10003d80    ; [static_fields]
+0020931B  add      esp, 4
+0020931E  mov      ecx, eax
+00209320  call     0x100037f0    ; get_SendenZinkoMax
+00209325  mov      dword ptr [ebp - 0x9b8], eax
+0020932B  mov      edx, dword ptr [0x11096e90]
+00209331  push     edx
+00209332  call     0x10003d80    ; [static_fields]
+00209337  add      esp, 4
+0020933A  mov      ecx, eax
+0020933C  call     0x10004b90
+00209341  mov      dword ptr [ebp - 0x3224], eax
+00209347  mov      eax, dword ptr [ebp - 0x9b8]
+0020934D  push     eax
+0020934E  call     0x10002340    ; [nullchk]
+00209353  add      esp, 4
+00209356  mov      ecx, dword ptr [ebp - 0x3224]
+0020935C  mov      dword ptr [ebp - 0x3228], ecx
+00209362  mov      edx, dword ptr [ebp - 0x3228]
+00209368  push     edx
+00209369  mov      ecx, dword ptr [ebp - 0x9b8]
+0020936F  call     0x100021c0    ; [get]
+00209374  mov      dword ptr [ebp - 0x9bc], eax
+0020937A  mov      eax, dword ptr [ebp - 0x14]
+0020937D  mov      dword ptr [ebp - 0x322c], eax
+00209383  mov      ecx, dword ptr [ebp - 0x9bc]
+00209389  push     ecx
+0020938A  call     0x10002340    ; [nullchk]
+0020938F  add      esp, 4
+00209392  mov      edx, dword ptr [ebp - 0x322c]
+00209398  mov      dword ptr [ebp - 0x3230], edx
+0020939E  mov      eax, dword ptr [ebp - 0x3230]
+002093A4  push     eax
+002093A5  mov      ecx, dword ptr [ebp - 0x9bc]
+002093AB  call     0x100021c0    ; [get]
+002093B0  mov      dword ptr [ebp - 0x9c0], eax
+002093B6  mov      ecx, dword ptr [ebp - 0x18]
+002093B9  mov      dword ptr [ebp - 0x3234], ecx
+002093BF  mov      edx, dword ptr [ebp - 0x9c0]
+002093C5  push     edx
+002093C6  call     0x10002340    ; [nullchk]
+002093CB  add      esp, 4
+002093CE  mov      eax, dword ptr [ebp - 0x3234]
+002093D4  mov      dword ptr [ebp - 0x3238], eax
+002093DA  mov      ecx, dword ptr [ebp - 0x3238]
+002093E0  push     ecx
+002093E1  mov      ecx, dword ptr [ebp - 0x9c0]
+002093E7  call     0x100021c0    ; [get]
+002093EC  mov      dword ptr [ebp - 0x3240], eax
+002093F2  push     0x64
+002093F4  mov      edx, dword ptr [ebp - 0x323c]
+002093FA  push     edx
+002093FB  call     0x10002030    ; [mul]
+00209400  add      esp, 8
+00209403  cdq      
+00209404  idiv     dword ptr [ebp - 0x3240]
+0020940A  cmp      eax, 0x5f
+0020940D  jl       0x10209414
+0020940F  jmp      0x10209967
+00209414  mov      eax, dword ptr [0x11096e90]
+00209419  mov      cl, byte ptr [eax + 0xbb]
+0020941F  shr      cl, 1
+00209421  and      cl, 1
+00209424  movzx    edx, cl
+00209427  test     edx, edx
+00209429  je       0x10209445
+0020942B  mov      eax, dword ptr [0x11096e90]
+00209430  cmp      dword ptr [eax + 0x74], 0
+00209434  jne      0x10209445
+00209436  mov      ecx, dword ptr [0x11096e90]
+0020943C  push     ecx
+0020943D  call     0x100ad560    ; [debug_check]
+00209442  add      esp, 4
+00209445  xor      edx, edx
+00209447  jne      0x10209414
+00209449  mov      eax, dword ptr [0x11096e90]
+0020944E  push     eax
+0020944F  call     0x10003d80    ; [static_fields]
+00209454  add      esp, 4
+00209457  mov      ecx, eax
+00209459  call     0x10003800    ; get_SendenZinkoPlus
+0020945E  mov      dword ptr [ebp - 0x9c4], eax
+00209464  mov      ecx, dword ptr [0x11096e90]
+0020946A  push     ecx
+0020946B  call     0x10003d80    ; [static_fields]
+00209470  add      esp, 4
+00209473  mov      ecx, eax
+00209475  call     0x10004b90
+0020947A  mov      dword ptr [ebp - 0x3244], eax
+00209480  mov      edx, dword ptr [ebp - 0x9c4]
+00209486  push     edx
+00209487  call     0x10002340    ; [nullchk]
+0020948C  add      esp, 4
+0020948F  mov      eax, dword ptr [ebp - 0x3244]
+00209495  mov      dword ptr [ebp - 0x3248], eax
+0020949B  mov      ecx, dword ptr [ebp - 0x3248]
+002094A1  push     ecx
+002094A2  mov      ecx, dword ptr [ebp - 0x9c4]
+002094A8  call     0x100021c0    ; [get]
+002094AD  mov      dword ptr [ebp - 0x9c8], eax
+002094B3  mov      edx, dword ptr [ebp - 0x14]
+002094B6  mov      dword ptr [ebp - 0x324c], edx
+002094BC  mov      eax, dword ptr [ebp - 0x9c8]
+002094C2  push     eax
+002094C3  call     0x10002340    ; [nullchk]
+002094C8  add      esp, 4
+002094CB  mov      ecx, dword ptr [ebp - 0x324c]
+002094D1  mov      dword ptr [ebp - 0x3250], ecx
+002094D7  mov      edx, dword ptr [ebp - 0x3250]
+002094DD  push     edx
+002094DE  mov      ecx, dword ptr [ebp - 0x9c8]
+002094E4  call     0x100021c0    ; [get]
+002094E9  mov      dword ptr [ebp - 0x9cc], eax
+002094EF  mov      eax, dword ptr [ebp - 0x18]
+002094F2  mov      dword ptr [ebp - 0x3254], eax
+002094F8  mov      ecx, dword ptr [ebp - 0x9cc]
+002094FE  push     ecx
+002094FF  call     0x10002340    ; [nullchk]
+00209504  add      esp, 4
+00209507  mov      edx, dword ptr [ebp - 0x3254]
+0020950D  mov      dword ptr [ebp - 0x3258], edx
+00209513  mov      eax, dword ptr [ebp - 0x3258]
+00209519  push     eax
+0020951A  mov      ecx, dword ptr [ebp - 0x9cc]
+00209520  call     0x100021c0    ; [get]
+00209525  mov      dword ptr [ebp - 0x325c], eax
+0020952B  cmp      dword ptr [ebp - 0x325c], 5
+00209532  jl       0x10209539
+00209534  jmp      0x1020974c
+00209539  mov      ecx, dword ptr [0x11096e90]
+0020953F  mov      dl, byte ptr [ecx + 0xbb]
+00209545  shr      dl, 1
+00209547  and      dl, 1
+0020954A  movzx    eax, dl
+0020954D  test     eax, eax
+0020954F  je       0x1020956c
+00209551  mov      ecx, dword ptr [0x11096e90]
+00209557  cmp      dword ptr [ecx + 0x74], 0
+0020955B  jne      0x1020956c
+0020955D  mov      edx, dword ptr [0x11096e90]
+00209563  push     edx
+00209564  call     0x100ad560    ; [debug_check]
+00209569  add      esp, 4
+0020956C  xor      eax, eax
+0020956E  jne      0x10209539
+00209570  mov      ecx, dword ptr [0x11096e90]
+00209576  push     ecx
+00209577  call     0x10003d80    ; [static_fields]
+0020957C  add      esp, 4
+0020957F  mov      ecx, eax
+00209581  call     0x10003b80    ; get_ZinkoHenka
+00209586  mov      dword ptr [ebp - 0x9d0], eax
+0020958C  mov      edx, dword ptr [ebp - 0x14]
+0020958F  mov      dword ptr [ebp - 0x3260], edx
+00209595  mov      eax, dword ptr [ebp - 0x9d0]
+0020959B  push     eax
+0020959C  call     0x10002340    ; [nullchk]
+002095A1  add      esp, 4
+002095A4  mov      ecx, dword ptr [ebp - 0x3260]
+002095AA  mov      dword ptr [ebp - 0x3264], ecx
+002095B0  mov      edx, dword ptr [ebp - 0x3264]
+002095B6  push     edx
+002095B7  mov      ecx, dword ptr [ebp - 0x9d0]
+002095BD  call     0x100021c0    ; [get]
+002095C2  mov      dword ptr [ebp - 0x9e8], eax
+002095C8  mov      eax, dword ptr [ebp - 0x18]
+002095CB  mov      dword ptr [ebp - 0x3288], eax
+002095D1  mov      ecx, dword ptr [0x11096e90]
+002095D7  push     ecx
+002095D8  call     0x10003d80    ; [static_fields]
+002095DD  add      esp, 4
+002095E0  mov      ecx, eax
+002095E2  call     0x10003800    ; get_SendenZinkoPlus
+002095E7  mov      dword ptr [ebp - 0x9d4], eax
+002095ED  mov      edx, dword ptr [0x11096e90]
+002095F3  push     edx
+002095F4  call     0x10003d80    ; [static_fields]
+002095F9  add      esp, 4
+002095FC  mov      ecx, eax
+002095FE  call     0x10004b90
+00209603  mov      dword ptr [ebp - 0x3268], eax
+00209609  mov      eax, dword ptr [ebp - 0x9d4]
+0020960F  push     eax
+00209610  call     0x10002340    ; [nullchk]
+00209615  add      esp, 4
+00209618  mov      ecx, dword ptr [ebp - 0x3268]
+0020961E  mov      dword ptr [ebp - 0x326c], ecx
+00209624  mov      edx, dword ptr [ebp - 0x326c]
+0020962A  push     edx
+0020962B  mov      ecx, dword ptr [ebp - 0x9d4]
+00209631  call     0x100021c0    ; [get]
+00209636  mov      dword ptr [ebp - 0x9d8], eax
+0020963C  mov      eax, dword ptr [ebp - 0x14]
+0020963F  mov      dword ptr [ebp - 0x3270], eax
+00209645  mov      ecx, dword ptr [ebp - 0x9d8]
+0020964B  push     ecx
+0020964C  call     0x10002340    ; [nullchk]
+00209651  add      esp, 4
+00209654  mov      edx, dword ptr [ebp - 0x3270]
+0020965A  mov      dword ptr [ebp - 0x3274], edx
+00209660  mov      eax, dword ptr [ebp - 0x3274]
+00209666  push     eax
+00209667  mov      ecx, dword ptr [ebp - 0x9d8]
+0020966D  call     0x100021c0    ; [get]
+00209672  mov      dword ptr [ebp - 0x9dc], eax
+00209678  mov      ecx, dword ptr [ebp - 0x18]
+0020967B  mov      dword ptr [ebp - 0x3278], ecx
+00209681  mov      edx, dword ptr [ebp - 0x9dc]
+00209687  push     edx
+00209688  call     0x10002340    ; [nullchk]
+0020968D  add      esp, 4
+00209690  mov      eax, dword ptr [ebp - 0x3278]
+00209696  mov      dword ptr [ebp - 0x327c], eax
+0020969C  mov      ecx, dword ptr [ebp - 0x327c]
+002096A2  push     ecx
+002096A3  mov      ecx, dword ptr [ebp - 0x9dc]
+002096A9  call     0x100021c0    ; [get]
+002096AE  mov      dword ptr [ebp - 0x3284], eax
+002096B4  mov      ecx, dword ptr [ebp + 8]
+002096B7  call     0x10003cd0    ; get_ROOT_FOLDER
+002096BC  mov      dword ptr [ebp - 0x9e0], eax
+002096C2  mov      edx, dword ptr [ebp - 0x9e0]
+002096C8  push     edx
+002096C9  call     0x10002340    ; [nullchk]
+002096CE  add      esp, 4
+002096D1  mov      ecx, dword ptr [ebp - 0x9e0]
+002096D7  call     0x10003ab0    ; get_ResSetTypeName
+002096DC  mov      dword ptr [ebp - 0x9e4], eax
+002096E2  mov      eax, dword ptr [ebp - 0x9e4]
+002096E8  push     eax
+002096E9  call     0x10002340    ; [nullchk]
+002096EE  add      esp, 4
+002096F1  push     0
+002096F3  push     2
+002096F5  mov      ecx, dword ptr [ebp - 0x9e4]
+002096FB  push     ecx
+002096FC  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+00209701  add      esp, 0xc
+00209704  mov      dword ptr [ebp - 0x3280], eax
+0020970A  mov      edx, dword ptr [ebp - 0x9e8]
+00209710  push     edx
+00209711  call     0x10002340    ; [nullchk]
+00209716  add      esp, 4
+00209719  mov      eax, dword ptr [ebp - 0x3280]
+0020971F  push     eax
+00209720  mov      eax, dword ptr [ebp - 0x3284]
+00209726  cdq      
+00209727  sub      eax, edx
+00209729  sar      eax, 1
+0020972B  push     eax
+0020972C  call     0x10002000    ; [add]
+00209731  add      esp, 8
+00209734  push     eax
+00209735  mov      ecx, dword ptr [ebp - 0x3288]
+0020973B  push     ecx
+0020973C  mov      ecx, dword ptr [ebp - 0x9e8]
+00209742  call     0x10002380    ; [set]
+00209747  jmp      0x10209f3a
+0020974C  mov      edx, dword ptr [0x11096e90]
+00209752  mov      al, byte ptr [edx + 0xbb]
+00209758  shr      al, 1
+0020975A  and      al, 1
+0020975C  movzx    ecx, al
+0020975F  test     ecx, ecx
+00209761  je       0x1020977d
+00209763  mov      edx, dword ptr [0x11096e90]
+00209769  cmp      dword ptr [edx + 0x74], 0
+0020976D  jne      0x1020977d
+0020976F  mov      eax, dword ptr [0x11096e90]
+00209774  push     eax
+00209775  call     0x100ad560    ; [debug_check]
+0020977A  add      esp, 4
+0020977D  xor      ecx, ecx
+0020977F  jne      0x1020974c
+00209781  mov      edx, dword ptr [0x11096e90]
+00209787  push     edx
+00209788  call     0x10003d80    ; [static_fields]
+0020978D  add      esp, 4
+00209790  mov      ecx, eax
+00209792  call     0x10003b80    ; get_ZinkoHenka
+00209797  mov      dword ptr [ebp - 0x9ec], eax
+0020979D  mov      eax, dword ptr [ebp - 0x14]
+002097A0  mov      dword ptr [ebp - 0x328c], eax
+002097A6  mov      ecx, dword ptr [ebp - 0x9ec]
+002097AC  push     ecx
+002097AD  call     0x10002340    ; [nullchk]
+002097B2  add      esp, 4
+002097B5  mov      edx, dword ptr [ebp - 0x328c]
+002097BB  mov      dword ptr [ebp - 0x3290], edx
+002097C1  mov      eax, dword ptr [ebp - 0x3290]
+002097C7  push     eax
+002097C8  mov      ecx, dword ptr [ebp - 0x9ec]
+002097CE  call     0x100021c0    ; [get]
+002097D3  mov      dword ptr [ebp - 0xa04], eax
+002097D9  mov      ecx, dword ptr [ebp - 0x18]
+002097DC  mov      dword ptr [ebp - 0x32b4], ecx
+002097E2  mov      edx, dword ptr [0x11096e90]
+002097E8  push     edx
+002097E9  call     0x10003d80    ; [static_fields]
+002097EE  add      esp, 4
+002097F1  mov      ecx, eax
+002097F3  call     0x10003800    ; get_SendenZinkoPlus
+002097F8  mov      dword ptr [ebp - 0x9f0], eax
+002097FE  mov      eax, dword ptr [0x11096e90]
+00209803  push     eax
+00209804  call     0x10003d80    ; [static_fields]
+00209809  add      esp, 4
+0020980C  mov      ecx, eax
+0020980E  call     0x10004b90
+00209813  mov      dword ptr [ebp - 0x3294], eax
+00209819  mov      ecx, dword ptr [ebp - 0x9f0]
+0020981F  push     ecx
+00209820  call     0x10002340    ; [nullchk]
+00209825  add      esp, 4
+00209828  mov      edx, dword ptr [ebp - 0x3294]
+0020982E  mov      dword ptr [ebp - 0x3298], edx
+00209834  mov      eax, dword ptr [ebp - 0x3298]
+0020983A  push     eax
+0020983B  mov      ecx, dword ptr [ebp - 0x9f0]
+00209841  call     0x100021c0    ; [get]
+00209846  mov      dword ptr [ebp - 0x9f4], eax
+0020984C  mov      ecx, dword ptr [ebp - 0x14]
+0020984F  mov      dword ptr [ebp - 0x329c], ecx
+00209855  mov      edx, dword ptr [ebp - 0x9f4]
+0020985B  push     edx
+0020985C  call     0x10002340    ; [nullchk]
+00209861  add      esp, 4
+00209864  mov      eax, dword ptr [ebp - 0x329c]
+0020986A  mov      dword ptr [ebp - 0x32a0], eax
+00209870  mov      ecx, dword ptr [ebp - 0x32a0]
+00209876  push     ecx
+00209877  mov      ecx, dword ptr [ebp - 0x9f4]
+0020987D  call     0x100021c0    ; [get]
+00209882  mov      dword ptr [ebp - 0x9f8], eax
+00209888  mov      edx, dword ptr [ebp - 0x18]
+0020988B  mov      dword ptr [ebp - 0x32a4], edx
+00209891  mov      eax, dword ptr [ebp - 0x9f8]
+00209897  push     eax
+00209898  call     0x10002340    ; [nullchk]
+0020989D  add      esp, 4
+002098A0  mov      ecx, dword ptr [ebp - 0x32a4]
+002098A6  mov      dword ptr [ebp - 0x32a8], ecx
+002098AC  mov      edx, dword ptr [ebp - 0x32a8]
+002098B2  push     edx
+002098B3  mov      ecx, dword ptr [ebp - 0x9f8]
+002098B9  call     0x100021c0    ; [get]
+002098BE  mov      dword ptr [ebp - 0x32b0], eax
+002098C4  mov      ecx, dword ptr [ebp + 8]
+002098C7  call     0x10003cd0    ; get_ROOT_FOLDER
+002098CC  mov      dword ptr [ebp - 0x9fc], eax
+002098D2  mov      eax, dword ptr [ebp - 0x9fc]
+002098D8  push     eax
+002098D9  call     0x10002340    ; [nullchk]
+002098DE  add      esp, 4
+002098E1  mov      ecx, dword ptr [ebp - 0x9fc]
+002098E7  call     0x10003ab0    ; get_ResSetTypeName
+002098EC  mov      dword ptr [ebp - 0xa00], eax
+002098F2  mov      ecx, dword ptr [ebp - 0xa00]
+002098F8  push     ecx
+002098F9  call     0x10002340    ; [nullchk]
+002098FE  add      esp, 4
+00209901  push     0
+00209903  push     3
+00209905  mov      edx, dword ptr [ebp - 0xa00]
+0020990B  push     edx
+0020990C  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+00209911  add      esp, 0xc
+00209914  mov      dword ptr [ebp - 0x32ac], eax
+0020991A  mov      eax, dword ptr [ebp - 0xa04]
+00209920  push     eax
+00209921  call     0x10002340    ; [nullchk]
+00209926  add      esp, 4
+00209929  mov      ecx, dword ptr [ebp - 0x32ac]
+0020992F  push     ecx
+00209930  push     1
+00209932  mov      eax, dword ptr [ebp - 0x32b0]
+00209938  cdq      
+00209939  sub      eax, edx
+0020993B  sar      eax, 1
+0020993D  push     eax
+0020993E  call     0x10002060    ; [sub]
+00209943  add      esp, 8
+00209946  push     eax
+00209947  call     0x10002000    ; [add]
+0020994C  add      esp, 8
+0020994F  push     eax
+00209950  mov      edx, dword ptr [ebp - 0x32b4]
+00209956  push     edx
+00209957  mov      ecx, dword ptr [ebp - 0xa04]
+0020995D  call     0x10002380    ; [set]
+00209962  jmp      0x10209f3a
+00209967  mov      eax, dword ptr [0x11096e90]
+0020996C  mov      cl, byte ptr [eax + 0xbb]
+00209972  shr      cl, 1
+00209974  and      cl, 1
+00209977  movzx    edx, cl
+0020997A  test     edx, edx
+0020997C  je       0x10209998
+0020997E  mov      eax, dword ptr [0x11096e90]
+00209983  cmp      dword ptr [eax + 0x74], 0
+00209987  jne      0x10209998
+00209989  mov      ecx, dword ptr [0x11096e90]
+0020998F  push     ecx
+00209990  call     0x100ad560    ; [debug_check]
+00209995  add      esp, 4
+00209998  xor      edx, edx
+0020999A  jne      0x10209967
+0020999C  mov      eax, dword ptr [0x11096e90]
+002099A1  push     eax
+002099A2  call     0x10003d80    ; [static_fields]
+002099A7  add      esp, 4
+002099AA  mov      ecx, eax
+002099AC  call     0x10002950    ; get_GameZinko
+002099B1  mov      dword ptr [ebp - 0xa08], eax
+002099B7  mov      ecx, dword ptr [ebp - 0x14]
+002099BA  mov      dword ptr [ebp - 0x32b8], ecx
+002099C0  mov      edx, dword ptr [ebp - 0xa08]
+002099C6  push     edx
+002099C7  call     0x10002340    ; [nullchk]
+002099CC  add      esp, 4
+002099CF  mov      eax, dword ptr [ebp - 0x32b8]
+002099D5  mov      dword ptr [ebp - 0x32bc], eax
+002099DB  mov      ecx, dword ptr [ebp - 0x32bc]
+002099E1  push     ecx
+002099E2  mov      ecx, dword ptr [ebp - 0xa08]
+002099E8  call     0x100021c0    ; [get]
+002099ED  mov      dword ptr [ebp - 0xa0c], eax
+002099F3  mov      edx, dword ptr [ebp - 0x18]
+002099F6  mov      dword ptr [ebp - 0x32c0], edx
+002099FC  mov      eax, dword ptr [ebp - 0xa0c]
+00209A02  push     eax
+00209A03  call     0x10002340    ; [nullchk]
+00209A08  add      esp, 4
+00209A0B  mov      ecx, dword ptr [ebp - 0x32c0]
+00209A11  mov      dword ptr [ebp - 0x32c4], ecx
+00209A17  mov      edx, dword ptr [ebp - 0x32c4]
+00209A1D  push     edx
+00209A1E  mov      ecx, dword ptr [ebp - 0xa0c]
+00209A24  call     0x100021c0    ; [get]
+00209A29  mov      dword ptr [ebp - 0x32e0], eax
+00209A2F  mov      eax, dword ptr [0x11096e90]
+00209A34  push     eax
+00209A35  call     0x10003d80    ; [static_fields]
+00209A3A  add      esp, 4
+00209A3D  mov      ecx, eax
+00209A3F  call     0x100037f0    ; get_SendenZinkoMax
+00209A44  mov      dword ptr [ebp - 0xa10], eax
+00209A4A  mov      ecx, dword ptr [0x11096e90]
+00209A50  push     ecx
+00209A51  call     0x10003d80    ; [static_fields]
+00209A56  add      esp, 4
+00209A59  mov      ecx, eax
+00209A5B  call     0x10004b90
+00209A60  mov      dword ptr [ebp - 0x32c8], eax
+00209A66  mov      edx, dword ptr [ebp - 0xa10]
+00209A6C  push     edx
+00209A6D  call     0x10002340    ; [nullchk]
+00209A72  add      esp, 4
+00209A75  mov      eax, dword ptr [ebp - 0x32c8]
+00209A7B  mov      dword ptr [ebp - 0x32cc], eax
+00209A81  mov      ecx, dword ptr [ebp - 0x32cc]
+00209A87  push     ecx
+00209A88  mov      ecx, dword ptr [ebp - 0xa10]
+00209A8E  call     0x100021c0    ; [get]
+00209A93  mov      dword ptr [ebp - 0xa14], eax
+00209A99  mov      edx, dword ptr [ebp - 0x14]
+00209A9C  mov      dword ptr [ebp - 0x32d0], edx
+00209AA2  mov      eax, dword ptr [ebp - 0xa14]
+00209AA8  push     eax
+00209AA9  call     0x10002340    ; [nullchk]
+00209AAE  add      esp, 4
+00209AB1  mov      ecx, dword ptr [ebp - 0x32d0]
+00209AB7  mov      dword ptr [ebp - 0x32d4], ecx
+00209ABD  mov      edx, dword ptr [ebp - 0x32d4]
+00209AC3  push     edx
+00209AC4  mov      ecx, dword ptr [ebp - 0xa14]
+00209ACA  call     0x100021c0    ; [get]
+00209ACF  mov      dword ptr [ebp - 0xa18], eax
+00209AD5  mov      eax, dword ptr [ebp - 0x18]
+00209AD8  mov      dword ptr [ebp - 0x32d8], eax
+00209ADE  mov      ecx, dword ptr [ebp - 0xa18]
+00209AE4  push     ecx
+00209AE5  call     0x10002340    ; [nullchk]
+00209AEA  add      esp, 4
+00209AED  mov      edx, dword ptr [ebp - 0x32d8]
+00209AF3  mov      dword ptr [ebp - 0x32dc], edx
+00209AF9  mov      eax, dword ptr [ebp - 0x32dc]
+00209AFF  push     eax
+00209B00  mov      ecx, dword ptr [ebp - 0xa18]
+00209B06  call     0x100021c0    ; [get]
+00209B0B  mov      dword ptr [ebp - 0x32e4], eax
+00209B11  push     0x64
+00209B13  mov      ecx, dword ptr [ebp - 0x32e0]
+00209B19  push     ecx
+00209B1A  call     0x10002030    ; [mul]
+00209B1F  add      esp, 8
+00209B22  cdq      
+00209B23  idiv     dword ptr [ebp - 0x32e4]
+00209B29  cmp      eax, 0x69
+00209B2C  jl       0x10209b33
+00209B2E  jmp      0x10209f3a
+00209B33  mov      ecx, dword ptr [ebp + 8]
+00209B36  call     0x10003cd0    ; get_ROOT_FOLDER
+00209B3B  mov      dword ptr [ebp - 0xa1c], eax
+00209B41  mov      edx, dword ptr [ebp - 0xa1c]
+00209B47  push     edx
+00209B48  call     0x10002340    ; [nullchk]
+00209B4D  add      esp, 4
+00209B50  mov      ecx, dword ptr [ebp - 0xa1c]
+00209B56  call     0x10003ab0    ; get_ResSetTypeName
+00209B5B  mov      dword ptr [ebp - 0xa20], eax
+00209B61  mov      eax, dword ptr [ebp - 0xa20]
+00209B67  push     eax
+00209B68  call     0x10002340    ; [nullchk]
+00209B6D  add      esp, 4
+00209B70  push     0
+00209B72  push     2
+00209B74  mov      ecx, dword ptr [ebp - 0xa20]
+00209B7A  push     ecx
+00209B7B  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+00209B80  add      esp, 0xc
+00209B83  mov      dword ptr [ebp - 0x32e8], eax
+00209B89  cmp      dword ptr [ebp - 0x32e8], 0
+00209B90  je       0x10209b97
+00209B92  jmp      0x10209f3a
+00209B97  mov      edx, dword ptr [0x11096e90]
+00209B9D  mov      al, byte ptr [edx + 0xbb]
+00209BA3  shr      al, 1
+00209BA5  and      al, 1
+00209BA7  movzx    ecx, al
+00209BAA  test     ecx, ecx
+00209BAC  je       0x10209bc8
+00209BAE  mov      edx, dword ptr [0x11096e90]
+00209BB4  cmp      dword ptr [edx + 0x74], 0
+00209BB8  jne      0x10209bc8
+00209BBA  mov      eax, dword ptr [0x11096e90]
+00209BBF  push     eax
+00209BC0  call     0x100ad560    ; [debug_check]
+00209BC5  add      esp, 4
+00209BC8  xor      ecx, ecx
+00209BCA  jne      0x10209b97
+00209BCC  mov      edx, dword ptr [0x11096e90]
+00209BD2  push     edx
+00209BD3  call     0x10003d80    ; [static_fields]
+00209BD8  add      esp, 4
+00209BDB  mov      ecx, eax
+00209BDD  call     0x10003b80    ; get_ZinkoHenka
+00209BE2  mov      dword ptr [ebp - 0xa24], eax
+00209BE8  mov      eax, dword ptr [ebp - 0x14]
+00209BEB  mov      dword ptr [ebp - 0x32ec], eax
+00209BF1  mov      ecx, dword ptr [ebp - 0xa24]
+00209BF7  push     ecx
+00209BF8  call     0x10002340    ; [nullchk]
+00209BFD  add      esp, 4
+00209C00  mov      edx, dword ptr [ebp - 0x32ec]
+00209C06  mov      dword ptr [ebp - 0x32f0], edx
+00209C0C  mov      eax, dword ptr [ebp - 0x32f0]
+00209C12  push     eax
+00209C13  mov      ecx, dword ptr [ebp - 0xa24]
+00209C19  call     0x100021c0    ; [get]
+00209C1E  mov      dword ptr [ebp - 0xa3c], eax
+00209C24  mov      ecx, dword ptr [ebp - 0x18]
+00209C27  mov      dword ptr [ebp - 0x3314], ecx
+00209C2D  mov      ecx, dword ptr [ebp + 8]
+00209C30  call     0x10003cd0    ; get_ROOT_FOLDER
+00209C35  mov      dword ptr [ebp - 0xa28], eax
+00209C3B  mov      edx, dword ptr [ebp - 0xa28]
+00209C41  push     edx
+00209C42  call     0x10002340    ; [nullchk]
+00209C47  add      esp, 4
+00209C4A  mov      ecx, dword ptr [ebp - 0xa28]
+00209C50  call     0x10003ab0    ; get_ResSetTypeName
+00209C55  mov      dword ptr [ebp - 0xa38], eax
+00209C5B  mov      eax, dword ptr [0x11096e90]
+00209C60  push     eax
+00209C61  call     0x10003d80    ; [static_fields]
+00209C66  add      esp, 4
+00209C69  mov      ecx, eax
+00209C6B  call     0x10003800    ; get_SendenZinkoPlus
+00209C70  mov      dword ptr [ebp - 0xa2c], eax
+00209C76  mov      ecx, dword ptr [0x11096e90]
+00209C7C  push     ecx
+00209C7D  call     0x10003d80    ; [static_fields]
+00209C82  add      esp, 4
+00209C85  mov      ecx, eax
+00209C87  call     0x10004b90
+00209C8C  mov      dword ptr [ebp - 0x32f4], eax
+00209C92  mov      edx, dword ptr [ebp - 0xa2c]
+00209C98  push     edx
+00209C99  call     0x10002340    ; [nullchk]
+00209C9E  add      esp, 4
+00209CA1  mov      eax, dword ptr [ebp - 0x32f4]
+00209CA7  mov      dword ptr [ebp - 0x32f8], eax
+00209CAD  mov      ecx, dword ptr [ebp - 0x32f8]
+00209CB3  push     ecx
+00209CB4  mov      ecx, dword ptr [ebp - 0xa2c]
+00209CBA  call     0x100021c0    ; [get]
+00209CBF  mov      dword ptr [ebp - 0xa30], eax
+00209CC5  mov      edx, dword ptr [ebp - 0x14]
+00209CC8  mov      dword ptr [ebp - 0x32fc], edx
+00209CCE  mov      eax, dword ptr [ebp - 0xa30]
+00209CD4  push     eax
+00209CD5  call     0x10002340    ; [nullchk]
+00209CDA  add      esp, 4
+00209CDD  mov      ecx, dword ptr [ebp - 0x32fc]
+00209CE3  mov      dword ptr [ebp - 0x3300], ecx
+00209CE9  mov      edx, dword ptr [ebp - 0x3300]
+00209CEF  push     edx
+00209CF0  mov      ecx, dword ptr [ebp - 0xa30]
+00209CF6  call     0x100021c0    ; [get]
+00209CFB  mov      dword ptr [ebp - 0xa34], eax
+00209D01  mov      eax, dword ptr [ebp - 0x18]
+00209D04  mov      dword ptr [ebp - 0x3304], eax
+00209D0A  mov      ecx, dword ptr [ebp - 0xa34]
+00209D10  push     ecx
+00209D11  call     0x10002340    ; [nullchk]
+00209D16  add      esp, 4
+00209D19  mov      edx, dword ptr [ebp - 0x3304]
+00209D1F  mov      dword ptr [ebp - 0x3308], edx
+00209D25  mov      eax, dword ptr [ebp - 0x3308]
+00209D2B  push     eax
+00209D2C  mov      ecx, dword ptr [ebp - 0xa34]
+00209D32  call     0x100021c0    ; [get]
+00209D37  mov      dword ptr [ebp - 0x330c], eax
+00209D3D  mov      ecx, dword ptr [ebp - 0xa38]
+00209D43  push     ecx
+00209D44  call     0x10002340    ; [nullchk]
+00209D49  add      esp, 4
+00209D4C  push     0
+00209D4E  mov      edx, dword ptr [ebp - 0x330c]
+00209D54  push     edx
+00209D55  mov      eax, dword ptr [ebp - 0xa38]
+00209D5B  push     eax
+00209D5C  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+00209D61  add      esp, 0xc
+00209D64  mov      dword ptr [ebp - 0x3310], eax
+00209D6A  mov      ecx, dword ptr [ebp - 0xa3c]
+00209D70  push     ecx
+00209D71  call     0x10002340    ; [nullchk]
+00209D76  add      esp, 4
+00209D79  mov      edx, dword ptr [ebp - 0x3310]
+00209D7F  push     edx
+00209D80  mov      eax, dword ptr [ebp - 0x3314]
+00209D86  push     eax
+00209D87  mov      ecx, dword ptr [ebp - 0xa3c]
+00209D8D  call     0x10002380    ; [set]
+00209D92  jmp      0x10209f3a
+00209D97  mov      ecx, dword ptr [0x11096e90]
+00209D9D  mov      dl, byte ptr [ecx + 0xbb]
+00209DA3  shr      dl, 1
+00209DA5  and      dl, 1
+00209DA8  movzx    eax, dl
+00209DAB  test     eax, eax
+00209DAD  je       0x10209dca
+00209DAF  mov      ecx, dword ptr [0x11096e90]
+00209DB5  cmp      dword ptr [ecx + 0x74], 0
+00209DB9  jne      0x10209dca
+00209DBB  mov      edx, dword ptr [0x11096e90]
+00209DC1  push     edx
+00209DC2  call     0x100ad560    ; [debug_check]
+00209DC7  add      esp, 4
+00209DCA  xor      eax, eax
+00209DCC  jne      0x10209d97
+00209DCE  mov      ecx, dword ptr [0x11096e90]
+00209DD4  push     ecx
+00209DD5  call     0x10003d80    ; [static_fields]
+00209DDA  add      esp, 4
+00209DDD  mov      ecx, eax
+00209DDF  call     0x10003b80    ; get_ZinkoHenka
+00209DE4  mov      dword ptr [ebp - 0xa40], eax
+00209DEA  mov      edx, dword ptr [ebp - 0x14]
+00209DED  mov      dword ptr [ebp - 0x3318], edx
+00209DF3  mov      eax, dword ptr [ebp - 0xa40]
+00209DF9  push     eax
+00209DFA  call     0x10002340    ; [nullchk]
+00209DFF  add      esp, 4
+00209E02  mov      ecx, dword ptr [ebp - 0x3318]
+00209E08  mov      dword ptr [ebp - 0x331c], ecx
+00209E0E  mov      edx, dword ptr [ebp - 0x331c]
+00209E14  push     edx
+00209E15  mov      ecx, dword ptr [ebp - 0xa40]
+00209E1B  call     0x100021c0    ; [get]
+00209E20  mov      dword ptr [ebp - 0xa50], eax
+00209E26  mov      eax, dword ptr [ebp - 0x18]
+00209E29  mov      dword ptr [ebp - 0x333c], eax
+00209E2F  mov      ecx, dword ptr [0x11096e90]
+00209E35  push     ecx
+00209E36  call     0x10003d80    ; [static_fields]
+00209E3B  add      esp, 4
+00209E3E  mov      ecx, eax
+00209E40  call     0x10003800    ; get_SendenZinkoPlus
+00209E45  mov      dword ptr [ebp - 0xa44], eax
+00209E4B  mov      edx, dword ptr [0x11096e90]
+00209E51  push     edx
+00209E52  call     0x10003d80    ; [static_fields]
+00209E57  add      esp, 4
+00209E5A  mov      ecx, eax
+00209E5C  call     0x10004b90
+00209E61  mov      dword ptr [ebp - 0x3320], eax
+00209E67  mov      eax, dword ptr [ebp - 0xa44]
+00209E6D  push     eax
+00209E6E  call     0x10002340    ; [nullchk]
+00209E73  add      esp, 4
+00209E76  mov      ecx, dword ptr [ebp - 0x3320]
+00209E7C  mov      dword ptr [ebp - 0x3324], ecx
+00209E82  mov      edx, dword ptr [ebp - 0x3324]
+00209E88  push     edx
+00209E89  mov      ecx, dword ptr [ebp - 0xa44]
+00209E8F  call     0x100021c0    ; [get]
+00209E94  mov      dword ptr [ebp - 0xa48], eax
+00209E9A  mov      eax, dword ptr [ebp - 0x14]
+00209E9D  mov      dword ptr [ebp - 0x3328], eax
+00209EA3  mov      ecx, dword ptr [ebp - 0xa48]
+00209EA9  push     ecx
+00209EAA  call     0x10002340    ; [nullchk]
+00209EAF  add      esp, 4
+00209EB2  mov      edx, dword ptr [ebp - 0x3328]
+00209EB8  mov      dword ptr [ebp - 0x332c], edx
+00209EBE  mov      eax, dword ptr [ebp - 0x332c]
+00209EC4  push     eax
+00209EC5  mov      ecx, dword ptr [ebp - 0xa48]
+00209ECB  call     0x100021c0    ; [get]
+00209ED0  mov      dword ptr [ebp - 0xa4c], eax
+00209ED6  mov      ecx, dword ptr [ebp - 0x18]
+00209ED9  mov      dword ptr [ebp - 0x3330], ecx
+00209EDF  mov      edx, dword ptr [ebp - 0xa4c]
+00209EE5  push     edx
+00209EE6  call     0x10002340    ; [nullchk]
+00209EEB  add      esp, 4
+00209EEE  mov      eax, dword ptr [ebp - 0x3330]
+00209EF4  mov      dword ptr [ebp - 0x3334], eax
+00209EFA  mov      ecx, dword ptr [ebp - 0x3334]
+00209F00  push     ecx
+00209F01  mov      ecx, dword ptr [ebp - 0xa4c]
+00209F07  call     0x100021c0    ; [get]
+00209F0C  mov      dword ptr [ebp - 0x3338], eax
+00209F12  mov      edx, dword ptr [ebp - 0xa50]
+00209F18  push     edx
+00209F19  call     0x10002340    ; [nullchk]
+00209F1E  add      esp, 4
+00209F21  mov      eax, dword ptr [ebp - 0x3338]
+00209F27  push     eax
+00209F28  mov      ecx, dword ptr [ebp - 0x333c]
+00209F2E  push     ecx
+00209F2F  mov      ecx, dword ptr [ebp - 0xa50]
+00209F35  call     0x10002380    ; [set]

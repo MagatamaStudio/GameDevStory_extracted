@@ -1,0 +1,809 @@
+public int state_; // 0x6C
+private static readonly int[][] softLabels_; // 0x0
+public static int VIEW_W; // 0x4
+public static int VIEW_H; // 0x8
+internal SubForm dialog_; // 0x70
+private int frame_; // 0x74
+private int camX_; // 0x78
+private int camY_; // 0x7C
+private int qCamX_; // 0x80
+private int qCamY_; // 0x84
+private int errFunc_; // 0x88
+private int errLine_; // 0x8C
+public int result_; // 0x90
+public int scale_; // 0x94
+public int pinchScaleValue_; // 0x98
+private Offscreen offGameScreen_; // 0x9C
+private bool resetOffscreen_; // 0xA0
+public bool isBuildTrack_; // 0xA1
+public int buildDownX_; // 0xA4
+public int buildDownY_; // 0xA8
+public bool buildLock_; // 0xAC
+public int touchBuildDragFrame_; // 0xB0
+public bool touchSkip_; // 0xB4
+public bool touchCursorRevision_; // 0xB5
+public bool autoSave_; // 0xB6
+internal static int CameraZenkaiX; // 0xC
+internal static int CameraZenkaiY; // 0x10
+internal static int DebugEmulator; // 0x14
+internal static int DebugSave; // 0x18
+internal static int DebugObjecDraw; // 0x1C
+internal static int DebugDrawFlag; // 0x20
+internal static int DebugAlphaDraw; // 0x24
+internal static int DebugDCopyMode; // 0x28
+internal static int MapDrawFlag; // 0x2C
+internal static int OffScreenMode; // 0x30
+internal static int DisplayX; // 0x34
+internal static int DisplayY; // 0x38
+public static int CameraX; // 0x3C
+public static int CameraY; // 0x40
+public static TextLayout textLay_; // 0x44
+public static int review_Frame_; // 0x48
+public static int reviewStep_; // 0x4C
+public static string[] fukiList; // 0x50
+private int oldKey_; // 0xB8
+public int twitted_; // 0xBC
+private int _skip; // 0xC0
+private int[] getScaleRange_tmp; // 0xC4
+internal static int GameWidth; // 0x54
+internal static int GameHeight; // 0x58
+public static readonly string[] IMG_LIST; // 0x5C
+public static readonly string[] TEXT_LIST; // 0x60
+public static readonly int[][] COVER_POSTION; // 0x64
+public int flg_subKey; // 0xC8
+public int flg_receiveSaveData; // 0xCC
+public int sound_type; // 0xD0
+public int sound_id; // 0xD4
+public int se_happy_start; // 0xD8
+public long se_happy_time; // 0xE0
+public int se_sad_start; // 0xE8
+public long se_sad_time; // 0xF0
+public int flg_gameStartBgm; // 0xF8
+public int[] imgHardware_list; // 0xFC
+public int load_TMode; // 0x100
+public int load_loadCnt; // 0x104
+public long update_time; // 0x108
+public long draw_time; // 0x110
+public long cycle_time; // 0x118
+public long old_time; // 0x120
+public long target_fps; // 0x128
+internal static int ScratchpadKeyDown; // 0x68
+internal static int ScratchChangeMode; // 0x6C
+internal static string ErrorMessage; // 0x70
+internal static int ErrorTime; // 0x74
+internal static string KisyuName; // 0x78
+internal static readonly int DebugTitleSkip; // 0x7C
+internal static int KairoServer; // 0x80
+internal static readonly int DDBody; // 0x84
+internal static readonly int DDChair; // 0x88
+internal static readonly int DDDesk; // 0x8C
+internal static readonly int DDEvent; // 0x90
+internal static readonly int DDFace; // 0x94
+internal static readonly int DDFloor; // 0x98
+internal static readonly int DDHard; // 0x9C
+internal static readonly int DDHardM; // 0xA0
+internal static readonly int DDInterface; // 0xA4
+internal static readonly int DDJobType; // 0xA8
+internal static readonly int DDMain; // 0xAC
+internal static readonly int DDPC; // 0xB0
+internal static readonly int DDTitle; // 0xB4
+internal static readonly int DDSoundS; // 0xB8
+internal static readonly int DDBGM; // 0xBC
+internal static readonly int DDSE; // 0xC0
+internal static readonly int DDTEXT; // 0xC4
+internal static readonly int DDParaData; // 0xC8
+internal static readonly int DDTargetData; // 0xCC
+public static int DebugVisKage; // 0xD0
+internal static int PaintNow; // 0xD4
+public static int DebugBodyIndex; // 0xD8
+public static int DebugFaceIndex; // 0xDC
+public static int DebugVisNumber; // 0xE0
+public static int DebugVisSyurui; // 0xE4
+public static int DebugHumanDirec; // 0xE8
+public static int DebugHumanMode; // 0xEC
+internal static int DebugTargetPaint; // 0xF0
+internal static int DebugDrawMax; // 0xF4
+internal static int DebugHardTime; // 0xF8
+internal static int BodyFaceMax; // 0xFC
+internal static int[][] BodyFace; // 0x100
+internal int[][] BodyFaceUke; // 0x130
+internal int[][] TEv; // 0x134
+internal static int SaveVersion; // 0x104
+internal static int ResourceVersion; // 0x108
+public static int GameSpeed; // 0x10C
+internal static int DebugBackForm; // 0x110
+public static int DebugEventX; // 0x114
+public static int DebugHikkosiX; // 0x118
+public static int DebugFormY; // 0x11C
+public static int DebugStatusY; // 0x120
+public static int DebugZougakuX; // 0x124
+internal static int DebugNextDendo; // 0x128
+public static int DebugKumiX; // 0x12C
+public static int DebugKumiY; // 0x130
+public static int DebugKumiFormY; // 0x134
+public static int DebugNextContest; // 0x138
+public static int DebugNextConstetX; // 0x13C
+public static int DebugEndHardIndexX; // 0x140
+public static int DebugSyukkaMagni_; // 0x144
+internal static int[] DebugMode; // 0x148
+public static int[] DM_On; // 0x14C
+public static string[] KirokuName; // 0x150
+public static int[] KirokuSuzi; // 0x154
+internal static int[] KirokuTouroku; // 0x158
+internal static int KirokuHoukouPoint; // 0x15C
+internal static int[] KirokuZyanruLevel; // 0x160
+internal static int[] KirokuNaiyoLevel; // 0x164
+internal static int PanelMode; // 0x168
+public static int KeyAnimeT; // 0x16C
+internal static int KeyNext107; // 0x170
+internal static int TextMax; // 0x174
+internal static string SoftLabel1; // 0x178
+internal static string SoftLabel2; // 0x17C
+internal int[] WalkGraphList; // 0x138
+public static int FormTime; // 0x180
+public static int FormTime2; // 0x184
+public static int FormUnload; // 0x188
+internal static int FukiMax; // 0x18C
+public static int[] FukiCX; // 0x190
+public static int[] FukiCY; // 0x194
+public static int[] FukiWX; // 0x198
+internal static int TimeDay; // 0x19C
+internal static int TimeHour; // 0x1A0
+internal static int TimeDayWidth; // 0x1A4
+internal static int TimeWeekHanbai; // 0x1A8
+internal static int GameEndYear; // 0x1AC
+internal static int NewsDay; // 0x1B0
+public static string NewsTitle; // 0x1B4
+internal static int NewsMode; // 0x1B8
+internal static int NewsNextMode; // 0x1BC
+internal static int KaiwaHumanSetIndex; // 0x1C0
+internal static int KaiwaHumanSetMax; // 0x1C4
+internal static string[] KaiwaHumanSetName; // 0x1C8
+internal static int[] KaiwaHumanSetFaceG; // 0x1CC
+internal static int[] KaiwaHumanSetBodyG; // 0x1D0
+public static int KaiwaMax; // 0x1D4
+internal static int KaiwaTime; // 0x1D8
+public static int KaiwaPage; // 0x1DC
+internal static int KaiwaFaceG; // 0x1E0
+internal static int KaiwaBodyG; // 0x1E4
+internal static int KaiwaMoforiForm; // 0x1E8
+internal static int KaiwaNextAction; // 0x1EC
+internal static int KaiwaNextNews; // 0x1F0
+internal static int KaiwaNextShikin; // 0x1F4
+internal static int KaiwaNextShikinMode; // 0x1F8
+internal static string KaiwaName; // 0x1FC
+public static string[] KaiwaLine; // 0x200
+public static string eventString_; // 0x204
+internal static int ObjecMax; // 0x208
+internal static int ObjecRefresh; // 0x20C
+internal static int ObjecIndex; // 0x210
+internal static int[] ObjecX; // 0x214
+internal static int[] ObjecY; // 0x218
+internal static int[] ObjecCX; // 0x21C
+internal static int[] ObjecCY; // 0x220
+internal static int[] ObjecWX; // 0x224
+internal static int[] ObjecWY; // 0x228
+internal static int[] ObjecZX; // 0x22C
+internal static int[] ObjecZY; // 0x230
+internal static int[] ObjecSY; // 0x234
+internal static int[] ObjecEnabled; // 0x238
+internal static int[] ObjecVisible; // 0x23C
+internal static int[] ObjecUpDown; // 0x240
+internal static int[] ObjecSyurui; // 0x244
+internal static int[] ObjecAnime; // 0x248
+internal static int[] ObjecPoint; // 0x24C
+internal static int[] TargetX; // 0x250
+internal static int[] TargetY; // 0x254
+internal static int[] OfficeZisyaMax; // 0x258
+internal static int[] OfficeHikkosiHiyou; // 0x25C
+internal static int OfficeObjecMax; // 0x260
+internal static int[] OfficeObjecList; // 0x264
+internal static int[] KoubaiMonth; // 0x268
+public static readonly string[] HoukouName; // 0x26C
+public static int HoukouPointNow; // 0x270
+internal static int HoukouPointMax; // 0x274
+public static int[] HoukouPoint; // 0x278
+internal static int DexIndex; // 0x27C
+internal static int DexGuest; // 0x280
+internal static int DexSaikoTime; // 0x284
+public static int[] DexHiyou; // 0x288
+internal static int DexTaisyoMode; // 0x28C
+internal static int DexPanelMode; // 0x290
+internal static int DexRndIndex; // 0x294
+internal static int DexPanelTime; // 0x298
+internal static int[] DexZyusyoGame; // 0x29C
+internal static int[] TaisyoSyokin; // 0x2A0
+internal static int TaisyoCorpMax; // 0x2A4
+internal static int TaisyoMotoCorpMax; // 0x2A8
+internal static string[] TaisyoCorpName; // 0x2AC
+internal static string[] TaisyoCorpMaker; // 0x2B0
+internal static int GameDexTime; // 0x2B4
+internal static int GameDexEndTime; // 0x2B8
+internal static int GameDexHuman; // 0x2BC
+internal static int GameDexNinki; // 0x2C0
+internal static int GameDexTimeido; // 0x2C4
+public static int GameDexSaiko; // 0x2C8
+internal static int[] GameDexSpot; // 0x2CC
+public static int HumanDexMax; // 0x2D0
+internal static int[] HumanDexX; // 0x2D4
+internal static int[] HumanDexY; // 0x2D8
+internal static int[] HumanDexPX; // 0x2DC
+internal static int[] HumanDexPY; // 0x2E0
+public static int[] HumanDexFaceG; // 0x2E4
+public static int[] HumanDexBodyG; // 0x2E8
+internal static int[] HumanDexMode; // 0x2EC
+public static int[] HumanDexTime; // 0x2F0
+internal static int[] HumanDexFukiIndex; // 0x2F4
+internal static int[] HumanDexFukiTime; // 0x2F8
+internal static int[] HumanDexDegree; // 0x2FC
+internal static int[] HumanDexAnime; // 0x300
+internal static int[] HumanDexWalk; // 0x304
+internal static int[] HumanDexSpot; // 0x308
+public static int DeskMoto; // 0x30C
+internal static int DeskSaki; // 0x310
+public static int[] DeskSyain; // 0x314
+internal static int[] DeskObjec; // 0x318
+internal static int[] ChairMainObjec; // 0x31C
+internal static int[] ChairSubObjec; // 0x320
+internal static int[] PCObjec; // 0x324
+internal static readonly int[][][] DeskZahyou; // 0x328
+internal static readonly int[][] PCImgData; // 0x32C
+public static readonly int[][] DeskImgData; // 0x330
+public static readonly int[][] ChairImgData; // 0x334
+internal static int InfoMax; // 0x338
+internal static int InfoTime; // 0x33C
+internal static int InfoLock; // 0x340
+internal static int InfoKeyFlag; // 0x344
+internal static int InfoIndex; // 0x348
+internal static int[] InfoMode; // 0x34C
+internal static int[] InfoList; // 0x350
+internal static int KaikoMode; // 0x354
+internal static int KoyoSyainIndex; // 0x358
+public static int KoyoListMax; // 0x35C
+public static int[] KoyoList; // 0x360
+internal static int BosyuMax; // 0x364
+internal static int BosyuIndex; // 0x368
+internal static int BosyuKetteiIndex; // 0x36C
+internal static int BosyuKetteiDay; // 0x370
+internal static string[] BosyuName; // 0x374
+internal static string[] BosyuMemo; // 0x378
+internal static int[] BosyuEnabled; // 0x37C
+internal static int[] BosyuHiyou; // 0x380
+internal static int[] BosyuDay; // 0x384
+public static int JobTypeMax; // 0x388
+public static string[] JobTypeName; // 0x38C
+public static int[] JobTypePoint; // 0x390
+public static int[][] JobTypeLevel; // 0x394
+internal static int[][] JobTypeParaPer; // 0x398
+internal static int JobLevelMax; // 0x39C
+internal static int[][][] JobLevelPoint; // 0x3A0
+public static int[] LevelUpData; // 0x3A4
+public static int LevelSuperUp; // 0x3A8
+public static int ChosenHiyou; // 0x3AC
+public static int ChosenData; // 0x3B0
+public static int ChosenMode; // 0x3B4
+public static int ChosenSuccessOK; // 0x3B8
+public static int ChosenSuccessPer; // 0x3BC
+internal static int ChosenPoint; // 0x3C0
+public static int ChosenBomb; // 0x3C4
+internal static int SyainMax; // 0x3C8
+public static int SyainIndex; // 0x3CC
+internal static int[] SyainPoint; // 0x3D0
+internal static int[] SyainPointIndex; // 0x3D4
+public static string[] SyainName; // 0x3D8
+public static string[] SyainMiniName; // 0x3DC
+public static string[] SyainMemo; // 0x3E0
+internal static int[] SyainEnabled; // 0x3E4
+internal static int[] SyainZisya; // 0x3E8
+public static int[] SyainSyurui; // 0x3EC
+public static sbyte[] SyainFaceG; // 0x3F0
+public static sbyte[] SyainBodyG; // 0x3F4
+internal static int[] SyainSuperMax; // 0x3F8
+public static int[] SyainKyuryo; // 0x3FC
+internal static int[] SyainSpeed; // 0x400
+public static int[] SyainTaikyu; // 0x404
+public static int[] SyainJobType; // 0x408
+internal static int[] SyainBosyuPoint; // 0x40C
+public static int[] SyainKeiyaku; // 0x410
+public static int[] SyainHuman; // 0x414
+internal static int[] SyainJobMuchP; // 0x418
+internal static int[] SyainMyDesk; // 0x41C
+public static int[][] SyainJobLevel; // 0x420
+internal static int[] SyainGoalHome; // 0x424
+internal static int[][] SyainPara; // 0x428
+internal static int[][] SyainEduPara; // 0x42C
+public static int[] SyainHiyou; // 0x430
+internal static int GaichuUpEnd; // 0x434
+public static int GaichuColorRed; // 0x438
+public static int GaichuSyurui; // 0x43C
+public static int GaichuFuki; // 0x440
+public static string GaichuComment; // 0x444
+public static int[] GaichuUpY; // 0x448
+internal static int[] GaichuUpTime; // 0x44C
+public static int[] GaichuUpMode; // 0x450
+public static int[] GaichuUpPara; // 0x454
+public static int[] GaichuParaPlus; // 0x458
+public static int[] GaichuParaTime; // 0x45C
+internal static int GaichuMax; // 0x460
+internal static int[] GaichuNinki; // 0x464
+public static string[] GaichuName; // 0x468
+internal static int[] GaichuHiyou; // 0x46C
+internal static int[] GaichuKitai; // 0x470
+internal static int[] GaichuTimeido; // 0x474
+public static string[] GaichuMemo; // 0x478
+internal static int ZisyaIndex; // 0x47C
+public static int[] ZisyaSyain; // 0x480
+internal static int[] ZisyaYoyakuHonou; // 0x484
+internal static int[] VisitorHuman; // 0x488
+internal static int[] VisitorMode; // 0x48C
+internal static int[] VisitorTime; // 0x490
+internal static int ZinkoBackForm; // 0x494
+public static int GameKakoZinko; // 0x498
+public static int[][] GameZinko; // 0x49C
+internal static int HenkaMode; // 0x4A0
+public static int[][] ZinkoHenka; // 0x4A4
+internal static int FanHenkaMax; // 0x4A8
+internal static int[][][] FanHenkaPlus; // 0x4AC
+public static string KaishaName; // 0x4B0
+public static int KaishaZisyaMax; // 0x4B4
+internal static int KaishaProjectMax; // 0x4B8
+public static int KaishaNinki; // 0x4BC
+public static int KaishaOffice; // 0x4C0
+internal static int KaishaPC; // 0x4C4
+public static int KaishaDesk; // 0x4C8
+public static int KaishaChair; // 0x4CC
+public static int KaishaData; // 0x4D0
+public static int KaishaHardMax; // 0x4D4
+public static int KaishaFanMax; // 0x4D8
+internal static long KaishaUriage; // 0x4E0
+internal static int[] KaishaHoukouData; // 0x4E8
+internal static int KaishaHatubai; // 0x4EC
+public static int KaishaDendou; // 0x4F0
+internal static string KaishaBestGameName; // 0x4F4
+internal static int KaishaBestGameHonsu; // 0x4F8
+internal static int KaishaBestMax; // 0x4FC
+public static int BestListMax; // 0x500
+public static string[] KaishaBestName; // 0x504
+public static int[] KaishaBestHonsu; // 0x508
+internal static int[] KaishaBestProject; // 0x50C
+internal static int[] KaishaParaBest; // 0x510
+internal static int[] NewParaBest; // 0x514
+internal static int HousinMax; // 0x518
+public static string[] HousinNameOLD; // 0x51C
+public static string[] HousinMemo; // 0x520
+public static int[] HousinHiyou; // 0x524
+internal static int CPUMax; // 0x528
+public static string[] CPUName; // 0x52C
+public static int[] CPUHiyou; // 0x530
+internal static int[] CPUDevPoint; // 0x534
+internal static int[] CPUNinki; // 0x538
+internal static int MediaMax; // 0x53C
+public static string[] MediaName; // 0x540
+public static int[] MediaHiyou; // 0x544
+internal static int[] MediaDevPoint; // 0x548
+internal static int[] MediaNinki; // 0x54C
+internal static int KeitaiMax; // 0x550
+public static string[] KeitaiName; // 0x554
+public static int[] KeitaiHiyou; // 0x558
+internal static int[] KeitaiDevPoint; // 0x55C
+internal static int[] KeitaiNinki; // 0x560
+internal static int KikakuMax; // 0x564
+public static int KikakuHiyou; // 0x568
+public static int KikakuHard; // 0x56C
+public static int KikakuZyanru; // 0x570
+public static int KikakuNaiyo; // 0x574
+public static int KikakuCPU; // 0x578
+public static int KikakuMedia; // 0x57C
+public static int KikakuKeitai; // 0x580
+internal static int KikakuSigotoNow; // 0x584
+internal static int KikakuSigotoMax; // 0x588
+internal static int KikakuProject; // 0x58C
+internal static int KikakuStartDay; // 0x590
+internal static int KikakuMode; // 0x594
+public static int KikakuSeries; // 0x598
+public static int KikakuZyuchu; // 0x59C
+internal static int KikakuNobitaZyuchu; // 0x5A0
+public static int KikakuHousin; // 0x5A4
+internal static int KikakuStopTime; // 0x5A8
+internal static int[] KikakuNewHardPara; // 0x5AC
+internal static int[] KikakuEventTime; // 0x5B0
+internal static int[] KikakuZenkaiTime; // 0x5B4
+internal static int KikakuDevelop; // 0x5B8
+internal static int KikakuHonouYoyaku; // 0x5BC
+internal static int[] KikakuPara; // 0x5C0
+public static int[][] KikakuDevSyain; // 0x5C4
+internal static int KikakuRenzokuZyanru; // 0x5C8
+internal static int KikakuRenzokuNaiyo; // 0x5CC
+internal static int KikakuRenzokuSyain; // 0x5D0
+public static int KikakuUpPara; // 0x5D4
+public static int KikakuUpTime; // 0x5D8
+internal static int KikakuUpRizumu; // 0x5DC
+internal static int KikakuUpWait; // 0x5E0
+internal static int KikakuUpEnd; // 0x5E4
+public static int KikakuUpKaisu; // 0x5E8
+internal static int KikakuUpNext; // 0x5EC
+internal static int KikakuUpMode; // 0x5F0
+internal static int KikakuUpPower; // 0x5F4
+internal static int[][] ParaTime; // 0x5F8
+internal static int[] ParaHonou; // 0x5FC
+internal static int[] KikakuItemTimeP; // 0x600
+public static string[] ParaName; // 0x604
+internal static int AnkenMax; // 0x608
+public static string[] AnkenName; // 0x60C
+public static string[] AnkenMemo; // 0x610
+internal static int[] AnkenPoint; // 0x614
+internal static int[] AnkenPointIndex; // 0x618
+internal static int[] AnkenHousyu; // 0x61C
+internal static int[] AnkenOffice; // 0x620
+internal static int[] AnkenSimekiri; // 0x624
+internal static int[] AnkenNokoriDay; // 0x628
+internal static int[] AnkenGetData; // 0x62C
+public static int[] AnkenFace; // 0x630
+public static int[] AnkenBody; // 0x634
+internal static int[] AnkenKaisu; // 0x638
+internal static int[][] AnkenPara; // 0x63C
+internal static int[] AnkenNextDay; // 0x640
+internal static int SendenMax; // 0x644
+internal static int SendenIndex; // 0x648
+internal static string[] SendenName; // 0x64C
+internal static int[] SendenPoint; // 0x650
+internal static int[] SendenOffice; // 0x654
+internal static int[] SendenHiyou; // 0x658
+internal static int[] SendenBonusUpPer; // 0x65C
+internal static int[] SendenKikakuTimeiUp; // 0x660
+internal static int[] SendenKikakuTimeiMax; // 0x664
+internal static int[][][] SendenZinkoMax; // 0x668
+internal static int[][][] SendenZinkoPlus; // 0x66C
+public static string EduNewNaiyo; // 0x670
+internal static int EduMax; // 0x674
+public static int EduIndex; // 0x678
+public static string[] EduName; // 0x67C
+internal static int[] EduPoint; // 0x680
+internal static int[] EduOffice; // 0x684
+public static int[] EduGraph; // 0x688
+public static int[] EduHiyou; // 0x68C
+internal static int[] EduSuperRnd; // 0x690
+public static int[][] EduPlus; // 0x694
+internal static int[][] EduPMax; // 0x698
+internal static int ItemMax; // 0x69C
+public static int ItemIndex; // 0x6A0
+internal static int ItemRaikyakuRndGo; // 0x6A4
+internal static int ItemKounyuMax; // 0x6A8
+public static string[] ItemName; // 0x6AC
+public static string[] ItemMemo; // 0x6B0
+public static int[] ItemPoint; // 0x6B4
+internal static int[] ItemPointIndex; // 0x6B8
+public static int[] ItemHave; // 0x6BC
+internal static int[] ItemDevMode; // 0x6C0
+public static int[] ItemHeruka; // 0x6C4
+internal static int[] ItemHiyou; // 0x6C8
+internal static int[] ItemData; // 0x6CC
+internal static int ZyuchuMax; // 0x6D0
+internal static int ZyuchuIndex; // 0x6D4
+internal static int[] ZyuchuEnabled; // 0x6D8
+public static int[] ZyuchuAnken; // 0x6DC
+public static int[] ZyuchuHousyu; // 0x6E0
+public static int[] ZyuchuSimekiri; // 0x6E4
+internal static int[] ZyuchuSimeNobi; // 0x6E8
+internal static int[] ZyuchuNokoriDay; // 0x6EC
+public static int[][] ZyuchuPara; // 0x6F0
+public static string[][] TaisyoZyusyoName; // 0x6F4
+public static int[][] TaisyoZyusyoYear; // 0x6F8
+public static int[] TaisyoZyusyoMax; // 0x6FC
+internal static int MyHardEnabled; // 0x700
+internal static int MyHardHanbai; // 0x704
+internal static int MyHardNinkiLong; // 0x708
+internal static int MyHardBonus; // 0x70C
+internal static int MyHardNinki; // 0x710
+internal static int MyHardLong; // 0x714
+internal static int MyHardKingaku; // 0x718
+internal static int MyHardMaxSyukka; // 0x71C
+internal static int MyHardPoint; // 0x720
+public static int GameMax; // 0x724
+public static int GameIndex; // 0x728
+internal static int[] GameBestListGame; // 0x72C
+internal static int[] GameDayListGame; // 0x730
+public static string[] GameTitle; // 0x734
+internal static int[] GameEnabled; // 0x738
+public static int[] GameSyukka; // 0x73C
+public static int[] GameSeisaku; // 0x740
+public static int[] GameUriage; // 0x744
+internal static int[] GameHanbai; // 0x748
+public static int[] GameCrossTen; // 0x74C
+internal static int[] GameNinki; // 0x750
+internal static int[] GameHard; // 0x754
+public static int[] GameZyanru; // 0x758
+public static int[] GameNaiyo; // 0x75C
+public static string[] GameHardName; // 0x760
+public static int[] GameHardGraph; // 0x764
+public static int[] GameDay; // 0x768
+public static int[] GameTopChart; // 0x76C
+internal static int[] GameSeriesTime; // 0x770
+internal static string[] GameSeriesMoto; // 0x774
+internal static int[] GameSeriesGame; // 0x778
+internal static int[] GameSeriesEnd; // 0x77C
+internal static int[] GameProject; // 0x780
+internal static int[][] GamePara; // 0x784
+internal static int[] HanbaiGame; // 0x788
+internal static int[] HanbaiTime; // 0x78C
+internal static int[] HanbaiBonus; // 0x790
+internal static int[] HanbaiLong; // 0x794
+internal static int[] HanbaiMaxLong; // 0x798
+internal static int[] HanbaiNinkiLong; // 0x79C
+internal static int[][] HanbaiWeekly; // 0x7A0
+internal static int[][] HanbaiChart; // 0x7A4
+internal static int[][] HanbaiEvent; // 0x7A8
+public static int[] CrossTen; // 0x7AC
+public static string[] CrossText; // 0x7B0
+public static sbyte[][] KumiZyanruNaiyo; // 0x7B4
+internal static sbyte[][] KumiKakoZyanruNaiyo; // 0x7B8
+internal static readonly int[] ZyanruHoukouLevel; // 0x7BC
+internal static readonly int[] NaiyoHoukouLevel; // 0x7C0
+internal static int ZyanruNaiyoNextCheck; // 0x7C4
+public static int ZyanruMax; // 0x7C8
+internal static int ZyanruIndex; // 0x7CC
+public static string[] ZyanruName; // 0x7D0
+public static int[] ZyanruEnabled; // 0x7D4
+internal static int[] ZyanruPoint; // 0x7D8
+public static int[] ZyanruPointIndex; // 0x7DC
+public static int[] ZyanruHiyou; // 0x7E0
+internal static int[] ZyanruNinkiMoto; // 0x7E4
+internal static int[] ZyanruNinkiNow; // 0x7E8
+internal static int[] ZyanruSigoto; // 0x7EC
+public static int[] ZyanruLevel; // 0x7F0
+internal static int[] ZyanruJobPoint; // 0x7F4
+internal static int[] ZyanruJobLevel; // 0x7F8
+internal static int[] ZyanruHaveHoukou; // 0x7FC
+internal static int[][] ZyanruNeedHoukou; // 0x800
+internal static int[] ZyanruListNinki; // 0x804
+public static int NaiyoMax; // 0x808
+internal static int NaiyoIndex; // 0x80C
+public static string[] NaiyoName; // 0x810
+public static int[] NaiyoEnabled; // 0x814
+internal static int[] NaiyoPoint; // 0x818
+public static int[] NaiyoPointIndex; // 0x81C
+public static int[] NaiyoHiyou; // 0x820
+internal static int[] NaiyoNinkiMoto; // 0x824
+public static int[] NaiyoNinkiNow; // 0x828
+internal static int[] NaiyoSigoto; // 0x82C
+internal static int[] NaiyoHaveHoukou; // 0x830
+internal static int[][] NaiyoNeedHoukou; // 0x834
+internal static int[][] NaiyoPara; // 0x838
+public static int[] NaiyoLevel; // 0x83C
+internal static int[] NaiyoListNinki; // 0x840
+internal static int MakerMax; // 0x844
+internal static string[] MakerName_; // 0x848
+public static int HardMax; // 0x84C
+public static int HardIndex; // 0x850
+internal static int HardHappyouMode; // 0x854
+internal static int HardHappyouOpen; // 0x858
+internal static int HardHappyouHand; // 0x85C
+internal static string HardHappyouMemo; // 0x860
+public static string[] HardName; // 0x864
+internal static string[] HardCompany; // 0x868
+public static int[] HardEnabled; // 0x86C
+public static int HardListMax; // 0x870
+public static int[] HardList; // 0x874
+internal static int[] HardPoint; // 0x878
+internal static int[] HardPointIndex; // 0x87C
+public static int[] HardGraph; // 0x880
+public static int[] HardKaihatuhi; // 0x884
+public static int[] HardHiyouKeisu; // 0x888
+public static int[] HardLicenseHave; // 0x88C
+public static int[] HardLicenseNedan; // 0x890
+public static int[] HardSyukka; // 0x894
+internal static int[] HardSigoto; // 0x898
+internal static int[] HardNinki; // 0x89C
+internal static int[] HardUpNinki; // 0x8A0
+public static int[] HardDevelop; // 0x8A4
+public static int[] HardDay; // 0x8A8
+internal static int[] HardYoteiDay; // 0x8AC
+internal static int[] HardEndDay; // 0x8B0
+public static int[] HardMaker; // 0x8B4
+internal static int[] HardLiceSaiko; // 0x8B8
+internal static int[] HardLiceHatubai; // 0x8BC
+internal static int[] HardLiceShikin; // 0x8C0
+internal static int HumanMax; // 0x8C4
+internal static int HumanKaburanai; // 0x8C8
+internal static int HumanIndex; // 0x8CC
+internal static int HumanDebugIndex; // 0x8D0
+internal static readonly int HumanRange; // 0x8D4
+internal static readonly int HumanWidthDistan; // 0x8D8
+internal static readonly int HumanWidthNearDistan; // 0x8DC
+internal static int[] HumanEnabled; // 0x8E0
+internal static int[] HumanDegree; // 0x8E4
+internal static int[] HumanObjec; // 0x8E8
+internal static int[] HumanZisya; // 0x8EC
+internal static int[] HumanSyain; // 0x8F0
+internal static int[] HumanSyurui; // 0x8F4
+internal static int[] HumanVisitor; // 0x8F8
+internal static int[] HumanFukiTime; // 0x8FC
+internal static int[] HumanFukiIndex; // 0x900
+internal static int[] HumanMode; // 0x904
+internal static int[] HumanTime; // 0x908
+internal static int[] HumanStop; // 0x90C
+internal static int[] HumanWalkLong; // 0x910
+internal static int[] HumanSitChair; // 0x914
+internal static int[] HumanReaction; // 0x918
+internal static int[] HumanWait; // 0x91C
+internal static int[] HumanNowPoint; // 0x920
+internal static int[] HumanGoalPoint; // 0x924
+public static int[] HumanTairyoku; // 0x928
+internal static int[] HumanGoHome; // 0x92C
+internal static int[] HumanMeetMode; // 0x930
+internal static int[] HumanMeetSyain; // 0x934
+internal static int[] HumanRequestMax; // 0x938
+internal static int[] HumanBallTime; // 0x93C
+internal static int[] HumanBallMode; // 0x940
+internal static int[] HumanBallIndex; // 0x944
+internal static int[] HumanBallNumber; // 0x948
+internal static int[] HumanDevProcess; // 0x94C
+internal static int[] HumanX; // 0x950
+internal static int[] HumanY; // 0x954
+internal static int[] HumanPX; // 0x958
+internal static int[] HumanPY; // 0x95C
+internal static int[] HumanFaceG; // 0x960
+internal static int[] HumanBodyG; // 0x964
+internal static int[] HumanAnime; // 0x968
+internal static int[] HumanState; // 0x96C
+internal static int[][] HumanAverageX; // 0x970
+internal static int[][] HumanAverageY; // 0x974
+internal static int[] WalkAnime; // 0x978
+internal static int[] SoundZenkai; // 0x97C
+public static int[] SoundVolume; // 0x980
+internal static int SoundBGM; // 0x984
+internal static int SoundNextBGM; // 0x988
+internal static int SoundOffBGM; // 0x98C
+internal static int KirokuLoadGame; // 0x990
+public static string KirokuLoadGameName; // 0x994
+public static int KirokuLoadGameDay; // 0x998
+public static long KirokuLoadGameMoney; // 0x9A0
+internal static int KirokuLoadAuto; // 0x9A8
+public static string KirokuLoadAutoName; // 0x9AC
+public static int KirokuLoadAutoDay; // 0x9B0
+public static long KirokuLoadAutoMoney; // 0x9B8
+internal static int KidouKaisuu; // 0x9C0
+internal static int SaveNowLoad; // 0x9C4
+internal static int ResourseDownload; // 0x9C8
+internal static int HelpX; // 0x9CC
+internal static short[] HelpTalk; // 0x9D0
+internal static short[] NewsTalk; // 0x9D4
+internal static int[] EventCall; // 0x9D8
+public static int EventSuzi; // 0x9DC
+internal static int EventSuzi2; // 0x9E0
+internal static int EventMax; // 0x9E4
+internal static int[] EventMode; // 0x9E8
+internal static int[] EventTemp; // 0x9EC
+internal static int[] EventTemp2; // 0x9F0
+internal static int EventModoriForm; // 0x9F4
+public static int EventTextTime; // 0x9F8
+internal static int EventNextGraph; // 0x9FC
+internal static int EventNextShikin; // 0xA00
+internal static int EventNextShikinMode; // 0xA04
+internal static int EventNextLoad; // 0xA08
+internal static int EventActionMode; // 0xA0C
+internal static int EventHyouzyou; // 0xA10
+public static int EventYesNo; // 0xA14
+internal static int EventJumpPower; // 0xA18
+internal static int EventJumpY; // 0xA1C
+public static int EventGraphic; // 0xA20
+public static int EventStringCenter; // 0xA24
+internal static int[] EventGraphAnime; // 0xA28
+public static int Shikin; // 0xA2C
+public static int[][][] SyusiList; // 0xA30
+internal static int[] SyukkaList; // 0xA34
+public static int KeyFlag; // 0xA38
+public static int KeyTime; // 0xA3C
+public static int KeyCameraTime; // 0xA40
+public static int KeyPress; // 0xA44
+public static int KeyRunOK; // 0xA48
+public static int[] KeyDown; // 0xA4C
+internal static JRandom Rnd; // 0xA50
+public static Font font; // 0xA54
+internal static int GameStart; // 0xA58
+internal static int GamenInstall; // 0xA5C
+public static int GameInstall; // 0xA60
+internal static int GameDownload; // 0xA64
+internal static int NewGameSet; // 0xA68
+internal static readonly int ScratchpadSave; // 0xA6C
+internal static readonly int ImageSizeWidth; // 0xA70
+internal static int DDCount; // 0xA74
+internal static int[] FormStatusX; // 0xA78
+internal static int[] FormStatusY; // 0xA7C
+internal static int[] FormPageX; // 0xA80
+internal static int[] FormPageY; // 0xA84
+public static int StatusX; // 0xA88
+public static int StatusY; // 0xA8C
+internal static int MainStatusTime; // 0xA90
+public static int ListMax; // 0xA94
+public static int[] List; // 0xA98
+public static int JobListMax; // 0xA9C
+public static int[] JobList; // 0xAA0
+internal static int TitleTime; // 0xAA4
+internal static Image imgKairo; // 0xAA8
+public static Image[] imgBihin_; // 0xAAC
+public static Image bugEff_; // 0xAB0
+public static Image imgFloorMain; // 0xAB4
+public static Image imgFloorParts; // 0xAB8
+public static Image imgFloorCover; // 0xABC
+public static Image imgJobType; // 0xAC0
+public static Image imgMain; // 0xAC4
+public static Image imgMain2; // 0xAC8
+public static Image[] imgFace; // 0xACC
+public static Image[] imgBody; // 0xAD0
+public static Image imgInterface; // 0xAD4
+public static Image imgEvent; // 0xAD8
+public static Image[] imgHard; // 0xADC
+internal static int IndexImgFloorMain; // 0xAE0
+internal static int IndexImgEvent; // 0xAE4
+internal static int IndexImgFloorParts; // 0xAE8
+internal static int ModeFormBack; // 0xAEC
+internal static int MainForm; // 0xAF0
+public static int ModeForm; // 0xAF4
+public static int ModeNoAlpha; // 0xAF8
+internal static int ModeFormZenkai; // 0xAFC
+internal static int MainModeZenkai; // 0xB00
+internal static int[] RefreshEvent; // 0xB04
+internal static int FormPageMax; // 0xB08
+public static int FormPageNow; // 0xB0C
+public static int FormX; // 0xB10
+public static int FormY; // 0xB14
+internal static int FormBackY; // 0xB18
+public static int MenuSubY; // 0xB1C
+public static int ModeMenu; // 0xB20
+internal static int[] MenuTime; // 0xB24
+internal static int MenuSubTime; // 0xB28
+internal static int ModeCaption; // 0xB2C
+internal static int YesNoX; // 0xB30
+internal static int YesNoX_; // 0xB34
+public static int MainMode; // 0xB38
+internal static string[] MessageText; // 0xB3C
+internal static int[] MessageTime; // 0xB40
+internal static int[] MessageMaxTime; // 0xB44
+internal static int[] MessageGraph; // 0xB48
+internal static int[] sintbl; // 0xB4C
+internal static int[] costbl; // 0xB50
+internal static int[,] atantbl; // 0xB54
+internal static string NetRank; // 0xB58
+internal static int NetTime; // 0xB5C
+public static int NetPage; // 0xB60
+internal static int NetMode; // 0xB64
+internal static int NetPageNow; // 0xB68
+internal static int NetPageNext; // 0xB6C
+internal static int NetPageZibun; // 0xB70
+internal static int NetPageOnZibun; // 0xB74
+internal static int NetPageBackNow; // 0xB78
+internal static int NetPageBackNext; // 0xB7C
+internal static int NetPageBackZibun; // 0xB80
+internal static string[] NetListName; // 0xB84
+internal static string[] NetListKazu; // 0xB88
+public GameView touchPanel_; // 0x13C
+public static Image imgButtonEffect_; // 0xB8C
+private readonly int SIZE; // 0x140
+private object EventGChange_lock; // 0x144
+private object HiScoreSave_lock; // 0x148
+private object AutoSave_lock; // 0x14C
+private object GameSave_lock; // 0x150
+public static readonly int LOAD_MODE_SYSTEM; // 0xB90
+public static readonly int LOAD_MODE_GAME; // 0xB94
+private static int[] DrawScrollBarY_tmp; // 0xB98
+public static int loadAnimeCount_; // 0xB9C
+private object AddKaiwa_lock; // 0x154
+private object SubKeyEvent_lock; // 0x158
+public static long sleepTime_; // 0xBA0
+public static int sleepWait_; // 0xBA8
+private int debugProCheck_; // 0x15C
+public static int[] TGameUpDown_; // 0xBAC
+private int paintCount_; // 0x160
+private static readonly int SENDSTATE_WAIT; // 0xBB0
+private static readonly int SENDSTATE_CONNECTING; // 0xBB4
+private int sendState_; // 0x164
+public bool bottomBarScrollMode_; // 0x168
+public int select_; // 0x16C
+private bool captured_; // 0x170
+private int qualityBackup_; // 0x174
+private int drawWallBackup_; // 0x178
+private int adBackup_; // 0x17C
+private bool unlockShare_; // 0x180
+private static bool sc_createing_; // 0xBB8
+public bool saveFlag; // 0x181

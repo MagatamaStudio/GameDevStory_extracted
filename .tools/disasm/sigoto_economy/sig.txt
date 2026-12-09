@@ -1,0 +1,478 @@
+0023A000  add      al, 0x8b
+0023A002  enter    0x38e8, -0x6e
+0023A006  fdiv     st(7), st(0)
+0023A008  mov      dword ptr [ebp - 0x1854], eax
+0023A00E  mov      eax, dword ptr [ebp - 0x18]
+0023A011  mov      dword ptr [ebp - 0x5b74], eax
+0023A017  mov      ecx, dword ptr [ebp - 0x1854]
+0023A01D  push     ecx
+0023A01E  call     0x10002340    ; [nullchk]
+0023A023  add      esp, 4
+0023A026  push     0
+0023A028  mov      edx, dword ptr [ebp - 0x5b74]
+0023A02E  push     edx
+0023A02F  mov      ecx, dword ptr [ebp - 0x1854]
+0023A035  call     0x10002380    ; [set]
+0023A03A  mov      eax, dword ptr [ebp - 0x18]
+0023A03D  mov      dword ptr [ebp - 0x5b78], eax
+0023A043  push     1
+0023A045  mov      ecx, dword ptr [ebp - 0x5b78]
+0023A04B  push     ecx
+0023A04C  call     0x10002000    ; [add]
+0023A051  add      esp, 8
+0023A054  mov      dword ptr [ebp - 0x18], eax
+0023A057  mov      edx, dword ptr [ebp - 0x18]
+0023A05A  mov      dword ptr [ebp - 0x5b7c], edx
+0023A060  mov      eax, dword ptr [0x11096e90]
+0023A065  mov      cl, byte ptr [eax + 0xbb]
+0023A06B  shr      cl, 1
+0023A06D  and      cl, 1
+0023A070  movzx    edx, cl
+0023A073  test     edx, edx
+0023A075  je       0x1023a091
+0023A077  mov      eax, dword ptr [0x11096e90]
+0023A07C  cmp      dword ptr [eax + 0x74], 0
+0023A080  jne      0x1023a091
+0023A082  mov      ecx, dword ptr [0x11096e90]
+0023A088  push     ecx
+0023A089  call     0x100ad560    ; [debug_check]
+0023A08E  add      esp, 4
+0023A091  xor      edx, edx
+0023A093  jne      0x1023a060
+0023A095  mov      eax, dword ptr [0x11096e90]
+0023A09A  push     eax
+0023A09B  call     0x10003d80    ; [static_fields]
+0023A0A0  add      esp, 4
+0023A0A3  mov      ecx, eax
+0023A0A5  call     0x10003240    ; get_KikakuEventTime
+0023A0AA  mov      dword ptr [ebp - 0x1858], eax
+0023A0B0  mov      ecx, dword ptr [ebp - 0x1858]
+0023A0B6  push     ecx
+0023A0B7  call     0x10002340    ; [nullchk]
+0023A0BC  add      esp, 4
+0023A0BF  mov      edx, dword ptr [ebp - 0x1858]
+0023A0C5  mov      eax, dword ptr [ebp - 0x5b7c]
+0023A0CB  cmp      eax, dword ptr [edx + 0xc]
+0023A0CE  jge      0x1023a0d5
+0023A0D0  jmp      0x10239fbd
+0023A0D5  mov      ecx, dword ptr [0x11096e90]
+0023A0DB  mov      dl, byte ptr [ecx + 0xbb]
+0023A0E1  shr      dl, 1
+0023A0E3  and      dl, 1
+0023A0E6  movzx    eax, dl
+0023A0E9  test     eax, eax
+0023A0EB  je       0x1023a108
+0023A0ED  mov      ecx, dword ptr [0x11096e90]
+0023A0F3  cmp      dword ptr [ecx + 0x74], 0
+0023A0F7  jne      0x1023a108
+0023A0F9  mov      edx, dword ptr [0x11096e90]
+0023A0FF  push     edx
+0023A100  call     0x100ad560    ; [debug_check]
+0023A105  add      esp, 4
+0023A108  xor      eax, eax
+0023A10A  jne      0x1023a0d5
+0023A10C  mov      ecx, dword ptr [0x11096e90]
+0023A112  push     ecx
+0023A113  call     0x10003d80    ; [static_fields]
+0023A118  add      esp, 4
+0023A11B  mov      ecx, eax
+0023A11D  call     0x10003240    ; get_KikakuEventTime
+0023A122  mov      dword ptr [ebp - 0x185c], eax
+0023A128  mov      edx, dword ptr [ebp - 0x185c]
+0023A12E  push     edx
+0023A12F  call     0x10002340    ; [nullchk]
+0023A134  add      esp, 4
+0023A137  push     -1
+0023A139  push     9
+0023A13B  mov      ecx, dword ptr [ebp - 0x185c]
+0023A141  call     0x10002380    ; [set]  KikakuEventTime[idx]=val
+0023A146  push     0
+0023A148  mov      eax, dword ptr [0x11096e90]
+0023A14D  push     eax
+0023A14E  call     0x10003d80    ; [static_fields]
+0023A153  add      esp, 4
+0023A156  mov      ecx, eax
+0023A158  call     0x10004300    ; set_KikakuSigotoMax
+0023A15D  mov      ecx, dword ptr [0x11096e90]
+0023A163  push     ecx
+0023A164  call     0x10003d80    ; [static_fields]
+0023A169  add      esp, 4
+0023A16C  mov      ecx, eax
+0023A16E  call     0x10003330    ; get_KikakuSigotoMax
+0023A173  mov      dword ptr [ebp - 0x5b8c], eax
+0023A179  mov      edx, dword ptr [0x11096e90]
+0023A17F  push     edx
+0023A180  call     0x10003d80    ; [static_fields]
+0023A185  add      esp, 4
+0023A188  mov      ecx, eax
+0023A18A  call     0x10002b10    ; get_HardSigoto
+0023A18F  mov      dword ptr [ebp - 0x1860], eax
+0023A195  mov      eax, dword ptr [0x11096e90]
+0023A19A  push     eax
+0023A19B  call     0x10003d80    ; [static_fields]
+0023A1A0  add      esp, 4
+0023A1A3  mov      ecx, eax
+0023A1A5  call     0x10003250    ; get_KikakuHard
+0023A1AA  mov      dword ptr [ebp - 0x5b80], eax
+0023A1B0  mov      ecx, dword ptr [ebp - 0x1860]
+0023A1B6  push     ecx
+0023A1B7  call     0x10002340    ; [nullchk]
+0023A1BC  add      esp, 4
+0023A1BF  mov      edx, dword ptr [ebp - 0x5b80]
+0023A1C5  mov      dword ptr [ebp - 0x5b84], edx
+0023A1CB  mov      eax, dword ptr [ebp - 0x5b84]
+0023A1D1  push     eax
+0023A1D2  mov      ecx, dword ptr [ebp - 0x1860]
+0023A1D8  call     0x100021c0    ; [get]
+0023A1DD  mov      dword ptr [ebp - 0x5b88], eax
+0023A1E3  mov      ecx, dword ptr [ebp - 0x5b88]
+0023A1E9  push     ecx
+0023A1EA  mov      edx, dword ptr [ebp - 0x5b8c]
+0023A1F0  push     edx
+0023A1F1  call     0x10002000    ; [add]
+0023A1F6  add      esp, 8
+0023A1F9  push     eax
+0023A1FA  mov      eax, dword ptr [0x11096e90]
+0023A1FF  push     eax
+0023A200  call     0x10003d80    ; [static_fields]
+0023A205  add      esp, 4
+0023A208  mov      ecx, eax
+0023A20A  call     0x10004300    ; set_KikakuSigotoMax
+0023A20F  mov      ecx, dword ptr [0x11096e90]
+0023A215  push     ecx
+0023A216  call     0x10003d80    ; [static_fields]
+0023A21B  add      esp, 4
+0023A21E  mov      ecx, eax
+0023A220  call     0x10003330    ; get_KikakuSigotoMax
+0023A225  mov      dword ptr [ebp - 0x5b9c], eax
+0023A22B  mov      edx, dword ptr [0x11096e90]
+0023A231  push     edx
+0023A232  call     0x10003d80    ; [static_fields]
+0023A237  add      esp, 4
+0023A23A  mov      ecx, eax
+0023A23C  call     0x10003c60    ; get_ZyanruSigoto
+0023A241  mov      dword ptr [ebp - 0x1864], eax
+0023A247  mov      eax, dword ptr [0x11096e90]
+0023A24C  push     eax
+0023A24D  call     0x10003d80    ; [static_fields]
+0023A252  add      esp, 4
+0023A255  mov      ecx, eax
+0023A257  call     0x10003380    ; get_KikakuZyanru
+0023A25C  mov      dword ptr [ebp - 0x5b90], eax
+0023A262  mov      ecx, dword ptr [ebp - 0x1864]
+0023A268  push     ecx
+0023A269  call     0x10002340    ; [nullchk]
+0023A26E  add      esp, 4
+0023A271  mov      edx, dword ptr [ebp - 0x5b90]
+0023A277  mov      dword ptr [ebp - 0x5b94], edx
+0023A27D  mov      eax, dword ptr [ebp - 0x5b94]
+0023A283  push     eax
+0023A284  mov      ecx, dword ptr [ebp - 0x1864]
+0023A28A  call     0x100021c0    ; [get]
+0023A28F  mov      dword ptr [ebp - 0x5b98], eax
+0023A295  mov      ecx, dword ptr [ebp - 0x5b98]
+0023A29B  push     ecx
+0023A29C  mov      edx, dword ptr [ebp - 0x5b9c]
+0023A2A2  push     edx
+0023A2A3  call     0x10002000    ; [add]
+0023A2A8  add      esp, 8
+0023A2AB  push     eax
+0023A2AC  mov      eax, dword ptr [0x11096e90]
+0023A2B1  push     eax
+0023A2B2  call     0x10003d80    ; [static_fields]
+0023A2B7  add      esp, 4
+0023A2BA  mov      ecx, eax
+0023A2BC  call     0x10004300    ; set_KikakuSigotoMax
+0023A2C1  mov      ecx, dword ptr [0x11096e90]
+0023A2C7  push     ecx
+0023A2C8  call     0x10003d80    ; [static_fields]
+0023A2CD  add      esp, 4
+0023A2D0  mov      ecx, eax
+0023A2D2  call     0x10003330    ; get_KikakuSigotoMax
+0023A2D7  mov      dword ptr [ebp - 0x5bac], eax
+0023A2DD  mov      edx, dword ptr [0x11096e90]
+0023A2E3  push     edx
+0023A2E4  call     0x10003d80    ; [static_fields]
+0023A2E9  add      esp, 4
+0023A2EC  mov      ecx, eax
+0023A2EE  call     0x10003600    ; get_NaiyoSigoto
+0023A2F3  mov      dword ptr [ebp - 0x1868], eax
+0023A2F9  mov      eax, dword ptr [0x11096e90]
+0023A2FE  push     eax
+0023A2FF  call     0x10003d80    ; [static_fields]
+0023A304  add      esp, 4
+0023A307  mov      ecx, eax
+0023A309  call     0x100032c0    ; get_KikakuNaiyo
+0023A30E  mov      dword ptr [ebp - 0x5ba0], eax
+0023A314  mov      ecx, dword ptr [ebp - 0x1868]
+0023A31A  push     ecx
+0023A31B  call     0x10002340    ; [nullchk]
+0023A320  add      esp, 4
+0023A323  mov      edx, dword ptr [ebp - 0x5ba0]
+0023A329  mov      dword ptr [ebp - 0x5ba4], edx
+0023A32F  mov      eax, dword ptr [ebp - 0x5ba4]
+0023A335  push     eax
+0023A336  mov      ecx, dword ptr [ebp - 0x1868]
+0023A33C  call     0x100021c0    ; [get]
+0023A341  mov      dword ptr [ebp - 0x5ba8], eax
+0023A347  mov      ecx, dword ptr [ebp - 0x5ba8]
+0023A34D  push     ecx
+0023A34E  mov      edx, dword ptr [ebp - 0x5bac]
+0023A354  push     edx
+0023A355  call     0x10002000    ; [add]
+0023A35A  add      esp, 8
+0023A35D  push     eax
+0023A35E  mov      eax, dword ptr [0x11096e90]
+0023A363  push     eax
+0023A364  call     0x10003d80    ; [static_fields]
+0023A369  add      esp, 4
+0023A36C  mov      ecx, eax
+0023A36E  call     0x10004300    ; set_KikakuSigotoMax
+0023A373  mov      ecx, dword ptr [0x11096e90]
+0023A379  push     ecx
+0023A37A  call     0x10003d80    ; [static_fields]
+0023A37F  add      esp, 4
+0023A382  mov      ecx, eax
+0023A384  call     0x10003330    ; get_KikakuSigotoMax
+0023A389  mov      dword ptr [ebp - 0x5bb0], eax
+0023A38F  push     0x64
+0023A391  mov      edx, dword ptr [ebp - 0x5bb0]
+0023A397  push     edx
+0023A398  call     0x10002030    ; [mul]
+0023A39D  add      esp, 8
+0023A3A0  push     eax
+0023A3A1  mov      eax, dword ptr [0x11096e90]
+0023A3A6  push     eax
+0023A3A7  call     0x10003d80    ; [static_fields]
+0023A3AC  add      esp, 4
+0023A3AF  mov      ecx, eax
+0023A3B1  call     0x10004300    ; set_KikakuSigotoMax
+0023A3B6  mov      ecx, dword ptr [0x11096e90]
+0023A3BC  push     ecx
+0023A3BD  call     0x10003d80    ; [static_fields]
+0023A3C2  add      esp, 4
+0023A3C5  mov      ecx, eax
+0023A3C7  call     0x10003270    ; get_KikakuHousin
+0023A3CC  mov      dword ptr [ebp - 0x5bb4], eax
+0023A3D2  cmp      dword ptr [ebp - 0x5bb4], 1
+0023A3D9  je       0x1023a3e0
+0023A3DB  jmp      0x1023a461
+0023A3E0  mov      edx, dword ptr [0x11096e90]
+0023A3E6  mov      al, byte ptr [edx + 0xbb]
+0023A3EC  shr      al, 1
+0023A3EE  and      al, 1
+0023A3F0  movzx    ecx, al
+0023A3F3  test     ecx, ecx
+0023A3F5  je       0x1023a411
+0023A3F7  mov      edx, dword ptr [0x11096e90]
+0023A3FD  cmp      dword ptr [edx + 0x74], 0
+0023A401  jne      0x1023a411
+0023A403  mov      eax, dword ptr [0x11096e90]
+0023A408  push     eax
+0023A409  call     0x100ad560    ; [debug_check]
+0023A40E  add      esp, 4
+0023A411  xor      ecx, ecx
+0023A413  jne      0x1023a3e0
+0023A415  mov      edx, dword ptr [0x11096e90]
+0023A41B  push     edx
+0023A41C  call     0x10003d80    ; [static_fields]
+0023A421  add      esp, 4
+0023A424  mov      ecx, eax
+0023A426  call     0x10003330    ; get_KikakuSigotoMax
+0023A42B  mov      dword ptr [ebp - 0x5bb8], eax
+0023A431  push     0x4b
+0023A433  mov      eax, dword ptr [ebp - 0x5bb8]
+0023A439  push     eax
+0023A43A  call     0x10002030    ; [mul]
+0023A43F  add      esp, 8
+0023A442  cdq      
+0023A443  mov      ecx, 0x64
+0023A448  idiv     ecx
+0023A44A  push     eax
+0023A44B  mov      edx, dword ptr [0x11096e90]
+0023A451  push     edx
+0023A452  call     0x10003d80    ; [static_fields]
+0023A457  add      esp, 4
+0023A45A  mov      ecx, eax
+0023A45C  call     0x10004300    ; set_KikakuSigotoMax
+0023A461  mov      eax, dword ptr [0x11096e90]
+0023A466  mov      cl, byte ptr [eax + 0xbb]
+0023A46C  shr      cl, 1
+0023A46E  and      cl, 1
+0023A471  movzx    edx, cl
+0023A474  test     edx, edx
+0023A476  je       0x1023a492
+0023A478  mov      eax, dword ptr [0x11096e90]
+0023A47D  cmp      dword ptr [eax + 0x74], 0
+0023A481  jne      0x1023a492
+0023A483  mov      ecx, dword ptr [0x11096e90]
+0023A489  push     ecx
+0023A48A  call     0x100ad560    ; [debug_check]
+0023A48F  add      esp, 4
+0023A492  xor      edx, edx
+0023A494  jne      0x1023a461
+0023A496  mov      eax, dword ptr [0x11096e90]
+0023A49B  push     eax
+0023A49C  call     0x10003d80    ; [static_fields]
+0023A4A1  add      esp, 4
+0023A4A4  mov      ecx, eax
+0023A4A6  call     0x10003270    ; get_KikakuHousin
+0023A4AB  mov      dword ptr [ebp - 0x5bbc], eax
+0023A4B1  cmp      dword ptr [ebp - 0x5bbc], 2
+0023A4B8  je       0x1023a4bf
+0023A4BA  jmp      0x1023a542
+0023A4BF  mov      ecx, dword ptr [0x11096e90]
+0023A4C5  mov      dl, byte ptr [ecx + 0xbb]
+0023A4CB  shr      dl, 1
+0023A4CD  and      dl, 1
+0023A4D0  movzx    eax, dl
+0023A4D3  test     eax, eax
+0023A4D5  je       0x1023a4f2
+0023A4D7  mov      ecx, dword ptr [0x11096e90]
+0023A4DD  cmp      dword ptr [ecx + 0x74], 0
+0023A4E1  jne      0x1023a4f2
+0023A4E3  mov      edx, dword ptr [0x11096e90]
+0023A4E9  push     edx
+0023A4EA  call     0x100ad560    ; [debug_check]
+0023A4EF  add      esp, 4
+0023A4F2  xor      eax, eax
+0023A4F4  jne      0x1023a4bf
+0023A4F6  mov      ecx, dword ptr [0x11096e90]
+0023A4FC  push     ecx
+0023A4FD  call     0x10003d80    ; [static_fields]
+0023A502  add      esp, 4
+0023A505  mov      ecx, eax
+0023A507  call     0x10003330    ; get_KikakuSigotoMax
+0023A50C  mov      dword ptr [ebp - 0x5bc0], eax
+0023A512  push     0x73
+0023A514  mov      edx, dword ptr [ebp - 0x5bc0]
+0023A51A  push     edx
+0023A51B  call     0x10002030    ; [mul]
+0023A520  add      esp, 8
+0023A523  cdq      
+0023A524  mov      ecx, 0x64
+0023A529  idiv     ecx
+0023A52B  push     eax
+0023A52C  mov      edx, dword ptr [0x11096e90]
+0023A532  push     edx
+0023A533  call     0x10003d80    ; [static_fields]
+0023A538  add      esp, 4
+0023A53B  mov      ecx, eax
+0023A53D  call     0x10004300    ; set_KikakuSigotoMax
+0023A542  mov      eax, dword ptr [0x11096e90]
+0023A547  mov      cl, byte ptr [eax + 0xbb]
+0023A54D  shr      cl, 1
+0023A54F  and      cl, 1
+0023A552  movzx    edx, cl
+0023A555  test     edx, edx
+0023A557  je       0x1023a573
+0023A559  mov      eax, dword ptr [0x11096e90]
+0023A55E  cmp      dword ptr [eax + 0x74], 0
+0023A562  jne      0x1023a573
+0023A564  mov      ecx, dword ptr [0x11096e90]
+0023A56A  push     ecx
+0023A56B  call     0x100ad560    ; [debug_check]
+0023A570  add      esp, 4
+0023A573  xor      edx, edx
+0023A575  jne      0x1023a542
+0023A577  mov      eax, dword ptr [0x11096e90]
+0023A57C  push     eax
+0023A57D  call     0x10003d80    ; [static_fields]
+0023A582  add      esp, 4
+0023A585  mov      ecx, eax
+0023A587  call     0x10003270    ; get_KikakuHousin
+0023A58C  mov      dword ptr [ebp - 0x5bc4], eax
+0023A592  cmp      dword ptr [ebp - 0x5bc4], 4
+0023A599  je       0x1023a5a0
+0023A59B  jmp      0x1023aabe
+0023A5A0  mov      dword ptr [ebp - 0x28], 0
+0023A5A7  jmp      0x1023aa4d
+0023A5AC  mov      ecx, dword ptr [0x11096e90]
+0023A5B2  mov      dl, byte ptr [ecx + 0xbb]
+0023A5B8  shr      dl, 1
+0023A5BA  and      dl, 1
+0023A5BD  movzx    eax, dl
+0023A5C0  test     eax, eax
+0023A5C2  je       0x1023a5df
+0023A5C4  mov      ecx, dword ptr [0x11096e90]
+0023A5CA  cmp      dword ptr [ecx + 0x74], 0
+0023A5CE  jne      0x1023a5df
+0023A5D0  mov      edx, dword ptr [0x11096e90]
+0023A5D6  push     edx
+0023A5D7  call     0x100ad560    ; [debug_check]
+0023A5DC  add      esp, 4
+0023A5DF  xor      eax, eax
+0023A5E1  jne      0x1023a5ac
+0023A5E3  push     0
+0023A5E5  mov      ecx, dword ptr [0x11096e90]
+0023A5EB  push     ecx
+0023A5EC  call     0x10003d80    ; [static_fields]
+0023A5F1  add      esp, 4
+0023A5F4  mov      ecx, eax
+0023A5F6  call     0x10004400    ; set_ListMax
+0023A5FB  mov      dword ptr [ebp - 0x14], 1
+0023A602  jmp      0x1023a82d
+0023A607  mov      edx, dword ptr [0x11096e90]
+0023A60D  mov      al, byte ptr [edx + 0xbb]
+0023A613  shr      al, 1
+0023A615  and      al, 1
+0023A617  movzx    ecx, al
+0023A61A  test     ecx, ecx
+0023A61C  je       0x1023a638
+0023A61E  mov      edx, dword ptr [0x11096e90]
+0023A624  cmp      dword ptr [edx + 0x74], 0
+0023A628  jne      0x1023a638
+0023A62A  mov      eax, dword ptr [0x11096e90]
+0023A62F  push     eax
+0023A630  call     0x100ad560    ; [debug_check]
+0023A635  add      esp, 4
+0023A638  xor      ecx, ecx
+0023A63A  jne      0x1023a607
+0023A63C  mov      edx, dword ptr [0x11096e90]
+0023A642  push     edx
+0023A643  call     0x10003d80    ; [static_fields]
+0023A648  add      esp, 4
+0023A64B  mov      ecx, eax
+0023A64D  call     0x10003b90    ; get_ZisyaSyain
+0023A652  mov      dword ptr [ebp - 0x186c], eax
+0023A658  mov      eax, dword ptr [ebp - 0x14]
+0023A65B  mov      dword ptr [ebp - 0x5bc8], eax
+0023A661  mov      ecx, dword ptr [ebp - 0x186c]
+0023A667  push     ecx
+0023A668  call     0x10002340    ; [nullchk]
+0023A66D  add      esp, 4
+0023A670  mov      edx, dword ptr [ebp - 0x5bc8]
+0023A676  mov      dword ptr [ebp - 0x5bcc], edx
+0023A67C  mov      eax, dword ptr [ebp - 0x5bcc]
+0023A682  push     eax
+0023A683  mov      ecx, dword ptr [ebp - 0x186c]
+0023A689  call     0x100021c0    ; [get]
+0023A68E  mov      dword ptr [ebp - 0x5bd0], eax
+0023A694  cmp      dword ptr [ebp - 0x5bd0], 0
+0023A69B  jg       0x1023a6a2
+0023A69D  jmp      0x1023a810
+0023A6A2  mov      ecx, dword ptr [0x11096e90]
+0023A6A8  mov      dl, byte ptr [ecx + 0xbb]
+0023A6AE  shr      dl, 1
+0023A6B0  and      dl, 1
+0023A6B3  movzx    eax, dl
+0023A6B6  test     eax, eax
+0023A6B8  je       0x1023a6d5
+0023A6BA  mov      ecx, dword ptr [0x11096e90]
+0023A6C0  cmp      dword ptr [ecx + 0x74], 0
+0023A6C4  jne      0x1023a6d5
+0023A6C6  mov      edx, dword ptr [0x11096e90]
+0023A6CC  push     edx
+0023A6CD  call     0x100ad560    ; [debug_check]
+0023A6D2  add      esp, 4
+0023A6D5  xor      eax, eax
+0023A6D7  jne      0x1023a6a2
+0023A6D9  mov      ecx, dword ptr [0x11096e90]
+0023A6DF  push     ecx
+0023A6E0  call     0x10003d80    ; [static_fields]
+0023A6E5  add      esp, 4
+0023A6E8  mov      ecx, eax
+0023A6EA  call     0x10003ba0    ; get_ZisyaYoyakuHonou
+0023A6EF  mov      dword ptr [ebp - 0x1870], eax
+0023A6F5  mov      edx, dword ptr [ebp - 0x14]
+0023A6F8  mov      dword ptr [ebp - 0x5bd4], edx

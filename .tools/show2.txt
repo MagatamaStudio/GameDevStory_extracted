@@ -1,0 +1,45 @@
+===== AddZyanru (20) params=11
+  TPoint=0 | TEnabled=1 | TName='RPG' | THiyou=1300 | TNinki=40 | TSigoto=30 | TJobIndex=1 | TJobLevel=5 | THoukou0=3 | THoukou1=4 | THoukou2=2
+  TPoint=1 | TEnabled=1 | TName='ｼﾐｭﾚｰｼｮﾝ' | THiyou=1000 | TNinki=45 | TSigoto=35 | TJobIndex=0 | TJobLevel=4 | THoukou0=5 | THoukou1=6 | THoukou2=7
+===== AddNaiyo (81) params=12
+  TPoint=0 | TEnabled=0 | TName='ｽﾎﾟｰﾂ' | THiyou=150 | TNinki=10 | TSigoto=51 | TPara0=14 | TPara1=0 | TPara2=1 | THoukou0=2 | THoukou1=4 | THoukou2=6
+  TPoint=1 | TEnabled=0 | TName='冒険物' | THiyou=200 | TNinki=15 | TSigoto=51 | TPara0=2 | TPara1=0 | TPara2=2 | THoukou0=0 | THoukou1=1 | THoukou2=3
+===== AddHard (26) params=18
+  TPoint=0 | TEnabled=2 | TName='ﾊﾟｿｺﾝｹﾞｰﾑ' | TMaker=0 | TGraph=0 | TYear=1 | TMonth=1 | TEndYear=-1 | TEndMonth=0 | TNinki=10 | TSigoto=60 | TSyukka=500000 | TLicenseNedan=0 | TKaihatuhi=100 | THiyouKeisu=100 | TLSaiko=0 | TLHatubai=0 | TLShikin=0
+  TPoint=1 | TEnabled=2 | TName='ﾏｲｸﾛﾝ-SX' | TMaker=5 | TGraph=1 | TYear=1 | TMonth=1 | TEndYear=6 | TEndMonth=2 | TNinki=30 | TSigoto=63 | TSyukka=800000 | TLicenseNedan=2000 | TKaihatuhi=500 | THiyouKeisu=200 | TLSaiko=0 | TLHatubai=0 | TLShikin=1500
+===== AddBosyu (6) params=5
+  TEnabled=1 | TName='知り合い経由' | THiyou=500 | TDay=1 | TMemo='社員の紹介で確かな人材を'
+  TEnabled=1 | TName='雑誌で募集' | THiyou=1200 | TDay=2 | TMemo='知識豊富な人材が集まる'
+===== AddHousin (5) params=3
+  TName='通常開発' | THiyou=0 | TMemo='特に何も指示しません|通常の開発方針です'
+  TName='速度優先 ' | THiyou=20 | TMemo='開発速度を優先します|クオリティは度外視します'
+===== AddCPU (4) params=3
+  TName='16ﾋﾞｯﾄﾁｯﾌﾟ' | THiyou=10000 | TDevPoint=50
+  TName='32ﾋﾞｯﾄﾁｯﾌﾟ' | THiyou=100000 | TDevPoint=100
+===== AddMedia (5) params=3
+  TName='カセット式' | THiyou=30000 | TDevPoint=50
+  TName='CD-ROM' | THiyou=50000 | TDevPoint=100
+===== AddKeitai (2) params=3
+  TName='据え置き型' | THiyou=60000 | TDevPoint=200
+  TName='携帯型' | THiyou=40000 | TDevPoint=100
+===== AddMaker (7) params=3
+  TPoint=0 | TEnabled=1 | TName='不特定'
+  TPoint=1 | TEnabled=1 | TName='雨天堂'
+===== AddTaisyoCorp (54) params=2
+  TName='ﾄﾞﾗｶﾞﾝｼｴｽﾄ' | TMaker='ｴﾆｯｽｳｪｱ社'
+  TName='ﾌｧｲﾌｧｲﾝﾀｼﾞｰ' | TMaker='ｴﾆｯｽｳｪｱ社'
+===== AddTarget (17) params=3
+  TIndex=0 | TX=2340 | TY=1140
+  TIndex=1 | TX=3480 | TY=980
+===== AddObjec (29) params=8
+  TSyurui=4 | TX=204 | TY=49 | TCX=29 | TCY=0 | TWX=15 | TWY=27 | TSY=23
+  TSyurui=2 | TX=<?:call> | TY=<?:call> | TCX=120 | TCY=0 | TWX=50 | TWY=40 | TSY=25
+===== AddBodyFace (42) params=14
+  P0=0 | P1=14 | P2=0 | P3=0 | P4=16 | P5=16 | P6=1 | P7=1 | P8=48 | P9=0 | P10=16 | P11=15 | P12=1 | P13=28
+  P0=0 | P1=14 | P2=0 | P3=0 | P4=16 | P5=5 | P6=1 | P7=1 | P8=48 | P9=0 | P10=16 | P11=15 | P12=1 | P13=28
+===== AddFuki (45) params=3
+  TCX=0 | TCY=0 | TWX=29
+  TCX=30 | TCY=0 | TWX=27
+===== AddSdKouka (12) params=21
+  TIndex=0 | TPlus00=5 | TMax00=30 | TPlus01=2 | TMax01=20 | TPlus10=6 | TMax10=20 | TPlus11=5 | TMax11=20 | TPlus20=6 | TMax20=30 | TPlus21=6 | TMax21=40 | TPlus30=3 | TMax30=40 | TPlus31=4 | TMax31=40 | TPlus40=0 | TMax40=20 | TPlus41=0 | TMax41=20
+  TIndex=1 | TPlus00=0 | TMax00=40 | TPlus01=0 | TMax01=20 | TPlus10=5 | TMax10=40 | TPlus11=6 | TMax11=50 | TPlus20=10 | TMax20=40 | TPlus21=6 | TMax21=40 | TPlus30=11 | TMax30=50 | TPlus31=8 | TMax31=50 | TPlus40=0 | TMax40=30 | TPlus41=0 | TMax41=20

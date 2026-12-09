@@ -1,0 +1,107 @@
+001FA030  .byte   0xff
+001FA031  .byte   0xff
+001FA032  jl      0x101fa039
+001FA034  jmp     0x101fa0db
+001FA039  mov     edx, dword ptr [0x11096e90]
+001FA03F  mov     al, byte ptr [edx + 0xbb]
+001FA045  shr     al, 1
+001FA047  and     al, 1
+001FA049  movzx   ecx, al
+001FA04C  test    ecx, ecx
+001FA04E  je      0x101fa06a
+001FA050  mov     edx, dword ptr [0x11096e90]
+001FA056  cmp     dword ptr [edx + 0x74], 0
+001FA05A  jne     0x101fa06a
+001FA05C  mov     eax, dword ptr [0x11096e90]
+001FA061  push    eax
+001FA062  call    0x100ad560
+001FA067  add     esp, 4
+001FA06A  xor     ecx, ecx
+001FA06C  jne     0x101fa039
+001FA06E  mov     edx, dword ptr [0x11096e90]
+001FA074  push    edx
+001FA075  call    0x10003d80
+001FA07A  add     esp, 4
+001FA07D  mov     ecx, eax
+001FA07F  call    0x100034a0
+001FA084  mov     dword ptr [ebp - 0x2518], eax
+001FA08A  mov     eax, dword ptr [ebp - 0x2518]
+001FA090  push    eax
+001FA091  mov     ecx, dword ptr [0x11096e90]
+001FA097  push    ecx
+001FA098  call    0x10003d80
+001FA09D  add     esp, 4
+001FA0A0  mov     ecx, eax
+001FA0A2  call    0x10004440
+001FA0A7  push    0xf
+001FA0A9  mov     edx, dword ptr [0x11096e90]
+001FA0AF  push    edx
+001FA0B0  call    0x10003d80
+001FA0B5  add     esp, 4
+001FA0B8  mov     ecx, eax
+001FA0BA  call    0x10004460
+001FA0BF  push    0x34
+001FA0C1  mov     eax, dword ptr [0x11096e90]
+001FA0C6  push    eax
+001FA0C7  call    0x10003d80
+001FA0CC  add     esp, 4
+001FA0CF  mov     ecx, eax
+001FA0D1  call    0x10004430
+001FA0D6  jmp     0x1024a932
+001FA0DB  mov     ecx, dword ptr [ebp - 0x3c]
+001FA0DE  mov     dword ptr [ebp - 0x251c], ecx
+001FA0E4  mov     edx, dword ptr [0x11096e90]
+001FA0EA  mov     al, byte ptr [edx + 0xbb]
+001FA0F0  shr     al, 1
+001FA0F2  and     al, 1
+001FA0F4  movzx   ecx, al
+001FA0F7  test    ecx, ecx
+001FA0F9  je      0x101fa115
+001FA0FB  mov     edx, dword ptr [0x11096e90]
+001FA101  cmp     dword ptr [edx + 0x74], 0
+001FA105  jne     0x101fa115
+001FA107  mov     eax, dword ptr [0x11096e90]
+001FA10C  push    eax
+001FA10D  call    0x100ad560
+001FA112  add     esp, 4
+001FA115  xor     ecx, ecx
+001FA117  jne     0x101fa0e4
+001FA119  mov     edx, dword ptr [ebp - 0x251c]
+001FA11F  push    edx
+001FA120  mov     eax, dword ptr [0x11096e90]
+001FA125  push    eax
+001FA126  call    0x10003d80
+001FA12B  add     esp, 4
+001FA12E  mov     ecx, eax
+001FA130  call    0x10004260
+001FA135  mov     ecx, dword ptr [0x11096e90]
+001FA13B  push    ecx
+001FA13C  call    0x10003d80
+001FA141  add     esp, 4
+001FA144  mov     ecx, eax
+001FA146  call    0x10003810
+001FA14B  mov     dword ptr [ebp - 0x2524], eax
+001FA151  mov     edx, dword ptr [ebp - 0x3c]
+001FA154  mov     dword ptr [ebp - 0x2520], edx
+001FA15A  mov     eax, dword ptr [ebp - 0x2520]
+001FA160  push    eax
+001FA161  mov     ecx, dword ptr [ebp - 0x2524]
+001FA167  push    ecx
+001FA168  call    0x10002060
+001FA16D  add     esp, 8
+001FA170  push    eax
+001FA171  mov     edx, dword ptr [0x11096e90]
+001FA177  push    edx
+001FA178  call    0x10003d80
+001FA17D  add     esp, 4
+001FA180  mov     ecx, eax
+001FA182  call    0x10004520
+001FA187  mov     eax, dword ptr [0x11096e90]
+001FA18C  push    eax
+001FA18D  call    0x10003d80
+001FA192  add     esp, 4
+001FA195  mov     ecx, eax
+001FA197  call    0x10002b60
+001FA19C  .byte   0x89
+001FA19D  test    eax, ebx
+001FA19F  .byte   0xda

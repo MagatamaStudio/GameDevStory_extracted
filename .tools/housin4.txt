@@ -1,0 +1,370 @@
+0023A5A0  mov      dword ptr [ebp - 0x28], 0
+0023A5A7  jmp      0x1023aa4d
+0023A5AC  mov      ecx, dword ptr [0x11096e90]
+0023A5B2  mov      dl, byte ptr [ecx + 0xbb]
+0023A5B8  shr      dl, 1
+0023A5BA  and      dl, 1
+0023A5BD  movzx    eax, dl
+0023A5C0  test     eax, eax
+0023A5C2  je       0x1023a5df
+0023A5C4  mov      ecx, dword ptr [0x11096e90]
+0023A5CA  cmp      dword ptr [ecx + 0x74], 0
+0023A5CE  jne      0x1023a5df
+0023A5D0  mov      edx, dword ptr [0x11096e90]
+0023A5D6  push     edx
+0023A5D7  call     0x100ad560    ; [debug_check]
+0023A5DC  add      esp, 4
+0023A5DF  xor      eax, eax
+0023A5E1  jne      0x1023a5ac
+0023A5E3  push     0
+0023A5E5  mov      ecx, dword ptr [0x11096e90]
+0023A5EB  push     ecx
+0023A5EC  call     0x10003d80    ; [static_fields]
+0023A5F1  add      esp, 4
+0023A5F4  mov      ecx, eax
+0023A5F6  call     0x10004400    ; set_ListMax
+0023A5FB  mov      dword ptr [ebp - 0x14], 1
+0023A602  jmp      0x1023a82d
+0023A607  mov      edx, dword ptr [0x11096e90]
+0023A60D  mov      al, byte ptr [edx + 0xbb]
+0023A613  shr      al, 1
+0023A615  and      al, 1
+0023A617  movzx    ecx, al
+0023A61A  test     ecx, ecx
+0023A61C  je       0x1023a638
+0023A61E  mov      edx, dword ptr [0x11096e90]
+0023A624  cmp      dword ptr [edx + 0x74], 0
+0023A628  jne      0x1023a638
+0023A62A  mov      eax, dword ptr [0x11096e90]
+0023A62F  push     eax
+0023A630  call     0x100ad560    ; [debug_check]
+0023A635  add      esp, 4
+0023A638  xor      ecx, ecx
+0023A63A  jne      0x1023a607
+0023A63C  mov      edx, dword ptr [0x11096e90]
+0023A642  push     edx
+0023A643  call     0x10003d80    ; [static_fields]
+0023A648  add      esp, 4
+0023A64B  mov      ecx, eax
+0023A64D  call     0x10003b90    ; get_ZisyaSyain
+0023A652  mov      dword ptr [ebp - 0x186c], eax
+0023A658  mov      eax, dword ptr [ebp - 0x14]
+0023A65B  mov      dword ptr [ebp - 0x5bc8], eax
+0023A661  mov      ecx, dword ptr [ebp - 0x186c]
+0023A667  push     ecx
+0023A668  call     0x10002340    ; [nullchk]
+0023A66D  add      esp, 4
+0023A670  mov      edx, dword ptr [ebp - 0x5bc8]
+0023A676  mov      dword ptr [ebp - 0x5bcc], edx
+0023A67C  mov      eax, dword ptr [ebp - 0x5bcc]
+0023A682  push     eax
+0023A683  mov      ecx, dword ptr [ebp - 0x186c]
+0023A689  call     0x100021c0    ; [get]
+0023A68E  mov      dword ptr [ebp - 0x5bd0], eax
+0023A694  cmp      dword ptr [ebp - 0x5bd0], 0
+0023A69B  jg       0x1023a6a2
+0023A69D  jmp      0x1023a810
+0023A6A2  mov      ecx, dword ptr [0x11096e90]
+0023A6A8  mov      dl, byte ptr [ecx + 0xbb]
+0023A6AE  shr      dl, 1
+0023A6B0  and      dl, 1
+0023A6B3  movzx    eax, dl
+0023A6B6  test     eax, eax
+0023A6B8  je       0x1023a6d5
+0023A6BA  mov      ecx, dword ptr [0x11096e90]
+0023A6C0  cmp      dword ptr [ecx + 0x74], 0
+0023A6C4  jne      0x1023a6d5
+0023A6C6  mov      edx, dword ptr [0x11096e90]
+0023A6CC  push     edx
+0023A6CD  call     0x100ad560    ; [debug_check]
+0023A6D2  add      esp, 4
+0023A6D5  xor      eax, eax
+0023A6D7  jne      0x1023a6a2
+0023A6D9  mov      ecx, dword ptr [0x11096e90]
+0023A6DF  push     ecx
+0023A6E0  call     0x10003d80    ; [static_fields]
+0023A6E5  add      esp, 4
+0023A6E8  mov      ecx, eax
+0023A6EA  call     0x10003ba0    ; get_ZisyaYoyakuHonou
+0023A6EF  mov      dword ptr [ebp - 0x1870], eax
+0023A6F5  mov      edx, dword ptr [ebp - 0x14]
+0023A6F8  mov      dword ptr [ebp - 0x5bd4], edx
+0023A6FE  mov      eax, dword ptr [ebp - 0x1870]
+0023A704  push     eax
+0023A705  call     0x10002340    ; [nullchk]
+0023A70A  add      esp, 4
+0023A70D  mov      ecx, dword ptr [ebp - 0x5bd4]
+0023A713  mov      dword ptr [ebp - 0x5bd8], ecx
+0023A719  mov      edx, dword ptr [ebp - 0x5bd8]
+0023A71F  push     edx
+0023A720  mov      ecx, dword ptr [ebp - 0x1870]
+0023A726  call     0x100021c0    ; [get]
+0023A72B  mov      dword ptr [ebp - 0x5bdc], eax
+0023A731  cmp      dword ptr [ebp - 0x5bdc], 0
+0023A738  je       0x1023a73f
+0023A73A  jmp      0x1023a810
+0023A73F  mov      eax, dword ptr [0x11096e90]
+0023A744  mov      cl, byte ptr [eax + 0xbb]
+0023A74A  shr      cl, 1
+0023A74C  and      cl, 1
+0023A74F  movzx    edx, cl
+0023A752  test     edx, edx
+0023A754  je       0x1023a770
+0023A756  mov      eax, dword ptr [0x11096e90]
+0023A75B  cmp      dword ptr [eax + 0x74], 0
+0023A75F  jne      0x1023a770
+0023A761  mov      ecx, dword ptr [0x11096e90]
+0023A767  push     ecx
+0023A768  call     0x100ad560    ; [debug_check]
+0023A76D  add      esp, 4
+0023A770  xor      edx, edx
+0023A772  jne      0x1023a73f
+0023A774  mov      eax, dword ptr [0x11096e90]
+0023A779  push     eax
+0023A77A  call     0x10003d80    ; [static_fields]
+0023A77F  add      esp, 4
+0023A782  mov      ecx, eax
+0023A784  call     0x10003410    ; get_List
+0023A789  mov      dword ptr [ebp - 0x1878], eax
+0023A78F  mov      ecx, dword ptr [0x11096e90]
+0023A795  push     ecx
+0023A796  call     0x10003d80    ; [static_fields]
+0023A79B  add      esp, 4
+0023A79E  mov      ecx, eax
+0023A7A0  call     0x10003400    ; get_ListMax
+0023A7A5  mov      dword ptr [ebp - 0x5be0], eax
+0023A7AB  mov      edx, dword ptr [ebp - 0x5be0]
+0023A7B1  mov      dword ptr [ebp - 0x1874], edx
+0023A7B7  push     1
+0023A7B9  mov      eax, dword ptr [ebp - 0x1874]
+0023A7BF  push     eax
+0023A7C0  call     0x10002000    ; [add]
+0023A7C5  add      esp, 8
+0023A7C8  push     eax
+0023A7C9  mov      ecx, dword ptr [0x11096e90]
+0023A7CF  push     ecx
+0023A7D0  call     0x10003d80    ; [static_fields]
+0023A7D5  add      esp, 4
+0023A7D8  mov      ecx, eax
+0023A7DA  call     0x10004400    ; set_ListMax
+0023A7DF  mov      edx, dword ptr [ebp - 0x14]
+0023A7E2  mov      dword ptr [ebp - 0x5be4], edx
+0023A7E8  mov      eax, dword ptr [ebp - 0x1878]
+0023A7EE  push     eax
+0023A7EF  call     0x10002340    ; [nullchk]
+0023A7F4  add      esp, 4
+0023A7F7  mov      ecx, dword ptr [ebp - 0x5be4]
+0023A7FD  push     ecx
+0023A7FE  mov      edx, dword ptr [ebp - 0x1874]
+0023A804  push     edx
+0023A805  mov      ecx, dword ptr [ebp - 0x1878]
+0023A80B  call     0x10002380    ; [set]  List[idx]=val
+0023A810  mov      eax, dword ptr [ebp - 0x14]
+0023A813  mov      dword ptr [ebp - 0x5be8], eax
+0023A819  push     1
+0023A81B  mov      ecx, dword ptr [ebp - 0x5be8]
+0023A821  push     ecx
+0023A822  call     0x10002000    ; [add]
+0023A827  add      esp, 8
+0023A82A  mov      dword ptr [ebp - 0x14], eax
+0023A82D  mov      edx, dword ptr [ebp - 0x14]
+0023A830  mov      dword ptr [ebp - 0x5bec], edx
+0023A836  mov      eax, dword ptr [0x11096e90]
+0023A83B  mov      cl, byte ptr [eax + 0xbb]
+0023A841  shr      cl, 1
+0023A843  and      cl, 1
+0023A846  movzx    edx, cl
+0023A849  test     edx, edx
+0023A84B  je       0x1023a867
+0023A84D  mov      eax, dword ptr [0x11096e90]
+0023A852  cmp      dword ptr [eax + 0x74], 0
+0023A856  jne      0x1023a867
+0023A858  mov      ecx, dword ptr [0x11096e90]
+0023A85E  push     ecx
+0023A85F  call     0x100ad560    ; [debug_check]
+0023A864  add      esp, 4
+0023A867  xor      edx, edx
+0023A869  jne      0x1023a836
+0023A86B  mov      eax, dword ptr [0x11096e90]
+0023A870  push     eax
+0023A871  call     0x10003d80    ; [static_fields]
+0023A876  add      esp, 4
+0023A879  mov      ecx, eax
+0023A87B  call     0x10003120    ; get_KaishaZisyaMax
+0023A880  mov      dword ptr [ebp - 0x5bf0], eax
+0023A886  mov      ecx, dword ptr [ebp - 0x5bec]
+0023A88C  cmp      ecx, dword ptr [ebp - 0x5bf0]
+0023A892  jge      0x1023a899
+0023A894  jmp      0x1023a607
+0023A899  mov      edx, dword ptr [0x11096e90]
+0023A89F  mov      al, byte ptr [edx + 0xbb]
+0023A8A5  shr      al, 1
+0023A8A7  and      al, 1
+0023A8A9  movzx    ecx, al
+0023A8AC  test     ecx, ecx
+0023A8AE  je       0x1023a8ca
+0023A8B0  mov      edx, dword ptr [0x11096e90]
+0023A8B6  cmp      dword ptr [edx + 0x74], 0
+0023A8BA  jne      0x1023a8ca
+0023A8BC  mov      eax, dword ptr [0x11096e90]
+0023A8C1  push     eax
+0023A8C2  call     0x100ad560    ; [debug_check]
+0023A8C7  add      esp, 4
+0023A8CA  xor      ecx, ecx
+0023A8CC  jne      0x1023a899
+0023A8CE  mov      edx, dword ptr [0x11096e90]
+0023A8D4  push     edx
+0023A8D5  call     0x10003d80    ; [static_fields]
+0023A8DA  add      esp, 4
+0023A8DD  mov      ecx, eax
+0023A8DF  call     0x10003400    ; get_ListMax
+0023A8E4  mov      dword ptr [ebp - 0x5bf4], eax
+0023A8EA  cmp      dword ptr [ebp - 0x5bf4], 0
+0023A8F1  jg       0x1023a8f8
+0023A8F3  jmp      0x1023aa30
+0023A8F8  mov      eax, dword ptr [0x11096e90]
+0023A8FD  mov      cl, byte ptr [eax + 0xbb]
+0023A903  shr      cl, 1
+0023A905  and      cl, 1
+0023A908  movzx    edx, cl
+0023A90B  test     edx, edx
+0023A90D  je       0x1023a929
+0023A90F  mov      eax, dword ptr [0x11096e90]
+0023A914  cmp      dword ptr [eax + 0x74], 0
+0023A918  jne      0x1023a929
+0023A91A  mov      ecx, dword ptr [0x11096e90]
+0023A920  push     ecx
+0023A921  call     0x100ad560    ; [debug_check]
+0023A926  add      esp, 4
+0023A929  xor      edx, edx
+0023A92B  jne      0x1023a8f8
+0023A92D  mov      eax, dword ptr [0x11096e90]
+0023A932  push     eax
+0023A933  call     0x10003d80    ; [static_fields]
+0023A938  add      esp, 4
+0023A93B  mov      ecx, eax
+0023A93D  call     0x10003ba0    ; get_ZisyaYoyakuHonou
+0023A942  mov      dword ptr [ebp - 0x1888], eax
+0023A948  mov      ecx, dword ptr [0x11096e90]
+0023A94E  push     ecx
+0023A94F  call     0x10003d80    ; [static_fields]
+0023A954  add      esp, 4
+0023A957  mov      ecx, eax
+0023A959  call     0x10003410    ; get_List
+0023A95E  mov      dword ptr [ebp - 0x1884], eax
+0023A964  mov      ecx, dword ptr [ebp + 8]
+0023A967  call     0x10003cd0    ; get_ROOT_FOLDER
+0023A96C  mov      dword ptr [ebp - 0x187c], eax
+0023A972  mov      edx, dword ptr [ebp - 0x187c]
+0023A978  push     edx
+0023A979  call     0x10002340    ; [nullchk]
+0023A97E  add      esp, 4
+0023A981  mov      ecx, dword ptr [ebp - 0x187c]
+0023A987  call     0x10003ab0    ; get_ResSetTypeName
+0023A98C  mov      dword ptr [ebp - 0x1880], eax
+0023A992  mov      eax, dword ptr [0x11096e90]
+0023A997  push     eax
+0023A998  call     0x10003d80    ; [static_fields]
+0023A99D  add      esp, 4
+0023A9A0  mov      ecx, eax
+0023A9A2  call     0x10003400    ; get_ListMax
+0023A9A7  mov      dword ptr [ebp - 0x5bf8], eax
+0023A9AD  mov      ecx, dword ptr [ebp - 0x1880]
+0023A9B3  push     ecx
+0023A9B4  call     0x10002340    ; [nullchk]
+0023A9B9  add      esp, 4
+0023A9BC  push     0
+0023A9BE  mov      edx, dword ptr [ebp - 0x5bf8]
+0023A9C4  push     edx
+0023A9C5  mov      eax, dword ptr [ebp - 0x1880]
+0023A9CB  push     eax
+0023A9CC  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0023A9D1  add      esp, 0xc
+0023A9D4  mov      dword ptr [ebp - 0x5bfc], eax
+0023A9DA  mov      ecx, dword ptr [ebp - 0x1884]
+0023A9E0  push     ecx
+0023A9E1  call     0x10002340    ; [nullchk]
+0023A9E6  add      esp, 4
+0023A9E9  mov      edx, dword ptr [ebp - 0x5bfc]
+0023A9EF  mov      dword ptr [ebp - 0x5c00], edx
+0023A9F5  mov      eax, dword ptr [ebp - 0x5c00]
+0023A9FB  push     eax
+0023A9FC  mov      ecx, dword ptr [ebp - 0x1884]
+0023AA02  call     0x100021c0    ; [get]
+0023AA07  mov      dword ptr [ebp - 0x5c04], eax
+0023AA0D  mov      ecx, dword ptr [ebp - 0x1888]
+0023AA13  push     ecx
+0023AA14  call     0x10002340    ; [nullchk]
+0023AA19  add      esp, 4
+0023AA1C  push     1
+0023AA1E  mov      edx, dword ptr [ebp - 0x5c04]
+0023AA24  push     edx
+0023AA25  mov      ecx, dword ptr [ebp - 0x1888]
+0023AA2B  call     0x10002380    ; [set]  ZisyaYoyakuHonou[idx]=val
+0023AA30  mov      eax, dword ptr [ebp - 0x28]
+0023AA33  mov      dword ptr [ebp - 0x5c08], eax
+0023AA39  push     1
+0023AA3B  mov      ecx, dword ptr [ebp - 0x5c08]
+0023AA41  push     ecx
+0023AA42  call     0x10002000    ; [add]
+0023AA47  add      esp, 8
+0023AA4A  mov      dword ptr [ebp - 0x28], eax
+0023AA4D  mov      edx, dword ptr [ebp - 0x28]
+0023AA50  mov      dword ptr [ebp - 0x5c10], edx
+0023AA56  mov      eax, dword ptr [0x11096e90]
+0023AA5B  mov      cl, byte ptr [eax + 0xbb]
+0023AA61  shr      cl, 1
+0023AA63  and      cl, 1
+0023AA66  movzx    edx, cl
+0023AA69  test     edx, edx
+0023AA6B  je       0x1023aa87
+0023AA6D  mov      eax, dword ptr [0x11096e90]
+0023AA72  cmp      dword ptr [eax + 0x74], 0
+0023AA76  jne      0x1023aa87
+0023AA78  mov      ecx, dword ptr [0x11096e90]
+0023AA7E  push     ecx
+0023AA7F  call     0x100ad560    ; [debug_check]
+0023AA84  add      esp, 4
+0023AA87  xor      edx, edx
+0023AA89  jne      0x1023aa56
+0023AA8B  mov      eax, dword ptr [0x11096e90]
+0023AA90  push     eax
+0023AA91  call     0x10003d80    ; [static_fields]
+0023AA96  add      esp, 4
+0023AA99  mov      ecx, eax
+0023AA9B  call     0x10003120    ; get_KaishaZisyaMax
+0023AAA0  mov      dword ptr [ebp - 0x5c0c], eax
+0023AAA6  mov      eax, dword ptr [ebp - 0x5c0c]
+0023AAAC  cdq      
+0023AAAD  sub      eax, edx
+0023AAAF  sar      eax, 1
+0023AAB1  cmp      dword ptr [ebp - 0x5c10], eax
+0023AAB7  jge      0x1023aabe
+0023AAB9  jmp      0x1023a5ac
+0023AABE  mov      ecx, dword ptr [0x11096e90]
+0023AAC4  mov      dl, byte ptr [ecx + 0xbb]
+0023AACA  shr      dl, 1
+0023AACC  and      dl, 1
+0023AACF  movzx    eax, dl
+0023AAD2  test     eax, eax
+0023AAD4  je       0x1023aaf1
+0023AAD6  mov      ecx, dword ptr [0x11096e90]
+0023AADC  cmp      dword ptr [ecx + 0x74], 0
+0023AAE0  jne      0x1023aaf1
+0023AAE2  mov      edx, dword ptr [0x11096e90]
+0023AAE8  push     edx
+0023AAE9  call     0x100ad560    ; [debug_check]
+0023AAEE  add      esp, 4
+0023AAF1  xor      eax, eax
+0023AAF3  jne      0x1023aabe
+0023AAF5  mov      ecx, dword ptr [0x11096e90]
+0023AAFB  push     ecx
+0023AAFC  call     0x10003d80    ; [static_fields]
+0023AB01  add      esp, 4
+0023AB04  mov      ecx, eax
+0023AB06  call     0x10003b00    ; get_TimeDay
+0023AB0B  mov      dword ptr [ebp - 0x5c14], eax
+0023AB11  mov      edx, dword ptr [ebp - 0x5c14]
+0023AB17  push     edx
+0023AB18  mov      eax, dword ptr [0x11096e90]
+0023AB1D  push     eax

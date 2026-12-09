@@ -1,0 +1,449 @@
+0015AB20  nop      
+0015AB21  outsb    dx, byte ptr [esi]
+0015AB22  or       dword ptr [ecx], edx
+0015AB24  add      esp, 0x10
+0015AB27  test     byte ptr [ecx + 0xbb], 2
+0015AB2E  je       0x1015ab45
+0015AB30  cmp      dword ptr [ecx + 0x74], 0
+0015AB34  jne      0x1015ab45
+0015AB36  push     ecx
+0015AB37  call     0x100ad560    ; [debug_check]
+0015AB3C  mov      ecx, dword ptr [0x11096e90]
+0015AB42  add      esp, 4
+0015AB45  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AB48  cmp      dword ptr [eax + 0x5ec], 0xa    ; KikakuUpNext
+0015AB4F  jne      0x1015abad
+0015AB51  test     byte ptr [ecx + 0xbb], 2
+0015AB58  je       0x1015ab6f
+0015AB5A  cmp      dword ptr [ecx + 0x74], 0
+0015AB5E  jne      0x1015ab6f
+0015AB60  push     ecx
+0015AB61  call     0x100ad560    ; [debug_check]
+0015AB66  mov      ecx, dword ptr [0x11096e90]
+0015AB6C  add      esp, 4
+0015AB6F  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AB72  cmp      dword ptr [eax + 0x434], 0    ; GaichuUpEnd
+0015AB79  jne      0x1015abad
+0015AB7B  test     byte ptr [ecx + 0xbb], 2
+0015AB82  je       0x1015ab99
+0015AB84  cmp      dword ptr [ecx + 0x74], 0
+0015AB88  jne      0x1015ab99
+0015AB8A  push     ecx
+0015AB8B  call     0x100ad560    ; [debug_check]
+0015AB90  mov      ecx, dword ptr [0x11096e90]
+0015AB96  add      esp, 4
+0015AB99  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AB9C  mov      eax, dword ptr [0x110981cc]
+0015ABA1  mov      dword ptr [ecx + 0x444], eax    ; GaichuComment =
+0015ABA7  mov      ecx, dword ptr [0x11096e90]
+0015ABAD  test     byte ptr [ecx + 0xbb], 2
+0015ABB4  je       0x1015abcb
+0015ABB6  cmp      dword ptr [ecx + 0x74], 0
+0015ABBA  jne      0x1015abcb
+0015ABBC  push     ecx
+0015ABBD  call     0x100ad560    ; [debug_check]
+0015ABC2  mov      ecx, dword ptr [0x11096e90]
+0015ABC8  add      esp, 4
+0015ABCB  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015ABCE  cmp      dword ptr [eax + 0x5ec], 0    ; KikakuUpNext
+0015ABD5  je       0x1015ac03
+0015ABD7  test     byte ptr [ecx + 0xbb], 2
+0015ABDE  je       0x1015abf5
+0015ABE0  cmp      dword ptr [ecx + 0x74], 0
+0015ABE4  jne      0x1015abf5
+0015ABE6  push     ecx
+0015ABE7  call     0x100ad560    ; [debug_check]
+0015ABEC  mov      ecx, dword ptr [0x11096e90]
+0015ABF2  add      esp, 4
+0015ABF5  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015ABF8  dec      dword ptr [eax + 0x5ec]    ; KikakuUpNext
+0015ABFE  jmp      0x1015bbad
+0015AC03  test     byte ptr [ecx + 0xbb], 2
+0015AC0A  je       0x1015ac21
+0015AC0C  cmp      dword ptr [ecx + 0x74], 0
+0015AC10  jne      0x1015ac21
+0015AC12  push     ecx
+0015AC13  call     0x100ad560    ; [debug_check]
+0015AC18  mov      ecx, dword ptr [0x11096e90]
+0015AC1E  add      esp, 4
+0015AC21  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AC24  cmp      dword ptr [eax + 0x434], 1    ; GaichuUpEnd
+0015AC2B  je       0x1015bbb3
+0015AC31  test     byte ptr [ecx + 0xbb], 2
+0015AC38  je       0x1015ac4f
+0015AC3A  cmp      dword ptr [ecx + 0x74], 0
+0015AC3E  jne      0x1015ac4f
+0015AC40  push     ecx
+0015AC41  call     0x100ad560    ; [debug_check]
+0015AC46  mov      ecx, dword ptr [0x11096e90]
+0015AC4C  add      esp, 4
+0015AC4F  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AC52  mov      ecx, dword ptr [eax + 0x7d8]    ; ZyanruPoint
+0015AC58  mov      esi, dword ptr [eax + 0x7b4]    ; KumiZyanruNaiyo
+0015AC5E  test     ecx, ecx
+0015AC60  je       0x1015cf67
+0015AC66  push     dword ptr [eax + 0x570]    ; KikakuZyanru
+0015AC6C  call     0x100021c0    ; [get]
+0015AC71  test     esi, esi
+0015AC73  je       0x1015cf67
+0015AC79  push     eax
+0015AC7A  mov      ecx, esi
+0015AC7C  call     0x100021c0    ; [get]
+0015AC81  mov      esi, eax
+0015AC83  mov      eax, dword ptr [0x11096e90]
+0015AC88  mov      edx, dword ptr [eax + 0x5c]    ; static_fields_base
+0015AC8B  mov      ecx, dword ptr [edx + 0x818]    ; NaiyoPoint
+0015AC91  test     ecx, ecx
+0015AC93  je       0x1015cf67
+0015AC99  push     dword ptr [edx + 0x574]    ; KikakuNaiyo
+0015AC9F  call     0x100021c0    ; [get]
+0015ACA4  test     esi, esi
+0015ACA6  je       0x1015cf67
+0015ACAC  push     eax
+0015ACAD  mov      ecx, esi
+0015ACAF  call     0x10002190    ; [getbyte]
+0015ACB4  movsx    esi, al
+0015ACB7  mov      eax, dword ptr [0x11096e90]
+0015ACBC  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015ACBF  inc      dword ptr [eax + 0x5e8]    ; KikakuUpKaisu
+0015ACC5  mov      edx, dword ptr [0x11096e90]
+0015ACCB  mov      eax, dword ptr [edx + 0x5c]    ; static_fields_base
+0015ACCE  cmp      dword ptr [eax + 0x5e8], 2    ; KikakuUpKaisu
+0015ACD5  jl       0x1015acec
+0015ACD7  push     0
+0015ACD9  push     0
+0015ACDB  push     1
+0015ACDD  push     ebx
+0015ACDE  call     0x101c1600    ; GameForm::public void SoundPlay(int TIndex, int TSound) { }
+0015ACE3  mov      edx, dword ptr [0x11096e90]
+0015ACE9  add      esp, 0x10
+0015ACEC  test     byte ptr [edx + 0xbb], 2
+0015ACF3  je       0x1015ad0a
+0015ACF5  cmp      dword ptr [edx + 0x74], 0
+0015ACF9  jne      0x1015ad0a
+0015ACFB  push     edx
+0015ACFC  call     0x100ad560    ; [debug_check]
+0015AD01  mov      edx, dword ptr [0x11096e90]
+0015AD07  add      esp, 4
+0015AD0A  mov      eax, dword ptr [edx + 0x5c]    ; static_fields_base
+0015AD0D  cmp      dword ptr [eax + 0x5e8], 1    ; KikakuUpKaisu
+0015AD14  jne      0x1015adbd
+0015AD1A  mov      eax, dword ptr [0x11096e64]
+0015AD1F  test     byte ptr [eax + 0xbb], 2
+0015AD26  je       0x1015ad37
+0015AD28  cmp      dword ptr [eax + 0x74], 0
+0015AD2C  jne      0x1015ad37
+0015AD2E  push     eax
+0015AD2F  call     0x100ad560    ; [debug_check]
+0015AD34  add      esp, 4
+0015AD37  push     0
+0015AD39  push     dword ptr [0x11099044]
+0015AD3F  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+0015AD44  mov      ecx, dword ptr [0x11096e90]
+0015AD4A  add      esp, 8
+0015AD4D  mov      edi, eax
+0015AD4F  test     byte ptr [ecx + 0xbb], 2
+0015AD56  je       0x1015ad6d
+0015AD58  cmp      dword ptr [ecx + 0x74], 0
+0015AD5C  jne      0x1015ad6d
+0015AD5E  push     ecx
+0015AD5F  call     0x100ad560    ; [debug_check]
+0015AD64  mov      ecx, dword ptr [0x11096e90]
+0015AD6A  add      esp, 4
+0015AD6D  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AD70  mov      ecx, dword ptr [eax + 0x7d0]    ; ZyanruName
+0015AD76  test     ecx, ecx
+0015AD78  je       0x1015cf67
+0015AD7E  push     dword ptr [eax + 0x570]    ; KikakuZyanru
+0015AD84  call     0x100021c0    ; [get]
+0015AD89  push     0
+0015AD8B  push     eax
+0015AD8C  push     edi
+0015AD8D  call     0x104d35d0    ; StringUtil::public static string Replace(string value, string args) { }
+0015AD92  mov      ecx, eax
+0015AD94  add      esp, 0xc
+0015AD97  mov      eax, dword ptr [0x11096e90]
+0015AD9C  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015AD9F  mov      dword ptr [eax + 0x444], ecx    ; GaichuComment =
+0015ADA5  mov      eax, dword ptr [0x11096e90]
+0015ADAA  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015ADAD  mov      dword ptr [eax + 0x5f0], 1    ; KikakuUpMode =
+0015ADB7  mov      edx, dword ptr [0x11096e90]
+0015ADBD  test     byte ptr [edx + 0xbb], 2
+0015ADC4  je       0x1015addb
+0015ADC6  cmp      dword ptr [edx + 0x74], 0
+0015ADCA  jne      0x1015addb
+0015ADCC  push     edx
+0015ADCD  call     0x100ad560    ; [debug_check]
+0015ADD2  mov      edx, dword ptr [0x11096e90]
+0015ADD8  add      esp, 4
+0015ADDB  mov      eax, dword ptr [edx + 0x5c]    ; static_fields_base
+0015ADDE  cmp      dword ptr [eax + 0x5e8], 2    ; KikakuUpKaisu
+0015ADE5  jne      0x1015b213
+0015ADEB  test     byte ptr [edx + 0xbb], 2
+0015ADF2  je       0x1015ae09
+0015ADF4  cmp      dword ptr [edx + 0x74], 0
+0015ADF8  jne      0x1015ae09
+0015ADFA  push     edx
+0015ADFB  call     0x100ad560    ; [debug_check]
+0015AE00  mov      edx, dword ptr [0x11096e90]
+0015AE06  add      esp, 4
+0015AE09  mov      eax, dword ptr [edx + 0x5c]    ; static_fields_base
+0015AE0C  cmp      dword ptr [eax + 0x5f4], 0x10    ; KikakuUpPower
+0015AE13  jg       0x1015af48
+0015AE19  push     0
+0015AE1B  push     2
+0015AE1D  push     ebx
+0015AE1E  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0015AE23  add      esp, 0xc
+0015AE26  test     eax, eax
+0015AE28  jg       0x1015af48
+0015AE2E  push     0
+0015AE30  push     2
+0015AE32  push     ebx
+0015AE33  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0015AE38  add      esp, 0xc
+0015AE3B  test     eax, eax
+0015AE3D  mov      eax, dword ptr [0x11096e64]
+0015AE42  je       0x1015aead
+0015AE44  test     byte ptr [eax + 0xbb], 2
+0015AE4B  je       0x1015ae5c
+0015AE4D  cmp      dword ptr [eax + 0x74], 0
+0015AE51  jne      0x1015ae5c
+0015AE53  push     eax
+0015AE54  call     0x100ad560    ; [debug_check]
+0015AE59  add      esp, 4
+0015AE5C  push     0
+0015AE5E  push     dword ptr [0x1109902c]
+0015AE64  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+0015AE69  mov      esi, eax
+0015AE6B  add      esp, 8
+0015AE6E  mov      eax, dword ptr [0x11096e90]
+0015AE73  test     byte ptr [eax + 0xbb], 2
+0015AE7A  je       0x1015ae90
+0015AE7C  cmp      dword ptr [eax + 0x74], 0
+0015AE80  jne      0x1015ae90
+0015AE82  push     eax
+0015AE83  call     0x100ad560    ; [debug_check]
+0015AE88  mov      eax, dword ptr [0x11096e90]
+0015AE8D  add      esp, 4
+0015AE90  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015AE93  mov      dword ptr [eax + 0x444], esi    ; GaichuComment =
+0015AE99  mov      eax, dword ptr [0x11096e90]
+0015AE9E  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015AEA1  mov      dword ptr [eax + 0x5f0], 2    ; KikakuUpMode =
+0015AEAB  jmp      0x1015af14
+0015AEAD  test     byte ptr [eax + 0xbb], 2
+0015AEB4  je       0x1015aec5
+0015AEB6  cmp      dword ptr [eax + 0x74], 0    ; appHeight_
+0015AEBA  jne      0x1015aec5
+0015AEBC  push     eax
+0015AEBD  call     0x100ad560    ; [debug_check]
+0015AEC2  add      esp, 4
+0015AEC5  push     0
+0015AEC7  push     dword ptr [0x11099034]
+0015AECD  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+0015AED2  mov      esi, eax
+0015AED4  add      esp, 8
+0015AED7  mov      eax, dword ptr [0x11096e90]
+0015AEDC  test     byte ptr [eax + 0xbb], 2
+0015AEE3  je       0x1015aef9
+0015AEE5  cmp      dword ptr [eax + 0x74], 0
+0015AEE9  jne      0x1015aef9
+0015AEEB  push     eax
+0015AEEC  call     0x100ad560    ; [debug_check]
+0015AEF1  mov      eax, dword ptr [0x11096e90]
+0015AEF6  add      esp, 4
+0015AEF9  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015AEFC  mov      dword ptr [eax + 0x444], esi    ; GaichuComment =
+0015AF02  mov      eax, dword ptr [0x11096e90]
+0015AF07  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015AF0A  mov      dword ptr [eax + 0x5f0], 1    ; KikakuUpMode =
+0015AF14  mov      eax, dword ptr [0x11096e90]
+0015AF19  test     byte ptr [eax + 0xbb], 2
+0015AF20  je       0x1015af36
+0015AF22  cmp      dword ptr [eax + 0x74], 0
+0015AF26  jne      0x1015af36
+0015AF28  push     eax
+0015AF29  call     0x100ad560    ; [debug_check]
+0015AF2E  mov      eax, dword ptr [0x11096e90]
+0015AF33  add      esp, 4
+0015AF36  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015AF39  mov      dword ptr [eax + 0x434], 1    ; GaichuUpEnd =
+0015AF43  jmp      0x1015b20d
+0015AF48  push     0
+0015AF4A  push     2
+0015AF4C  push     ebx
+0015AF4D  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0015AF52  add      esp, 0xc
+0015AF55  test     eax, eax
+0015AF57  je       0x1015b170
+0015AF5D  cmp      esi, 1
+0015AF60  je       0x1015b0d1
+0015AF66  cmp      esi, 2
+0015AF69  je       0x1015b0d1
+0015AF6F  cmp      esi, 3
+0015AF72  je       0x1015b020
+0015AF78  cmp      esi, 4
+0015AF7B  je       0x1015b020
+0015AF81  mov      eax, dword ptr [0x11096e64]
+0015AF86  test     byte ptr [eax + 0xbb], 2
+0015AF8D  je       0x1015af9e
+0015AF8F  cmp      dword ptr [eax + 0x74], 0
+0015AF93  jne      0x1015af9e
+0015AF95  push     eax
+0015AF96  call     0x100ad560    ; [debug_check]
+0015AF9B  add      esp, 4
+0015AF9E  push     0
+0015AFA0  push     dword ptr [0x11099010]
+0015AFA6  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+0015AFAB  mov      ecx, dword ptr [0x11096e90]
+0015AFB1  add      esp, 8
+0015AFB4  mov      esi, eax
+0015AFB6  test     byte ptr [ecx + 0xbb], 2
+0015AFBD  je       0x1015afd4
+0015AFBF  cmp      dword ptr [ecx + 0x74], 0
+0015AFC3  jne      0x1015afd4
+0015AFC5  push     ecx
+0015AFC6  call     0x100ad560    ; [debug_check]
+0015AFCB  mov      ecx, dword ptr [0x11096e90]
+0015AFD1  add      esp, 4
+0015AFD4  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015AFD7  mov      ecx, dword ptr [eax + 0x810]    ; NaiyoName
+0015AFDD  test     ecx, ecx
+0015AFDF  je       0x1015cf67
+0015AFE5  push     dword ptr [eax + 0x574]    ; KikakuNaiyo
+0015AFEB  call     0x100021c0    ; [get]
+0015AFF0  push     0
+0015AFF2  push     eax
+0015AFF3  push     esi
+0015AFF4  call     0x104d35d0    ; StringUtil::public static string Replace(string value, string args) { }
+0015AFF9  mov      ecx, eax
+0015AFFB  mov      eax, dword ptr [0x11096e90]
+0015B000  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015B003  mov      dword ptr [eax + 0x444], ecx    ; GaichuComment =
+0015B009  mov      eax, dword ptr [0x11096e90]
+0015B00E  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015B011  mov      dword ptr [eax + 0x5f0], 2    ; KikakuUpMode =
+0015B01B  jmp      0x1015b20a
+0015B020  mov      eax, dword ptr [0x11096e64]
+0015B025  test     byte ptr [eax + 0xbb], 2
+0015B02C  je       0x1015b03d
+0015B02E  cmp      dword ptr [eax + 0x74], 0
+0015B032  jne      0x1015b03d
+0015B034  push     eax
+0015B035  call     0x100ad560    ; [debug_check]
+0015B03A  add      esp, 4
+0015B03D  push     0
+0015B03F  push     dword ptr [0x11099008]
+0015B045  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+0015B04A  mov      ecx, dword ptr [0x11096e90]
+0015B050  add      esp, 8
+0015B053  mov      esi, eax
+0015B055  test     byte ptr [ecx + 0xbb], 2
+0015B05C  je       0x1015b073
+0015B05E  cmp      dword ptr [ecx + 0x74], 0
+0015B062  jne      0x1015b073
+0015B064  push     ecx
+0015B065  call     0x100ad560    ; [debug_check]
+0015B06A  mov      ecx, dword ptr [0x11096e90]
+0015B070  add      esp, 4
+0015B073  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015B076  mov      ecx, dword ptr [eax + 0x810]    ; NaiyoName
+0015B07C  test     ecx, ecx
+0015B07E  je       0x1015cf67
+0015B084  push     dword ptr [eax + 0x574]    ; KikakuNaiyo
+0015B08A  call     0x100021c0    ; [get]
+0015B08F  push     0
+0015B091  push     eax
+0015B092  push     esi
+0015B093  call     0x104d35d0    ; StringUtil::public static string Replace(string value, string args) { }
+0015B098  mov      ecx, eax
+0015B09A  mov      eax, dword ptr [0x11096e90]
+0015B09F  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015B0A2  mov      dword ptr [eax + 0x444], ecx    ; GaichuComment =
+0015B0A8  mov      eax, dword ptr [0x11096e90]
+0015B0AD  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015B0B0  mov      dword ptr [eax + 0x5f0], 2    ; KikakuUpMode =
+0015B0BA  mov      eax, dword ptr [0x11096e90]
+0015B0BF  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015B0C2  mov      dword ptr [eax + 0x434], 1    ; GaichuUpEnd =
+0015B0CC  jmp      0x1015b20a
+0015B0D1  mov      eax, dword ptr [0x11096e64]
+0015B0D6  test     byte ptr [eax + 0xbb], 2
+0015B0DD  je       0x1015b0ee
+0015B0DF  cmp      dword ptr [eax + 0x74], 0
+0015B0E3  jne      0x1015b0ee
+0015B0E5  push     eax
+0015B0E6  call     0x100ad560    ; [debug_check]
+0015B0EB  add      esp, 4
+0015B0EE  push     0
+0015B0F0  push     dword ptr [0x11099010]
+0015B0F6  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+0015B0FB  mov      ecx, dword ptr [0x11096e90]
+0015B101  add      esp, 8
+0015B104  mov      esi, eax
+0015B106  test     byte ptr [ecx + 0xbb], 2
+0015B10D  je       0x1015b124
+0015B10F  cmp      dword ptr [ecx + 0x74], 0
+0015B113  jne      0x1015b124
+0015B115  push     ecx
+0015B116  call     0x100ad560    ; [debug_check]
+0015B11B  mov      ecx, dword ptr [0x11096e90]
+0015B121  add      esp, 4
+0015B124  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015B127  mov      ecx, dword ptr [eax + 0x810]    ; NaiyoName
+0015B12D  test     ecx, ecx
+0015B12F  je       0x1015cf67
+0015B135  push     dword ptr [eax + 0x574]    ; KikakuNaiyo
+0015B13B  call     0x100021c0    ; [get]
+0015B140  push     0
+0015B142  push     eax
+0015B143  push     esi
+0015B144  call     0x104d35d0    ; StringUtil::public static string Replace(string value, string args) { }
+0015B149  mov      ecx, eax
+0015B14B  mov      eax, dword ptr [0x11096e90]
+0015B150  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015B153  mov      dword ptr [eax + 0x444], ecx    ; GaichuComment =
+0015B159  mov      eax, dword ptr [0x11096e90]
+0015B15E  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015B161  mov      dword ptr [eax + 0x5f0], 3    ; KikakuUpMode =
+0015B16B  jmp      0x1015b20a
+0015B170  mov      eax, dword ptr [0x11096e64]
+0015B175  test     byte ptr [eax + 0xbb], 2
+0015B17C  je       0x1015b18d
+0015B17E  cmp      dword ptr [eax + 0x74], 0
+0015B182  jne      0x1015b18d
+0015B184  push     eax
+0015B185  call     0x100ad560    ; [debug_check]
+0015B18A  add      esp, 4
+0015B18D  push     0
+0015B18F  push     dword ptr [0x1109901c]
+0015B195  call     0x101db510    ; MyFormBase::public static string LT(string text) { }
+0015B19A  mov      ecx, dword ptr [0x11096e90]
+0015B1A0  add      esp, 8
+0015B1A3  mov      esi, eax
+0015B1A5  test     byte ptr [ecx + 0xbb], 2
+0015B1AC  je       0x1015b1c3
+0015B1AE  cmp      dword ptr [ecx + 0x74], 0
+0015B1B2  jne      0x1015b1c3
+0015B1B4  push     ecx
+0015B1B5  call     0x100ad560    ; [debug_check]
+0015B1BA  mov      ecx, dword ptr [0x11096e90]
+0015B1C0  add      esp, 4
+0015B1C3  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+0015B1C6  mov      ecx, dword ptr [eax + 0x810]    ; NaiyoName
+0015B1CC  test     ecx, ecx
+0015B1CE  je       0x1015cf67
+0015B1D4  push     dword ptr [eax + 0x574]    ; KikakuNaiyo
+0015B1DA  call     0x100021c0    ; [get]
+0015B1DF  push     0
+0015B1E1  push     eax
+0015B1E2  push     esi
+0015B1E3  call     0x104d35d0    ; StringUtil::public static string Replace(string value, string args) { }
+0015B1E8  mov      ecx, eax
+0015B1EA  mov      eax, dword ptr [0x11096e90]
+0015B1EF  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0015B1F2  mov      dword ptr [eax + 0x444], ecx    ; GaichuComment =
+0015B1F8  mov      eax, dword ptr [0x11096e90]
+0015B1FD  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base

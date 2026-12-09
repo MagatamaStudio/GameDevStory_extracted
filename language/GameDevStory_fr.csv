@@ -1,0 +1,2436 @@
+@title,Français
+@language,fr
+@scale,auto
+@appli,8 - Do not change
+@version,2.02 - Do not change
+@author,kairosoft
+#00000,Bonjour !
+#00001,Au revoir !
+#00002,Pfiou...
+#00003,Bonjour !
+#00004,Regardez !
+#00005,Hmm...
+#00006,Au travail !
+#00007,Allons-y !
+#00008,Voyons ça.
+#00009,Je vois !
+#00010,Bien !
+#00011,Bien sûr !
+#00012,C’est nul...
+#00013,Bonjour !
+#00014,Bienvenue !
+#00015,Je m’ennuie !
+#00016,Au combat !
+#00017,Au revoir !
+#00018,=#00001
+#00019,Ciao !
+#00020,À plus !
+#00021,Youpi !
+#00022,Ha !
+#00023,Rôh...
+#00024,Je suis reporter.
+#00025,Merci.
+#00026,Que c’est palpitant !
+#00027,Ouah ! Génial !
+#00028,La barbe...
+#00029,Incroyable !
+#00030,Merveilleux !
+#00031,Euh...
+#00032,Allons-y.
+#00033,On s’éclate !
+#00034,Impressionnant !
+#00035,Reportage terminé.
+#00036,Joli travail.
+#00037,À plus tard.
+#00038,Un peu plus.
+#00039,Presque.
+#00040,Bien joué.
+#00041,Du beau boulot.
+#00042,Joli.
+#00043,Houlà !
+#00044,On rejoue !
+#00045,Aide
+#00046,Co.
+#00047,Nom du studio
+#00048,Titre du jeu
+#00049,Plateforme
+#00050,Aucun
+#00051,Aucun jeu en vente
+#00052,Sunny Studios
+#00053,Vendeur
+#00054,Secrétaire
+#00055,Votre console
+#00056,Négociateur de licences
+#00057,Charme
+#00058,Accessibilité
+#00059,Simplicité
+#00060,Monde du jeu
+#00061,Réalisme
+#00062,Originalité
+#00063,Innovation
+#00064,Finition
+#00065,Fun
+#00066,Créativité
+#00067,Graphismes
+#00068,Audio
+#00069,Bugs
+#00070,Programme
+#00071,Scénario
+#00072,Hommes
+#00073,Femmes
+#00074,5-12
+#00075,13-18
+#00076,19-24
+#00077,25-40
+#00078,41 et +
+#00079,Genre « <0> » déverrouillé.
+#00080,Type « <0> » déverrouillé.
+#00081,=#00080
+#00082,Qu’est-ce que c’est... ?
+#00083,Client
+#00084,Vous avez utilisé « <0> ». 
+#00085,<0> a augmenté de <1> !
+#00086,<0> a baissé de <1>...
+#00087,Les bugs ont augmenté de <0>...
+#00088,« <0> »
+#00089,<0> est désormais en vente.
+#00090,<0> n’est désormais plus sur le marché.
+#00091,=#00090
+#00092,<0> exemplaires ont été vendus.
+#00093,Jeu no <0>
+#00094,Suite
+#00095,=#00049
+#00096,Jeu original
+#00097,"Salutations, Mesdames et Messieurs."
+#00098,=#00050
+#00099,Intendro
+#00100,Senga
+#00101,Sonny
+#00102,Microx
+#00103,Nipon
+#00104,Karoisoft
+#00105,Processeur 16 bits
+#00106,Processeur 32 bits
+#00107,Processeur 64 bits
+#00108,Chips
+#00109,Cartouche
+#00110,CD-ROM
+#00111,DVD-ROM
+#00112,BD-ROM
+#00113,Cartes perforées
+#00114,Console
+#00115,Portable
+#00116,"Dans ce jeu de simulation, vous"
+#00117,incarnez le PDG d’un studio de
+#00118,développement de jeux.
+#00119,Surpassez-vous pour créer
+#00120,un jeu à succès et
+#00121,gagnez le Grand Prix lors de la
+#00122,Cérémonie mondiale des JV.
+#00123,▼Déroulement du jeu
+#00124,"Tout d’abord, vous devrez"
+#00125,embaucher des employés. Lancez
+#00126,le développement d’un jeu pour
+#00127,gagner de l’argent, ou accepter
+#00128,des contrats pour vous concentrer
+#00129,sur la formation du personnel.
+#00130,▼Données de recherche
+#00131,La disquette en haut à gauche vous
+#00132,montre les Données de recherche.
+#00133,Gagnez plus d’argent en développant
+#00134,et en déboguant des jeux. Cela
+#00135,vous permet d’augmenter le niveau
+#00136,du personnel et d’utiliser des Boosts.
+#00137,▼Contrats
+#00138,Remplissez un contrat de manière
+#00139,satisfaisante et vous recevrez
+#00140,argent et Données de recherche.
+#00141,Il est difficile de gagner beaucoup
+#00142,"d’argent avec cette méthode, mais"
+#00143,celle-ci n’exige aucun capital.
+#00144,▼Développement de jeu 1
+#00145,Commencez par choisir un genre et
+#00146,un type de jeu. La combinaison de
+#00147,ces deux éléments aura un impact
+#00148,conséquent sur les ventes. Il vous
+#00149,faudra aussi une licence pour
+#00150,développer sur une console de jeu.
+#00151,"=MID(#00144,1,-1)&'2'"
+#00152,Confiez un projet de jeu à un
+#00153,employé ayant de l’expérience
+#00154,dans la composition de scénarios
+#00155,ou choisissez de la sous-traiter.
+#00156,Votre choix affectera la qualité
+#00157,du jeu.
+#00158,"=MID(#00144,1,-1)&'3'"
+#00159,"Pendant le développement, vous"
+#00160,devrez aussi ajouter graphismes et
+#00161,audio. Vous pouvez gérer ces tâches
+#00162,en interne ou les sous-traiter.
+#00163,Notez que trop demander à
+#00164,quelqu’un risque de l’épuiser.
+#00165,▼Déverrouiller plus de genres
+#00166,Plus le niveau de métier de votre
+#00167,personnel est élevé, plus vous
+#00168,aurez accès à différents genres.
+#00169,Vous pouvez aussi déverrouiller
+#00170,d’autres genres par le biais des choix
+#00171,que vous ferez lors du développement.
+#00172,▼Déverrouiller plus de types
+#00173,"En fonction de son métier, un employé"
+#00174,peut vous permettre de déverrouiller
+#00175,d’autres types de jeux lors de sa
+#00176,formation. Les choix que vous faites
+#00177,lors du développement peuvent
+#00178,entraîner un gain de niveau de type.
+#00179,▼Direction du jeu 1
+#00180,Quand vous développez un jeu, vous
+#00181,devez choisir une direction pour
+#00182,celui-ci. Même les jeux partageant
+#00183,un même genre ou type peuvent se
+#00184,vendre différemment en fonction de
+#00185,leur direction.
+#00186,"=MID(#00179,1,-1)&'2'"
+#00187,Cela affecte également la réputation
+#00188,de votre studio et vos fans. Si le
+#00189,genre, le type et la direction d’un
+#00190,jeu s’accordent, vous pourrez
+#00191,peut-être alors passer au niveau 
+#00192,supérieur pour ce genre ou type.
+#00193,▼Paramètres du jeu 1
+#00194,Les jeux que vous développez ont
+#00195,tous un ensemble de paramètres :
+#00196,"Le Fun affecte les ventes, tandis que"
+#00197,la Créativité vous aide à développer
+#00198,des titres à succès. Les Graphismes/
+#00199,l’Audio sont aussi très importants.
+#00200,"=MID(#00193,1,-1)&'2'"
+#00201,Les bugs incarnent le pire ennemi
+#00202,d’un studio de jeux vidéo. La sortie
+#00203,d’un jeu débordant de bugs peut
+#00204,entraîner de nombreux problèmes.
+#00205,Pour chaque bug corrigé, vous
+#00206,recevez des Données de recherche.
+#00207,▼Augmenter le niveau du personnel
+#00208,Vous pouvez augmenter le niveau du
+#00209,personnel grâce aux Données de
+#00210,recherche. Cela améliore leurs
+#00211,aptitudes et peut vous permettre
+#00212,"de déverrouiller d’autres genres,"
+#00213,mais augmente aussi leur salaire.
+#00214,▼Paramètres du personnel 1
+#00215,■Programmation
+#00216,La Programmation est un paramètre
+#00217,d’une grande importance qui affecte
+#00218,les points de développement et
+#00219,octroie des bonus pour les
+#00220,projets et l’infographie de vos jeux.
+#00221,"=MID(#00214,1,-1)&'2'"
+#00222,■Scénario
+#00223,Vous aide à obtenir des
+#00224,Données de recherche et facilite
+#00225,le développement de jeux créatifs.
+#00226,"=MID(#00214,1,-1)&'3'"
+#00227,■Graphismes/Audio : ces paramètres
+#00228,affectent le nombre de points de
+#00229,développement que vous recevez.
+#00230,■Énergie : le Travail et la formation
+#00231,consomment de l’Énergie. Un employé
+#00232,rentre chez lui quand 0 est atteint.
+#00233,▼Métiers du personnel
+#00234,Chaque employé a un métier, comme
+#00235,Programmeur ou Directeur. Le métier
+#00236,affecte les paramètres de l’employé
+#00237,ainsi que les genres susceptibles
+#00238,d’être déverrouillés en formation.
+#00239,
+#00240,▼Changer de métier
+#00241,"En utilisant un objet particulier,"
+#00242,un employé a la possibilité de
+#00243,changer de métier.
+#00244,Il existe aussi des métiers avancés
+#00245,qui ne sont accessibles qu’aux
+#00246,employés de niveau 5 ou supérieur.
+#00247,▼Salaires du personnel
+#00248,"Quand vous embauchez un employé,"
+#00249,vous devez payer des frais initiaux
+#00250,de contrat. Il vous faut aussi lui
+#00251,payer un salaire annuel à la fin
+#00252,du mois de mars. Le gain de niveau
+#00253,augmente les salaires du personnel.
+#00254,▼Fans du studio
+#00255,Vos fans sont divisés par
+#00256,tranches d’âge et peuvent affecter
+#00257,les ventes de vos jeux.
+#00258,"Les fans vieillissent au fil du temps, de"
+#00259,sorte qu’il vous faudra aussi chercher
+#00260,à conquérir les jeunes gamers.
+#00261,▼Publicité
+#00262,Faire de la publicité vous fait gagner
+#00263,plus de fans, mais certaines campagnes
+#00264,perdent en efficacité au fil du temps.
+#00265,Le meilleur moyen d'obtenir encore
+#00266,plus de fans est de développer des
+#00267,jeux de qualité.
+#00268,▼Objets
+#00269,Vous recevrez de temps à autre
+#00270,la visite d’un vendeur qui vous
+#00271,proposera des objets divers et
+#00272,variés pouvant améliorer vos jeux
+#00273,en développement. Certains objets
+#00274,disparaissent après utilisation.
+#00275,▼Votre propre console
+#00276,Si votre studio est suffisamment
+#00277,grand et qu’il emploie un ingénieur
+#00278,"en informatique, vous pouvez alors"
+#00279,sortir votre propre console. Utilisez
+#00280,vos fans pour régner sur
+#00281,l’industrie des jeux vidéo !
+#00282,▼Comment créer un jeu à succès
+#00283,La combinaison du genre et du type
+#00284,est très importante. Aussi, les
+#00285,ventes ont tendance à atteindre un
+#00286,point culminant lors des vacances
+#00287,d’hiver. Notez donc que la période de
+#00288,sortie affectera le succès d’un jeu.
+#00289,▼Cérémonie mondiale des JV
+#00290,Plusieurs prix sont remis
+#00291,"lors de cette cérémonie,"
+#00292,qui se tient une fois par an. Si
+#00293,"vous gagnez le Grand Prix,"
+#00294,cela signifie que vous représentez
+#00295,un des piliers du secteur.
+#00296,▼Fin
+#00297,La partie « se termine » une fois que
+#00298,20 ans ont passé. Le total
+#00299,de vos actifs à ce stade est
+#00300,sauvegardé et constitue votre
+#00301,"meilleur score. Toutefois, vous pouvez"
+#00302,continuer à jouer au-delà de ce point.
+#00303,▼Autres remarques
+#00304,Le niveau que vous avez atteint
+#00305,pour chaque genre et type de jeu
+#00306,est transféré d’une partie à l’autre.
+#00307,Restez à l’affût, vous pourriez bien
+#00308,croiser des personnages secrets à
+#00309,embaucher...
+#00310,Stand <0>
+#00311,<0> personnes
+#00312,A<0> M<1> S<2>
+#00313,Échéance : <0> sem
+#00314,<0> sem
+#00315,Rang : --
+#00316,Rang : N/A
+#00317,Rang : #<0>
+#00318,<0> exemplaires
+#00319,Manuel <0>/29
+#00320,Liste du personnel <0>/2
+#00321,#<0>
+#00322,-- k d’exemplaires
+#00323,<0> pts
+#00324,Sortie : A<0> M<1> S<2>
+#00325,#--
+#00326,N/A
+#00327,<0>
+#00328,=#00327
+#00329,Ventes année
+#00330,Bénéfices année
+#00331,=#00069
+#00332,Sous-total
+#00333,Échéance
+#00334,Nouv.
+#00335,=#00094
+#00336,Hype
+#00337,Renommée
+#00338,1re moitié
+#00339,2e moitié
+#00340,Ventes terminées
+#00341,Nom
+#00342,Total
+#00343,Métier
+#00344,Salaire
+#00345,Énergie
+#00346,Coût de dév.
+#00347,=#00049
+#00348,Direction
+#00349,OK
+#00350,<0> :
+#00351,=#00350
+#00352,Aptitude
+#00353,Pop.
+#00354,Coût
+#00355,Combo avec <0>
+#00356,Premier essai
+#00357,Quitter
+#00358,Titre
+#00359,Exemplaires produits
+#00360,Méthode d’embauche
+#00361,Publicité
+#00362,Concevoir une console
+#00363,NOUV.
+#00364,C
+#00365,B
+#00366,A
+#00367,Modifier le titre
+#00368,Suite de <0>
+#00369,Gratuit
+#00370,Frais de contrat
+#00371,Utiliser
+#00372,=#00349
+#00373,Historique professionnel de : <0>
+#00374,Préc.
+#00375,Entrant
+#00376,Externe
+#00377,Revenus
+#00378,Dépenses
+#00379,=#00046
+#00380,Exempl.
+#00381,Licence
+#00382,Sans licence
+#00383,Sous licence
+#00384,Utilisé(s)
+#00385,<0> fois
+#00386,P. de marché
+#00387,Date de sortie
+#00388,=#00005
+#00389,Détails du produit 
+#00390,Évaluations
+#00391,=#00354
+#00392,Ventes
+#00393,=#00392
+#00394,Top
+#00395,Événement
+#00396,Changer de métier et opter pour <0>
+#00397,À partir de <0> de niveau <1>
+#00398,Devient <0> de niveau <1>
+#00399,Changements de paramètres
+#00400,Nouveau métier
+#00401,Salaire +20 % : <0> → <1>
+#00402,Type de métier
+#00403,Paie
+#00404,Infos du studio <0>
+#00405,Archives GAMEDEX
+#00406,Pas de changement
+#00407,"Enfin, l’heure est venue de lancer le développement d’un jeu. Bonne chance !"
+#00408,Cette combinaison devrait être populaire. J’ai hâte de voir le produit final.
+#00409,Une superbe combinaison ! Votre personnel est impatient de plancher sur ce jeu !
+#00410,"Voilà une combinaison assez curieuse. Je ne doute pas de vos facultés, mais..."
+#00411,Ce genre et ce type ne sont pas du tout compatibles... J’espère que ce jeu se vendra bien...
+#00412,Cette combinaison est étrange... Je me demande ce qu’elle donnera...
+#00413,Développer
+#00414,Personnel
+#00415,Actions
+#00416,Infos
+#00417,Système
+#00418,Site Web
+#00419,Semaine
+#00420,Mois
+#00421,Année
+#00422,Siège modifié.
+#00423,Qui voulez-vous déplacer ?
+#00424,Où devrait aller cet employé ?
+#00425,<0> exemplaires
+#00426,Aucune archive
+#00427,Pathétique...
+#00428,Pffft...
+#00429,...
+#00430,Dans le feu ! Qu’on le jette dans le feu !
+#00431,Oh... mon... Dieu...
+#00432,"Si je pouvais, je lui donnerais un zéro."
+#00433,Les mots nous manquent...
+#00434,Est-ce que je peux me faire rembourser ?
+#00435,Aïe...
+#00436,Direct à la poubelle.
+#00437,"Oh, la vache..."
+#00438,"Bon sang, c’est quoi, ça ?!"
+#00439,"L’idée n’est pas mauvaise, mais..."
+#00440,Ils ont besoin de plus d’expérience.
+#00441,Ça sera mieux la prochaine fois.
+#00442,Pourquoi nous ont-ils fait ça ?
+#00443,Pas mal. Mais pas bon non plus.
+#00444,"On me payait pour jouer, alors..."
+#00445,C’est pas encore tout à fait ça.
+#00446,Réessayez.
+#00447,C’est prometteur !
+#00448,Réfléchissez à la combinaison.
+#00449,Ils ont travaillé dur dessus.
+#00450,=#00036
+#00451,"À peaufiner, niveau technique."
+#00452,J’aime les jeux comme ça.
+#00453,C’est une idée intéressante !
+#00454,C’est une petite déception pour moi...
+#00455,Pas loin. Redoublez d’efforts.
+#00456,Bonne idée. Ça m’a plu.
+#00457,Plutôt sympa.
+#00458,Ça plaira à certains.
+#00459,L’écran-titre était pas mauvais...
+#00460,J’attends la suite avec impatience.
+#00461,"Plutôt bon, mais ça manque d’attrait."
+#00462,Trop court.
+#00463,C’est assez bon !
+#00464,Il faut peaufiner un peu partout.
+#00465,C’est pour les hardcore gamers.
+#00466,Il faudrait une meilleure finition.
+#00467,"C’est facile d’y jouer, mais..."
+#00468,Pas mal. Mais pas génial non plus.
+#00469,Pas fait pour la plupart des joueurs.
+#00470,Ça avait l’air fun.
+#00471,J’ai bien accroché.
+#00472,Pas tout à fait au point.
+#00473,C’est assez bien ficelé.
+#00474,"Si près, et pourtant si loin..."
+#00475,Ils font du bon travail.
+#00476,"Un peu bancal, mais créatif."
+#00477,Joli. C’est quoi la suite ?
+#00478,Ils ont fait un bon bout de chemin.
+#00479,C’est une combinaison assez fun.
+#00480,Il y avait du bon contenu.
+#00481,"Pour moi, c’était vraiment amusant !"
+#00482,"Un peu bancal, mais bien fait."
+#00483,Je vote pour « vaut le coup ».
+#00484,Le meilleur jeu de l’année.
+#00485,Mon choix de la semaine.
+#00486,Bon. Mais pourrait être mieux.
+#00487,Il manque un petit quelque chose.
+#00488,Je pourrais y jouer pendant des jours.
+#00489,Ça ne manque pas de personnalité.
+#00490,Un succès garanti !
+#00491,C’était génial du début à la fin !
+#00492,Un vrai classique !
+#00493,Ils ont fait un excellent boulot.
+#00494,J’y joue tous les jours !
+#00495,Tout le monde a adoré !
+#00496,Un rare chef-d’œuvre !
+#00497,J’ai failli pleurer !
+#00498,J’ai hâte d’y jouer encore plus !
+#00499,Parfait !
+#00500,C’est... si magnifique... !
+#00501,Superbe ! Ça m’en bouche un coin !
+#00502,Un jeu à inscrire dans les annales !
+#00503,Un chef-d’œuvre !
+#00504,Le jeu du siècle !
+#00505,J’ai moi-même acheté 3 exemplaires.
+#00506,Un jeu superbement grand !
+#00507,Parfait sous tous les angles.
+#00508,"Je me renseignerai pour voir ce que je peux trouver !/Si j’entends parler d’un candidat prometteur, je vous le dirai."
+#00509,"Je viens de publier une annonce dans un magazine./Nous devrions recevoir des candidatures, attendez un peu !"
+#00510,J’ai publié une annonce sur un site d’embauche./Nous devrions bientôt en récolter le fruit.
+#00511,J’ai envoyé des avis à plusieurs écoles professionnelles./Je vous informerai des résultats dès qu’elles auront répondu.
+#00512,"Je viens de louer une salle de bal luxueuse à L’Apogée, un hôtel./Nous y organiserons une exposition détaillée de notre studio et de nos jeux./Après cela, je vous présenterai les candidats sélectionnés."
+#00513,Je vais embarquer sur un vol pour Hollywood pour y rencontrer un agent./Je n’ai aucun doute que j’y trouverai de nombreux candidats prometteurs !
+#00514,Un autre projet ? J’ignore si je pourrai m’investir à 100 %...
+#00515,Je m’occupe encore des graphismes ? J’ignore si je pourrai m’investir à 100 %...
+#00516,Une autre bande-son ? J’ignore si je pourrai m’investir à 100 %...
+#00517,Je crains que nous ne puissions nous permettre d’octroyer une licence pour notre console à un studio sans expérience./Pourquoi ne pas commencer avec des jeux PC ?
+#00518,Un score assez faible...|Essayons de faire un peu mieux la prochaine fois.
+#00519,Ces scores ne sont pas très bons...|Mais peut-être que les joueurs s’en ficheront. Espérons que le jeu se vende bien.
+#00520,Ces scores sont plutôt faibles...|Mais tout le monde ne lit pas les critiques. Voyons si le jeu se vend !
+#00521,"On dirait qu’on aurait pu peaufiner un peu plus le jeu.|Mais il se vendra peut-être bien, avec du bon marketing !"
+#00522,Ces scores sont assez bons !|J’ai hâte de voir le succès que rencontrera ce jeu !
+#00523,De superbes scores !|Peut-être que notre prochain jeu entrera au Panthéon !
+#00524,"Nous sommes presque entrés au Panthéon !|Avec de tels scores, nos ventes se porteront à merveille !"
+#00525,Notre jeu n’est pas entré au Panthéon...|Je suppose que ça sera donc le dernier opus de la saga...
+#00526,La version alpha du jeu actuel est terminée. Il est temps de commencer le travail sur les graphismes./Qui devrait s’occuper de la modélisation des personnages ?
+#00527,La version bêta du jeu actuel est terminée. Nous devrions nous concentrer davantage sur l’audio à présent.
+#00528,"/Vous pouvez choisir un designer au sein de votre personnel, ou sous-traiter la tâche à un spécialiste en externe."
+#00529,"/Vous pouvez choisir un ingénieur du son au sein de votre personnel, ou sous-traiter la tâche à un spécialiste en externe."
+#00530,"Bonjour !/Je vous servirai de secrétaire ici à <0>./J’ai hâte de travailler avec vous, que vous soyez un expert ou qu’il s’agisse de votre première aventure./Je ferai tout mon possible pour vous aider à créer un jeu à succès.|Peut-être que nous gagnerons même le Grand Prix à la Cérémonie mondiale des JV !/Si vous avez la moindre question, touchez simplement « Système » dans le menu du jeu puis « Manuel »./Pour commencer, vous devrez embaucher des employés.|Accédez au menu et sélectionnez « Personnel » > « Embaucher »."
+#00531,"L’année fiscale vient de se terminer. En temps normal, c’est à ce moment que vous devriez payer les salaires de votre personnel./Cependant, cette année c’est le gouvernement qui prendra ces frais en charge afin d’encourager le développement de l’industrie des jeux vidéo !/Vous devrez payer ces salaires à compter de l’an prochain, alors assurez-vous de disposer de fonds suffisants."
+#00532,L’année fiscale est presque terminée./Vous devrez payer les salaires de votre personnel à la fin du mois de mars./Assurez-vous donc de disposer de fonds suffisants.
+#00533,"Un de vos employés est passé au niveau supérieur./Quand un employé gagne un niveau, ses paramètres augmentent et il devient alors possible de déverrouiller d’autres genres de jeu./Remarquez toutefois que son salaire augmente aussi, alors assurez-vous de disposer d’assez de fonds pour le payer !"
+#00534,"Sur cet écran, vous pouvez modifier la direction d’un jeu que vous développez./En fonction de la direction choisie, le genre ou type de jeu peut gagner un niveau./En outre, les choix que vous faites au fil du temps peuvent vous aider à attirer un plus grand nombre de fans."
+#00535,"Félicitations, vous avez commencé le développement de votre premier jeu !/Qui se chargera de formuler le projet de jeu ?/Vous pouvez faire appel à un scénariste au sein de votre personnel, ou sous-traiter la tâche à un expert en externe."
+#00536,"/Vous allez à présent commencer la phase de débogage./Vous recevrez des Données de recherche chaque fois que vous corrigerez un bug, et pourrez alors utiliser celles-ci pour augmenter le niveau de votre personnel./L’écran des informations du jeu vous donne néanmoins l’option de publier un jeu sans corriger les bugs."
+#00537,"/Vous avez un nombre conséquent de jeunes fans. Si vous tirez profit de cela, vous pourrez peut-être acquérir encore plus de fans."
+#00538,"Vos fans prennent de l’âge. Chaque tranche d’âge monte, et un nouveau groupe de jeunes joueurs apparaît ensuite en bas."
+#00539,Ne pas se rendre au salon
+#00540,N’embaucher personne
+#00541,Utiliser des costumes
+#00542,Embaucher des hôtesses
+#00543,Embaucher un invité-vedette
+#00544,Meilleure conception
+#00545,Meilleure musique
+#00546,Pire jeu
+#00547,Deuxième place
+#00548,Grand Prix
+#00549,Rien.
+#00550,Pas mal.
+#00551,Superbe !
+#00552,=#00005
+#00553,Pas bon.
+#00554,Créatif.
+#00555,"Je vois... Je croyais que cela nous donnerait une chance de nous faire un peu connaître, mais.../J’espère que nous pourrons y aller l’an prochain !"
+#00556,Bien compris.|Je vais m’occuper des préparatifs pour notre stand. 
+#00557,J’espère que nous aurons beaucoup de visiteurs !
+#00558,"/J’ai commandé d’adorables costumes. Les parents et leurs enfants s’intéresseront à notre jeu comme ça, c’est certain !"
+#00559,/J’ai pris soin d’embaucher de magnifiques hôtesses pour notre stand !|Je pense qu’on parlera même de nous dans les journaux !
+#00560,/J’ai parlé avec une agence influente. Cette fois-ci... 
+#00561,"Bonjour. Je représente Objets & Choses./Les objets que nous proposons sont très utiles, et se vendent donc à prix juste./Les Boosts nécessitent des Données de recherche, mais ils ne s’épuisent jamais."
+#00562,Un représentant de Gamedex nous a proposé de monter un stand au salon !/Les studios du monde entier mettent leurs jeux en avant par l’intermédiaire de Gamedex./Je pense que c’est une vraie chance d’augmenter nos ventes !
+#00563,Gamedex ouvrira à nouveau ses portes d’ici peu./Ce salon représente toujours pour nous une chance de nous faire mieux connaître.|Voulez-vous qu’on s’y rende cette année ?
+#00564,"Oh, non !|Il y a eu une coupure de courant ! Notre jeu actuel a perdu des points..."
+#00565,"Oh, non !|Il y a eu une coupure de courant !/Mais puisque vous n’avez pas de jeu en cours de développement, cela n’a eu aucun effet."
+#00566,"Nous commençons à manquer de capital.../Il nous faudra manifestement puiser dans nos fonds d’urgence de 1500 G./Si vous tombez à court d’argent pendant le développement d’un jeu, vous pourriez être obligé d'annuler le projet./C’est là tout l’argent dont nous disposons, donc si vos réserves s’épuisent, sélectionnez « Développer » > « Contrats » pour accepter un travail."
+#00567,Bonjour !/Je suis un marchand itinérant.|Puis-je vous proposer quelques objets aujourd’hui ?
+#00568,"/Vous ne pouvez pas développer de jeux pour des consoles qui ne sont plus sur le marché, alors faites preuve de vigilance."
+#00569,M-mais j’ai besoin de ce travail...
+#00570,"Alors, vous n’avez plus besoin de moi..."
+#00571,Je comprends... Mais...
+#00572,"S’il vous plaît, réfléchissez-y encore..."
+#00573,A-attendez une minute...
+#00574,J’ai encore du travail à faire !
+#00575,1re place !/J’ai hâte de voir le succès que ce jeu rencontrera !
+#00576,"2e place !/C’est dommage d’avoir raté le haut du podium, mais j’ai hâte de voir le succès que ce jeu rencontrera !"
+#00577,"3e place !/Encore un tout petit peu, et c’était la médaille d’or. J’ai hâte de voir le succès que ce jeu rencontrera !"
+#00578,<0>e place !/Notre jeu est dans les dix premiers ! Ça devrait nous faire de la pub et augmenter nos ventes.
+#00579,"<0>e place./Notre jeu ne figure pas dans le top 10, mais il se vendra peut-être bien malgré tout."
+#00580,"<0>e place./Essayez de faire de la publicité pour nous faire connaître, et peut-être que nous ferons mieux la prochaine fois."
+#00581,"<0>e place./Ce n’est pas si mal, mais nous pouvons faire mieux. Enfin ! Au moins, nous sommes dans le classement."
+#00582,"<0>e place./Eh bien, au moins nous figurons dans le classement. Espérons que notre prochain jeu s’en sorte mieux."
+#00583,Notre jeu n’est pas entré dans le classement.|Mais il faut persévérer pour mieux faire la prochaine fois !
+#00584,"Selon notre consultant en étude du marché,"
+#00585,nous publions trop de jeux appartenant aux mêmes genre et type./Nous perdons beaucoup de fans...
+#00586,nous publions trop de jeux appartenant au même genre./Nous perdons quelques-uns de nos fans...
+#00587,nous publions trop de jeux appartenant au même type./Nous perdons quelques-uns de nos fans...
+#00588,Nous attendons encore des candidats.|Je vous recontacterai dès que nous aurons reçu les résultats.
+#00589,Vous avez déjà un projet en cours.
+#00590,Aucun travail n’est disponible à l’heure actuelle.
+#00591,Vous ne disposez pas de jeux admis au Panthéon pouvant faire l’objet d’une suite.
+#00592,De quel jeu souhaitez-vous faire la suite ?
+#00593,Les négociations de licence ont échoué... Tentez d’accumuler un peu d’expérience et réessayez plus tard.
+#00594,Oups ! J’ai un autre appel de vente à passer./Au revoir !|Toujours un plaisir de faire des affaires avec vous !
+#00595,"Toutefois, nos fans n’ont pas changé.../Il ne semble plus possible d’acquérir des fans avec ce type de publicité./Vous devrez employer une autre méthode pour en conquérir davantage !"
+#00596,Notre jeu a été admis au Panthéon !|Ça devrait vraiment augmenter nos ventes !
+#00597,"Félicitations, votre jeu est entré au Panthéon. J’ai hâte qu’il soit mis en vente.|Vous pourrez aussi faire une suite pour ce jeu dans le futur."
+#00598,Pardon... Je tombe de fatigue. J’ai besoin de me reposer...
+#00599,Les résultats du <0> de l’autre jour sont arrivés.../
+#00600,Aucun candidat ne nous a contactés.|Nous devrons essayer une autre méthode.
+#00601,Ouah !|<0> candidats nous ont contactés ! Qui devrions-nous embaucher ?
+#00602,/Vous pouvez consulter les scores passés en faisant défiler la barre vers le bas.
+#00603,Normale  Rapide
+#00604,Vitesse
+#00605,Musique
+#00606,Effets
+#00607,Modifiez le rythme
+#00608,du jeu.
+#00609,Ajustez le volume
+#00610,du jeu.
+#00611,Nouveau jeu
+#00612,Continuer
+#00613,Meilleurs scores
+#00614,Annonce de la sortie de <0>
+#00615,Cérémonie mondiale des JV no <0>
+#00616,Gamedex no <0>
+#00617,|J’ai emprunté une nouvelle <0> à un ami pour essayer un peu.
+#00618,"|Depuis que j’ai lu un article sur la <0> dans un magazine, je rêve de m’en acheter une."
+#00619,|J’ai fait la queue le jour de la sortie de la <0> pour m’en acheter une !
+#00620,/Une nouvelle génération de joueurs en école primaire est apparue.
+#00621,Mais il semble que nos jeux ne soient pas très populaires auprès d’eux. Nous devons rectifier ça !
+#00622,Il semble que nos jeux soient assez populaires auprès d’eux. C’est bon signe !
+#00623,"D’après ce qu’on me rapporte, ils adorent nos jeux et y jouent même pendant les cours !"
+#00624,Et nous comptons aussi beaucoup de fans parmi eux ! Tâchons d’en acquérir encore plus !
+#00625,Nos jeux sont incroyablement populaires auprès d’eux. Continuons comme ça !
+#00626,"Avec la sortie de la nouvelle IES d’Intendro, le marché compte désormais 4 consoles.|Des études récentes ont montré que l’intérêt pour les jeux vidéo est à son comble chez les enfants, et de nombreux studios cherchent à entrer dans le marché.|Le marché des jeux vidéo est sur le point de devenir encore plus saturé."
+#00627,"Vous avez accumulé beaucoup de Données de recherche, n’est-ce pas ?/Le nombre qui s’affiche à côté de l’icône de disquette en haut à gauche indique vos Données de recherche./Utilisez celles-ci pour augmenter le niveau de votre personnel et améliorer le jeu que vous développez."
+#00628,"Pardonnez-moi pour ce message sorti de nulle part, mais je suis un grand fan de <0>."
+#00629,Bonjour ! Je suis un énorme fan de <0> !
+#00630,Bonjour. Ça fait déjà quelque temps que je suis fan de <0>.
+#00631,Salut ! Je joue tout le temps à vos jeux <0> !
+#00632,Bonjour ! Je suis un grand fan de <0> !
+#00633,Élève d’école primaire
+#00634,Élève de lycée
+#00635,Élève d’université
+#00636,Lettre d’un adulte
+#00637,Personne âgée
+#00638,Le secret des Boosts
+#00639,"À la suite d’une enquête approfondie effectuée par notre équipe de jeu, nous avons découvert le secret des objets appelés « Boosts ».|En premier lieu, il semble que leur prix augmente avec chaque Boost acheté.|En outre, la quantité de Données de recherche requise pour l’usage d’un Boost dépend du total des données accumulées par votre studio.|On raconte que les studios les plus accomplis savent aussi exploiter les Boosts au maximum, alors si vous ne les avez pas encore essayés, nous vous conseillons de le faire."
+#00640,Vous disposez à présent de fonds conséquents !/Mais il convient toujours de les utiliser avec prudence./Envisagez d’investir dans la publicité pour acquérir plus de fans et assurer le futur du studio.
+#00641,Il semblerait que les annonces radio que vous avez achetées aient été assez populaires. Nous avons acquis un peu plus de fans !
+#00642,"Vous avez désormais publié <0> jeux./Quand vous lancerez votre prochain titre, les données des anciens seront graduellement supprimées, en commençant par le jeu le plus vieux./Si un jeu admis au Panthéon est supprimé de cette manière, vous n’aurez plus la possibilité de faire une suite pour celui-ci./Mais ne vous inquiétez pas : les scores comme vos meilleures ventes et vos ventes cumulatives ne seront pas supprimés !"
+#00643,Les fans font déjà la queue !/Ils ont entendu parler de la <0>|de votre prochain jeu et font déjà la queue pour l’acheter !
+#00644,La <1> (console no <0>)|entre dans sa phase de distribution !
+#00645,Vous avez utilisé « <0> ».
+#00646,Son métier actuel est <0>.
+#00647,Vous avez emménagé dans de nouveaux locaux.
+#00648,"Maintenant que votre studio est plus grand,|vous pouvez embaucher plus d’employés !"
+#00649,Voulez-vous dépenser <0>|pour emménager dans de nouveaux locaux ?
+#00650,<0> a gagné un prix !
+#00651,Nous avons soudainement acquis|un grand nombre de fans|au collège et au lycée !
+#00652,Nous avons soudainement acquis|un grand nombre de|fans adultes !
+#00653,La livraison initiale prévoit<br><0> exemplaires !
+#00654,"Restez à l’affût, chers fans !"
+#00655,Nous prévoyons de publier une myriade de super jeux !
+#00656,"Aujourd’hui, nous souhaitons annoncer<br>notre nouvelle console..."
+#00657,La <0> !
+#00658,/Cette version gratuite du jeu vous permet de jouer jusqu’au mois de mars de la 4e année. Nous espérons qu’elle vous plaira !
+#00659,La version complète du jeu inclut la fonctionnalité Meilleur score !
+#00660,"Joli travail. Vous avez terminé la version gratuite du jeu./Dans la version complète, vous pouvez jouer sans limite de temps./Sur l’écran suivant, vous aurez la possibilité d’accéder au site de la version complète du jeu./Nous espérons vous revoir bientôt."
+#00661,Version complète
+#00662,Version Lite
+#00663,Nos jeux à créneau ciblant|un public focalisé sont très populaires./Cela signifie que nous gagnons plus de fans parmi les hardcore gamers.
+#00664,Nos jeux offrant|une esthétique charmante sont très populaires./Cela signifie que nous gagnons plus de fans parmi les lycéennes.
+#00665,Nos jeux offrant|une conception simple au format « prêt-à-jouer » sont très populaires./Cela signifie que nous gagnons plus de fans parmi les joueurs occasionnels.
+#00666,Nos jeux offrant|un monde riche et une histoire complexe sont très populaires./Cela signifie que nous gagnons plus de fans parmi les amateurs de bandes dessinées.
+#00667,Nos jeux mettant|l’accent sur la finition sont très populaires./Cela signifie que nous gagnons plus de fans parmi les membres de l’industrie des JV.
+#00668,Lite
+#00669,Former
+#00670,Niv. sup.
+#00671,Embaucher
+#00672,Licencier
+#00673,Sauvegarder
+#00674,Options
+#00675,Manuel
+#00676,Meilleurs scores
+#00677,Quitter le jeu ?
+#00678,Charger les données de sauv. auto
+#00679,Charger les données de sauv.
+#00680,Sélectionner les données de sauv.
+#00681,=#00611
+#00682,=#00094
+#00683,=#00114
+#00684,Produits
+#00685,Liste du personnel
+#00686,Recherches
+#00687,Trophées
+#00688,Objets
+#00689,Déplacer employés
+#00690,Vide
+#00691,Données utilisées
+#00692,=#00354
+#00693,En possession
+#00694,Stock :
+#00695,Acheter
+#00696,=#00348
+#00697,Accepter
+#00698,Utilisation de <0>
+#00699,=#00354
+#00700,=#00357
+#00701,<0> fois
+#00702,Succès
+#00703,Échec...
+#00704,Succès !
+#00705,Tentative en cours...
+#00706,Terminé !
+#00707,--k
+#00708,Préc.
+#00709,Méthode de formation 
+#00710,Formation
+#00711,Formation : <0>
+#00712,Année <0>
+#00713,Vous avez gagné <0> prix dans le passé.
+#00714,Direction du jeu actuel
+#00715,<0> terminé
+#00716,=#00697
+#00717,Développement de console
+#00718,Console terminée
+#00719,Ces données ont déjà
+#00720,été enregistrées.
+#00721,Veuillez d’abord vous
+#00722,inscrire au classement.
+#00723,Autorisez les communications
+#00724,et vérifiez votre connexion.
+#00725,Pas de données
+#00726,à charger.
+#00727,Une lettre de fan adressée
+#00728,à votre studio est arrivée.
+#00729,Vous ne pouvez pas licencier
+#00730,votre dernier employé.
+#00731,Le dernier numéro du magazine
+#00732,Game Guy est arrivé.
+#00733,Sauvegarde de la partie.
+#00734,Partie sauvegardée.
+#00735,Vous n’avez pas les fonds.
+#00736,Il n’y a personne à embaucher.
+#00737,Vous ne pouvez pas embaucher d’autres employés.
+#00738,Le développement a commencé.
+#00739,Terminé.
+#00740,Il n’y a pas de bugs.
+#00741,Vous ne pouvez pas vous inscrire avec 0 jeu.
+#00742,Vous ne pouvez pas vous inscrire avec 0 G.
+#00743,Développement d’une console lancé.
+#00744,Vous avez reçu une lettre de fan.
+#00745,Meilleur score
+#00746,Sélectionnez un produit
+#00747,=#00049
+#00748,Sélectionnez un genre 
+#00749,Sélectionnez un type 
+#00750,Liste des projets 
+#00751,Anciens produits 
+#00752,Quelle méthode souhaitez-vous utiliser ?
+#00753,Méthode de publicité 
+#00754,CPU de la console
+#00755,Format de la console
+#00756,Type de la console
+#00757,CPU
+#00758,Format
+#00759,Type
+#00760,Modifier le nom
+#00761,Console de jeu no <0>
+#00762,Jeu
+#00763,Contrats
+#00764,Matériel
+#00765,Relatif aux objets
+#00766,=#00361
+#00767,Coût du personnel
+#00768,Autre
+#00769,=#00392
+#00770,Capital jusqu'à année 20
+#00771,Un prix octroyé aux jeux dotés
+#00772,de graphismes exceptionnels.
+#00773,=#00771
+#00774,d’une bande-son exceptionnelle.
+#00775,Un prix octroyé aux jeux qui sont
+#00776,exceptionnellement mauvais.
+#00777,Un prix octroyé à un des jeux
+#00778,d’excellence de l’année.
+#00779,Un prix octroyé au meilleur
+#00780,jeu de l’année.
+#00781,Je viens d’avoir une super idée pour un jeu <0> ! Je pense que je peux faire du bon boulot sur ce projet !
+#00782,Je réalisais quelques croquis qui conviendraient à merveille à un jeu <0> ! Je pense que je peux faire du bon boulot sur ce projet !
+#00783,Je composais une bande-son qui conviendrait à merveille à un jeu <0> ! Je pense que je peux faire du bon boulot sur ce projet !
+#00784,Un roi du Moyen-Orient qui adore les jeux vidéo a programmé une visite !/Il devrait attirer l’attention du public sur <0> dans le monde entier !
+#00785,Kairobot le Robot a programmé une visite !/Il devrait attirer l’attention du public sur <0> dans toute la galaxie !
+#00786,"Grâce à cela, <0> devrait attirer l’attention du public !"
+#00787,Une célèbre vedette qui adore les jeux vidéo a programmé une visite !/Elle devrait attirer l’attention du public sur <0> dans tout le pays !
+#00788,L’heure de la Cérémonie mondiale des JV a sonné !/Plusieurs prix seront accordés à des jeux sortis cette année.
+#00789,"/Malheureusement, aucun de nos jeux n’a été nominé. Peut-être pour l’an prochain."
+#00790,/Il y a <1> jeu(x) de <0> parmi les nominés !|J’espère que nous gagnerons !/Rendons-nous à la cérémonie des prix.
+#00791,Cette console a l’air fort intéressante !/Nous devrions faire en sorte d'obtenir une licence !
+#00792,Félicitations !|Vous pouvez désormais développer des jeux pour la <0> !
+#00793,Le moral de votre personnel a soudainement baissé...
+#00794,Salaires du personnel prélevés sur les fonds.
+#00795,Le jeu en cours de développement a été annulé.
+#00796,Vous ne pouvez pas publier un jeu inachevé.
+#00797,Vous n’avez rien publié à l’heure actuelle.
+#00798,Vous n’avez aucun objet.
+#00799,"À cause de l’article,|<0> semble perdre|une partie de ses fans au travers du pays..."
+#00800,"Grâce à l’article,|<0> a gagné|des fans au travers du pays !"
+#00801,Un plaisir de faire des affaires avec vous !
+#00802,Il est temps d’emménager dans de nouveaux locaux et d’agrandir votre studio.
+#00803,"Dév., 1re partie"
+#00804,"=MID(#00803,1,-1)&'2'"
+#00805,=#00611
+#00806,=#00094
+#00807,Pas de projet
+#00808,Nouveau record de visiteurs !
+#00809,"|Tout ça n’est pas facile, je le sais bien, mais faites de votre mieux. Au revoir !"
+#00810,"|J’ai recommandé votre studio à tous mes amis, alors appliquez-vous sur vos prochains jeux."
+#00811, Ce qui m’a plu dans ce jeu en un mot ? <0> !
+#00812,"|J’aime les jeux de <0> en général, et ça m’a beaucoup plu que titre-ci soit un jeu de <1>."
+#00813,"|Je pensais que la combinaison entre <0> et <0> pour un jeu ne marcherait pas, mais j’ai beaucoup accroché."
+#00814,"|J’aime les jeux comme <0>, et j’ai vraiment hâte de découvrir votre prochain titre !"
+#00815,"|Si je devais définir le problème, je dirais... <0> ! Il en fallait plus."
+#00816,Mes amis n’ont pas vraiment aimé...
+#00817,"|J’avais vraiment hâte de jouer au nouveau jeu <0>, mais il n’était pas très amusant... "
+#00818,"|Ce jeu n’était peut-être pas très amusant, mais je n’ai aucun doute que si vous utilisez une autre combinaison, le prochain sera mieux."
+#00819,"|J’ai bien aimé le jeu, mais je pense qu’il aurait pu être encore mieux avec une combinaison différente."
+#00820,"|Aucun de mes amis n’a vraiment accroché au jeu, alors j’espère que vous choisirez une meilleure combinaison la prochaine fois. Je suis avec vous !"
+#00821,"|Pour moi, c’était une déception, parce que j’ai beaucoup aimé vos autres jeux. Je me demande si je suis encore fan de votre studio... Au revoir."
+#00822,"|J’imagine que la combinaison entre <0> et <0> pour un jeu ne plaît pas à la plupart des gens, mais certains aiment beaucoup ça. J’espère que vos prochains jeux seront pour moi une agréable surprise !"
+#00823,|Je pense qu’un jeu qui se base sur la combinaison entre <0> et <0> ne marche pas très bien...
+#00824,Sélectionnez un employé 
+#00825,Licencier un employé 
+#00826,Embaucher de nouveaux employés 
+#00827,Qui allez-vous utiliser ? 
+#00828,Projet de jeu 
+#00829,Graphismes 
+#00830,Musique 
+#00831,Infos employé 
+#00832,Heures de travail restantes
+#00833,=#00313
+#00834, Nouveau jeu
+#00835,Annuler
+#00836,Publier
+#00837,Message
+#00838,Fenêtre de dialogue
+#00839,=#00611
+#00840,"/Les valeurs de ce jeu en <0> sont bonnes, mais tout le reste est faible..."
+#00841,/Ce jeu propose de bonnes valeurs en <0>. Excellent.
+#00842,/Un jeu avec de si bonnes caractéristiques en <0> devrait être prometteur.
+#00843,/Un jeu avec de tels attributs en <0> pourrait être admis au Panthéon !
+#00844,/Et une bonne combinaison comme celle-ci devrait augmenter les ventes !
+#00845,/Mais cette combinaison est si mauvaise qu’elle pourrait affecter les ventes...
+#00846,/Je ne sais pas si le public acceptera une combinaison si étrange...
+#00847,L’année fiscale se termine.|<0> ont été prélevés|sur vos fonds pour payer les salaires du personnel.
+#00848,Développement matériel
+#00849,"Il semble que <0> ait commencé le développement de sa propre console.|Le studio a récemment embauché un ingénieur en informatique, et manifestement, les rumeurs qui allaient bon train au sein de l’industrie étaient bien fondées.|Évidemment, une fois le développement de la console achevé, ce sera le nombre de fans du studio ainsi que le talent de ses employés qui détermineront ses ventes.|Nous attendrons de voir si l’entreprise est capable de reproduire son succès passé avec ce nouveau projet."
+#00850,Anonyme
+#00851,"J’étais vraiment fan de <0> par le passé. Mais ça a récemment changé...|Je vivais dans une tente en attendant la sortie de votre prochain jeu !|Et voilà que vous l’annulez au dernier moment !|Plus besoin de me compter parmi vos fans ! Moi, je vous dis adieu."
+#00852,=#00349
+#00853,Oui
+#00854,Non
+#00855,Infos console 
+#00856,Console développée 
+#00857,Recherches 
+#00858,Popularité
+#00859,Jeux
+#00860,Panthéon
+#00861,Fans
+#00862,Genre
+#00863,=#00759
+#00864,Meilleures ventes
+#00865,Bénéfices actuels
+#00866,Meilleurs scores 
+#00867, Tentative de Boost
+#00868,Contrat : détails 
+#00869,Liste d’objets 
+#00870,Merci ! Je ferai de mon mieux !
+#00871,"Je rêve depuis toujours de travailler pour <0> ! Vous ne le regretterez pas, promis !"
+#00872,"Oui ! Je manque peut-être d’expérience, mais je ferai de mon mieux."
+#00873,Merci. Vous pouvez compter sur moi.
+#00874,C’est pour moi un plaisir de faire partie de <0>.
+#00875,"Bien compris.|Une fois que je serai bien dans le rythme, je sais que je pourrai créer un jeu de <0> génial."
+#00876,Un jeu de <0> ? Je ferai de mon mieux pour créer quelque chose d’original !
+#00877,Bien reçu.|Les jeux de <0> sont ma spécialité. Je m’en occupe.
+#00878,"Je vois.|Un jeu de <0> ?|Ça marche, je plancherai sur une idée intéressante !"
+#00879,C’est ma chance de me distinguer ! Je vais vous préparer de super graphismes de <1> ! Ce jeu sera un grand succès pour <0> !
+#00880,Un jeu de <0> ? Ça me semble intéressant !/Je ferai de mon mieux pour créer des graphismes époustouflants.
+#00881,"C’est donc un jeu de <0>, hein ? J’ignore si ça se vendra bien, mais quand faut y aller, faut y aller."
+#00882,C’est un honneur de travailler pour vous. J'ai la certitude de pouvoir concevoir exactement ce qu’il faut pour un jeu de <0>.
+#00883,C’est enfin à moi de briller !|Je vais vous composer une bande-son idéale pour un jeu de <0>.
+#00884,Je comprends. J’essaierai de composer une bande-son qui se marie bien avec un jeu de <0>.
+#00885,"Vous n’avez aucun poste à pourvoir.|Si vous souhaitez embaucher <0>, vous devrez licencier quelqu’un.../Qui voulez-vous licencier ?"
+#00886,Choisissez sur qui appliquer le Boost.
+#00887,Choisissez qui changera de métier.
+#00888,Niveau max. déjà atteint.
+#00889,Utilisez <0> Données de recherche pour passer au niv. sup.
+#00890,Appuyez sur OK pour choisir quelqu’un.
+#00891,Les contrats ne peuvent pas être annulés.
+#00892,Jeu achevé
+#00893,Suite de <0> achevée
+#00894,Je vois... C’est dommage. Je devrai donc chercher un autre travail dès demain./Au revoir.
+#00895,"Mais j’ai travaillé d’arrache-pied pour vous... !/Je créerai un super jeu au prochain studio, vous verrez !"
+#00896,"J’envisageais déjà de démissionner, de toute façon. À plus."
+#00897,Merci pour tout. J’ai beaucoup aimé travailler ici. Dites au revoir à tout le monde de ma part.
+#00898,Je vous remercie de m’avoir donné cette chance.../Je suis triste de savoir que vous n’avez plus besoin de moi./Mais je resterai fan de vos jeux.
+#00899,"Il est temps pour vous de développer votre propre console !/Ce processus se divise en deux phases, la première étant le pré-développement.|Le chemin qui nous attend est long et ardu !"
+#00900,Contrats
+#00901,Infos jeu actuel
+#00902,Affecte la renommée et les fans du studio.
+#00903,Vos <0> derniers jeux seront enregistrés.
+#00904,aller à Description de l’application
+#00905,=#00677
+#00906,Fermer l’appli et se rendre
+#00907,sur le site Web de Kairosoft.
+#00908,Cesser l’embauche.
+#00909,Voulez-vous vraiment cesser
+#00910,le développement de ce jeu ?
+#00911,Ce jeu a encore des bugs.
+#00912,Voulez-vous le publier ?
+#00913,Voulez-vous lancer le développement
+#00914,d’une nouvelle console ?
+#00915,Lancement des négociations de licence.
+#00916,À propos de ce jeu
+#00917,Game Dev Story
+#00918,"© Kairosoft Co., Ltd."
+#00919,Afficher le personnel actuellement employé par votre studio.
+#00920,Fin
+#00921,Croissance depuis l’an dernier.
+#00922,Vos fans prennent de l’âge.
+#00923,Afflux de fans de <0>
+#00924,Vieillissement des fans
+#00925,Données de recherche augmentées de <0>.
+#00926,Points de direction restants
+#00927,Vous n’avez gagné aucun prix.
+#00928,Cérémonie mondiale des JV
+#00929,Trophées gagnés 
+#00930,Aucun changement n’a
+#00931,été effectué.
+#00932,Changements des fans du studio
+#00933,Vieillissement des fans
+#00934,Les paramètres ont augmenté !
+#00935,Les paramètres ont considérablement augmenté !
+#00936,Aucun changement n’a été effectué.
+#00937,Super-bonus de paramètres !
+#00938,Choisissez un type de formation.
+#00939,L’Énergie est presque épuisée.
+#00940,Projet de suite
+#00941,Nbr record de visiteurs
+#00942,Type de stand
+#00943,Gamedex
+#00944,Lancer le défi
+#00945,Données de rech. utilisées
+#00946,Composition du projet de jeu...
+#00947,Conception des graphismes...
+#00948,Composition de la bande-son...
+#00949,Quelle direction allez-vous utiliser ?
+#00950,S’utilise une fois.
+#00951,Lettre de fan 
+#00952,Magazine Game Guy 
+#00953,Consoles actuelles  Parts de marché
+#00954,Nbr total des fans de <0> : <1>
+#00955,Choisissez une suite
+#00956,Total        Points
+#00957,Évaluations des magazines
+#00958,Négociation de licence
+#00959,Revenus et dépenses 
+#00960,Top 10 de <0>
+#00961,Vous pouvez utiliser un objet pour changer de métier.
+#00962,Informations à propos de votre personnel.
+#00963,Choisissez qui former.
+#00964,Licencier cet employé ?
+#00965,Pfiou... J’ai hâte de voir le produit fini.
+#00966,Je crois que c’est tout ce que je peux faire...
+#00967,"Pas mal du tout, si je puis me le permettre."
+#00968,Que dites-vous de ça ?
+#00969,Pfiou. J’ai tout donné sur ce projet.
+#00970,On va dire que c’est bien comme ça.
+#00971,"Ah, je sais ! Je vais essayer ça !"
+#00972,"Ah, dans ce cas, il faudrait..."
+#00973,Je viens d’avoir une bonne idée pour ce projet...
+#00974,"J’ai juste à faire ça, et puis... !"
+#00975,"Ensuite, j’ajouterai ça."
+#00976,Encore un tout petit peu !
+#00977,Oui ! Je viens d’avoir une super idée !
+#00978,"Avec ça, le jeu sera vraiment top !"
+#00979,Plus rien ne peut m’arrêter !
+#00980,"Oh, non !|Un jeu très similaire|au nôtre est sorti !/Il va sûrement affecter nos ventes..."
+#00981,"Oh, non !|Nous avons eu une panne de matériel.../Tout fonctionne à nouveau,|mais notre jeu en développement a perdu des points..."
+#00982,"Un jeu de <0>, hein... ?"
+#00983,"Alors comme ça, c’est un jeu de <0>..."
+#00984,Un jeu de <0> ?!
+#00985,Vous dites donc que c’est un jeu de <0> ?
+#00986,Le fabricant de consoles|va promouvoir notre jeu en|l’incluant dans ses meilleurs titres !/Voilà qui devrait augmenter les ventes|à sa sortie.
+#00987,Un magazine a publié un|article majeur sur notre jeu !/Voilà qui devrait augmenter les ventes|à sa sortie.
+#00988,Un vent porteur de nombreuses idées pour|notre jeu actuel souffle au sein de notre personnel !/Les points du jeu|ont considérablement augmenté !
+#00989,Notre jeu|a un grand nombre de points en <0> !/Je pense que nous devrions en obtenir encore plus |en <0>.
+#00990,Notre jeu est enfin en vente !/Notre nombre de fans commence lentement à augmenter dans tout le pays./Nous devrions essayer la publicité pour nous faire connaître.
+#00991,Je viens d'apprendre que la production de|<0> va être arrêtée dans 3 mois.
+#00992,"Selon notre cabinet d'études, on commence à perdre nos fans parce que nous n'avons pas sorti de jeu depuis longtemps..."
+#00993,"Comme la direction du jeu et le type correspondent,|<0> a atteint le|Niv <1> !"
+#00994,"/Nous avons également découvert de nouvelles astuces, ce qui nous donne 2 points supplémentaires à allouer à la direction du jeu !"
+#00995,"Comme la direction du jeu et le genre correspondent,|<0> a atteint le|Niv <1> !"
+#00996,Un magazine mineur|a écrit un papier sur <0> ! Ça devrait un peu augmenter nos ventes.
+#00997,Un magazine|a écrit un papier sur <0> ! Ça devrait augmenter nos ventes.
+#00998,"En ligne, tout le monde|parle de <0> ! Ça devrait booster nos ventes !"
+#00999,Un magazine respecté|a écrit un papier sur <0> ! Ça devrait booster nos ventes.
+#01000,Une émission TV|a parlé de <0> ! Ça devrait booster nos ventes.
+#01001,"Oh non !|On a trouvé un bug dans <0> !/Heureusement, ce n'est pas grave,|mais notre popularité en a pris un coup..."
+#01002,"Oh non !|On a trouvé un bug dans <0> !/C'est un bug sérieux, donc nous devons arrêter la vente du jeu|et payer 12 G par exemplaire pour rappeler tous ceux vendus..."
+#01003,<0> s'est vendu à plus de|<1>0k unités !|Félicitations !
+#01004,"Nous avons lancé le développement de notre nouveau jeu !/Les icônes flottant sur l'ordinateur de chaque membre du staff représentent des points de jeu, qui s'ajoutent à Fun, Créativité, Bugs, etc./Appuyez sur haut ou bas de l'interface pour faire défiler la barre d'information, et appuyez sur OK pour afficher des informations détaillées."
+#01005,"Votre entreprise se développe à un bon rythme./Bientôt, vous voudrez peut-être obtenir une licence de développement pour l'une des consoles de jeu./Ce n'est pas donné, mais vous pourrez vendre beaucoup plus de jeux que sur PC."
+#01006,a désormais des chiffres de vente connus pour sa première semaine. Le jeu s'est vendu à|
+#01007, exemplaires.|Son classement aux ventes était.../
+#01008,Pardon.../J'aimerais augmenter le <1> pour notre job de <0>. M'autorisez-vous à essayer ?
+#01009,Pardon.../J'aimerais augmenter le|<0> de notre console en développement. M'autorisez-vous à essayer ?
+#01010,Pardon.../J'aimerais augmenter le|<0> de notre jeu en développement. M'autorisez-vous à essayer ?
+#01011,La date butoir pour le travail <0> est arrivée.
+#01012,Ouah !|Je viens d'apprendre que <0> va annoncer une nouvelle console !/Rendons-nous à la conférence de presse sur- le-champ !
+#01013,La suite de|« <0> »|est désormais terminée !
+#01014,Notre jeu n°<0> est désormais terminé !
+#01015,Notre premier jeu est désormais terminé !
+#01016,"/Nous allons lancer le processus de débogage, il est toutefois possible de sortir le jeu avant de résoudre tous les bugs."
+#01017,La suite de|« <0> »|est enfin terminée !
+#01018,Le jeu en cours de développement est désormais fini.
+#01019,Le travail pour <0> est désormais terminé. Nous devrions l'envoyer au client.
+#01020,Record de ventes du studio
+#01021,"Vous ne pouvez sortir qu'une console à la fois./Si vous développez une nouvelle console, la production de <0> cessera automatiquement."
+#01022,Bon. Le jeu n°<0> sera un jeu <1> et <2>. Qui devrait rédiger le projet de jeu ?
+#01023,"Vous allez donc produire un jeu de <1> <2> comme suite de <0> !/Si la suite ne rentre pas au Panthéon, vous ne pourrez plus faire de suite à la série./Ne vous trompez pas et assurez avec ce projet."
+#01024,Je ne suis pas une mauvaise personne.|Je n'ai juste pas assez de formation... Pardon...
+#01025,J'y étais presque...|Il doit me manquer quelque chose. Pardon pour les problèmes occasionnés...
+#01026,Pardon !|Je ferai tout pour me rattraper !
+#01027,Merci !|J'apprécie que vous me laissiez une chance.
+#01028,|On dirait que ce travail va se terminer rapidement !
+#01029,|J'ai hâte que ce jeu soit terminé !
+#01030,"Malheureusement, cela n'a pas eu d'effet..."
+#01031,"La prochaine fois que des points de développement seront produits,|<0> gagnera en motivation !"
+#01032,Les bugs de votre jeu actuel ont diminué de|<0> !
+#01033,Le nombre de bugs|dans votre jeu actuel n'a pas changé...
+#01034,<0> n'a pas changé...
+#01035,La tentative de booster|<0> a échoué.|
+#01036,Vous n'avez aucune Données de recherche.
+#01037,=#00735
+#01038,Vous avez accepté le travail : <0>. La date butoir est dans <1> semaines.
+#01039,Ah oui.|Le <0>.|Merci.
+#01040,Oups.|Vous ne pouvez pas en avoir d'autres.|Pardon.
+#01041,Vous n'avez pas assez de Données de recherche.
+#01042,Utiliser cela maintenant n'aurait pas d'effet.
+#01043,Vous ne développez pas de jeu actuellement.
+#01044,Voulez-vous recruter une autre personne ?
+#01045,Elle a atteint le niveau maximum pour <0>.
+#01046,=#01041
+#01047,La notoriété a augmenté pour <0> et le jeu en développement.
+#01048, La notoriété de <0> a augmenté.
+#01049,Il ne sert à rien de faire de la publicité avant d'avoir sorti un jeu. Concentrons-nous sur le développement du jeu pour l'instant !
+#01050,/Une prochaine fois peut-être./Au revoir.
+#01051,Bonjour.|Merci d'avoir postulé pour développer notre <0>.
+#01052,Souhaitez-vous acheter autre chose ?
+#01053,Bravo.|J'espère travailler de nouveau avec vous.
+#01054,"Merci !|Nous retravaillerons ensemble, c'est sûr !"
+#01055,C'est du beau travail. Je n'en attendais pas moins de <0>. À bientôt.
+#01056,"Pour développer votre propre console,|vous aurez besoin d'au moins un Ingénieur matériel."
+#01057,Nous allons maintenant faire une proposition pour le nouveau jeu. Vous pouvez changer le genre et le type en appuyant sur la touche OK.
+#01058,Félicitations ! Vous avez gagné le Grand Prix !/Retournons au bureau pour annoncer la nouvelle !
+#01059,Oh non ! Vous avez reçu le prix du Pire jeu !/Nous devrons travailler dur pour que cela ne se reproduise plus...
+#01060,Vous avez gagné <0> trophées. Cela devrait vraiment booster notre notoriété.
+#01061,Dommage. Vous n'avez pas gagné de prix. L'année prochaine peut-être ! Visez le Grand Prix !
+#01062,"De temps en temps, vous tombez sur des gens avec des aptitudes extraordinaires ; des aptitudes qui dépassent de loin celles de la personne lambda.|<1> qui travaille chez <0> en fait partie.|Chacune de ses créations a été un succès.|La personnalité d'un créateur de jeux transparaît souvent dans les jeux qu'il crée, et nous sommes impatients de voir ses futures créations."
+#01063,Le marché du jeu s'enflamme
+#01064,Personnel charismatique
+#01065,1 million d'unités vendues
+#01066,"La nouvelle <0> s'avère très populaire, atteignant 1 million d'unités vendues en très peu de temps.|Mais les consoles doivent continuer à se vendre pour être considérées comme un succès.|En principe, un jeu à succès incite les gens à acheter un système de jeu.|En effet, un seul jeu à succès peut grandement changer le destin d'une console."
+#01067,Barre du million
+#01068,"Le jeu populaire <0> s'est maintenant vendu à plus d'un million d'unités.|C'est le premier jeu de <1> à atteindre ce chiffre depuis longtemps, et il s'est avéré assez populaire même auprès des personnes de l'industrie du jeu. Comme a déclaré le propriétaire d'un magasin : « Il est en rupture dès qu'on le met en rayon. J'y ai joué pour essayer de découvrir pourquoi il est si populaire, et maintenant je suis accro. Maintenant, mes ventes en pâtissent... » On se demande bien combien d'unités vont être vendues."
+#01069,Énormes ventes de 2 millions
+#01070,"La popularité de <0> ne cesse de croître. En effet, il vient d'atteindre les 2 millions de ventes !|<1> a certainement mis tout son cœur dans ce jeu de <2>.|Le jeu est toujours en rupture de stock, et certains gérants indiquent que les parents se retournent vers d'autres jeux similaires car l'original est introuvable."
+#01071,Tendances du secteur
+#01072,"La concurrence dans l'industrie du jeu continue de s'intensifier avec l'arrivée d'un nouveau venu sur le marché, <0>.|Nous avons hâte de voir ce qu'ils nous proposent. Ils devront être très forts pour s'imposer sur ce marché saturé."
+#01073,Déménager dans des locaux plus grands
+#01074,"<0> surfe sur la vague de son récent succès en déménageant dans des bureaux plus grands.|On dit que leur nouveau siège est deux fois plus grand que l'ancien, et leurs bureaux, chaises et autres meubles sont tous neufs.|<1>, un des employés, a déclaré ceci à propos de leurs nouveaux locaux : « C'est un bureau merveilleux. J'ai hâte de venir ici tous les jours et de me mettre au travail pour créer de superbes jeux ! »."
+#01075,"Grosses ventes, vastes bureaux"
+#01076,"Selon certaines sources, <0> un nom bien connu de tout fan de jeux, a récemment déménagé dans de nouveaux bureaux.|Les nouveaux bureaux sont situés dans un endroit stratégique près d'une gare et sont recouverts des plus beaux tapis persans.|Le président a déclaré : « C'est mon travail de fournir un lieu de travail qui stimule nos employés. » Et en effet, cela semble fonctionner : le studio déborde de demandes d'emploi."
+#01077,Nouveaux types de jeux
+#01078,"Le magazine Game Guy a récemment réussi à interviewer un célèbre développeur de jeux.|Selon lui, la meilleure façon d'augmenter le nombre de types de jeux disponibles est de former vos employés.|Le type et le niveau des jobs de vos employés ont également une incidence sur les types de jeux qu'ils sont en mesure de découvrir.|Il semblerait que les Scénaristes sont plutôt utiles pour découvrir de nouveaux types de jeux. Pourquoi ne pas former les vôtres ?"
+#01079,=#00928
+#01080,"<0>, que nous avons suivi plusieurs fois dans le passé, vient de gagner la récompense <1> à la Cérémonie mondiale des JV !|Le jury était unanime sur son choix et a parlé longuement de la qualité du jeu.|Cela va certainement augmenter les ventes et les fans du studio prochainement."
+#01081,Grand Prix de la CMJV
+#01082,"La Cérémonie mondiale des JV, qui récompense les meilleurs jeux vidéo dans le monde, a attribué à <0> le Grand Prix.|De nombreux fans de <0> étaient présents à la cérémonie et ont exulté à l'annonce des résultats.|Toute l'industrie attend de voir ce que <0> nous réserve."
+#01083,Homme masqué ?
+#01084,"Selon les informations obtenues par notre magazine, un mystérieux homme masqué a récemment été vu en train d'essayer de postuler dans diverses entreprises de jeux vidéo. Nos sources indiquent qu'il s'agit simplement d'un travailleur acharné portant un masque, et que les entreprises ne devraient pas hésiter à le regarder de plus près."
+#01085,Disparition du roi
+#01086,"Un magnat du pétrole du Moyen-Orient a disparu lors d'un récent voyage dans le quartier vendant des produits électroniques grand public, et n'a pas été revu depuis.|Un de ses serviteurs a décollé les yeux de son jeu pour nous parler. « Nous savions que le roi était obsédé par les jeux vidéo. Il n'arrêtait pas de dire qu'il voulait travailler dans une entreprise de jeux, mais nous ne pensions pas qu'il essaierait vraiment de le faire ! »"
+#01087,Bête en liberté
+#01088,"Selon un de nos reporters, un dangereux animal sauvage s'est récemment échappé d'une zone boisée du parc Kairo.|Bien que l'animal en question n'ait été aperçu que de loin, il aurait de longues griffes acérées et un tempérament vicieux. Faites attention si vous le voyez.|L'animal a apparemment un penchant pour les jeux vidéo, et pourrait donc être retrouvé si une entreprise ouvrait son recrutement."
+#01089,Un job pour Chimpan Z
+#01090,"Nous venons d'apprendre que M. Chimpan Z, habitant d'une île du parc Kairo, est à la recherche d'un emploi.|La récente vague de chaleur a apparemment décimé la récolte de bananes qu'il cultivait sur l'île, ce qui l'a poussé à chercher un emploi dans le développement de jeux vidéo.|Les entreprises qui recrutent pourraient tomber sur lui."
+#01091,Kairobot
+#01092,"Selon l'une de nos sources, Kairobot, un robot du parc Kairo, essaie de rejoindre une entreprise de jeux.|Il nous a dit qu'il avait acquis une grande expérience et qu'il sentait qu'il était temps pour lui de franchir le pas. Il a dit qu'il voulait utiliser sa technologie avancée en IA pour créer un jeu de simulation étonnant. "
+#01093,Bobby Anderson (15)
+#01094,"Bonjour. Je suis un lycéen et j'adore les jeux de <0>. En fait, je joue tellement que j'ai loupé mon dernier contrôle de maths !|J'ai hâte de voir vos prochaines sorties, alors bossez dur !|J'oubliais, mon jeu préféré est, heu... <1>."
+#01095,Amy Jackson (21)
+#01096,"Salut ! Je ne joue pas beaucoup aux jeux, mais tout le monde à la télé parlait tellement de vos jeux d'entraînement cérébral que j'ai fini par craquer et en acheter un.|Je l'ai fait essayer à ma grand-mère et son âge cérébral est passé de 80 à 5 ans !|Je l'ai essayé moi-même, et maintenant je suis assez intelligente pour entrer dans une université de l'Ivy League !|Vous avez gagné une fan à vie !"
+#01097,Hank Wright (28)
+#01098,"Je suis un pilote de course professionnel. C'est ma première lettre de fan, alors pardonnez-moi si elle est difficile à lire...|J'utilise toujours votre jeu de course pour m'entraîner sur un nouveau circuit avant de monter dans ma voiture...|Grâce à vous, j'ai pu me classer 16e à la récente course de l'île de Chimpan. Je recommande votre jeu à tous mes amis."
+#01099,Jim Hollingsworth (56)
+#01100,"J'étais moi-même un développeur de jeux dans ma jeunesse. Aujourd'hui, je me contente d'y jouer, mais il fallait que je vous écrive pour vous dire à quel point j'ai apprécié votre dernier shooter.|Une entreprise moyenne ne pourrait pas reproduire ce genre de perfection.|Si je n'étais pas à la retraite, j'aimerais bien postuler pour un job dans votre entreprise, mais je suppose que je vais devoir me contenter de jouer à vos jeux."
+#01101,Beverly Kane (25)
+#01102,"Je joue toujours à vos jeux. J'ai particulièrement apprécié le jeu de questions-réponses que vous avez sorti récemment. Je n'aurais jamais pensé que le combiner avec un <0> fonctionnerait, mais c'était parfait ! J'ai hâte de voir ce que vous allez inventer la prochaine fois."
+#01103,James Bonehill (15)
+#01104,"Bonjour. J'ai entendu parler de <0> la première fois au dernier salon Gamedex.|J'ai été très impressionné par le fait que quelqu'un fasse des jeux comme les vôtres, alors je suis allé dans mon magasin local et j'ai acheté plusieurs de vos jeux.|Je dois être le plus grand des fans de <0> dans ma ville. J'espère que vous continuerez à me surprendre avec vos jeux à l'avenir."
+#01105,Julie Jameson (29)
+#01106,"Gamedex était incroyable ! Ils en ont beaucoup parlé à la télé, donc je pense que la plupart de mes amis sont fans de vous maintenant.|Je joue à des jeux de <0> depuis longtemps, et j'ai été très impressionné de voir le chemin parcouru.|J'espère que vous ne laisserez pas le succès vous monter à la tête. Continuez à produire les jeux que nous aimons tous ! Merci."
+#01107,"Tout d'abord, la meilleure conception graphique."
+#01108,"Le prix pour la Meilleure conception,<br>avec une récompense de 1000 G !"
+#01109,"Pour la Meilleure musique, une récompense de 1000 G !"
+#01110,"Ensuite, pour le 2e Meilleur jeu, une récompense de 5000 G !"
+#01111,Mais d'abord nous attribuons le Grand Prix...
+#01112,"Nous devons annoncer le Pire jeu,<br>avec une pénalité de 3000 G !"
+#01113,Essayez de ne pas le recevoir encore une fois.
+#01114,"À présent, il est temps<br>d'annoncer le Grand Prix !"
+#01115,Le Grand Prix de la Cérémonie<br>mondiale des JV revient à...
+#01116,Ils recevront également<br>un prix de 10000 G !
+#01117,Que vous receviez un prix ou non...
+#01118,Nous espérons que vous garderez votre authenticité !
+#01119,"D'ici là, bonne chance et bon jeu !"
+#01120,Vous avez dépassé la date butoir !/Je ne contacterai plus jamais votre studio !
+#01121,Vous n'avez pas réussi à respecter votre contrat.../La réputation de votre entreprise s'est dégradée...
+#01122,L'Énergie de tous vos employés a été restaurée./Vous recevrez aussi plus de Données de recherche !
+#01123,"/Pardon de vous avoir fait venir jusqu'ici, mais je crains que nous ne puissions pas accorder de licence à une entreprise disposant de si peu de capitaux. Pourquoi ne reviendriez-vous pas quand vous aurez grandi un peu plus ?"
+#01124,/Hmm... Il semble que vous ayez assez de capital.
+#01125,/D'accord. Je vous donne une licence et un kit de développement./J'espère que vous développerez des jeux qui contribueront à promouvoir notre console./Bonne chance !
+#01126,Merci ! Je vais faire de mon mieux à partir de maintenant en tant que <0> !
+#01127,La fan base de <0> diminue dans le pays...
+#01128,La fan base de <0> grandit dans le pays...
+#01129,Gamedex s'est terminé. 
+#01130,Nous avons eu un nombre record de visiteurs au stand de <0> : <1> !
+#01131,Le nombre de visiteurs au stand de <0> était de <1> !
+#01132,"/Je suis sûr que la plupart de ces visiteurs finiront par acheter notre jeu !/Nous devrions vraiment aller au salon l'année prochaine, aussi !"
+#01133,La première moitié du développement de notre console est terminée !/Nous allons maintenant commencer la seconde moitié.
+#01134,"Notre console est enfin terminée ! Il ne nous reste plus qu'à lui donner un nom et nous pourrons la sortir./Une console fabriquée par notre entreprise se vendra toujours. De plus, vous pouvez augmenter les ventes de la console en sortant des jeux pour elle."
+#01135,"<0> années ont désormais passé. Cela achève la partie principale du jeu./<1> a sorti <2> jeux et vendu un total de <3> unités./Le jeu le plus vendu a été|<4>| avec un total de <5> ventes./Vous pouvez continuer à jouer au jeu. Cependant, votre meilleur score (capital total) ne sera désormais plus mis à jour./Si vous commencez une nouvelle partie, vous pourrez démarrer avec les niveaux actuels pour le genre et type de jeu, ce qui devrait rendre les choses plus simples pour battre votre meilleur score la prochaine fois."
+#01136,Mais n'hésitez pas à continuer à jouer à votre partie actuelle pour essayer de battre votre record de ventes !
+#01137,"Je vois qu'ils viennent de sortir une nouvelle console. Une fois que nous aurons plus de capital, nous devrions demander une licence !"
+#01138,Ils vont en sortir beaucoup. On dirait qu'ils essaient vraiment de dominer le marché. Tâchons de ne pas être en reste !
+#01139,Il semble que ce soit le successeur de la populaire console IES./Nous devrions vraiment essayer d'obtenir une licence !
+#01140,Cette console semble se concentrer sur les graphismes 3D.|Ils semblent tout faire pour la promouvoir. Nous devons absolument garder un œil sur cette console à l'avenir.
+#01141,Cette console est commercialisée par une entreprise connue pour ses jeux d'arcade. Je me demande si elle se vendra bien.
+#01142,"Il semblerait que celle-ci ne se vendra pas très bien, et les frais de licence sont également très élevés.../Mais comme il y a relativement peu d'entreprises qui développent pour elle, il pourrait être plus facile de créer un jeu populaire."
+#01143,C'est l'héritière de la très populaire console PlayStatus. Des reportages télévisés indiquent que les gens font la queue depuis des jours pour l'acheter.
+#01144,"C'est une console remarquable ! Les frais de licence sont élevés, mais il faut penser à développer pour elle !"
+#01145,"Cette console est dotée d'une technologie très avancée. Elle sera mise en vente au même moment dans le monde entier, cela pourrait stimuler nos ventes !"
+#01146,"Apparemment, vous pouvez contrôler cette console à l'aide d'une télécommande, et même l'utiliser pour accéder à Internet.../C'est inhabituel, mais cela pourrait élargir le marché des jeux à des personnes qui n'y jouent pas normalement !"
+#01147,"Elle est assez similaire à d'autres systèmes de jeu populaires, mais il y a quelque chose d'un peu étrange à propos de celle-ci.../Pour autant, les coûts de licence et de développement sont relativement faibles."
+#01148,"Hmm... Elle n'a pas l'air mal, mais je ne suis pas sûr que ça se vende bien.../Selon la réaction du marché, ça pourrait valoir la peine de développer pour cette console."
+#01149,"C'est une console assez atypique... Mais ils vont en produire beaucoup, donc ça peut valoir le coup de développer pour elle."
+#01150,Cette console unique comporte de nombreuses adaptations de jeux d'arcade.
+#01151,"Apparemment, vous regardez à travers ces lunettes pour voir une image en trois dimensions.../Je ne crois pas que celle-ci se vendra très bien..."
+#01152,C'est la première console de jeu portable ! Je parie qu'elle sera particulièrement populaire auprès des jeunes joueurs !
+#01153,Il s'agit d'une console portable avec un écran LCD couleur./Le marché des jeux portables va bientôt se développer !
+#01154,Cette console portable avant-gardiste compte un nombre impressionnant de développeurs !/Nous devrions vraiment penser à développer pour elle !
+#01155,"Cette console est dotée d'un superbe écran LCD et de disques de jeu de grande capacité./Ils en sortent beaucoup, je vous suggère donc d'essayer d'obtenir une licence."
+#01156,Cette console portable atypique est dotée d'un écran tactile et d'un stylet./Ils doivent cibler les enfants et les familles s'ils prévoient d'en sortir autant.
+#01157,Celle-ci ne ressemble en rien à une console de jeu !/La « Manette TP » en option semble assez populaire.
+#01158,Cette console peut même explorer les confins de l'espace !/Je ne sais pas ce qu'elle vaut en tant que console de jeu par contre...
+#01159, unités
+#01160,Programmeur
+#01161,Scénariste
+#01162,Designer
+#01163,Ingé son
+#01164,Directeur
+#01165,Producteur
+#01166,Ingé mat.
+#01167,Hacker
+#01168,John Gameson
+#01169,Newb Ownerton
+#01170,S. Presso
+#01171,Dee Coder
+#01172,Sam Ulation
+#01173,Biggs Porkins
+#01174,Ann Deroid
+#01175,Gilly Bates
+#01176,Amy Less
+#01177,Callie Fornia
+#01178,Holly Cow
+#01179,Lady Googoo
+#01180,Chuck Shultz
+#01181,Vincent Vangoo
+#01182,Abraham Malcolm
+#01183,Clementine Jones
+#01184,Marla Sharpovich
+#01185,Shigeto Minamoto
+#01186,Shirley Ugest
+#01187,Dave Lightman
+#01188,Bob Clockwatcher
+#01189,Kitty Pawson
+#01190,Frank Biller
+#01191,Max Torque
+#01192,George Marlin
+#01193,Honey Sweety
+#01194,Jane Dough
+#01195,John Dough
+#01196,Charlize Theory
+#01197,Charles Royal
+#01198,Bubbles Morgan
+#01199,Donny Jepp
+#01200,Sandy Claus
+#01201,Mindy Crawford
+#01202,Stephen Jobson
+#01203,Walt Sidney
+#01204,Sophie Kairo
+#01205,Dexter McPhee
+#01206,Cokie Bottleson
+#01207,Francoise Bloom
+#01208,Josh Slackerville
+#01209,Mark Jersey
+#01210,Sid Hightower
+#01211,Hugh Jative
+#01212,Ima Gamer
+#01213,William Tomato
+#01214,Steve Kingly
+#01215,Jake Kirby
+#01216,Quinn Harley
+#01217,Pablo Piccolo
+#01218,Art Major
+#01219,Kim Poster
+#01220,B. Toven
+#01221,Moe Zart
+#01222,Wolfgang Smith
+#01223,Amadeus Rhodes
+#01224,Muse Icalgenious
+#01225,Milk Puddingsky
+#01226,Mister X
+#01227,King Ackbar
+#01228,Grizzly Bearington
+#01229,Chimpan Z-Force
+#01230,=#01091
+#01231,John
+#01232,Noob
+#01233,S
+#01234,Dee
+#01235,Sam
+#01236,Biggs
+#01237,Ann
+#01238,Gilly
+#01239,Amy
+#01240,Callie
+#01241,Holly
+#01242,Lady
+#01243,Chck
+#01244,Vince
+#01245,Abe
+#01246,Clem
+#01247,Marla
+#01248,Shige
+#01249,Shirl
+#01250,Dave
+#01251,Bob
+#01252,Kitty
+#01253,Frank
+#01254,Max
+#01255,Grge
+#01256,Hny
+#01257,Jane
+#01258,=#01231
+#01259,Chlz
+#01260,Chlrs
+#01261,Bubb
+#01262,Donn
+#01263,Sand
+#01264,Mind
+#01265,Steph
+#01266,Walt
+#01267,Soph
+#01268,Dex
+#01269,Cokie
+#01270,Fran
+#01271,M. X
+#01272,King
+#01273,Grizz
+#01274,Chim
+#01275,Kairo
+#01276,Passe trop de temps au travail.
+#01277,A déjà conçu des mini-jeux.
+#01278,Peut dessiner des deux mains.
+#01279,Diplômé(e) d'école de conception de jeux.
+#01280,Habitué de la conception de systèmes.
+#01281,Adore les donuts au dessert.
+#01282,A l'oreille absolue.
+#01283,Était major de sa promotion à Harvard.
+#01284,Était deuxième de promotion au MIT.
+#01285,Dans un groupe depuis le lycée.
+#01286,Lit souvent de la litterature intello.
+#01287,Joue du piano depuis son enfance.
+#01288,Était dessinateur de BD.
+#01289,Programme à l'allemande.
+#01290,Se perd souvent dans ses livres.
+#01291,Adore la musique. Était chanteur.
+#01292,Adore les jeux de tennis.
+#01293,Néophyte dans le jeu vidéo.
+#01294,Travaillait aux douanes.
+#01295,Était chef.
+#01296,A quitté un IUT pour faire des jeux.
+#01297,Travaille aussi dans la danse.
+#01298,Dessine 600 pages de BD par mois.
+#01299,Une secrétaire très qualifiée.
+#01300,Adore les livres de programmation.
+#01301,A travaillé longtemps dans les jeux.
+#01302,Acteur en herbe mais adore les jeux.
+#01303,Travaille comme concepteur 3D.
+#01304,Pas très fan de jeux.
+#01305,A de l'intuition et de l'expérience.
+#01306,A travaillé toute sa vie dans les jeux.
+#01307,Fait des compétitions de triathlon.
+#01308,Adore faire des cadeaux aux enfants.
+#01309,A travaillé comme designer de mode.
+#01310,A travaillé dans l'informatique.
+#01311,A fait des compétions de triathlon.
+#01312,A travaillé dans un studio célèbre.
+#01313,Compose de la bonne musique pop.
+#01314,Ne vaut rien sans son café du matin.
+#01315,1/4 Français. Forte personnalité.
+#01316,Un personnage mystérieux.
+#01317,Un magnat du pétrole du Moyen-Orient.
+#01318,A quitté la forêt en quête de miel.
+#01319,Mange les bananes avec la peau.
+#01320,Merci de m’avoir trouvé(e) !
+#01321,Gamer
+#01322,Aime planifier
+#01323,Fan de BD
+#01324,Dessinateur de BD
+#01325,Illustrateur
+#01326,Peintre
+#01327,Fan de musique
+#01328,Compose de la musique
+#01329,Musicien(ne)
+#01330,Jeune diplômé(e) d'un lycée pro.
+#01331,Leurs jeux ne se sont pas bien vendus.
+#01332,Se spécialise dans les jeux de qualité.
+#01333,Ses créations sont synonymes de succès.
+#01334,A travaillé dans un studio d'envergure.
+#01335,A créé des succès mondiaux.
+#01336,Les persos animés sont sa spécialité.
+#01337,"Un nouveau visage, transpire le talent."
+#01338,A vendu des millions de BD.
+#01339,Était artiste à Paris pendant 30 ans.
+#01340,Travaille aussi pour des revues jeunesse.
+#01341,Les persos mignons sont sa spécialité.
+#01342,Peut fredonner et même siffler.
+#01343,Peu d'expérience dans la musique de jeux.
+#01344,Joue surtout de la musique classique.
+#01345,Ses créations ont vendu des millions.
+#01346,Musicien(e) célèbre et fan de jeux.
+#01347,A vendu plus de 2 millions d'albums.
+#01348,Jeu PC
+#01349,Microx SX
+#01350,Exodus
+#01351,IES
+#01352,Super IES
+#01353,PlayStatus
+#01354,Uranus
+#01355,Playdion
+#01356,PlayStatus 2
+#01357,Game-Box
+#01358,Microx 480
+#01359,Whoops
+#01360,Play Popo X
+#01361,Harpo Drive
+#01362,PCC-FQX
+#01363,Admiral 64
+#01364,NEONGEON
+#01365,Virtual Kid
+#01366,Game Kid
+#01367,Play Gear
+#01368,Game Swan
+#01369,Mini Status
+#01370,Intendro DM
+#01371,GameJohn
+#01372,Jupiter 512
+#01373,=#00055
+#01374,Balade
+#01375,Lecture
+#01376,Film
+#01377,Anime
+#01378,=#00762
+#01379,Concert
+#01380,Internet
+#01381,Méditer
+#01382,Flipper
+#01383,Université
+#01384,Labo d'étude
+#01385,Court voyage
+#01386,Long voyage
+#01387,Retraite
+#01388,Jogging
+#01389,Musée
+#01390,Petites annonces
+#01391,Pub en ligne
+#01392,Pub radio
+#01393,Distribution démo
+#01394,Fanfare
+#01395,Pub TV
+#01396,Costumes animaliers
+#01397,Sponsor TV
+#01398,Sponsor course auto
+#01399,Tournoi de cartes
+#01400,Dirigeable
+#01401,Écriture lunaire
+#01402,Dragon Crest
+#01403,Last Fantasy
+#01404,Ninja Hidin'
+#01405,Medical Gear
+#01406,Hot Dog Time
+#01407,Hack Man
+#01408,Big Bug
+#01409,Donkey King
+#01410,Buck Hunt
+#01411,Street Cleaner II
+#01412,Resident Neutrality
+#01413,Hack & Field
+#01414,Omega Man
+#01415,Train-X
+#01416,Goon Patrol
+#01417,Ms. Hack Man
+#01418,Mole Position
+#01419,Z-Bert
+#01420,SimuVillage 3000DX
+#01421,Rolling Lightning
+#01422,Solomon's Lock
+#01423,Dragon Ace
+#01424,Lace Invaders
+#01425,Spitball
+#01426,Space Lair
+#01427,Jungle Bunt
+#01428,Cheetah Women
+#01429,Double Lizard
+#01430,Goggle 13
+#01431,Somberman
+#01432,Adventure Peninsula
+#01433,Dr. Sergio
+#01434,Hunch Out
+#01435,Battlefrogs
+#01436,Alpha Man
+#01437,Towervania
+#01438,Bronze Sword
+#01439,Culturia
+#01440,Phantastic Star
+#01441,Sky Tower G+
+#01442,Waterbound
+#01443,Super Sergio Bros.
+#01444,Super Mash Sisters
+#01445,Brain Strainer DX
+#01446,The Legend of Helga
+#01447,Packet Monster Blue
+#01448,Virtua Negotiator
+#01449,Space Barrier
+#01450,Panic the Prairie Dog
+#01451,Fontana USA
+#01452,Bunyon Bunyon
+#01453,Parracka the Hacker
+#01454,Hot Shots Gorilla
+#01455,Tagamochi
+#01456,Round Phoenix
+#01457,Karoi Soft
+#01458,Campcon
+#01459,Heart Dink
+#01460,Muxxis
+#01461,Chimpan Games
+#01462,Hurricane Games
+#01463,Nulos Games
+#01464,Cornami Games
+#01465,Budson
+#01466,Bouche à oreille
+#01467,Annonce dans magazine
+#01468,Annonce en ligne
+#01469,École professionnelle
+#01470,Portes ouvertes
+#01471,Agent d'Hollywood
+#01472,Embauchez par recommandations du personnel.
+#01473,Passez une annonce dans un magazine de jeux.
+#01474,Trouvez des talents en ligne.
+#01475,Recherchez de jeunes talents en herbe.
+#01476,Cher mais efficace.
+#01477,Recrutez à l'international.
+#01478,Normal
+#01479,=#00604
+#01480,Qualité
+#01481,=#00686
+#01482,Budget +
+#01483,Ne rien faire de spécial.|Développement normal.
+#01484,Accent sur la rapidité.|Oubliez la qualité.
+#01485,"Moins rapide, mais|trouvailles plus probables."
+#01486,Focalisation sur Données de recherche.|Idéal pour la formation.
+#01487,Réduit la charge du personnel.|Rapidité + qualité.
+#01488,Boost de Fun
+#01489,Boost de Créativité
+#01490,Boost de Graphismes
+#01491,Boost d'Audio
+#01492,Anti-bug
+#01493,Développement perso
+#01494,Raide Bull
+#01495,Guide Changer de carrière
+#01496,Données de recherche|pour booster le Fun.
+#01497,Données de recherche|pour booster la Créativité.
+#01498,Données de recherche|pour booster les Graphismes.
+#01499,Données de recherche|pour booster l'Audio.
+#01500,Données de recherche|pour trouver des bugs.
+#01501,Données de recherche|pour la motivation.
+#01502,Revigore le staff|et booste la recherche.
+#01503,Changer le job d'un|membre du staff.
+#01504,RPG
+#01505,Simulation
+#01506,Table
+#01507,=#00415
+#01508,Aventure
+#01509,Shooter
+#01510,Action RPG
+#01511,Course
+#01512,RPG en ligne
+#01513,Simu en ligne
+#01514,Quizz
+#01515,Vie
+#01516,Jeu de société
+#01517,Puzzle
+#01518,=#00605
+#01519,Livre audio
+#01520,Action
+#01521,Éducatif
+#01522,Sim RPG
+#01523,Cartes
+#01524,Sports
+#01525,Exploration
+#01526,Arts martiaux
+#01527,Fantasy
+#01528,Animal virtuel
+#01529,Samouraï
+#01530,Donjon
+#01531,Romantisme
+#01532,Pirate
+#01533,Comédie
+#01534,Horreur
+#01535,Mots
+#01536,=#00669
+#01537,Animaux
+#01538,Robot
+#01539,Espace
+#01540,Avion
+#01541,Épicerie
+#01542,Historique
+#01543,Librairie
+#01544,BD
+#01545,Art
+#01546,Films
+#01547,Entr. de jeu
+#01548,Égypte
+#01549,Ville
+#01550,Architecture
+#01551,Avocat
+#01552,Médiéval
+#01553,Monstre
+#01554,Chasse
+#01555,Lycée
+#01556,Collège
+#01557,Guerre
+#01558,Ninja
+#01559,Mignon
+#01560,Ogre
+#01561,Mode
+#01562,Détective
+#01563,Mystère
+#01564,Cow-boy
+#01565,Fers à cheval
+#01566,Président
+#01567,Marchés
+#01568,Dessin animé
+#01569,Cosplay
+#01570,Pop Star
+#01571,Maillot de bain
+#01572,Mini-jupe
+#01573,Champignon
+#01574,Poncho
+#01575,Échecs
+#01576,Dames
+#01577,Mah-jong
+#01578,Reversi
+#01579,Danse
+#01580,Batterie
+#01581,Fitness
+#01582,Catch
+#01583,Corde à sauter
+#01584,Basket-ball
+#01585,Ski
+#01586,Snowboard
+#01587,Golf
+#01588,Natation
+#01589,Volley-ball
+#01590,Sports mécaniques
+#01591,Football
+#01592,Ping Pong
+#01593,Sumo
+#01594,Baseball
+#01595,=#01582
+#01596,Marathon
+#01597,Course F1
+#01598,=#01382
+#01599,Machines à sous
+#01600,Rencontres
+#01601,Port
+#01602,Voyage dans le temps
+#01603,Espionnage
+#01604,Célébrité
+#01605,BD de jeu
+#01606,Sonneries
+#01607,Scénario de jeu
+#01608,Mascottes de la ville
+#01609,Conception de persos
+#01610,Effets spé. de dessin animé
+#01611,Film sur le flipper
+#01612,CGI de film
+#01613,Développement d'outils
+#01614,Mini-jeux
+#01615,Chanson
+#01616,Moteur de jeu
+#01617,Musique de film
+#01618,Portage de jeu
+#01619,Traduction de jeu
+#01620,Analyse de console
+#01621,Nous recherchons un studio pour concevoir une BD à inclure avec l'un de nos jeux.
+#01622,On a besoin de sonneries pour un site de musique pour mobiles. Vous devrez créer des sonneries de tubes.
+#01623,Nous recherchons une entreprise pour créer un scénario pour notre prochain jeu.
+#01624,Nous avons besoin de mascottes conçues pour les collectivités locales du pays.
+#01625,Nous avons besoin de designs créatifs pour les persos d'un jeu vidéo.
+#01626,On a besoin d'effets spéciaux sonores pour la transformation des héros dans notre manga.
+#01627,Nous avons besoin d'une vidéo pour un nouveau flipper. Elle sera montrée lors du bonus maximum.
+#01628,"On tourne un film qui se passe au Moyen-Âge, et on a besoin de CGI pour la bataille finale."
+#01629,Nous aimerions que vous réalisiez des outils logiciels pour la création de jeux vidéo.
+#01630,Nous avons besoin de quelqu'un qui puisse créer de nombreux mini-jeux en peu de temps.
+#01631,On a besoin d'une chanson pour un manga pour enfants où le héros triomphe des méchants.
+#01632,Vous devrez créer un moteur de jeu. Cela nécessite des compétences de très haut niveau.
+#01633,On a besoin d'une BO pour un film en cours de production. Un don pour la musique est essentiel.
+#01634,Nous avons besoin d'un jeu existant porté sur une nouvelle console. La date butoir est souple.
+#01635,On a besoin d'une boîte ayant les compétences techniques nécessaires pour traduire un jeu étranger très pointu.
+#01636,Nous voulons que notre console de jeu soit analysée afin de tirer le meilleur parti de ses capacités.
+#01637,Capturer
+#01638,Je crée un super jeu dans Game Dev Story\n#Kairosoft
+#01639,Partageons une capture\nd'écran pour vos amis\nsur Twitter ou Facebook.
+#01640,La zone d’affichage est désormais plus grande et dispose aussi d’un <co=3366ff>mode paysage</co> !
+#01641,Vous avez retiré les annonces du jeu !
+#01642,Vous pouvez aussi faire pivoter l’affichage si votre appareil prend en charge cette fonctionnalité ! Activez ou désactivez-la via « Système » > « Options ».
+#01643,Peut-être que ce nouveau mode d’affichage vous fera découvrir le jeu sous un autre angle ! Profitez-en bien !
+#01644,"Veuillez vous assurer que votre connexion est activée, vérifiez le signal et relancez l’appli. Certaines fonctionnalités peuvent être inaccessibles sans connexion."
+#01645,=#00837
+#01646,=#00837
+#01647,Transmission
+#01648,=#00349
+#01649,=#00014
+#01650,Épuisé
+#01651,Hé hé hé. Lequel vous voulez ?
+#01652,Une erreur de communication est survenue.
+#01653,Acheter des objets
+#01654,Lire les Conditions d’utilisation (obligatoire)
+#01655,Acceptez les Conditions et continuez.
+#01656,Relancez après l’achat pour récupérer les objets.
+#01657,Continuer
+#01658,Accepter les Conditions et continuer
+#01659,Alerte
+#01661,Sélectionnez un magasin
+#01662,Dérivés de potiron
+#01663,Magasin de billets
+#01664,"Oh, mince alors... Nous <co=60,100,200>ne parvenons pas à</co> contacter le siège."
+#01665,Accédez de nouveau à la boutique une fois que vous aurez vérifié votre signal et le statut de communication.
+#01666,Notre sélection impressionnante de produits devrait alors être accessible pour vous.
+#01667,Nous vous attendrons !
+#01668,"Ici, nous vendons des billets. Des billets premium, difficiles à trouver dans le reste du monde."
+#01669,"Ils coûtent un peu cher, alors réfléchissez bien avant de les acheter, OK ?"
+#01670,Hé hé hé.
+#01671,=#00014
+#01672,"Ah, malheureusement, nous sommes <co=60,100,200>en rupture</co> pour ce produit, mais jetez donc un œil au reste."
+#01673,Vous ne pouvez pas dépasser <0> billets.
+#01674,"Ah, un excellent choix."
+#01675,"Ce merveilleux objet ne s’achète qu’avec de <co=60,100,200>l’argent réel</co>."
+#01676,"Les enfants doivent se renseigner auprès de leurs <co=60,100,200>parents ou tuteurs</co> avant d’effectuer un achat."
+#01677,"Ce magasin sera ouvert à toute heure dorénavant, donc n’hésitez pas à revenir."
+#01678,Revenez nous voir !
+#01679,=#00327
+#01680,Temps de jeu : <0> h <1> min.
+#01681,Demande d’ami
+#01682,Vous pouvez enregistrer jusqu’à cinq<br>amis. Vous gagnerez des bonus<br>en début de partie en fonction de leur<br>temps total de jeu. Demandez l’identifiant<br>d’un ami pour l’ajouter à votre liste d’amis.
+#01683,Pseudonyme
+#01684,pseudonyme
+#01685,Saisissez un pseudonyme.
+#01686,Un pseudonyme ne peut pas comprendre d’espace.
+#01687,Contient un ou plusieurs caractères inutilisables.
+#01688,Identifiant d’ami
+#01689,identifiant d’ami
+#01690,Saisissez l’identifiant de votre ami.
+#01691,"Félicitations ! Vous avez enregistré un nouvel <co=60,100,200>ami</co>, ce qui vous donne droit à un bonus !"
+#01692,"Si vous continuez tous les deux de jouer, vous gagnerez d’autres bonus à l'avenir !"
+#01693,"Avertissement : <co=255,0,0>la suppression de cette appli</co> entraînera la perte définitive de vos données d’ami."
+#01694,Commencer
+#01695,Veuillez saisir votre pseudonyme.
+#01696,Touchez ici
+#01697,Vous pouvez le modifier plus tard.
+#01698,=#00349
+#01699,Saisissez un nouveau pseudonyme.
+#01700,<0>  <1> h <2> min.
+#01701,Dernière session
+#01702,Total :
+#01703,<0> h <1> min.
+#01704,vous a envoyé une demande d’ami.
+#01705,<0> autres demandes
+#01706,Trouver un ami
+#01707,=#00045
+#01708,Partager l’identifiant
+#01709,Votre identifiant (toucher pour partager)
+#01710,Recherche ici
+#01711,Saisie ici
+#01712,Chercher
+#01713,=#00837
+#01714,L’approbation d’une demande peut prendre un certain temps.
+#01715,Demande
+#01716,=#00835
+#01717,Demande d’ami envoyée à
+#01718,Veuillez attendre qu’elle soit acceptée.
+#01719,=#00837
+#01720,Fermer
+#01721,La mise à jour peut prendre un certain temps.
+#01722,Accepter
+#01723,Refuser
+#01724,Ami ajouté
+#01725,Nouvel ami
+#01726,<co=0070FF><0></co><br>ajouté(e).
+#01727,Vous êtes admissible pour les bonus.
+#01728,Le joueur ne sera pas notifié.
+#01729,Supprimer
+#01730,Retour
+#01731,Supprimer<br><0> ?
+#01732,À propos des amis
+#01733,Bonus d’ami (toutes les <0> min.)
+#01734,"Vous avez reçu un bonus d’ami de <co=254,233,1><0></co> h <co=254,233,1><1></co> min."
+#01735,(Max.)
+#01736,Récupérer
+#01737,La prochaine fois
+#01738,Bonus d’ami
+#01739,Vous avez reçu<br><co=0070FF><0> billets</co>.
+#01740,=#01738
+#01741,"Nouveaux amis : <co=254,233,1><0></co>"
+#01742,"Vous avez ajouté<br><co=0,128,255><0></co> !"
+#01743,La transmission a échoué. Vérifiez vos paramètres et réessayez plus tard.
+#01744,Veuillez saisir le code de boutique (uniquement pour l’assistance client).
+#01745,Code de boutique
+#01746,Recevoir les données de sauv.
+#01747,Veuillez saisir votre\ncode d’assistance.
+#01748,Code d’assistance
+#01749,Applis recommandées
+#01750,Aller à l’écran d’accueil
+#01751,Invitez vos amis !
+#01752,Vous ne pouvez pas enregistrer 0 point.
+#01753,Vous ne pouvez pas enregistrer <0>.
+#01754,Mise à jour de l’appli...
+#01755,L’authentification a échoué. Veuillez utiliser le compte avec lequel vous avez acheté l’appli et vérifier votre connexion.
+#01756,Veuillez utiliser le compte avec lequel vous avez acheté l’appli et vérifier votre connexion.
+#01757,Mode paysage disponible
+#01758,dans la version complète !
+#01759,Ne pas utiliser : <0>
+#01760,Veuillez saisir : <0>.
+#01761,Chargement
+#01762,Le chargement a échoué
+#01763,Commencer
+#01764,Empl.
+#01765,Reprendre
+#01766,Charger les données
+#01767,Pas de données de sauv. auto
+#01768,=#00690
+#01769,An <0>
+#01770,M <0> S <1>
+#01771,Ne pas utiliser : / | < > \\
+#01772,Choisissez les données à charger
+#01773,Pas de données de sauv.
+#01774,À propos du jeu
+#01775,Points de Réussite max.
+#01776,=#00050
+#01777,=#00050
+#01778,Version complète
+#01779,Obtenez la version complète pour publier vos meilleurs scores !
+#01780,Joli travail. Vous avez terminé la version Lite.
+#01781,"Après cet écran, vous accéderez à notre site Web, jetez-y un œil !"
+#01782,Merci d’avoir joué !
+#01783,<0> :<br>dernière version en solde.
+#01784,=#00853
+#01785,=#00854
+#01786,=#00417
+#01787,=#00673
+#01788,=#00674
+#01789,=#00045
+#01790,=#00745
+#01791,Quitter
+#01792,=#00612
+#01793,=#00611
+#01794,Bâtir
+#01795,=#00416
+#01796,Objets
+#01797,=#00358
+#01798,Sous-total : <0>
+#01799,Total : <0>
+#01800,=#00327
+#01801,=#00327
+#01802,=#00327
+#01803,Sauvegarde de la partie...
+#01804,Fenêtre de dialogue
+#01805,=#00395
+#01806,=#00674
+#01807,Priorité
+#01808,=#00604
+#01809,=#00605
+#01810,=#00606
+#01811,Rotation
+#01812,=#00067
+#01813,Fluidité
+#01814,Rapide
+#01815,=#01478
+#01816,Auto.
+#01817,Verrou.
+#01818,L’option « Fluidité » privilégie
+#01819,la fluidité au détriment des graphismes.
+#01820,Modifiez la vitesse du jeu.
+#01821,(Se déverrouille une fois que vous aurez terminé le jeu.)
+#01822,Optez ou non pour la
+#01823,rotation automatique de l’écran.
+#01824,Ajustez le volume.
+#01826,=#00918
+#01827,=#00918
+#01828,Points de Réussite
+#01829,Page
+#01830,Suivant
+#01831,Entr.
+#01832,Base
+#01833,Bns
+#01834,=#00342
+#01835,Bonus
+#01836,=#00072
+#01837,=#00073
+#01838,Mois <0>
+#01839,=#01831
+#01840,<0>/mois
+#01841,=#00050
+#01842,Prix
+#01843,Stock
+#01844,=#00693
+#01845,Terminé
+#01846,En cours
+#01847,<0> terminé(e)
+#01848,<0> : problème <1>
+#01849,Liste d’objets
+#01850,=#00693
+#01851,=#01849
+#01852,Nombre d’utilisations
+#01853,=#00327
+#01854,=#00327
+#01855,Résumé
+#01856,Durée
+#01857,=#00354
+#01858,=#00341
+#01859,Rang
+#01860,Installations
+#01861,Tout
+#01862,Toutes les installations
+#01863,Liste
+#01864,Écraser la progression actuelle ?
+#01865,Supprimer la progression actuelle ?
+#01866,Sauvegarde effectuée.
+#01867,Faites défiler l’écran pour choisir un endroit. Déplacez-vous en touchant l’objet pour l’ajuster. Touchez pour construire.
+#01868,Déjà configuré.
+#01869,=#00735
+#01870,Vous avez reçu : <co=000080><0></co>.
+#01871,Vous suivez à présent cet invité. Touchez à nouveau ici pour afficher les infos détaillées.
+#01872,Construction : <0>...
+#01873,Supprimer <0>
+#01874,Supprimer jusqu’à où ?
+#01875,Commencer <0> où ?
+#01876,Placer jusqu’à où ?
+#01877,Pri
+#01878,Été
+#01879,Aut
+#01880,Hiv
+#01881,<co=008000><0></co> est terminé(e).
+#01882,-<0> en maintenance mensuelle.
+#01883,Actus Kairo
+#01884,Rendez-nous visite à Kairo Park.
+#01885,Découvrez l’appli Kairo Park.
+#01886,Fermer l’appli et aller à
+#01887,Aller à Kairo Park ?
+#01888,Aller à la page d’accueil de notre appli ?
+#01889,=#00349
+#01890,Fermer l’appli ?
+#01891,Restez à jour grâce
+#01892,aux dernières actus de Kairo Park !
+#01893,Devise
+#01894,\\
+#01895,$
+#01896,Changer la devise en yens/dollars.
+#01897,Remarque : 100 ¥ = 1 $.
+#01898,Entrer dans Kairo Park
+#01899,=#01761
+#01900,Veuillez saisir un nom.
+#01901,Saisissez jusqu’à <0> caractères.
+#01902,An <0> M <1> S <2>
+#01903,Le chargement a échoué.
+#01904,Impossible de lire les données.
+#01905,Assurez-vous d’autoriser la connexion au réseau et vérifiez la force du signal.
+#01906,Assurez-vous d’autoriser la connexion au réseau et<br>vérifiez la force du signal.
+#01907,L’authentification a échoué.
+#01908,Une erreur serveur est survenue.
+#01909,Une erreur de données est survenue.<br>Veuillez réinstaller l’application.
+#01910,Une erreur est survenue.<br>Veuillez redémarrer l’application.
+#01911,Impossible de lancer la partie.
+#01912,<0> auto
+#01913,Sauvegarder <0>
+#01914,Envoyer toutes les données
+#01915,Afficher le journal d’erreurs
+#01916,Envoyer toutes les données ?
+#01917,Envoyer les données de sauv. auto <0> ?
+#01918,Envoyer les données de sauv. <0> ?
+#01919,Données envoyées.<br>Merci de votre coopération.<br>En espérant vous revoir !
+#01920,Une erreur est survenue.<br>Réessayer ?
+#01921,Envoyer les données de sauv.
+#01922,Choisissez les données à envoyer.
+#01923,Envoi des données
+#01924,Ne pas éteindre l’appareil.
+#01925,Erreur
+#01926,=#00662
+#01927,Une erreur est survenue.
+#01928,=#00349
+#01929,"Sur l’écran des paramètres de l’application, octroyez toutes les autorisations à l’appli et relancez-la."
+#01930,Veuillez patienter...
+#01931,Avertissement : Veuillez redémarrer pour autoriser le stockage.<br>Vous devrez sauvegarder la partie.
+#01932,Lancement impossible.
+#01933,Veuillez raccourcir le contenu.<br>(11 caractères max.)
+#01934,Confirmer
+#01935,=#00357
+#01936,=#01730
+#01937,Vérifier
+#01938,Menu
+#01939,Carte
+#01940,=#01478
+#01941,Départ
+#01942,=#00045
+#01943,Soi-même
+#01944,=#00394
+#01945,Site
+#01946,Populaire
+#01947,=#01763
+#01948,Modifier
+#01949,Compat.
+#01950,Pivoter
+#01951,=#00341
+#01952,Signaler
+#01953,Exporter
+#01954,Indice
+#01955,Ordre
+#01956,Remarque
+#01957,Par défaut
+#01958,Supprimer
+#01959,=#01478
+#01960,=#00835
+#01961,Vendre
+#01962,Renommer
+#01963,Détails
+#01964,Guide
+#01965,=#01950
+#01966,=#00835
+#01967,Étage
+#01968,=#00416
+#01969,=#01816
+#01970,Activer/désactiver
+#01971,=#01958
+#01972,Passer
+#01973,=#01939
+#01974,Statut
+#01975,=#00380
+#01976,Retrait
+#01977,Tactique
+#01978,Trier
+#01979,Diagnostic
+#01980,=#00673
+#01981,=#01938
+#01982,Supplément
+#01983,Environnement
+#01984,Abattu
+#01985,Retour en haut
+#01986,Liquidation
+#01987,Synthèse
+#01988,Comparse
+#01989,Suivi
+#01990,Maximum
+#01991,Récompense
+#01992,À envoyer
+#01993,Prison
+#01994,=#00343
+#01995,Mot de passe
+#01996,OBTENIR !!
+#01997,Recommandé
+#01998,Fermer
+#01999,=#00415
+#02000,Entrepôt
+#02001,Effet
+#02002,Consentement
+#02003,Accord
+#02004,Mélanger
+#02005,Arrêter
+#02006,Historique
+#02007,Saisie
+#02008,Accomplissement
+#02009,Renvoi
+#02010,=#00352
+#02011,Potiron
+#02012,Suppression
+#02013,Achat
+#02014,Vente
+#02015,NIV. SUP.
+#02016,Zoom
+#02017,Informations
+#02018,Activez les notifications push <br>pour obtenir les nouveaux jeux et les informations sur les ventes de Kairo.
+#02019,Comment utiliser TapJoy\n- Désactivez « Suivi publicitaire limité » et relancez le jeu.\n* Réglages > Confidentialité > Publicité > Suivi publicitaire limité
+#02020,Chargement de l’annonce
+#02021,Votre récompense est là !
+#02022,"Après cela, des annonces vidéo seront diffusées."
+#02023,"Après cela, une offre sera affichée."
+#02024,Nous organisons\nune solde de devises.
+#02025,Restaurer
+#02026,Recevoir les données
+#02027,Saisir le code
+#02028,Dernière mise à jour le <0><br> Nous avons trouvé des données associées à votre compte Kairo. <br> Voulez-vous restaurer ces données ?
+#02029,Trouver parmi les<br>amis de Kairo Land.
+#02030,"Appuyez sur le bouton <btn=10> pour passer en mode Curseur.<br>Déplacez le curseur avec <btn=16,1>/<btn=29,0> et appuyez sur<br> <btn=3>/<btn=0> au lieu de toucher l’écran.<br>Appuyez sur le bouton <btn=10> une nouvelle fois pour quitter ce mode."
+#02031,Veuillez relancer le logiciel.
+#02032,Démo
+#02033,Joli travail !<br>Vous avez terminé la démo.
+#02034,Le jeu va redémarrer
+#02035,Préparation du système...
+#02036,Les données de sauv. sont corrompues. <br>Essayer de les restaurer ?
+#02037,La restauration a échoué.
+#02038,Supprimer les données corrompues et<br>commencer une nouvelle partie ?
+#02039,Veuillez fermer l’appli.
+#02040,Appuyez sur OK pour sélectionner une personne.
+#02041,"Nous avons commencé le développement de notre nouveau jeu !/Les icônes qui flottent sur l'ordinateur de chaque membre du staff représentent des points de jeu, qui sont ajoutés à Fun, Créativité, Bugs, etc./Appuyez sur le bouton HAUT ou BAS de l'interface pour faire défiler la barre d'information, et appuyez sur le bouton OK pour afficher les informations détaillées."
+#02042,Nous allons maintenant lancer le projet du nouveau jeu. Vous pouvez changer le genre et le type en appuyant sur le bouton OK.
+#02043,"Appuyez sur le bouton <btn=10> pour passer en mode Curseur.<br>Déplacez le curseur avec <btn=16,1>/<btn=29,0> et appuyez sur<br> <btn=3>/<btn=0> pour sélectionner.<br>Appuyez sur le bouton <btn=10> une nouvelle fois pour quitter ce mode."
+#02044,Inquiry support code
+#02045,Formidable ! Vous avez gagné le Grand Prix !/Pourquoi ne pas évaluer le jeu ?
+#02046,Merci d’avoir évalué le jeu !
+#02047,"Nous avons commencé le développement de notre nouveau jeu !/Les icônes qui flottent sur l'ordinateur de chaque membre du staff représentent des points de jeu, qui sont ajoutés à Fun, Créativité, Bugs, etc./Appuyez sur le bouton HAUT ou BAS de l'interface pour faire défiler la barre d'information, et appuyez sur le bouton OK pour afficher les informations détaillées."
+#02048,Petit bureau
+#02049,Bureau moyen
+#02050,Grand bureau
+#02051,"Un espace de travail par excellence. Quand ça marche, ça marche !"
+#02052,Bureau tendance
+#02053,Un espace de travail stylisé conçu par un architecte de renommée.
+#02054,Bureau façon donjon
+#02055,Renferme une épée légendaire que tout un chacun peut manier.
+#02056,Bureau façon source chaude
+#02057,Livré avec son propre bain en plein air.
+#02058,Bureau façon basketball
+#02059,"Avec ça, le développement de votre projet ira à fond les ballons !"
+#02060,Bureau façon village
+#02061,Un bureau orné de dioramas sophistiqués.
+#02062,Bureau à mioutivation
+#02063,Augmentez considérablement votre productivité grâce au pouvoir câlin des chats !
+#02064,Bureau de start-up
+#02065,Très prisé des porteurs de vestes matelassées et chemises boutonnées.
+#02066,Bureau gamer
+#02067,Un lieu propice à la création et à la célébration des jeux en tous genres.
+#02068,Bureau façon cabine de montagne
+#02069,Un espace de travail élégant et idéal pour les amoureux de la nature.
+#02070,Bureau façon colonie spatiale
+#02071,Un endroit qui permet de développer des jeux en apesanteur.
+#02072,Bureau basique
+#02073,Un bureau propre et net sans fioritures.
+#02074,Bureau éclatant
+#02075,Un espace de travail raffiné et idéal pour ceux qui raffolent de fruits.
+#02076,Bureau façon boulangerie
+#02077,Un espace de travail où on a toujours une bonne viennoiserie à portée de main.
+#02078,Bureau Kairo réaliste
+#02079,Une reproduction parfaite du bureau de Kairosoft.
+#02080,Bureau tout mimi
+#02081,Tout mignon et réconfortant. Idéal pour éviter le burn-out.
+#02082,Bureau en mini-ville
+#02083,Travaillez au milieu d’un ensemble de voitures et de bâtiments miniatures.
+#02084,Bureau dernier cri
+#02085,"Pour créer les meilleurs logiciels, il faut se doter du meilleur équipement !"
+#02086,Bureau mystère
+#02087,Un studio rempli de passages secrets et autres mécanismes cachés.
+#02088,Bureau aquatique
+#02089,Plongez au cœur d’un espace de travail où la créativité coule à flots !
+#02090,Bureau façon camp de forêt
+#02091,Travaillez au cœur de la nature en vous baignant dans le chant des oiseaux.
+#02092,Bureau de pirate
+#02093,"Toutes voiles dehors, on embarque sur l’océan du développement de jeux vidéo !"
+#02094,Bureau Kairo idéal
+#02095,La version idéalisée du bureau de Kairosoft.
+#02096,Bureau de secrétaire
+#02097,Petite réception
+#02098,Réception ordinaire
+#02099,Le personnel est toujours prêt à vous accueillir avec un grand sourire.
+#02100,Réception de guilde
+#02101,"En dépit de son apparence, aucune quête n’y est attribuée."
+#02102,Réception d’auberge
+#02103,Profitez d’une bonne dose d’hospitalité comme on en fait plus.
+#02104,Tenue de pom-pom girl
+#02105,Laissez place à l’esprit d’équipe et enflammez la foule.
+#02106,Entreprise de construction
+#02107,La sécurité avant tout !
+#02108,Réception du Ca-fé-lin
+#02109,Un guichet de réception aux airs visiblement félins.
+#02110,Réception tendance
+#02111,Un guichet de réception qui ne manque pas de style et d’élégance.
+#02112,Réception basique
+#02113,Un guichet de réception basique qui vous permet d’accueillir vos visiteurs.
+#02114,Réception éclatante
+#02115,Un guichet de réception au format très professionnel. Idéal pour un bureau moderne.
+#02116,Réception façon boulangerie
+#02117,Un guichet de réception rempli de gâteaux et autres viennoiseries.
+#02118,Réception de bureau
+#02119,Confère à l’espace de travail une atmosphère soignée.
+#02120,Réception décontractée
+#02121,"Un guichet de réception à l’apparence chaleureuse, idéal pour mettre à l’aise ses visiteurs."
+#02122,Réception toute mimi
+#02123,Un guichet de réception tout mimi pour réchauffer le cœur et l’âme.
+#02124,Réception façon train
+#02125,Recevez les dernières infos du trafic ferroviaire pour toujours partir à l’heure.
+#02126,Réception façon usine
+#02127,Le mariage parfait entre créativité et diligence.
+#02128,Réception façon chalet
+#02129,Un guichet de réception qui dégage un léger parfum d’automne.
+#02130,Réception classique
+#02131,Un guichet de réception on ne peut plus accueillant. Que demande le peuple ?
+#02132,Réception gamer
+#02133,Un guichet de réception équipé d’un système d’éclairage à LED RGB ultra cool.
+#02134,Réception façon colonie spatiale
+#02135,Un guichet de réception aux airs futuristes.
+#02136,Réception façon hôtel
+#02137,On aurait presque envie d’appeler le valet pour lui confier ses bagages.
+#02138,Réception façon forêt
+#02139,Laissez-vous tenter par un retour aux sources pour une vie plus saine !
+#02140,Réception de pirate
+#02141,"Le vrai trésor, ce sont les jeux que nous avons développés en chemin."
+#02142,Réception Kairo idéalisée
+#02143,Un guichet de réception chic qui comprend même des colombes apparaissant comme par magie.
+#02144,Bureau
+#02145,"Simple et facile d’utilisation. Quand ça marche, ça marche !"
+#02146,Bureau circulaire
+#02147,Réservé aux employés de la table ronde.
+#02148,Bureau de responsable
+#02149,Un bureau qui inspire le respect et la révérence.
+#02150,Bureau pliable
+#02151,Un bureau qui se range en deux temps trois mouvements et permet de se relocaliser facilement.
+#02152,Bureau de box
+#02153,Un bureau doté de cloisons pour bénéficier d’un peu plus d’intimité au travail.
+#02154,Bureau en carton
+#02155,"Le terme « bureau » est peut-être un peu trop généreux. En réalité, on appellerait plutôt ça une boîte."
+#02156,Bureau en bois basique
+#02157,"Un bureau sobre et dépourvu de décorations, avec un effet grain de bois."
+#02158,Bureau basique (rouge)
+#02159,Un bureau sobre avec une touche de couleur pour un ressenti un peu plus personnel.
+#02160,Bureau basique (bleu)
+#02161,Bureau basique (vert)
+#02162,Bureau basique (jaune)
+#02163,Bureau basique (rose)
+#02164,Bureau basique (violet)
+#02165,Bureau basique (orange)
+#02166,Bureau à angles ronds (noir)
+#02167,Un modèle sûr et facile d’utilisation.
+#02168,Bureau à angles ronds (bleu)
+#02169,Bureau à plan en verre
+#02170,Il est si transparent qu’on croirait presque qu’il flotte !
+#02171,Bureau en verre
+#02172,Paraît-il que la transparence est une qualité importante en affaires.
+#02173,Bureau d’écolier
+#02174,Pensez bien à faire vos devoirs !
+#02175,Bureau d’étudiant
+#02176,L’endroit idéal pour réviser pour son prochain examen.
+#02177,Bureau en bois (sombre)
+#02178,Un bureau affichant un subtil effet grain de bois naturel.
+#02179,Bureau en bois (clair)
+#02180,Un bureau affichant un sublime effet grain de bois naturel.
+#02181,Bureau d’écrivain
+#02182,Le lieu idéal pour composer votre prochain chef-d’œuvre littéraire.
+#02183,Bureau du Ca-fé-lin
+#02184,Un bureau à l’allure à la fois élégante et féline.
+#02185,Bureau vaisseau
+#02186,Un bureau qui présente assurément un nombre excessif de boutons.
+#02187,Bureau antigravité
+#02188,"Plus aucun risque de se faire écraser le pied, à présent !"
+#02189,Bureau en métal
+#02190,Un bureau sans fioritures à la finition soignée.
+#02191,Bureau d’employé occupé
+#02192,Offre largement assez de place pour tout ce dont vous pourriez avoir besoin.
+#02193,Bureau à LED RGD
+#02194,Un bureau inspiré du style cyberpunk qui affiche de nombreuses LED à effet néon.
+#02195,Bureau de Kairobot
+#02196,Développez des jeux avec l’aide de Kairobot.
+#02197,Chaise basique
+#02198,"Assez confortable, et offre aussi un bon rapport qualité-prix."
+#02199,Chaise remarquable (rouge)
+#02200,Le genre de chaise dans laquelle on resterait bien assis toute la journée.
+#02201,Chaise rembourrée
+#02202,Une chaise dotée d’un rembourrage supplémentaire pour un maximum de confort.
+#02203,Chaise télescopique
+#02204,Une chaise novatrice qui se replie comme un télescope.
+#02205,Ballon d’équilibre
+#02206,Travaillez vos abdos tout en travaillant tout court !
+#02207,Boîte en carton
+#02208,Étonnamment confortable et 100 % recyclable.
+#02209,Chaise remarquable (bleu)
+#02210,Chaise remarquable (vert)
+#02211,Chaise remarquable (jaune)
+#02212,Chaise remarquable (rose)
+#02213,Chaise remarquable (violet)
+#02214,Chaise remarquable (orange)
+#02215,Chaise de classe
+#02216,On s’assoit et on se tait ! Pas de bavardage en cours.
+#02217,Chaise pliable
+#02218,Idéale pour les pique-niques et autres sorties en extérieur.
+#02219,Chaise en bois
+#02220,Une petite chaise adorable fabriquée à partir de bois d’œuvre durable.
+#02221,Chaise futon
+#02222,Une chaise douillette qui attend juste qu’on y fasse la sieste.
+#02223,Chaise orientale
+#02224,Une chaise qui arbore un air paisible d’élégance et de grâce.
+#02225,Chaise à oreilles de chat
+#02226,Une chaise de bureau ornée d’oreilles de chat adorables.
+#02227,Chaise élégante (blanc)
+#02228,Une chaise à la fois pratique et à la mode.
+#02229,Chaise élégante (noir)
+#02230,Chaise moderne (rouge)
+#02231,Une chaise à la conception unique et vivifiante.
+#02232,Chaise moderne (jaune)
+#02233,Une chaise à la conception unique évoquant l’art moderne.
+#02234,Chaise gamer (noir)
+#02235,Conçue pour offrir une ergonomie et une faculté d’adaptation maximales.
+#02236,Chaise gamer (blanc)
+#02237,Tabouret de bar
+#02238,Parfait pour siroter un café tout en laissant son regard s’égarer sur l’horizon.
+#02239,Fût
+#02240,Une chaise improvisée qui possède un certain charme rustique.
+#02241,Chaise gluante
+#02242,Ressemble comme deux gouttes d’eau à un ennemi tout droit sorti d’un jeu de fantasy.
+#02243,Chaise octomane
+#02244,Une chaise améliorée par le biais d’une technologie extraterrestre.
+#02245,Chaise porcinette
+#02246,Une chaise adorable qui a la forme d’un porcinet. Grouin grouin !
+#02247,Chaise de Kairobot
+#02248,Joignez-vous à Kairobot et développez des jeux cultes ensemble !
+#02249,Wowdows 96
+#02250,"Au-delà de cet écran, un monde numérique tout entier vous attend !"
+#02251,Wowdows CX
+#02252,Un ordinateur légèrement plus sophistiqué doté d’un système d’exploitation 32 bits.
+#02253,iHack (bleu)
+#02254,Un PC style rétro avec écran intégré qui n’est pas sans un certain charme.
+#02255,PC gaming
+#02256,Une configuration sur mesure ornée de nombreuses LED clignotantes.
+#02257,Installation multi-écrans
+#02258,Utilisez plusieurs écrans à la fois pour maximiser votre productivité.
+#02259,PC avec figurines
+#02260,Une machine entourée de jouets conçus pour apporter un gain de motivation.
+#02261,PC stylisé
+#02262,Un modèle soigné au format épuré. Idéal pour les petites entreprises.
+#02263,Super-méga-PC de la mort
+#02264,Un PC dernier cri à la puissance inégalée.
+#02265,Ultraportable Kairo
+#02266,Un petit ordinateur compact et charmant que l’on peut emporter n’importe où.
+#02267,PC bio
+#02268,Alimenté par les électrolytes et l’énergie positive.
+#02269,PC Minou-minou
+#02270,L’ordinateur idéal pour les amateurs de félinformatique.
+#02271,Marpple ][
+#02272,Un ordinateur révolutionnaire doté d’une myriade de fonctionnalités ultra pratiques.
+#02273,iHack (rose)
+#02274,iHack (violet)
+#02275,HackBook Mini
+#02276,"Les mêmes fonctionnalités que le modèle de base, mais en deux fois plus léger !"
+#02277,Golden Delicious
+#02278,Un ordinateur de bureau arborant un logo en forme de pomme.
+#02279,PC en bois
+#02280,Un PC 100 % naturel qui traite l’environnement avec respect.
+#02281,PC tour
+#02282,Une machine ultraperformante prisée des développeurs les plus talentueux.
+#02283,PC or
+#02284,Un PC de luxe spécialement conçu pour le gratin de la société.
+#02285,PC cybergluant
+#02286,Un PC à l’allure robotique qui est particulièrement apprécié des amateurs de SF.
+#02287,PC futuriste
+#02288,Un ordinateur très sophistiqué doté d’une conception sans rebords.
+#02289,PC rétrofuturiste
+#02290,Un ordinateur encombrant équipé d’une myriade de boutons et de leviers grossiers.
+#02291,PC de star
+#02292,Un ordinateur issu de la gamme dernier cri la plus exclusive qui soit.
+#02293,PC de la famille Kairo
+#02294,Travaillez dans le confort sous l’œil bienveillant de la famille Kairo.
+#02295,PC sucré
+#02296,L’ordinateur parfait pour ceux qui raffolent de petits encas au travail.
+#02297,PC machine à écrire
+#02298,Un ordinateur rétro doté d’un clavier imposant au ressenti agréable.
+#02299,Doorway 2007
+#02300,Un PC à tour conçu et développé dans une exploitation laitière.
+#02301,PC artisanal
+#02302,Un ordinateur fait main équipé de tubes à aspiration qui en jettent.
+#02303,PC-AX YBM
+#02304,Un ordinateur principalement réputé pour les pubs hilarantes qui font sa promotion.
+#02305,Sacintosh
+#02306,Un joli ordinateur accessible que chacun peut utiliser.
+#02307,BETTT 2021
+#02308,Un ordinateur excentrique doté d’un clavier façon calculatrice.
+#02309,NeWSTEP
+#02310,Optimisé pour une fluidité maximale grâce aux dernières innovations technologiques.
+#02311,PC de poche
+#02312,Un PC format mini que l’on peut emporter partout.
+#02313,PC « Amigo »
+#02314,Un ordinateur haut de gamme prisé des éditeurs vidéo.
+#02315,FM-W CITIES
+#02316,Un ordinateur 32 bits avec lecteur CD-ROM intégré.
+#02317,PC 680500
+#02318,Un PC à double tour qui exige l’attention de son utilisateur.
+#02319,Reçu : <0> bananes du labo Chimpan !
+#02320,(<0>) Vous avez déverrouillé : <1>
+#02321,Reçu : <0> bananes du labo Chimpan en <co=0c45fb>bonus de notification</co> !
+#02322,Sous-traitez le développement deux fois
+#02323,Lancez un jeu
+#02324,Lancez un jeu sur <0>
+#02325,Lancez un jeu appartenant au genre <0>
+#02326,Lancez un jeu correspondant au type <0>
+#02327,Défi accompli !
+#02328,Stand GAMEDEX
+#02329,Requêtes du Dr Chimpan
+#02330,"　Quand mon frère est passé dans Game Dev Story+, j’ai décidé de voir quelles découvertes m’attendaient dans le monde du développement de jeux vidéo."
+#02331,"　Ici, dans mon labo, vous pouvez gagner des bananes en m’aidant dans mes recherches et ainsi acheter du nouveau matériel pour votre studio."
+#02332,"　Modifier l’apparence de votre studio n’a aucun impact sur les mécaniques du jeu, alors n’hésitez pas à redécorer comme bon vous semble. Vous pouvez aussi revenir me voir chaque semaine pour de nouvelles requêtes.<br>Cordialement, Dr Chimpan."
+#02333,Félicitations ! Vous avez terminé toutes mes requêtes pour cette semaine.
+,"Votre récompense, c’est-à-dire, les bananes, sera livrée dans les plus brefs délais."
+#02334,"Mes excuses pour le retard, mon camion est tombé en panne <0> fois en chemin. Tenez, voici vos bananes."
+#02335,"Mes excuses pour le retard, nous nous sommes perdus en chemin. Tenez, voici vos bananes."
+#02336,"Mes excuses pour le retard, j’ai fait une petite pause goûter en chemin. Tenez, voici vos bananes."
+#02337,Revenez me voir la semaine prochaine pour de nouvelles requêtes.
+#02338,"C’est un plaisir de vous rencontrer. Je suis le Dr Chimpan, chercheur en chef de ce laboratoire."
+,J’ai ouvert les portes de mon laboratoire de recherches pour vous aider à profiter encore plus de Game Dev Story+ !
+,"J’ai préparé quelques tâches simples que vous pouvez accomplir pour m’assister. Je vous paierai grassement, en bananes."
+#02339,"Depuis le labo, vous pouvez modifier l’intérieur de votre bureau avec une sélection de bureaux, d’ordinateurs et plus encore."
+,"Si un article vous intéresse, vous pouvez l’acheter et payer en bananes."
+,"Modifier l’apparence de votre studio n’a aucun impact sur les mécaniques du jeu, alors n’hésitez pas à redécorer comme bon vous semble."
+#02340,"Désolé, mais vous n’avez pas assez de bananes pour acheter cet article."
+#02341,J’aimerais beaucoup récolter plus de données sur différents studios. Peut-être que vous pourriez collaborer avec d’autres développeurs ?
+,"Sous-traitez le développement deux fois avec un bon résultat, et je vous offrirai des bananes en plus en récompense."
+#02342,"Voici une requête simple pour vous : développez un jeu ! Il peut appartenir à n’importe quel genre ou type, et sortir sur la console de votre choix."
+,"Une fois qu’il sera mis en vente, je vous offrirai des bananes en récompense."
+#02343,Voici ma prochaine requête : j’aimerais que vous développiez un jeu pour <0>.
+,"Une fois qu’il sera mis en vente, je vous offrirai des bananes en récompense."
+#02344,Et si on faisait un peu plus dans le détail ? J’aimerais que vous développiez un jeu appartenant au genre <0>.
+,"Une fois qu’il sera mis en vente, je vous offrirai des bananes en récompense."
+#02345,J’ai une nouvelle requête pour vous. J’aimerais que vous développiez un jeu appartenant au type <0>.
+,"Une fois qu’il sera mis en vente, je vous offrirai des bananes en récompense."
+#02346,Le processus quotidien du développement de jeux vidéo me fascine.
+,Voyons si vos employés sont à la hauteur de mon défi : peuvent-ils créer un boost de Fun tout en travaillant sur un jeu ?
+#02347,J’ai besoin de plus de données sur les activités des autres entreprises. Pourquoi ne pas participer à la Gamedex cette année ?
+#02348,"Je vois qu’on redécore, hein ? Laissez-moi m’en occuper."
+#02349,"Pfiou… Bon, eh bien, c’est pas mal tout ça. Appelez-moi si vous avez à nouveau besoin de moi."
+#02350,Vous utilisez déjà cette installation.
+#02351,Vous devez emménager dans des locaux plus grands pour redécorer votre espace de travail.
+,N’hésitez pas à me rappeler une fois que vous vous serez fait un nom dans le secteur !
+#02352,<0> : installation terminée. C’est prêt !
+#02353,Ce changement de paysage fera du bien à tout le monde.
+#02354,Peut-être même qu’il améliorera un peu la productivité.
+#02355,Ce bureau est plus chic que jamais.
+#02356,"Quel beau bureau ! Ma foi, j’y travaillerais moi-même avec plaisir."
+#02357,Vous n’avez pas encore rempli les conditions pour cet achat.
+#02358,Cette fonctionnalité n’est pas encore prête. Revenez plus tard pour en savoir plus !
+#02359,Laboratoire de recherches Chimpan
+#02360,Vous avez <co=0c45fb>accompli</co> toutes les requêtes de cette semaine ! La prochaine tournée de bananes bonus sera livrée <co=ff0000>dimanche</co>.
+#02361,Vous avez accompli toutes les requêtes de cette semaine. Vos bananes vous seront livrées dans les plus brefs délais.
+#02362,Vous avez accompli toutes les requêtes de cette semaine. Vos bananes vous seront livrées dans les plus brefs délais. <br>Temps restant : <0> :<1>
+#02363,Requêtes de cette semaine
+#02364,Confirmer la requête
+#02365,Modifier l’intérieur
+#02366,Studio
+#02367,Réception
+#02368,PC
+#02369,Bureau
+#02370,Chaise
+#02371,Taux d’accomplissement
+#02372,<0> : quel est votre choix ?
+#02373,nécessaire(s)
+#02374,Dépenser <0> bananes pour acheter <1> ?
+#02375,Classement en ligne actuel
+#02376,Il n’y a aucun classement à l’heure actuelle.
+#02377,(Pas de nom de joueur)
+#02378,<0> %
+#02379,<co=3c64c8>Temps restant</co> : <0> jour(s)
+#02380,<co=3c64c8>Temps restant</co> : <0> h
+#02381,<co=3c64c8>Temps restant</co> : <0> min.
+#02382,En cours
+#02383,Sur <0>
+#02384,Score
+#02385,Votre rang
+#02386,Joueurs dans le monde
+#02387,=#00030
+#02388,=#00040
+#02389,"Joli, tout ça."
+#02390,=#00550
+#02391,La période de classement a pris fin.
+#02392,Temps restant : <0> jour(s)
+#02393,Temps restant : <0> h
+#02394,=#02382
+#02395,Envoi des bananes
+#02396,Livraison des bananes
+#02397,Restant(e)(s) : <0> :<1>
+#02398,Encore un tout petit peu !
+#02399,Laboratoire Chimpan
+#02400,Présenter
+#02401,Dr Chimpan
+#02402,Bearington Construction
+#02403,=#00025
+#02404,Disponible
+#02405,Pas assez de bananes.
+#02406,Touchez ici pour récupérer vos bananes ! Le laboratoire Chimpan<br>a publié de nouvelles requêtes pour cette semaine.
+#02407,Bientôt disponible
+#02408,La synchronisation avec le laboratoire Chimpan a échoué. Veuillez vérifier les paramètres d’horodatage de votre appareil et réessayer.
+#02409,La synchronisation avec le laboratoire Chimpan a échoué. Veuillez vérifier votre connexion Internet et réessayer.
+#02410,Le jeu n’a pas pu récupérer les données du classement.
+#02411,Cette fonctionnalité est uniquement disponible sur iOS 14 et ultérieur.
+#02412,"Vous devez vous connecter à Game Center pour utiliser cette fonctionnalité.<br><br>Pour ce faire, rendez-vous dans Paramètres > Game Center."
+#02413,Activez les notifications pour recevoir des actualités en jeu et bénéficier de plus de chances d’obtenir des bananes !
+#02414,"L’actualisation des scores peut prendre un certain temps.<br>Si cela se produit, relancez l’appli pour les consulter à nouveau."
+#02415,Fin dans <0> min.
+#02416,Classement en ligne ouvert
+#02417,Rang de <0>
+#02418,Jeux <0>
+02419,A<0> M<1>

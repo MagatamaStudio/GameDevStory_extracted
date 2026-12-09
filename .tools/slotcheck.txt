@@ -1,0 +1,6 @@
+0x109baf0 '社長'
+0x109baf4 '社長太郎'
+0x109baf8 None
+0x109bafc None
+0x109bb00 'ｽｰﾊﾟｰﾊｯｶｰ'
+0x109baec None

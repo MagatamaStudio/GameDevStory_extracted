@@ -1,0 +1,709 @@
+001432FA  mov      ecx, dword ptr [eax + 0x620]
+00143300  test     ecx, ecx
+00143302  je       0x10143999
+00143308  push     esi
+00143309  call     0x100021c0    ; [get]
+0014330E  mov      ecx, dword ptr [0x11096e90]
+00143314  mov      edx, dword ptr [ecx + 0x5c]    ; static_fields_base
+00143317  cmp      eax, dword ptr [edx + 0x4c0]    ; KaishaOffice
+0014331D  jle      0x10143337
+0014331F  test     ebx, ebx
+00143321  je       0x10143999
+00143327  push     esi
+00143328  mov      ecx, ebx
+0014332A  call     0x10002160    ; [elemaddr]
+0014332F  inc      dword ptr [eax]
+00143331  mov      ecx, dword ptr [0x11096e90]
+00143337  inc      esi
+00143338  jmp      0x101432b0
+0014333D  mov      dword ptr [ebp - 0x10], 0
+00143344  test     edi, edi
+00143346  jle      0x10143992
+0014334C  nop      dword ptr [eax]
+00143350  or       esi, 0xffffffff
+00143353  mov      dword ptr [ebp - 8], esi
+00143356  xor      esi, esi
+00143358  nop      dword ptr [eax + eax]
+00143360  test     byte ptr [ecx + 0xbb], 2
+00143367  je       0x1014337e
+00143369  cmp      dword ptr [ecx + 0x74], 0
+0014336D  jne      0x1014337e
+0014336F  push     ecx
+00143370  call     0x100ad560    ; [debug_check]
+00143375  mov      ecx, dword ptr [0x11096e90]
+0014337B  add      esp, 4
+0014337E  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+00143381  mov      eax, dword ptr [eax + 0x6d8]    ; ZyuchuEnabled
+00143387  test     eax, eax
+00143389  je       0x10143999
+0014338F  cmp      esi, dword ptr [eax + 0xc]
+00143392  jge      0x101433d9
+00143394  test     byte ptr [ecx + 0xbb], 2
+0014339B  je       0x101433b2
+0014339D  cmp      dword ptr [ecx + 0x74], 0
+001433A1  jne      0x101433b2
+001433A3  push     ecx
+001433A4  call     0x100ad560    ; [debug_check]
+001433A9  mov      ecx, dword ptr [0x11096e90]
+001433AF  add      esp, 4
+001433B2  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+001433B5  mov      ecx, dword ptr [eax + 0x6d8]    ; ZyuchuEnabled
+001433BB  test     ecx, ecx
+001433BD  je       0x10143999
+001433C3  push     esi
+001433C4  call     0x100021c0    ; [get]
+001433C9  mov      ecx, dword ptr [0x11096e90]
+001433CF  test     eax, eax
+001433D1  je       0x101433d6
+001433D3  inc      esi
+001433D4  jmp      0x10143360
+001433D6  mov      dword ptr [ebp - 8], esi
+001433D9  xor      edi, edi
+001433DB  test     byte ptr [ecx + 0xbb], 2
+001433E2  je       0x101433f8
+001433E4  cmp      dword ptr [ecx + 0x74], edi
+001433E7  jne      0x101433f8
+001433E9  push     ecx
+001433EA  call     0x100ad560    ; [debug_check]
+001433EF  mov      ecx, dword ptr [0x11096e90]
+001433F5  add      esp, 4
+001433F8  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+001433FB  push     dword ptr [eax + 0x608]    ; AnkenMax
+00143401  push     dword ptr [0x1109d2e4]
+00143407  call     0x100acab0    ; [newarr]
+0014340C  add      esp, 8
+0014340F  mov      ebx, eax
+00143411  xor      esi, esi
+00143413  nop      dword ptr [eax]
+00143417  nop      word ptr [eax + eax]
+00143420  mov      ecx, dword ptr [0x11096e90]
+00143426  test     byte ptr [ecx + 0xbb], 2
+0014342D  je       0x10143444
+0014342F  cmp      dword ptr [ecx + 0x74], 0
+00143433  jne      0x10143444
+00143435  push     ecx
+00143436  call     0x100ad560    ; [debug_check]
+0014343B  mov      ecx, dword ptr [0x11096e90]
+00143441  add      esp, 4
+00143444  mov      eax, dword ptr [ecx + 0x5c]    ; static_fields_base
+00143447  cmp      esi, dword ptr [eax + 0x608]    ; AnkenMax
+0014344D  jge      0x1014347d
+0014344F  mov      eax, dword ptr [ebp - 0xc]
+00143452  test     eax, eax
+00143454  je       0x10143999
+0014345A  push     esi
+0014345B  mov      ecx, eax
+0014345D  call     0x100021c0    ; [get]
+00143462  test     eax, eax
+00143464  jne      0x1014347a
+00143466  mov      eax, edi
+00143468  inc      edi
+00143469  test     ebx, ebx
+0014346B  je       0x10143999
+00143471  push     esi
+00143472  push     eax
+00143473  mov      ecx, ebx
+00143475  call     0x10002380    ; [set]
+0014347A  inc      esi
+0014347B  jmp      0x10143420
+0014347D  or       esi, 0xffffffff
+00143480  test     edi, edi
+00143482  jle      0x101434aa
+00143484  push     0
+00143486  push     edi
+00143487  push     dword ptr [ebp + 8]
+0014348A  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0014348F  add      esp, 0xc
+00143492  test     ebx, ebx
+00143494  je       0x10143999
+0014349A  push     eax
+0014349B  mov      ecx, ebx
+0014349D  call     0x100021c0    ; [get]
+001434A2  mov      ecx, dword ptr [0x11096e90]
+001434A8  mov      esi, eax
+001434AA  mov      ebx, dword ptr [ebp - 8]
+001434AD  test     ebx, ebx
+001434AF  js       0x10143982
+001434B5  test     esi, esi
+001434B7  js       0x10143982
+001434BD  mov      ecx, dword ptr [ebp - 0xc]
+001434C0  test     ecx, ecx
+001434C2  je       0x10143999
+001434C8  push     esi
+001434C9  call     0x10002160    ; [elemaddr]
+001434CE  inc      dword ptr [eax]
+001434D0  mov      eax, dword ptr [0x11096e90]
+001434D5  test     byte ptr [eax + 0xbb], 2
+001434DC  je       0x101434f2
+001434DE  cmp      dword ptr [eax + 0x74], 0
+001434E2  jne      0x101434f2
+001434E4  push     eax
+001434E5  call     0x100ad560    ; [debug_check]
+001434EA  mov      eax, dword ptr [0x11096e90]
+001434EF  add      esp, 4
+001434F2  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001434F5  mov      ecx, dword ptr [eax + 0x6d8]    ; ZyuchuEnabled
+001434FB  test     ecx, ecx
+001434FD  je       0x10143999
+00143503  push     1
+00143505  push     ebx
+00143506  call     0x10002380    ; [set]  ZyuchuEnabled[idx]=val
+0014350B  mov      eax, dword ptr [0x11096e90]
+00143510  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+00143513  mov      ecx, dword ptr [eax + 0x6dc]    ; ZyuchuAnken
+00143519  test     ecx, ecx
+0014351B  je       0x10143999
+00143521  push     esi
+00143522  push     ebx
+00143523  call     0x10002380    ; [set]  ZyuchuAnken[idx]=val
+00143528  mov      eax, dword ptr [0x11096e90]
+0014352D  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+00143530  mov      ecx, dword ptr [eax + 0x6dc]    ; ZyuchuAnken
+00143536  mov      edi, dword ptr [eax + 0x6e0]    ; ZyuchuHousyu
+0014353C  mov      esi, dword ptr [eax + 0x61c]    ; AnkenHousyu
+00143542  test     ecx, ecx
+00143544  je       0x10143999
+0014354A  push     ebx
+0014354B  call     0x100021c0    ; [get]
+00143550  test     esi, esi
+00143552  je       0x10143999
+00143558  push     eax
+00143559  mov      ecx, esi
+0014355B  call     0x100021c0    ; [get]
+00143560  push     0
+00143562  push     3
+00143564  push     dword ptr [ebp + 8]
+00143567  mov      esi, eax
+00143569  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+0014356E  add      esp, 0xc
+00143571  test     edi, edi
+00143573  je       0x10143999
+00143579  imul     eax, eax, 0x64
+0014357C  mov      ecx, edi
+0014357E  add      eax, esi
+00143580  push     eax
+00143581  push     ebx
+00143582  call     0x10002380    ; [set]
+00143587  mov      esi, dword ptr [ebp + 8]
+0014358A  push     0
+0014358C  push     0xa
+0014358E  push     esi
+0014358F  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+00143594  add      esp, 0xc
+00143597  test     eax, eax
+00143599  je       0x101436a9
+0014359F  push     0
+001435A1  push     5
+001435A3  push     esi
+001435A4  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+001435A9  add      esp, 0xc
+001435AC  test     eax, eax
+001435AE  je       0x10143644
+001435B4  push     0
+001435B6  push     5
+001435B8  push     esi
+001435B9  call     0x101bab20    ; GameForm::public int Rndm(int RndInt) { }
+001435BE  add      esp, 0xc
+001435C1  test     eax, eax
+001435C3  jne      0x10143711
+001435C9  mov      eax, dword ptr [0x11096e90]
+001435CE  test     byte ptr [eax + 0xbb], 2
+001435D5  je       0x101435eb
+001435D7  cmp      dword ptr [eax + 0x74], 0
+001435DB  jne      0x101435eb
+001435DD  push     eax
+001435DE  call     0x100ad560    ; [debug_check]
+001435E3  mov      eax, dword ptr [0x11096e90]
+001435E8  add      esp, 4
+001435EB  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001435EE  mov      ecx, dword ptr [eax + 0x6dc]    ; ZyuchuAnken
+001435F4  mov      edi, dword ptr [eax + 0x6e0]    ; ZyuchuHousyu
+001435FA  mov      esi, dword ptr [eax + 0x61c]    ; AnkenHousyu
+00143600  test     ecx, ecx
+00143602  je       0x10143999
+00143608  push     ebx
+00143609  call     0x100021c0    ; [get]
+0014360E  test     esi, esi
+00143610  je       0x10143999
+00143616  push     eax
+00143617  mov      ecx, esi
+00143619  call     0x100021c0    ; [get]
+0014361E  test     edi, edi
+00143620  je       0x10143999
+00143626  imul     edx, eax, 0x82
+0014362C  mov      eax, 0x51eb851f
+00143631  mov      ecx, edi
+00143633  imul     edx
+00143635  sar      edx, 5
+00143638  mov      eax, edx
+0014363A  shr      eax, 0x1f
+0014363D  add      eax, edx
+0014363F  jmp      0x1014370a
+00143644  mov      eax, dword ptr [0x11096e90]
+00143649  test     byte ptr [eax + 0xbb], 2
+00143650  je       0x10143666
+00143652  cmp      dword ptr [eax + 0x74], 0
+00143656  jne      0x10143666
+00143658  push     eax
+00143659  call     0x100ad560    ; [debug_check]
+0014365E  mov      eax, dword ptr [0x11096e90]
+00143663  add      esp, 4
+00143666  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+00143669  mov      ecx, dword ptr [eax + 0x6dc]    ; ZyuchuAnken
+0014366F  mov      edi, dword ptr [eax + 0x6e0]    ; ZyuchuHousyu
+00143675  mov      esi, dword ptr [eax + 0x61c]    ; AnkenHousyu
+0014367B  test     ecx, ecx
+0014367D  je       0x10143999
+00143683  push     ebx
+00143684  call     0x100021c0    ; [get]
+00143689  test     esi, esi
+0014368B  je       0x10143999
+00143691  push     eax
+00143692  mov      ecx, esi
+00143694  call     0x100021c0    ; [get]
+00143699  test     edi, edi
+0014369B  je       0x10143999
+001436A1  lea      edx, [eax + eax*4]
+001436A4  shl      edx, 5
+001436A7  jmp      0x1014362c
+001436A9  mov      eax, dword ptr [0x11096e90]
+001436AE  test     byte ptr [eax + 0xbb], 2
+001436B5  je       0x101436cb
+001436B7  cmp      dword ptr [eax + 0x74], 0
+001436BB  jne      0x101436cb
+001436BD  push     eax
+001436BE  call     0x100ad560    ; [debug_check]
+001436C3  mov      eax, dword ptr [0x11096e90]
+001436C8  add      esp, 4
+001436CB  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001436CE  mov      ecx, dword ptr [eax + 0x6dc]    ; ZyuchuAnken
+001436D4  mov      esi, dword ptr [eax + 0x6e0]    ; ZyuchuHousyu
+001436DA  mov      edi, dword ptr [eax + 0x61c]    ; AnkenHousyu
+001436E0  test     ecx, ecx
+001436E2  je       0x10143999
+001436E8  push     ebx
+001436E9  call     0x100021c0    ; [get]
+001436EE  test     edi, edi
+001436F0  je       0x10143999
+001436F6  push     eax
+001436F7  mov      ecx, edi
+001436F9  call     0x100021c0    ; [get]
+001436FE  test     esi, esi
+00143700  je       0x10143999
+00143706  add      eax, eax
+00143708  mov      ecx, esi
+0014370A  push     eax
+0014370B  push     ebx
+0014370C  call     0x10002380    ; [set]
+00143711  mov      eax, dword ptr [0x11096e90]
+00143716  test     byte ptr [eax + 0xbb], 2
+0014371D  je       0x10143733
+0014371F  cmp      dword ptr [eax + 0x74], 0
+00143723  jne      0x10143733
+00143725  push     eax
+00143726  call     0x100ad560    ; [debug_check]
+0014372B  mov      eax, dword ptr [0x11096e90]
+00143730  add      esp, 4
+00143733  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+00143736  mov      ecx, dword ptr [eax + 0x6dc]    ; ZyuchuAnken
+0014373C  mov      edi, dword ptr [eax + 0x6e4]    ; ZyuchuSimekiri
+00143742  mov      esi, dword ptr [eax + 0x624]    ; AnkenSimekiri
+00143748  test     ecx, ecx
+0014374A  je       0x10143999
+00143750  push     ebx
+00143751  call     0x100021c0    ; [get]
+00143756  test     esi, esi
+00143758  je       0x10143999
+0014375E  push     eax
+0014375F  mov      ecx, esi
+00143761  call     0x100021c0    ; [get]
+00143766  test     edi, edi
+00143768  je       0x10143999
+0014376E  push     eax
+0014376F  push     ebx
+00143770  mov      ecx, edi
+00143772  call     0x10002380    ; [set]
+00143777  mov      eax, dword ptr [0x11096e90]
+0014377C  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014377F  mov      ecx, dword ptr [eax + 0x6dc]    ; ZyuchuAnken
+00143785  mov      edi, dword ptr [eax + 0x6ec]    ; ZyuchuNokoriDay
+0014378B  mov      esi, dword ptr [eax + 0x628]    ; AnkenNokoriDay
+00143791  test     ecx, ecx
+00143793  je       0x10143999
+00143799  push     ebx
+0014379A  call     0x100021c0    ; [get]
+0014379F  test     esi, esi
+001437A1  je       0x10143999
+001437A7  push     eax
+001437A8  mov      ecx, esi
+001437AA  call     0x100021c0    ; [get]
+001437AF  test     edi, edi
+001437B1  je       0x10143999
+001437B7  push     eax
+001437B8  push     ebx
+001437B9  mov      ecx, edi
+001437BB  call     0x10002380    ; [set]
+001437C0  mov      eax, dword ptr [0x11096e90]
+001437C5  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001437C8  mov      ecx, dword ptr [eax + 0x6f0]    ; ZyuchuPara
+001437CE  test     ecx, ecx
+001437D0  je       0x10143999
+001437D6  push     ebx
+001437D7  call     0x100021c0    ; [get]
+001437DC  mov      ecx, dword ptr [0x11096e90]
+001437E2  mov      edi, eax
+001437E4  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+001437E7  mov      esi, dword ptr [ecx + 0x63c]    ; AnkenPara
+001437ED  mov      ecx, dword ptr [ecx + 0x6dc]    ; ZyuchuAnken
+001437F3  test     ecx, ecx
+001437F5  je       0x10143999
+001437FB  push     ebx
+001437FC  call     0x100021c0    ; [get]
+00143801  test     esi, esi
+00143803  je       0x10143999
+00143809  push     eax
+0014380A  mov      ecx, esi
+0014380C  call     0x100021c0    ; [get]
+00143811  test     eax, eax
+00143813  je       0x10143999
+00143819  push     0
+0014381B  mov      ecx, eax
+0014381D  call     0x100021c0    ; [get]
+00143822  test     edi, edi
+00143824  je       0x10143999
+0014382A  push     eax
+0014382B  push     0
+0014382D  mov      ecx, edi
+0014382F  call     0x10002380    ; [set]
+00143834  mov      eax, dword ptr [0x11096e90]
+00143839  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+0014383C  mov      ecx, dword ptr [eax + 0x6f0]    ; ZyuchuPara
+00143842  test     ecx, ecx
+00143844  je       0x10143999
+0014384A  push     ebx
+0014384B  call     0x100021c0    ; [get]
+00143850  mov      ecx, dword ptr [0x11096e90]
+00143856  mov      edi, eax
+00143858  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014385B  mov      esi, dword ptr [ecx + 0x63c]    ; AnkenPara
+00143861  mov      ecx, dword ptr [ecx + 0x6dc]    ; ZyuchuAnken
+00143867  test     ecx, ecx
+00143869  je       0x10143999
+0014386F  push     ebx
+00143870  call     0x100021c0    ; [get]
+00143875  test     esi, esi
+00143877  je       0x10143999
+0014387D  push     eax
+0014387E  mov      ecx, esi
+00143880  call     0x100021c0    ; [get]
+00143885  test     eax, eax
+00143887  je       0x10143999
+0014388D  push     1
+0014388F  mov      ecx, eax
+00143891  call     0x100021c0    ; [get]
+00143896  test     edi, edi
+00143898  je       0x10143999
+0014389E  push     eax
+0014389F  push     1
+001438A1  mov      ecx, edi
+001438A3  call     0x10002380    ; [set]
+001438A8  mov      eax, dword ptr [0x11096e90]
+001438AD  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+001438B0  mov      ecx, dword ptr [eax + 0x6f0]    ; ZyuchuPara
+001438B6  test     ecx, ecx
+001438B8  je       0x10143999
+001438BE  push     ebx
+001438BF  call     0x100021c0    ; [get]
+001438C4  mov      ecx, dword ptr [0x11096e90]
+001438CA  mov      edi, eax
+001438CC  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+001438CF  mov      esi, dword ptr [ecx + 0x63c]    ; AnkenPara
+001438D5  mov      ecx, dword ptr [ecx + 0x6dc]    ; ZyuchuAnken
+001438DB  test     ecx, ecx
+001438DD  je       0x10143999
+001438E3  push     ebx
+001438E4  call     0x100021c0    ; [get]
+001438E9  test     esi, esi
+001438EB  je       0x10143999
+001438F1  push     eax
+001438F2  mov      ecx, esi
+001438F4  call     0x100021c0    ; [get]
+001438F9  test     eax, eax
+001438FB  je       0x10143999
+00143901  push     2
+00143903  mov      ecx, eax
+00143905  call     0x100021c0    ; [get]
+0014390A  test     edi, edi
+0014390C  je       0x10143999
+00143912  push     eax
+00143913  push     2
+00143915  mov      ecx, edi
+00143917  call     0x10002380    ; [set]
+0014391C  mov      eax, dword ptr [0x11096e90]
+00143921  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+00143924  mov      ecx, dword ptr [eax + 0x6f0]    ; ZyuchuPara
+0014392A  test     ecx, ecx
+0014392C  je       0x10143999
+0014392E  push     ebx
+0014392F  call     0x100021c0    ; [get]
+00143934  mov      ecx, dword ptr [0x11096e90]
+0014393A  mov      esi, eax
+0014393C  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+0014393F  mov      edi, dword ptr [ecx + 0x63c]    ; AnkenPara
+00143945  mov      ecx, dword ptr [ecx + 0x6dc]    ; ZyuchuAnken
+0014394B  test     ecx, ecx
+0014394D  je       0x10143999
+0014394F  push     ebx
+00143950  call     0x100021c0    ; [get]
+00143955  test     edi, edi
+00143957  je       0x10143999
+00143959  push     eax
+0014395A  mov      ecx, edi
+0014395C  call     0x100021c0    ; [get]
+00143961  test     eax, eax
+00143963  je       0x10143999
+00143965  push     3
+00143967  mov      ecx, eax
+00143969  call     0x100021c0    ; [get]
+0014396E  test     esi, esi
+00143970  je       0x10143999
+00143972  push     eax
+00143973  push     3
+00143975  mov      ecx, esi
+00143977  call     0x10002380    ; [set]
+0014397C  mov      ecx, dword ptr [0x11096e90]
+00143982  mov      eax, dword ptr [ebp - 0x10]
+00143985  inc      eax
+00143986  mov      dword ptr [ebp - 0x10], eax
+00143989  cmp      eax, dword ptr [ebp - 4]
+0014398C  jl       0x10143350
+00143992  pop      edi
+00143993  pop      esi
+00143994  pop      ebx
+00143995  mov      esp, ebp
+00143997  pop      ebp
+00143998  ret      
+00143999  call     0x10108410
+001439A0  push     ebp
+001439A1  mov      ebp, esp
+001439A3  mov      ecx, dword ptr [ebp + 8]
+001439A6  mov      byte ptr [ecx + 0x170], 0
+001439AD  cmp      dword ptr [ebp + 0xc], 0
+001439B1  setne    al
+001439B4  mov      byte ptr [ecx + 0x180], al
+001439BA  mov      dword ptr [ecx + 0x74], 0
+001439C1  mov      dword ptr [ecx + 0x70], 0
+001439C8  mov      dword ptr [ecx + 0x6c], 1
+001439CF  mov      byte ptr [ecx + 0xa1], 0
+001439D6  pop      ebp
+001439D7  ret      
+001439E0  push     ebp
+001439E1  mov      ebp, esp
+001439E3  sub      esp, 8
+001439E6  cmp      byte ptr [0x11011efe], 0
+001439ED  jne      0x10143a04
+001439EF  push     dword ptr [0x10babcd8]
+001439F5  call     0x101082a0
+001439FA  add      esp, 4
+001439FD  mov      byte ptr [0x11011efe], 1
+00143A04  push     esi
+00143A05  mov      esi, dword ptr [ebp + 8]
+00143A08  cmp      dword ptr [esi + 0xd8], 1
+00143A0F  jne      0x10143b17
+00143A15  push     0
+00143A17  call     0x10628360    ; JSystem::public static long CurrentTimeMillis() { }
+00143A1C  add      esp, 4
+00143A1F  sub      eax, dword ptr [esi + 0xe0]
+00143A25  sbb      edx, dword ptr [esi + 0xe4]
+00143A2B  mov      dword ptr [ebp - 4], edx
+00143A2E  js       0x10143b17
+00143A34  jg       0x10143a41
+00143A36  cmp      eax, 0x2170
+00143A3B  jbe      0x10143b17
+00143A41  mov      dword ptr [esi + 0xd8], 0
+00143A4B  mov      eax, dword ptr [0x1109898c]
+00143A50  test     byte ptr [eax + 0xbb], 2
+00143A57  je       0x10143a68
+00143A59  cmp      dword ptr [eax + 0x74], 0
+00143A5D  jne      0x10143a68
+00143A5F  push     eax
+00143A60  call     0x100ad560    ; [debug_check]
+00143A65  add      esp, 4
+00143A68  push     edi
+00143A69  push     0
+00143A6B  call     0x104850c0    ; SoundPlayer::public static SoundPlayer GetInstance() { }
+00143A70  mov      edi, eax
+00143A72  add      esp, 4
+00143A75  mov      eax, dword ptr [0x11096e90]
+00143A7A  test     byte ptr [eax + 0xbb], 2
+00143A81  je       0x10143a97
+00143A83  cmp      dword ptr [eax + 0x74], 0
+00143A87  jne      0x10143a97
+00143A89  push     eax
+00143A8A  call     0x100ad560    ; [debug_check]
+00143A8F  mov      eax, dword ptr [0x11096e90]
+00143A94  add      esp, 4
+00143A97  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+00143A9A  mov      eax, dword ptr [eax + 0x980]    ; SoundVolume
+00143AA0  test     eax, eax
+00143AA2  je       0x10143c1b
+00143AA8  cmp      dword ptr [eax + 0xc], 0
+00143AAC  jbe      0x10143c20
+00143AB2  test     edi, edi
+00143AB4  je       0x10143c1b
+00143ABA  imul     eax, dword ptr [eax + 0x10], 0x33
+00143ABE  push     0
+00143AC0  push     eax
+00143AC1  push     0
+00143AC3  push     edi
+00143AC4  call     0x10486030    ; SoundPlayer::public void SetVolume(int type, int volume) { }
+00143AC9  push     0
+00143ACB  call     0x104850c0    ; SoundPlayer::public static SoundPlayer GetInstance() { }
+00143AD0  mov      ecx, dword ptr [0x11096e90]
+00143AD6  add      esp, 0x14
+00143AD9  mov      edx, eax
+00143ADB  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+00143ADE  pop      edi
+00143ADF  mov      ecx, dword ptr [ecx + 0x980]    ; SoundVolume
+00143AE5  test     ecx, ecx
+00143AE7  je       0x10143c1b
+00143AED  cmp      dword ptr [ecx + 0xc], 0
+00143AF1  jbe      0x10143c2d
+00143AF7  test     edx, edx
+00143AF9  je       0x10143c1b
+00143AFF  cmp      dword ptr [ecx + 0x10], 0
+00143B03  push     0
+00143B05  sete     al
+00143B08  movzx    eax, al
+00143B0B  push     eax
+00143B0C  push     0
+00143B0E  push     edx
+00143B0F  call     0x10485c40    ; SoundPlayer::public void SetMute(int type, bool mute) { }
+00143B14  add      esp, 0x10
+00143B17  cmp      dword ptr [esi + 0xe8], 1
+00143B1E  jne      0x10143c16
+00143B24  push     0
+00143B26  call     0x10628360    ; JSystem::public static long CurrentTimeMillis() { }
+00143B2B  add      esp, 4
+00143B2E  sub      eax, dword ptr [esi + 0xf0]
+00143B34  sbb      edx, dword ptr [esi + 0xf4]
+00143B3A  mov      dword ptr [ebp - 4], edx
+00143B3D  js       0x10143c16
+00143B43  jg       0x10143b50
+00143B45  cmp      eax, 0x17ac
+00143B4A  jbe      0x10143c16
+00143B50  mov      dword ptr [esi + 0xf0], 0
+00143B5A  mov      dword ptr [esi + 0xf4], 0
+00143B64  mov      eax, dword ptr [0x1109898c]
+00143B69  test     byte ptr [eax + 0xbb], 2
+00143B70  je       0x10143b81
+00143B72  cmp      dword ptr [eax + 0x74], 0
+00143B76  jne      0x10143b81
+00143B78  push     eax
+00143B79  call     0x100ad560    ; [debug_check]
+00143B7E  add      esp, 4
+00143B81  push     0
+00143B83  call     0x104850c0    ; SoundPlayer::public static SoundPlayer GetInstance() { }
+00143B88  mov      esi, eax
+00143B8A  add      esp, 4
+00143B8D  mov      eax, dword ptr [0x11096e90]
+00143B92  test     byte ptr [eax + 0xbb], 2
+00143B99  je       0x10143baf
+00143B9B  cmp      dword ptr [eax + 0x74], 0
+00143B9F  jne      0x10143baf
+00143BA1  push     eax
+00143BA2  call     0x100ad560    ; [debug_check]
+00143BA7  mov      eax, dword ptr [0x11096e90]
+00143BAC  add      esp, 4
+00143BAF  mov      eax, dword ptr [eax + 0x5c]    ; static_fields_base
+00143BB2  mov      eax, dword ptr [eax + 0x980]    ; SoundVolume
+00143BB8  test     eax, eax
+00143BBA  je       0x10143c1b
+00143BBC  cmp      dword ptr [eax + 0xc], 0
+00143BC0  jbe      0x10143c3a
+00143BC2  test     esi, esi
+00143BC4  je       0x10143c1b
+00143BC6  imul     eax, dword ptr [eax + 0x10], 0x33
+00143BCA  push     0
+00143BCC  push     eax
+00143BCD  push     0
+00143BCF  push     esi
+00143BD0  call     0x10486030    ; SoundPlayer::public void SetVolume(int type, int volume) { }
+00143BD5  push     0
+00143BD7  call     0x104850c0    ; SoundPlayer::public static SoundPlayer GetInstance() { }
+00143BDC  mov      ecx, dword ptr [0x11096e90]
+00143BE2  add      esp, 0x14
+00143BE5  mov      edx, eax
+00143BE7  mov      ecx, dword ptr [ecx + 0x5c]    ; static_fields_base
+00143BEA  mov      ecx, dword ptr [ecx + 0x980]    ; SoundVolume
+00143BF0  test     ecx, ecx
+00143BF2  je       0x10143c1b
+00143BF4  cmp      dword ptr [ecx + 0xc], 0
+00143BF8  jbe      0x10143c47
+00143BFA  test     edx, edx
+00143BFC  je       0x10143c1b
+00143BFE  cmp      dword ptr [ecx + 0x10], 0
+00143C02  push     0
+00143C04  sete     al
+00143C07  movzx    eax, al
+00143C0A  push     eax
+00143C0B  push     0
+00143C0D  push     edx
+00143C0E  call     0x10485c40    ; SoundPlayer::public void SetMute(int type, bool mute) { }
+00143C13  add      esp, 0x10
+00143C16  pop      esi
+00143C17  mov      esp, ebp
+00143C19  pop      ebp
+00143C1A  ret      
+00143C1B  call     0x10108410
+00143C20  push     0
+00143C22  call     0x10108210
+00143C27  push     eax
+00143C28  call     0x101083e0
+00143C2D  push     0
+00143C2F  call     0x10108210
+00143C34  push     eax
+00143C35  call     0x101083e0
+00143C3A  push     0
+00143C3C  call     0x10108210
+00143C41  push     eax
+00143C42  call     0x101083e0
+00143C47  push     0
+00143C49  call     0x10108210
+00143C4E  push     eax
+00143C4F  call     0x101083e0
+00143C60  push     ebp
+00143C61  mov      ebp, esp
+00143C63  mov      ecx, dword ptr [ebp + 8]
+00143C66  mov      eax, dword ptr [ebp + 0xc]
+00143C69  mov      dword ptr [ecx + 0x74], 0
+00143C70  mov      dword ptr [ecx + 0x70], 0
+00143C77  mov      dword ptr [ecx + 0x6c], eax
+00143C7A  mov      byte ptr [ecx + 0xa1], 0
+00143C81  pop      ebp
+00143C82  ret      
+00143C90  push     ebp
+00143C91  mov      ebp, esp
+00143C93  push     0
+00143C95  push     0
+00143C97  push     0
+00143C99  push     dword ptr [ebp + 0xc]
+00143C9C  push     dword ptr [ebp + 8]
+00143C9F  call     0x10143cd0    ; GameForm::public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+00143CA4  add      esp, 0x14
+00143CA7  pop      ebp
+00143CA8  ret      
+00143CD0  push     ebp
+00143CD1  mov      ebp, esp
+00143CD3  sub      esp, 0x58
+00143CD6  cmp      byte ptr [0x11011efc], 0
+00143CDD  jne      0x10143cf4
+00143CDF  push     dword ptr [0x10babce0]
+00143CE5  call     0x101082a0
+00143CEA  add      esp, 4
+00143CED  mov      byte ptr [0x11011efc], 1
+00143CF4  push     ebx
+00143CF5  push     esi
+00143CF6  push     edi
+00143CF7  mov      edi, dword ptr [ebp + 0xc]
+00143CFA  cmp      edi, 1

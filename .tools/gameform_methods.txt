@@ -1,0 +1,383 @@
+159613: 	// RVA: 0x136960 Offset: 0x135160 VA: 0x10136960 || 	public static FormManager GetInstance() { }
+159616: 	// RVA: 0x136B80 Offset: 0x135380 VA: 0x10136B80 || 	internal void .ctor() { }
+159619: 	// RVA: 0x136AF0 Offset: 0x1352F0 VA: 0x10136AF0 Slot: 6 || 	public override void Resume() { }
+159622: 	// RVA: 0x136A40 Offset: 0x135240 VA: 0x10136A40 Slot: 7 || 	protected override void PreUpdate() { }
+159625: 	// RVA: 0x136B00 Offset: 0x135300 VA: 0x10136B00 Slot: 8 || 	protected override void Updated() { }
+159628: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 Slot: 9 || 	protected override void PreDraw() { }
+159631: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 Slot: 10 || 	protected override void Drawn() { }
+159634: 	// RVA: 0x132290 Offset: 0x130A90 VA: 0x10132290 || 	private static void .cctor() { }
+160479: 	// RVA: 0x1C57E0 Offset: 0x1C3FE0 VA: 0x101C57E0 Slot: 3 || 	public override string ToString() { }
+160482: 	// RVA: 0x1CE030 Offset: 0x1CC830 VA: 0x101CE030 || 	public void .ctor() { }
+160485: 	// RVA: 0x165130 Offset: 0x163930 VA: 0x10165130 Slot: 17 || 	public override bool Init() { }
+160488: 	// RVA: 0x1640E0 Offset: 0x1628E0 VA: 0x101640E0 || 	public void GameScreenLayout(out int width, out int height, out Image.Format format, out Image.Filter filterMode) { }
+160491: 	// RVA: 0x1BA480 Offset: 0x1B8C80 VA: 0x101BA480 || 	public bool RenderGameScreen(Graphics g, Offscreen offscreen) { }
+160494: 	// RVA: 0x1BA8E0 Offset: 0x1B90E0 VA: 0x101BA8E0 || 	public void ResetOffscreen() { }
+160497: 	// RVA: 0x164F70 Offset: 0x163770 VA: 0x10164F70 || 	public void InitOffscreen() { }
+160500: 	// RVA: 0x1C5B90 Offset: 0x1C4390 VA: 0x101C5B90 Slot: 19 || 	public override bool Update() { }
+160503: 	// RVA: 0x1C5A40 Offset: 0x1C4240 VA: 0x101C5A40 || 	public void UpdateKey() { }
+160506: 	// RVA: 0x1D8160 Offset: 0x1D6960 VA: 0x101D8160 || 	private bool _update(int frameCount, bool skip) { }
+160509: 	// RVA: 0x163290 Offset: 0x161A90 VA: 0x10163290 Slot: 18 || 	public override void Draw(Graphics g) { }
+160512: 	// RVA: 0x1C0820 Offset: 0x1BF020 VA: 0x101C0820 || 	public void SmartBeginPaint(Graphics g) { }
+160515: 	// RVA: 0x1CE430 Offset: 0x1CCC30 VA: 0x101CE430 || 	public void _draw(Graphics g) { }
+160518: 	// RVA: 0x1359E0 Offset: 0x1341E0 VA: 0x101359E0 Slot: 20 || 	public override bool Resume() { }
+160521: 	// RVA: 0x163DD0 Offset: 0x1625D0 VA: 0x10163DD0 Slot: 24 || 	public override bool Finish() { }
+160524: 	// RVA: 0x143C60 Offset: 0x142460 VA: 0x10143C60 || 	public void ChangeState(int state) { }
+160527: 	// RVA: 0x1C00E0 Offset: 0x1BE8E0 VA: 0x101C00E0 || 	public void SetStateSoftLabel(int state) { }
+160530: 	// RVA: 0x1B83C0 Offset: 0x1B6BC0 VA: 0x101B83C0 Slot: 30 || 	public override bool OnTouchEvent(TouchEvent e) { }
+160533: 	// RVA: 0x132290 Offset: 0x130A90 VA: 0x10132290 || 	public void OnTouchCamera(int type, int v, TouchEvent e) { }
+160536: 	// RVA: 0x164620 Offset: 0x162E20 VA: 0x10164620 || 	private int[] GetScaleRange() { }
+160539: 	// RVA: 0x1645E0 Offset: 0x162DE0 VA: 0x101645E0 || 	private int GetScaleMin() { }
+160542: 	// RVA: 0x1645D0 Offset: 0x162DD0 VA: 0x101645D0 || 	private int GetScaleMax() { }
+160545: 	// RVA: 0x1BFF80 Offset: 0x1BE780 VA: 0x101BFF80 || 	private void SetScale(int scale) { }
+160548: 	// RVA: 0x164340 Offset: 0x162B40 VA: 0x10164340 || 	public int GetGameWidth() { }
+160551: 	// RVA: 0x1642B0 Offset: 0x162AB0 VA: 0x101642B0 || 	public int GetGameHeight() { }
+160554: 	// RVA: 0x164550 Offset: 0x162D50 VA: 0x10164550 || 	private static int[] GetPcImgData(int pc) { }
+160557: 	// RVA: 0x164230 Offset: 0x162A30 VA: 0x10164230 || 	private static int[] GetDeskImgData(int desk) { }
+160560: 	// RVA: 0x1641B0 Offset: 0x1629B0 VA: 0x101641B0 || 	public static int[] GetChairImgData(int chair) { }
+160563: 	// RVA: 0x1BFC90 Offset: 0x1BE490 VA: 0x101BFC90 || 	public void SetPanel() { }
+160566: 	// RVA: 0x1AC980 Offset: 0x1AB180 VA: 0x101AC980 || 	public void NewGamePara() { }
+160569: 	// RVA: 0x139480 Offset: 0x137C80 VA: 0x10139480 || 	public void AddJobLevel(int T0, int T1, int T2, int T3) { }
+160572: 	// RVA: 0x137790 Offset: 0x135F90 VA: 0x10137790 || 	public void AddCPU(string TName, int THiyou, int TDevPoint) { }
+160575: 	// RVA: 0x13AF90 Offset: 0x139790 VA: 0x1013AF90 || 	public void AddMedia(string TName, int THiyou, int TDevPoint) { }
+160578: 	// RVA: 0x13ADD0 Offset: 0x1395D0 VA: 0x1013ADD0 || 	public void AddKeitai(string TName, int THiyou, int TDevPoint) { }
+160581: 	// RVA: 0x139BA0 Offset: 0x1383A0 VA: 0x10139BA0 || 	public void AddKaiwaHumanSet(string TName, int TFaceG, int TBodyG) { }
+160584: 	// RVA: 0x136BC0 Offset: 0x1353C0 VA: 0x10136BC0 || 	public void AddAnken(int TPoint, string TName, int THousyu, int TData, int TSimekiri, int TNokoriDay, int TNextDay, int TFace, int TBody, int TPara0, int TPara1, int TPara2, int TPara3, int TOffice, string TMemo) { }
+160587: 	// RVA: 0x13D2C0 Offset: 0x13BAC0 VA: 0x1013D2C0 || 	public void AddTaisyoCorp(string TName, string TMaker) { }
+160590: 	// RVA: 0x137F30 Offset: 0x136730 VA: 0x10137F30 || 	public void AddFuki(int TCX, int TCY, int TWX) { }
+160593: 	// RVA: 0x13FEF0 Offset: 0x13E6F0 VA: 0x1013FEF0 || 	public void CallFuki(int t, int TIndex, int TTime, int TFukiMax, int TMode) { }
+160596: 	// RVA: 0x141DF0 Offset: 0x1405F0 VA: 0x10141DF0 || 	public void CallPCChange(int TOffice, int TPC) { }
+160599: 	// RVA: 0x13F520 Offset: 0x13DD20 VA: 0x1013F520 || 	public void CallDeskChange(int TOffice, int TDesk) { }
+160602: 	// RVA: 0x13EB20 Offset: 0x13D320 VA: 0x1013EB20 || 	public void CallChairChange(int TOffice, int TChair) { }
+160605: 	// RVA: 0x13D3D0 Offset: 0x13BBD0 VA: 0x1013D3D0 || 	public void AddTarget(int TIndex, int TX, int TY) { }
+160608: 	// RVA: 0x13C4B0 Offset: 0x13ACB0 VA: 0x1013C4B0 || 	public int AddSenden(int TPoint, int TEnabled, string TName, int THiyou, int TBonusUpPer, int TKikakuTimeiUp, int TKikakuTimeiMax) { }
+160611: 	// RVA: 0x13BB30 Offset: 0x13A330 VA: 0x1013BB30 || 	public void AddSdKouka(int TIndex, int TPlus00, int TMax00, int TPlus01, int TMax01, int TPlus10, int TMax10, int TPlus11, int TMax11, int TPlus20, int TMax20, int TPlus21, int TMax21, int TPlus30, int TMax30, int TPlus31, int TMax31, int TPlus40, int TMax40, int TPlus41, int TMax41) { }
+160614: 	// RVA: 0x1378A0 Offset: 0x1360A0 VA: 0x101378A0 || 	public int AddEdu(int TPoint, int TEnabled, string TName, int TGraph, int THiyou, int TSuperRnd, int TPlus0, int TPMax0, int TPlus1, int TPMax1, int TPlus2, int TPMax2, int TPlus3, int TPMax3, int TPlus4, int TPMax4) { }
+160617: 	// RVA: 0x139200 Offset: 0x137A00 VA: 0x10139200 || 	public int AddItem(int TPoint, int TDevMode, int THeruka, int THiyou, int TData, string TName, string TMemo) { }
+160620: 	// RVA: 0x1390A0 Offset: 0x1378A0 VA: 0x101390A0 || 	public int AddHousin(string TName, int THiyou, string TMemo) { }
+160623: 	// RVA: 0x1375C0 Offset: 0x135DC0 VA: 0x101375C0 || 	public int AddBosyu(int TEnabled, string TName, int THiyou, int TDay, string TMemo) { }
+160626: 	// RVA: 0x139720 Offset: 0x137F20 VA: 0x10139720 || 	public int AddJobType(int TPoint, int TEnabled, string TName, int TLevel0, int TLevel1, int TLevel2, int TLevel3, int TLevel4, int TLevel5, int TPer0, int TPer1, int TPer2, int TPer3) { }
+160629: 	// RVA: 0x13B220 Offset: 0x139A20 VA: 0x1013B220 || 	public int AddNaiyo(int TPoint, int TEnabled, string TName, int THiyou, int TNinki, int TSigoto, int TPara0, int TPara1, int TPara2, int THoukou0, int THoukou1, int THoukou2) { }
+160632: 	// RVA: 0x13D510 Offset: 0x13BD10 VA: 0x1013D510 || 	public int AddZyanru(int TPoint, int TEnabled, string TName, int THiyou, int TNinki, int TSigoto, int TJobIndex, int TJobLevel, int THoukou0, int THoukou1, int THoukou2) { }
+160635: 	// RVA: 0x13AEE0 Offset: 0x1396E0 VA: 0x1013AEE0 || 	public void AddMaker(int TPoint, int TEnabled, string TName) { }
+160638: 	// RVA: 0x137080 Offset: 0x135880 VA: 0x10137080 || 	public void AddBodyFace(int P0, int P1, int P2, int P3, int P4, int P5, int P6, int P7, int P8, int P9, int P10, int P11, int P12, int P13) { }
+160641: 	// RVA: 0x138A30 Offset: 0x137230 VA: 0x10138A30 || 	public int AddHard(int TPoint, int TEnabled, string TName, int TMaker, int TGraph, int TYear, int TMonth, int TEndYear, int TEndMonth, int TNinki, int TSigoto, int TSyukka, int TLicenseNedan, int TKaihatuhi, int THiyouKeisu, int TLSaiko, int TLHatubai, int TLShikin) { }
+160644: 	// RVA: 0x138020 Offset: 0x136820 VA: 0x10138020 || 	public void AddGaichu(int TPoint, int TNinki, string TName, int THiyou, int TKitai, int TTimeido, string TMemo) { }
+160647: 	// RVA: 0x13C6D0 Offset: 0x13AED0 VA: 0x1013C6D0 || 	public int AddSyain(int TPoint, int TSyurui, string TName, string TMiniName, int TFaceG, int TBodyG, int TBosyuP, int TKyuryo, int TKeiyaku, int TSpeed, int TTaikyu, int TPara0, int TPara1, int TPara2, int TPara3, int TSuperMax, int TJobType, int TJobMuchP, int TJobLebel0, int TJobLebel1, int TJobLebel2, int TJobLebel3, int TJobLebel4, int TJobLebel5, int TJobLebel6, int TJobLebel7, string TMemo) { }
+160650: 	// RVA: 0x13B6A0 Offset: 0x139EA0 VA: 0x1013B6A0 || 	public int AddObjec(int TSyurui, int TX, int TY, int TCX, int TCY, int TWX, int TWY, int TSY) { }
+160653: 	// RVA: 0x1421C0 Offset: 0x1409C0 VA: 0x101421C0 || 	public int CallSyain(int TMode, int TIndex, int TSyurui) { }
+160656: 	// RVA: 0x1400A0 Offset: 0x13E8A0 VA: 0x101400A0 || 	public void CallHikkosi(int TOffice, int TMode, bool isLoad = False) { }
+160659: 	// RVA: 0x133520 Offset: 0x131D20 VA: 0x10133520 Slot: 2 || 	public override int GetHashCode() { }
+160662: 	// RVA: 0x1694E0 Offset: 0x167CE0 VA: 0x101694E0 || 	public void LoadPara(int TIndex) { }
+160665: 	// RVA: 0x1C15F0 Offset: 0x1BFDF0 VA: 0x101C15F0 || 	public int SoundMainBGM() { }
+160668: 	// RVA: 0x13DDC0 Offset: 0x13C5C0 VA: 0x1013DDC0 || 	public void Calcu(long TMoney, int TMode) { }
+160671: 	// RVA: 0x1419F0 Offset: 0x1401F0 VA: 0x101419F0 || 	public int CallItemData(int t) { }
+160674: 	// RVA: 0x141AA0 Offset: 0x1402A0 VA: 0x10141AA0 || 	public int CallItemHiyou(int t) { }
+160677: 	// RVA: 0x13D480 Offset: 0x13BC80 VA: 0x1013D480 || 	public string AddZero(long TNum, int TKeta) { }
+160680: 	// RVA: 0x165530 Offset: 0x163D30 VA: 0x10165530 || 	public static string JG_hon(long iJG) { }
+160683: 	// RVA: 0x1BAB20 Offset: 0x1B9320 VA: 0x101BAB20 || 	public int Rndm(int RndInt) { }
+160686: 	// RVA: 0x1635D0 Offset: 0x161DD0 VA: 0x101635D0 || 	public void EventGChange(int T_Mode, int T_1) { }
+160689: 	// RVA: 0x164A90 Offset: 0x163290 VA: 0x10164A90 || 	public void HiScoreSave(bool forceSave = False) { }
+160692: 	// RVA: 0x13DC60 Offset: 0x13C460 VA: 0x1013DC60 || 	public void AutoSave() { }
+160695: 	// RVA: 0x163F20 Offset: 0x162720 VA: 0x10163F20 || 	public void GameSave(int T_Mode) { }
+160698: 	// RVA: 0x1BE3A0 Offset: 0x1BCBA0 VA: 0x101BE3A0 || 	public void SaveSystemData() { }
+160701: 	// RVA: 0x1BAB90 Offset: 0x1B9390 VA: 0x101BAB90 || 	public void SaveGameData(int id) { }
+160704: 	// RVA: 0x163E60 Offset: 0x162660 VA: 0x10163E60 || 	public void GameLoad(int T_Mode, int id) { }
+160707: 	// RVA: 0x1C5480 Offset: 0x1C3C80 VA: 0x101C5480 || 	public void SystemDataInit(bool init = False) { }
+160710: 	// RVA: 0x16B5F0 Offset: 0x169DF0 VA: 0x1016B5F0 || 	public void LoadSystemData() { }
+160713: 	// RVA: 0x1658E0 Offset: 0x1640E0 VA: 0x101658E0 || 	public void LoadGameData(int id) { }
+160716: 	// RVA: 0x1C17E0 Offset: 0x1BFFE0 VA: 0x101C17E0 || 	public static string[] Split(string text, string sep) { }
+160719: 	// RVA: 0x132290 Offset: 0x130A90 VA: 0x10132290 || 	public void Rank(int TMode) { }
+160722: 	// RVA: 0x162E20 Offset: 0x161620 VA: 0x10162E20 || 	public void DrawString(Graphics g, string Str, int X, int Y) { }
+160725: 	// RVA: 0x162E70 Offset: 0x161670 VA: 0x10162E70 || 	public void DrawString(Graphics g, string Str, int X, int Y, int TMode) { }
+160728: 	// RVA: 0x162C10 Offset: 0x161410 VA: 0x10162C10 || 	public void DrawString_(Graphics g, string Str, int X, int Y, int TMode) { }
+160731: 	// RVA: 0x162A00 Offset: 0x161200 VA: 0x10162A00 || 	public void DrawStringS(Graphics g, string Str, int X, int Y) { }
+160734: 	// RVA: 0x162A20 Offset: 0x161220 VA: 0x10162A20 || 	public void DrawStringS(Graphics g, string Str, int X, int Y, int TMode) { }
+160737: 	// RVA: 0x15EC40 Offset: 0x15D440 VA: 0x1015EC40 || 	public void DrawImage(Graphics g, Image Img, int dx, int dy, int dw, int dh, int sx, int sy, int sw, int sh) { }
+160740: 	// RVA: 0x15EBF0 Offset: 0x15D3F0 VA: 0x1015EBF0 || 	public void DrawImage(Graphics g, Image Img, int X, int Y, int GX, int GY, int WX, int WY) { }
+160743: 	// RVA: 0x1BFA40 Offset: 0x1BE240 VA: 0x101BFA40 || 	public void SetImage_Hardware(Image Img, int hardware_index) { }
+160746: 	// RVA: 0x163A70 Offset: 0x162270 VA: 0x10163A70 || 	private void FillRect2(Graphics g, int X, int Y, int WX, int WY) { }
+160749: 	// RVA: 0x163CD0 Offset: 0x1624D0 VA: 0x10163CD0 || 	public void FillRect(Graphics g, int X, int Y, int WX, int WY) { }
+160752: 	// RVA: 0x132290 Offset: 0x130A90 VA: 0x10132290 || 	public void SetOrigin(Graphics g, int X1, int Y1) { }
+160755: 	// RVA: 0x1B9510 Offset: 0x1B7D10 VA: 0x101B9510 || 	public void Print(string S) { }
+160758: 	// RVA: 0x15D510 Offset: 0x15BD10 VA: 0x1015D510 || 	public void DrawHuman(Graphics g, int X, int Y, int TFace, int TBody, int TMode) { }
+160761: 	// RVA: 0x15D540 Offset: 0x15BD40 VA: 0x1015D540 || 	public void DrawHuman(Graphics g, int X, int Y, int TFace, int TBody, int TMode, int TKage) { }
+160764: 	// RVA: 0x1626F0 Offset: 0x160EF0 VA: 0x101626F0 || 	public static int[] DrawScrollBarY(Graphics g, int x, int y, int h, int largeChange, int value, int maximum, bool var_lock) { }
+160767: 	// RVA: 0x1B8360 Offset: 0x1B6B60 VA: 0x101B8360 || 	public void NowLoadBar(int T_Mode) { }
+160770: 	// RVA: 0x13D8F0 Offset: 0x13C0F0 VA: 0x1013D8F0 || 	public int Atan2(int tx1, int ty1, int tx2, int ty2) { }
+160773: 	// RVA: 0x14B720 Offset: 0x149F20 VA: 0x1014B720 || 	public int Distan(int tx1, int ty1, int tx2, int ty2) { }
+160776: 	// RVA: 0x137E10 Offset: 0x136610 VA: 0x10137E10 || 	public void AddEvent(int T_Mode, int T_Temp, int T_Temp2) { }
+160779: 	// RVA: 0x138210 Offset: 0x136A10 VA: 0x10138210 || 	public void AddHanbaiSendenNinki(int t, int TPlus) { }
+160782: 	// RVA: 0x138620 Offset: 0x136E20 VA: 0x10138620 || 	public void AddHanbaiSyokaiNinki(int t, int TPlus) { }
+160785: 	// RVA: 0x13B0A0 Offset: 0x1398A0 VA: 0x1013B0A0 || 	public void AddMessage(string TText) { }
+160788: 	// RVA: 0x13B0C0 Offset: 0x1398C0 VA: 0x1013B0C0 || 	public void AddMessage(string TText, int TGraph) { }
+160791: 	// RVA: 0x139CB0 Offset: 0x1384B0 VA: 0x10139CB0 || 	public void AddKaiwaTalkData(string talkTag, string arg) { }
+160794: 	// RVA: 0x1643D0 Offset: 0x162BD0 VA: 0x101643D0 || 	public string GetHumanTalkName(int chara) { }
+160797: 	// RVA: 0x1646A0 Offset: 0x162EA0 VA: 0x101646A0 || 	public int GetTalkIndex(string tag) { }
+160800: 	// RVA: 0x13A2C0 Offset: 0x138AC0 VA: 0x1013A2C0 || 	public void AddKaiwa(string TK, int TModori) { }
+160803: 	// RVA: 0x13A310 Offset: 0x138B10 VA: 0x1013A310 || 	public void AddKaiwa(string TK, int TModori, int TWindow, int TWidth, int THeight) { }
+160806: 	// RVA: 0x13A360 Offset: 0x138B60 VA: 0x1013A360 || 	public void AddKaiwa(string TK, int TModori, int TWindow, int TWidth, int THeight, string TName, int TFaceG, int TBodyG) { }
+160809: 	// RVA: 0x1BA900 Offset: 0x1B9100 VA: 0x101BA900 || 	public static void ResetTextLayout(string text) { }
+160812: 	// RVA: 0x142E90 Offset: 0x141690 VA: 0x10142E90 || 	public void CallZyuchuList() { }
+160815: 	// RVA: 0x143C90 Offset: 0x142490 VA: 0x10143C90 || 	public void CommonCode(int TIndex) { }
+160818: 	// RVA: 0x143CD0 Offset: 0x1424D0 VA: 0x10143CD0 || 	public void CommonCode(int TIndex, int TPara0, int TPara1) { }
+160821: 	// RVA: 0x1C1600 Offset: 0x1BFE00 VA: 0x101C1600 || 	public void SoundPlay(int TIndex, int TSound) { }
+160824: 	// RVA: 0x1C16F0 Offset: 0x1BFEF0 VA: 0x101C16F0 || 	public void SoundPlay(int TIndex, int TSound, int TMode) { }
+160827: 	// RVA: 0x1B91C0 Offset: 0x1B79C0 VA: 0x101B91C0 || 	public void PlayBgm(int bgm) { }
+160830: 	// RVA: 0x1B91F0 Offset: 0x1B79F0 VA: 0x101B91F0 || 	public void PlaySe(int se, int T_Mode) { }
+160833: 	// RVA: 0x1439E0 Offset: 0x1421E0 VA: 0x101439E0 || 	public void Ch_extraSeTime() { }
+160836: 	// RVA: 0x1C0950 Offset: 0x1BF150 VA: 0x101C0950 || 	public void SoftKeyChange() { }
+160839: 	// RVA: 0x1C5F20 Offset: 0x1C4720 VA: 0x101C5F20 || 	public void ZyanruOK() { }
+160842: 	// RVA: 0x1AC700 Offset: 0x1AAF00 VA: 0x101AC700 || 	public void NaiyoOK() { }
+160845: 	// RVA: 0x1AC650 Offset: 0x1AAE50 VA: 0x101AC650 || 	public string MakerName(int TIndex) { }
+160848: 	// RVA: 0x1B83F0 Offset: 0x1B6BF0 VA: 0x101B83F0 || 	public int ParaData(int TSyain, int TPara) { }
+160851: 	// RVA: 0x1B8480 Offset: 0x1B6C80 VA: 0x101B8480 || 	public int ParaData(int TSyain, int TPara, int TJobType) { }
+160854: 	// RVA: 0x1B84A0 Offset: 0x1B6CA0 VA: 0x101B84A0 || 	public int ParaData(int TSyain, int TPara, int TJobType, int TPlusLV, int TPlusEDU = 0) { }
+160857: 	// RVA: 0x13E130 Offset: 0x13C930 VA: 0x1013E130 || 	public void CallBallEnd(int t, int TMode) { }
+160860: 	// RVA: 0x141CB0 Offset: 0x1404B0 VA: 0x10141CB0 || 	public int CallNouryoku(int TSyainIndex, int TMode) { }
+160863: 	// RVA: 0x1B5180 Offset: 0x1B3980 VA: 0x101B5180 || 	public void NextPoint(int t) { }
+160866: 	// RVA: 0x1B81A0 Offset: 0x1B69A0 VA: 0x101B81A0 || 	public void NextTarget(int TPos, int THumanIndex, int TMode) { }
+160869: 	// RVA: 0x1C19C0 Offset: 0x1C01C0 VA: 0x101C19C0 || 	public void SubKeyEvent() { }
+160872: 	// RVA: 0x1B95F0 Offset: 0x1B7DF0 VA: 0x101B95F0 || 	public void ProcessEvent(int type, int param) { }
+160875: 	// RVA: 0x16BBD0 Offset: 0x16A3D0 VA: 0x1016BBD0 || 	public void MainProcess() { }
+160878: 	// RVA: 0x14B930 Offset: 0x14A130 VA: 0x1014B930 || 	public void DoEvent() { }
+160881: 	// RVA: 0x164160 Offset: 0x162960 VA: 0x10164160 || 	public byte[] GetBytePart(byte[] data, int offset, int length) { }
+160884: 	// RVA: 0x1BFA20 Offset: 0x1BE220 VA: 0x101BFA20 || 	public void SendSaveData(string text) { }
+160887: 	// RVA: 0x1BE9D0 Offset: 0x1BD1D0 VA: 0x101BE9D0 || 	public void SendSaveData(string text, bool allSp) { }
+160890: 	// RVA: 0x163270 Offset: 0x161A70 VA: 0x10163270 || 	private void Draw(int now, int max, Graphics g) { }
+160893: 	// RVA: 0x162F20 Offset: 0x161720 VA: 0x10162F20 || 	private void Draw_(int now, int max) { }
+160896: 	// RVA: 0x1B9240 Offset: 0x1B7A40 VA: 0x101B9240 || 	private void Post(string url, string file, string index, string date, byte[] data) { }
+160899: 	// RVA: 0x14B5F0 Offset: 0x149DF0 VA: 0x1014B5F0 || 	public sbyte[] Correct_SaveData() { }
+160902: 	// RVA: 0x14B750 Offset: 0x149F50 VA: 0x1014B750 || 	public byte[][] Div_SaveData(byte[] data) { }
+160905: 	// RVA: 0x15ECB0 Offset: 0x15D4B0 VA: 0x1015ECB0 || 	public void DrawObj(Graphics g) { }
+160908: 	// RVA: 0x164780 Offset: 0x162F80 VA: 0x10164780 Slot: 21 || 	public override int GetTouchValue(int type, int index) { }
+160911: 	// RVA: 0x1C01F0 Offset: 0x1BE9F0 VA: 0x101C01F0 Slot: 22 || 	public override void SetTouchValue(int type, int value) { }
+160914: 	// RVA: 0x1652C0 Offset: 0x163AC0 VA: 0x101652C0 || 	public static void Isyoku_Go_Store() { }
+160917: 	// RVA: 0x1439A0 Offset: 0x1421A0 VA: 0x101439A0 || 	public void CaptureMode(int unlock_type) { }
+160920: 	// RVA: 0x163D90 Offset: 0x162590 VA: 0x10163D90 || 	private void FinishCapture() { }
+160923: 	// RVA: 0x1D86C0 Offset: 0x1D6EC0 VA: 0x101D86C0 || 	private bool isCaptureState() { }
+160926: 	// RVA: 0x15D400 Offset: 0x15BC00 VA: 0x1015D400 || 	public static void DrawFukidashi(Graphics g, int x, int y, int fukidashiId, int time, int arg = 0) { }
+160929: 	// RVA: 0x1B9560 Offset: 0x1B7D60 VA: 0x101B9560 Slot: 27 || 	public override bool ProcessBackKey() { }
+160932: 	// RVA: 0x15D270 Offset: 0x15BA70 VA: 0x1015D270 || 	private void DrawFloorCover(Graphics g, int bgX, int bgY) { }
+160935: 	// RVA: 0x15D0D0 Offset: 0x15B8D0 VA: 0x1015D0D0 || 	private void DrawDesk(Graphics g, int desk, int pc, int display, int x, int y, int ux, int uy, int uw, int uh) { }
+160938: 	// RVA: 0x15CF70 Offset: 0x15B770 VA: 0x1015CF70 || 	private void DrawCeoDesk(Graphics g, int desk, int pc, int display, int x, int y, int ux, int uy, int uw, int uh) { }
+160941: 	// RVA: 0x15D180 Offset: 0x15B980 VA: 0x1015D180 || 	private void DrawDisplay(Graphics g, int pc, int displayFrame, int x, int y, int ux, int uy, int uw, int uh) { }
+160944: 	// RVA: 0x15D020 Offset: 0x15B820 VA: 0x1015D020 || 	private void DrawChair(Graphics g, int chair, int x, int y, int ux, int uy, int uw, int uh) { }
+160947: 	// RVA: 0x162660 Offset: 0x160E60 VA: 0x10162660 || 	private void DrawReception(Graphics g, int x, int y, int ux, int uy, int uw, int uh) { }
+160950: 	// RVA: 0x165590 Offset: 0x163D90 VA: 0x10165590 || 	public static void LoadBihinImage(AppData apdat) { }
+160953: 	// RVA: 0x1644E0 Offset: 0x162CE0 VA: 0x101644E0 || 	public bool GetIsEnding() { }
+160956: 	// RVA: 0x163560 Offset: 0x161D60 VA: 0x10163560 || 	public void EndingEnd() { }
+160959: 	// RVA: 0x1C6410 Offset: 0x1C4C10 VA: 0x101C6410 || 	private static void .cctor() { }
+160964: [CompilerGeneratedAttribute] // RVA: 0x4F40 Offset: 0x4340 VA: 0x10004F40 || private sealed class GameForm.<>c__DisplayClass828_0 // TypeDefIndex: 3840
+160973: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+160976: 	// RVA: 0x286460 Offset: 0x284C60 VA: 0x10286460 || 	internal void <SetPanel>b__0(string result) { }
+160981: [CompilerGeneratedAttribute] // RVA: 0x4F40 Offset: 0x4340 VA: 0x10004F40 || [Serializable]
+160992: 	// RVA: 0x2868E0 Offset: 0x2850E0 VA: 0x102868E0 || 	private static void .cctor() { }
+160995: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+160998: 	// RVA: 0x132290 Offset: 0x130A90 VA: 0x10132290 || 	internal void <SendSaveData>b__961_0(int ret) { }
+161001: 	// RVA: 0x132290 Offset: 0x130A90 VA: 0x10132290 || 	internal void <SendSaveData>b__961_1(int ret) { }
+161043: 	// RVA: 0x1DD440 Offset: 0x1DBC40 VA: 0x101DD440 || 	internal void .ctor(int id) { }
+161046: 	// RVA: 0x1DB2B0 Offset: 0x1D9AB0 VA: 0x101DB2B0 Slot: 17 || 	public override bool Init() { }
+161049: 	// RVA: 0x1DC9D0 Offset: 0x1DB1D0 VA: 0x101DC9D0 Slot: 19 || 	public override bool Update() { }
+161052: 	// RVA: 0x1DAD90 Offset: 0x1D9590 VA: 0x101DAD90 Slot: 18 || 	public override void Draw(Graphics g) { }
+161055: 	// RVA: 0x1DB010 Offset: 0x1D9810 VA: 0x101DB010 Slot: 20 || 	public override bool Resume() { }
+161058: 	// RVA: 0x1DAE00 Offset: 0x1D9600 VA: 0x101DAE00 Slot: 24 || 	public override bool Finish() { }
+161061: 	// RVA: 0x1DC8A0 Offset: 0x1DB0A0 VA: 0x101DC8A0 || 	public static string Unit(long value, bool cs) { }
+161064: 	// RVA: 0x1D9F10 Offset: 0x1D8710 VA: 0x101D9F10 || 	internal static string Comma(long value) { }
+161067: 	// RVA: 0x1DAE30 Offset: 0x1D9630 VA: 0x101DAE30 || 	internal string Format(string str, int len) { }
+161070: 	// RVA: 0x1DAE50 Offset: 0x1D9650 VA: 0x101DAE50 || 	internal string Format(string str, int len, char padding) { }
+161073: 	// RVA: 0x1DAF90 Offset: 0x1D9790 VA: 0x101DAF90 || 	internal string Format(int v, int len) { }
+161076: 	// RVA: 0x1DAED0 Offset: 0x1D96D0 VA: 0x101DAED0 || 	internal string Format(int v, int len, char padding) { }
+161079: 	// RVA: 0x1DAE70 Offset: 0x1D9670 VA: 0x101DAE70 || 	internal string Format(long v, int len) { }
+161082: 	// RVA: 0x1DAF30 Offset: 0x1D9730 VA: 0x101DAF30 || 	internal string Format(long v, int len, char padding) { }
+161085: 	// RVA: 0x1DB850 Offset: 0x1DA050 VA: 0x101DB850 || 	public static string Replace(string text, string arg) { }
+161088: 	// RVA: 0x1DB860 Offset: 0x1DA060 VA: 0x101DB860 || 	public string Replace(string text, string oldStr, string newStr) { }
+161091: 	// RVA: 0x1D9DF0 Offset: 0x1D85F0 VA: 0x101D9DF0 || 	internal bool Active() { }
+161094: 	// RVA: 0x1DB7A0 Offset: 0x1D9FA0 VA: 0x101DB7A0 || 	internal bool Push(string text) { }
+161097: 	// RVA: 0x1DB740 Offset: 0x1D9F40 VA: 0x101DB740 || 	internal bool Push(string text, string cmds) { }
+161100: 	// RVA: 0x1DB6D0 Offset: 0x1D9ED0 VA: 0x101DB6D0 || 	internal bool Push(string text, string cmds, int defaultSelect) { }
+161103: 	// RVA: 0x1DB620 Offset: 0x1D9E20 VA: 0x101DB620 || 	internal bool Pop(int result) { }
+161106: 	// RVA: 0x1D9F00 Offset: 0x1D8700 VA: 0x101D9F00 || 	internal bool Check(int flag, int bit) { }
+161109: 	// RVA: 0x1DB420 Offset: 0x1D9C20 VA: 0x101DB420 || 	internal static bool Jp() { }
+161112: 	// RVA: 0x1DADB0 Offset: 0x1D95B0 VA: 0x101DADB0 || 	internal static bool En() { }
+161115: 	// RVA: 0x1DB010 Offset: 0x1D9810 VA: 0x101DB010 || 	internal static bool GetTalkNotTextLayout() { }
+161118: 	// RVA: 0x1DB020 Offset: 0x1D9820 VA: 0x101DB020 Slot: 21 || 	public override int GetTouchValue(int type, int index) { }
+161121: 	// RVA: 0x1DB880 Offset: 0x1DA080 VA: 0x101DB880 Slot: 22 || 	public override void SetTouchValue(int type, int value) { }
+161124: 	// RVA: 0x1DB010 Offset: 0x1D9810 VA: 0x101DB010 Slot: 30 || 	public virtual bool OnTouchEvent(TouchEvent e) { }
+161127: 	// RVA: 0x1DBE80 Offset: 0x1DA680 VA: 0x101DBE80 || 	public int Tv(int type, int value) { }
+161130: 	// RVA: 0x1DA180 Offset: 0x1D8980 VA: 0x101DA180 || 	internal int[] DrawWindow(Graphics g, int width, int height, string title, int sideSpace, int topSpace, int bottomSpace, int flag) { }
+161133: 	// RVA: 0x1DA1B0 Offset: 0x1D89B0 VA: 0x101DA1B0 || 	internal int[] DrawWindow(Graphics g, int width, int height, string title, int sideSpace, int topSpace, int bottomSpace, int flag, int page, int pageMax) { }
+161136: 	// RVA: 0x1DAD50 Offset: 0x1D9550 VA: 0x101DAD50 || 	internal int[] DrawWindow(Graphics g, int width, int height, string title, int sideSpace, int topSpace, int bottomSpace, int barArwSpace, int flag) { }
+161139: 	// RVA: 0x1DA1F0 Offset: 0x1D89F0 VA: 0x101DA1F0 || 	internal int[] DrawWindow(Graphics g, int width, int height, string title, int sideSpace, int topSpace, int bottomSpace, int barArwSpace, int flag, int page, int pageMax) { }
+161142: 	// RVA: 0x1DB000 Offset: 0x1D9800 VA: 0x101DB000 || 	public static int GetBoxHeaderY(int boxTop) { }
+161145: 	// RVA: 0x1DAFF0 Offset: 0x1D97F0 VA: 0x101DAFF0 || 	public static int GetBoxFooterY(int boxBottom) { }
+161148: 	// RVA: 0x1DA070 Offset: 0x1D8870 VA: 0x101DA070 || 	public void DrawScrollbarV(Graphics g, int x, int y, int w, int h, int num, int showMax, int selectValueType = -1) { }
+161151: 	// RVA: 0x1DB510 Offset: 0x1D9D10 VA: 0x101DB510 || 	public static string LT(string text) { }
+161154: 	// RVA: 0x1DB490 Offset: 0x1D9C90 VA: 0x101DB490 || 	public static string LT(string text, string arg) { }
+161157: 	// RVA: 0x1DB570 Offset: 0x1D9D70 VA: 0x101DB570 || 	public static string LT(string text, long arg) { }
+161160: 	// RVA: 0x1DB470 Offset: 0x1D9C70 VA: 0x101DB470 || 	public TextFormat LF(string format) { }
+161163: 	// RVA: 0x1DCA50 Offset: 0x1DB250 VA: 0x101DCA50 || 	public static string YEN(string text, long value) { }
+161166: 	// RVA: 0x1DC9F0 Offset: 0x1DB1F0 VA: 0x101DC9F0 || 	public static string YEN(long value, string text) { }
+161169: 	// RVA: 0x1DCAB0 Offset: 0x1DB2B0 VA: 0x101DCAB0 || 	public static string YEN(long value) { }
+161172: 	// RVA: 0x1DCB10 Offset: 0x1DB310 VA: 0x101DCB10 || 	public static string YEN(string text, long value, bool comma) { }
+161175: 	// RVA: 0x1DBE90 Offset: 0x1DA690 VA: 0x101DBE90 || 	public static string UNI(string text, long value) { }
+161178: 	// RVA: 0x1DBF00 Offset: 0x1DA700 VA: 0x101DBF00 || 	public static string UNI(string text, long value, bool comma) { }
+161181: 	// RVA: 0x1DB640 Offset: 0x1D9E40 VA: 0x101DB640 || 	public static void PushFontSize(Graphics g, int size) { }
+161184: 	// RVA: 0x1D9E70 Offset: 0x1D8670 VA: 0x101D9E70 || 	public static void BackFontSize(Graphics g) { }
+161187: 	// RVA: 0x1DD320 Offset: 0x1DBB20 VA: 0x101DD320 || 	private static void .cctor() { }
+161230: 	// RVA: 0x1E0260 Offset: 0x1DEA60 VA: 0x101E0260 Slot: 3 || 	public override string ToString() { }
+161233: 	// RVA: 0x1E0860 Offset: 0x1DF060 VA: 0x101E0860 || 	public void .ctor() { }
+161236: 	// RVA: 0x1DDC90 Offset: 0x1DC490 VA: 0x101DDC90 Slot: 17 || 	public override bool Init() { }
+161239: 	// RVA: 0x1E02B0 Offset: 0x1DEAB0 VA: 0x101E02B0 Slot: 19 || 	public override bool Update() { }
+161242: 	// RVA: 0x1DD570 Offset: 0x1DBD70 VA: 0x101DD570 Slot: 18 || 	public override void Draw(Graphics g) { }
+161245: 	// RVA: 0x1E08B0 Offset: 0x1DF0B0 VA: 0x101E08B0 || 	private void _draw(Graphics g) { }
+161248: 	// RVA: 0x1DDB40 Offset: 0x1DC340 VA: 0x101DDB40 || 	public long[] GetRankngEndTime(long endTime) { }
+161251: 	// RVA: 0x1DDA90 Offset: 0x1DC290 VA: 0x101DDA90 || 	public int GetRankingRank(int nowRank, int totalRank, bool isCorrection = False) { }
+161254: 	// RVA: 0x1DDA20 Offset: 0x1DC220 VA: 0x101DDA20 || 	private string[] GetRankData(int index) { }
+161257: 	// RVA: 0x1E0240 Offset: 0x1DEA40 VA: 0x101E0240 || 	private int String2Int(string str) { }
+161260: 	// RVA: 0x1DB010 Offset: 0x1D9810 VA: 0x101DB010 Slot: 20 || 	public override bool Resume() { }
+161263: 	// RVA: 0x1DD6C0 Offset: 0x1DBEC0 VA: 0x101DD6C0 Slot: 24 || 	public override bool Finish() { }
+161266: 	// RVA: 0x1DD450 Offset: 0x1DBC50 VA: 0x101DD450 || 	private void ChangeState(int state) { }
+161269: 	// RVA: 0x1E00D0 Offset: 0x1DE8D0 VA: 0x101E00D0 || 	private void SetSoftLabel() { }
+161272: 	// RVA: 0x1DDC50 Offset: 0x1DC450 VA: 0x101DDC50 Slot: 21 || 	public override int GetTouchValue(int type, int index) { }
+161275: 	// RVA: 0x1E01F0 Offset: 0x1DE9F0 VA: 0x101E01F0 Slot: 22 || 	public override void SetTouchValue(int type, int value) { }
+161278: 	// RVA: 0x133520 Offset: 0x131D20 VA: 0x10133520 Slot: 2 || 	public override int GetHashCode() { }
+161281: 	// RVA: 0x1DDD90 Offset: 0x1DC590 VA: 0x101DDD90 Slot: 31 || 	public void Run() { }
+161284: 	// RVA: 0x1DD6F0 Offset: 0x1DBEF0 VA: 0x101DD6F0 || 	public int[] GetDebugHardData() { }
+161287: 	// RVA: 0x1DDD70 Offset: 0x1DC570 VA: 0x101DDD70 Slot: 30 || 	public override bool OnTouchEvent(TouchEvent e) { }
+161290: 	// RVA: 0x1E0690 Offset: 0x1DEE90 VA: 0x101E0690 || 	private static void .cctor() { }
+161319: 	// RVA: 0x1E5710 Offset: 0x1E3F10 VA: 0x101E5710 Slot: 3 || 	public override string ToString() { }
+161322: 	// RVA: 0x1E6DE0 Offset: 0x1E55E0 VA: 0x101E6DE0 || 	public void .ctor() { }
+161325: 	// RVA: 0x1E6900 Offset: 0x1E5100 VA: 0x101E6900 || 	public void .ctor(Exception th) { }
+161328: 	// RVA: 0x1E36B0 Offset: 0x1E1EB0 VA: 0x101E36B0 Slot: 17 || 	public override bool Init() { }
+161331: 	// RVA: 0x1E2830 Offset: 0x1E1030 VA: 0x101E2830 || 	internal void AddCommand(int id, string str) { }
+161334: 	// RVA: 0x1E5800 Offset: 0x1E4000 VA: 0x101E5800 Slot: 19 || 	public override bool Update() { }
+161337: 	// RVA: 0x1E3560 Offset: 0x1E1D60 VA: 0x101E3560 Slot: 18 || 	public override void Draw(Graphics g) { }
+161340: 	// RVA: 0x1E6E40 Offset: 0x1E5640 VA: 0x101E6E40 || 	private void _draw(Graphics g) { }
+161343: 	// RVA: 0x1DB010 Offset: 0x1D9810 VA: 0x101DB010 Slot: 20 || 	public override bool Resume() { }
+161346: 	// RVA: 0x1DB010 Offset: 0x1D9810 VA: 0x101DB010 Slot: 24 || 	public override bool Finish() { }
+161349: 	// RVA: 0x1E3440 Offset: 0x1E1C40 VA: 0x101E3440 || 	private void ChangeState(int state) { }
+161352: 	// RVA: 0x1E5460 Offset: 0x1E3C60 VA: 0x101E5460 || 	private void SetSoftLabel() { }
+161355: 	// RVA: 0x1E55B0 Offset: 0x1E3DB0 VA: 0x101E55B0 || 	internal void ShowDialog(string text, string buttons) { }
+161358: 	// RVA: 0x1E4810 Offset: 0x1E3010 VA: 0x101E4810 Slot: 31 || 	public void Run() { }
+161361: 	// RVA: 0x1E3E10 Offset: 0x1E2610 VA: 0x101E3E10 || 	internal void MakeSendDataTask() { }
+161364: 	// RVA: 0x1E3680 Offset: 0x1E1E80 VA: 0x101E3680 Slot: 21 || 	public override int GetTouchValue(int type, int index) { }
+161367: 	// RVA: 0x1E5580 Offset: 0x1E3D80 VA: 0x101E5580 Slot: 22 || 	public override void SetTouchValue(int type, int value) { }
+161370: 	// RVA: 0x133520 Offset: 0x131D20 VA: 0x10133520 Slot: 2 || 	public override int GetHashCode() { }
+161373: 	// RVA: 0x1E67A0 Offset: 0x1E4FA0 VA: 0x101E67A0 || 	private static void .cctor() { }
+161376: 	[CompilerGeneratedAttribute] // RVA: 0x4F40 Offset: 0x4340 VA: 0x10004F40 || 	// RVA: 0x1E5760 Offset: 0x1E3F60 VA: 0x101E5760
+161382: [CompilerGeneratedAttribute] // RVA: 0x4F40 Offset: 0x4340 VA: 0x10004F40 || private sealed class SpForm.<>c__DisplayClass30_0 // TypeDefIndex: 3845
+161391: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+161394: 	// RVA: 0x2863C0 Offset: 0x284BC0 VA: 0x102863C0 || 	internal void <ShowDialog>b__0(int ret) { }
+161465: 	// RVA: 0x24A950 Offset: 0x249150 VA: 0x1024A950 Slot: 3 || 	public override string ToString() { }
+161468: 	// RVA: 0x24BF00 Offset: 0x24A700 VA: 0x1024BF00 || 	public void .ctor() { }
+161471: 	// RVA: 0x24BB00 Offset: 0x24A300 VA: 0x1024BB00 || 	public void .ctor(int type) { }
+161474: 	// RVA: 0x24BCF0 Offset: 0x24A4F0 VA: 0x1024BCF0 || 	public void .ctor(int type, int x, int y) { }
+161477: 	// RVA: 0x1EBF10 Offset: 0x1EA710 VA: 0x101EBF10 || 	public void InitDialog(string text, string buttons) { }
+161480: 	// RVA: 0x1ED060 Offset: 0x1EB860 VA: 0x101ED060 || 	public static SubForm MakeDialog(string text, string buttons) { }
+161483: 	// RVA: 0x1ECF90 Offset: 0x1EB790 VA: 0x101ECF90 || 	public static SubForm MakeDialog(string text) { }
+161486: 	// RVA: 0x1ED000 Offset: 0x1EB800 VA: 0x101ED000 || 	public static SubForm MakeDialog(string text, string buttons, int defaultSelect) { }
+161489: 	// RVA: 0x1ED120 Offset: 0x1EB920 VA: 0x101ED120 || 	public static SubForm MakeNoMymenu(string text) { }
+161492: 	// RVA: 0x1ED1F0 Offset: 0x1EB9F0 VA: 0x101ED1F0 || 	public static SubForm MakeWait(int wait) { }
+161495: 	// RVA: 0x1ED190 Offset: 0x1EB990 VA: 0x101ED190 || 	public static SubForm MakeShareWindow(int type) { }
+161498: 	// RVA: 0x1EBF90 Offset: 0x1EA790 VA: 0x101EBF90 Slot: 17 || 	public override bool Init() { }
+161501: 	// RVA: 0x1EB720 Offset: 0x1E9F20 VA: 0x101EB720 Slot: 18 || 	public override void Draw(Graphics g) { }
+161504: 	// RVA: 0x285430 Offset: 0x283C30 VA: 0x10285430 || 	private void _draw(Graphics g) { }
+161507: 	// RVA: 0x1DAE00 Offset: 0x1D9600 VA: 0x101DAE00 Slot: 24 || 	public override bool Finish() { }
+161510: 	// RVA: 0x1DB010 Offset: 0x1D9810 VA: 0x101DB010 Slot: 20 || 	public override bool Resume() { }
+161513: 	// RVA: 0x24AB20 Offset: 0x249320 VA: 0x1024AB20 Slot: 19 || 	public override bool Update() { }
+161516: 	// RVA: 0x1EE0A0 Offset: 0x1EC8A0 VA: 0x101EE0A0 || 	private void ScrollControl(int num, int showMax) { }
+161519: 	// RVA: 0x1EE190 Offset: 0x1EC990 VA: 0x101EE190 || 	public void ScrollUpdate(int num, int showMax) { }
+161522: 	// RVA: 0x1EE140 Offset: 0x1EC940 VA: 0x101EE140 || 	public void ScrollUpdate(int num, int showMax, int value) { }
+161525: 	// RVA: 0x1EAEA0 Offset: 0x1E96A0 VA: 0x101EAEA0 || 	private void DrawScroll(Graphics g, int[] wnd, int num, int showMax, int expand, int selectValueType) { }
+161528: 	// RVA: 0x1EC2C0 Offset: 0x1EAAC0 VA: 0x101EC2C0 || 	public bool IsMenu() { }
+161531: 	// RVA: 0x1E8EE0 Offset: 0x1E76E0 VA: 0x101E8EE0 || 	public int[] DrawCommand(Graphics g, string str, int x, int y, bool active, bool cursor) { }
+161534: 	// RVA: 0x1E8F40 Offset: 0x1E7740 VA: 0x101E8F40 || 	public int[] DrawCommand(Graphics g, string str, int x, int y, int anchor, bool active, bool cursor) { }
+161537: 	// RVA: 0x1E8FA0 Offset: 0x1E77A0 VA: 0x101E8FA0 || 	public int[] DrawCommand(Graphics g, string str, int x, int y, int anchor, bool active, int margin, bool cursor) { }
+161540: 	// RVA: 0x1EAB70 Offset: 0x1E9370 VA: 0x101EAB70 || 	private void DrawMeter(Graphics g, int x, int y, int value, int max) { }
+161543: 	// RVA: 0x1EAB40 Offset: 0x1E9340 VA: 0x101EAB40 || 	private void DrawMeter(Graphics g, int x, int y, int value, int max, int scaleNum) { }
+161546: 	// RVA: 0x1EABA0 Offset: 0x1E93A0 VA: 0x101EABA0 || 	private void DrawMeter(Graphics g, int x, int y, int value, int max, int scaleNum, bool rev) { }
+161549: 	// RVA: 0x1EBB20 Offset: 0x1EA320 VA: 0x101EBB20 Slot: 21 || 	public override int GetTouchValue(int type, int index) { }
+161552: 	// RVA: 0x1EE1E0 Offset: 0x1EC9E0 VA: 0x101EE1E0 Slot: 22 || 	public override void SetTouchValue(int type, int value) { }
+161555: 	// RVA: 0x1ED250 Offset: 0x1EBA50 VA: 0x101ED250 Slot: 30 || 	public override bool OnTouchEvent(TouchEvent e) { }
+161558: 	// RVA: 0x1E80F0 Offset: 0x1E68F0 VA: 0x101E80F0 || 	public bool CheckHitPointRect(int x, int y, int rcx, int rcy, int rcw, int rch) { }
+161561: 	// RVA: 0x1EA300 Offset: 0x1E8B00 VA: 0x101EA300 || 	public void DrawMenu(Graphics g, string[] T_Menu, int tx, int ty, int TStatusY, int width) { }
+161564: 	// RVA: 0x1E9E00 Offset: 0x1E8600 VA: 0x101E9E00 || 	public void DrawFan(Graphics g) { }
+161567: 	// RVA: 0x1E87A0 Offset: 0x1E6FA0 VA: 0x101E87A0 || 	public void DrawBox(Graphics g, int BoxX1, int BoxY1, int BoxX2, int BoxY2) { }
+161570: 	// RVA: 0x1E8450 Offset: 0x1E6C50 VA: 0x101E8450 || 	public static void DrawBoxStatic(Graphics g, int BoxX1, int BoxY1, int BoxX2, int BoxY2) { }
+161573: 	// RVA: 0x1E8120 Offset: 0x1E6920 VA: 0x101E8120 || 	public static void DrawBoxRect(Graphics g, int x, int y, int w, int h) { }
+161576: 	// RVA: 0x1EB3E0 Offset: 0x1E9BE0 VA: 0x101EB3E0 || 	public void DrawWindow(Graphics g, int GWidth, int GHeight, int GTop, string T_S) { }
+161579: 	// RVA: 0x1EB060 Offset: 0x1E9860 VA: 0x101EB060 || 	public static void DrawWindowStatic(Graphics g, int GWidth, int GHeight, int GTop, string T_S) { }
+161582: 	// RVA: 0x1E9000 Offset: 0x1E7800 VA: 0x101E9000 || 	public void DrawEvent(Graphics g, int x, int y, int TGraph) { }
+161585: 	// RVA: 0x24A9A0 Offset: 0x2491A0 VA: 0x1024A9A0 || 	public void UpdateKey() { }
+161588: 	// RVA: 0x1ED7F0 Offset: 0x1EBFF0 VA: 0x101ED7F0 || 	public void ProcessEvent(int type, int param) { }
+161591: 	// RVA: 0x1EEA40 Offset: 0x1ED240 VA: 0x101EEA40 || 	public void SubKeyEvent() { }
+161594: 	// RVA: 0x1EC310 Offset: 0x1EAB10 VA: 0x101EC310 || 	public void MainProcess() { }
+161597: 	// RVA: 0x24C0E0 Offset: 0x24A8E0 VA: 0x1024C0E0 || 	public void _draw2(Graphics g) { }
+161600: 	// RVA: 0x252660 Offset: 0x250E60 VA: 0x10252660 || 	public void _draw3(Graphics g) { }
+161603: 	// RVA: 0x25B430 Offset: 0x259C30 VA: 0x1025B430 || 	public void _draw4(Graphics g) { }
+161606: 	// RVA: 0x269700 Offset: 0x267F00 VA: 0x10269700 || 	public void _draw5(Graphics g) { }
+161609: 	// RVA: 0x276D00 Offset: 0x275500 VA: 0x10276D00 || 	public void _draw6(Graphics g) { }
+161612: 	// RVA: 0x1EBB10 Offset: 0x1EA310 VA: 0x101EBB10 || 	public int GetLoopCounter() { }
+161615: 	// RVA: 0x133520 Offset: 0x131D20 VA: 0x10133520 Slot: 2 || 	public override int GetHashCode() { }
+161618: 	// RVA: 0x1ED270 Offset: 0x1EBA70 VA: 0x101ED270 Slot: 27 || 	public override bool ProcessBackKey() { }
+161621: 	// RVA: 0x132290 Offset: 0x130A90 VA: 0x10132290 || 	private void DrawNotifyButton(Graphics g, int x, int y, int w, int h) { }
+161624: 	// RVA: 0x1E8AD0 Offset: 0x1E72D0 VA: 0x101E8AD0 || 	private void DrawButtonImage(Graphics g, Image img, int buttonX, int buttonY, int buttonW, int buttonH, GameView view, int buttonValue) { }
+161627: 	// RVA: 0x1E8CD0 Offset: 0x1E74D0 VA: 0x101E8CD0 || 	private void DrawButtonSeb(Graphics g, ResourceManager res, int sebIndex, int sebFrame, int buttonX, int buttonY, int buttonW, int buttonH, GameView view, int buttonValue, float scale = 0.5) { }
+161630: 	// RVA: 0x1EB950 Offset: 0x1EA150 VA: 0x101EB950 || 	public bool GetIsFormVertical() { }
+161633: 	// RVA: 0x24B5F0 Offset: 0x249DF0 VA: 0x1024B5F0 || 	private static void .cctor() { }
+161696: 	// RVA: 0x2EABA0 Offset: 0x2E93A0 VA: 0x102EABA0 Slot: 3 || 	public override string ToString() { }
+161699: 	// RVA: 0x2EB970 Offset: 0x2EA170 VA: 0x102EB970 || 	public void .ctor() { }
+161702: 	// RVA: 0x2E9360 Offset: 0x2E7B60 VA: 0x102E9360 Slot: 17 || 	public override bool Init() { }
+161705: 	// RVA: 0x2EAE00 Offset: 0x2E9600 VA: 0x102EAE00 Slot: 19 || 	public override bool Update() { }
+161708: 	// RVA: 0x2EA520 Offset: 0x2E8D20 VA: 0x102EA520 || 	public void SmartBeginPaint(Graphics g) { }
+161711: 	// RVA: 0x2E8040 Offset: 0x2E6840 VA: 0x102E8040 Slot: 18 || 	public override void Draw(Graphics g) { }
+161714: 	// RVA: 0x2EABF0 Offset: 0x2E93F0 VA: 0x102EABF0 || 	public bool exitGame() { }
+161717: 	// RVA: 0x1359E0 Offset: 0x1341E0 VA: 0x101359E0 Slot: 20 || 	public override bool Resume() { }
+161720: 	// RVA: 0x2E9230 Offset: 0x2E7A30 VA: 0x102E9230 Slot: 24 || 	public override bool Finish() { }
+161723: 	// RVA: 0x2E7F10 Offset: 0x2E6710 VA: 0x102E7F10 || 	private void ChangeState(int state) { }
+161726: 	// RVA: 0x2E92B0 Offset: 0x2E7AB0 VA: 0x102E92B0 Slot: 21 || 	public override int GetTouchValue(int type, int index) { }
+161729: 	// RVA: 0x2EA470 Offset: 0x2E8C70 VA: 0x102EA470 Slot: 22 || 	public override void SetTouchValue(int type, int value) { }
+161732: 	// RVA: 0x2EAD00 Offset: 0x2E9500 VA: 0x102EAD00 || 	public void UpdateKey() { }
+161735: 	// RVA: 0x2E9C20 Offset: 0x2E8420 VA: 0x102E9C20 || 	public void ProcessEvent(int type, int param) { }
+161738: 	// RVA: 0x2EA5A0 Offset: 0x2E8DA0 VA: 0x102EA5A0 || 	public void SubKeyEvent() { }
+161741: 	// RVA: 0x2E9990 Offset: 0x2E8190 VA: 0x102E9990 || 	public void MainProcess() { }
+161744: 	// RVA: 0x133520 Offset: 0x131D20 VA: 0x10133520 Slot: 2 || 	public override int GetHashCode() { }
+161747: 	// RVA: 0x1DDD70 Offset: 0x1DC570 VA: 0x101DDD70 Slot: 30 || 	public override bool OnTouchEvent(TouchEvent e) { }
+161750: 	// RVA: 0x2EB4A0 Offset: 0x2E9CA0 VA: 0x102EB4A0 || 	private static void .cctor() { }
+161753: 	[CompilerGeneratedAttribute] // RVA: 0x4F40 Offset: 0x4340 VA: 0x10004F40 || 	// RVA: 0x2EABF0 Offset: 0x2E93F0 VA: 0x102EABF0
+161766: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+161769: 	// RVA: 0x1321F0 Offset: 0x1309F0 VA: 0x101321F0 || 	public void .ctor(string src) { }
+161772: 	// RVA: 0x132140 Offset: 0x130940 VA: 0x10132140 || 	public void Load(string src) { }
+161775: 	// RVA: 0x132000 Offset: 0x130800 VA: 0x10132000 || 	public static string[] GetAchievementIds() { }
+161787: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+161809: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+161812: 	// RVA: 0x132880 Offset: 0x131080 VA: 0x10132880 || 	public void .ctor(string src) { }
+161815: 	// RVA: 0x132590 Offset: 0x130D90 VA: 0x10132590 || 	public void Load(string src) { }
+161818: 	// RVA: 0x1324D0 Offset: 0x130CD0 VA: 0x101324D0 || 	public static int GetSkinImgId(string name) { }
+161832: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+161835: 	// RVA: 0x1368B0 Offset: 0x1350B0 VA: 0x101368B0 || 	public void .ctor(string src) { }
+161838: 	// RVA: 0x136810 Offset: 0x135010 VA: 0x10136810 || 	public void Load(string src) { }
+161858: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+161861: 	// RVA: 0x1D9210 Offset: 0x1D7A10 VA: 0x101D9210 || 	public void .ctor(string src) { }
+161864: 	// RVA: 0x1D8F90 Offset: 0x1D7790 VA: 0x101D8F90 || 	public void Load(string src) { }
+161867: 	// RVA: 0x1D9090 Offset: 0x1D7890 VA: 0x101D9090 || 	public void SetSaveData(string gameName, int score, int gameIndex = -1, bool isSmall = False) { }
+161870: 	// RVA: 0x1D91E0 Offset: 0x1D79E0 VA: 0x101D91E0 || 	public void SetSaveData(string gameName, int score, int year, int mon, int zyanruType, int naiyoType) { }
+161873: 	// RVA: 0x1D8820 Offset: 0x1D7020 VA: 0x101D8820 || 	public static LeaderboardData GetHardLeaderbordData(int hardId) { }
+161876: 	// RVA: 0x1D8ED0 Offset: 0x1D76D0 VA: 0x101D8ED0 || 	public static int GetLeaderbordId(string bordName) { }
+161879: 	// RVA: 0x1D8900 Offset: 0x1D7100 VA: 0x101D8900 || 	public static string[] GetLeaderbordId(bool sort = False) { }
+161884: [CompilerGeneratedAttribute] // RVA: 0x4F40 Offset: 0x4340 VA: 0x10004F40 || [Serializable]
+161894: 	// RVA: 0x1D9D50 Offset: 0x1D8550 VA: 0x101D9D50 || 	private static void .cctor() { }
+161897: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+161900: 	// RVA: 0x1D9C90 Offset: 0x1D8490 VA: 0x101D9C90 || 	internal int <GetLeaderbordId>b__16_0(LeaderboardData a, LeaderboardData b) { }
+161914: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+161917: 	// RVA: 0x1D93E0 Offset: 0x1D7BE0 VA: 0x101D93E0 || 	public void .ctor(string src) { }
+161920: 	// RVA: 0x1D9320 Offset: 0x1D7B20 VA: 0x101D9320 || 	public void Load(string src) { }
+161978: 	// RVA: 0x1D94C0 Offset: 0x1D7CC0 VA: 0x101D94C0 || 	public static void UpdataDebugFlag() { }
+161981: 	// RVA: 0x1D94B0 Offset: 0x1D7CB0 VA: 0x101D94B0 || 	public static bool IsAndroid() { }
+161984: 	// RVA: 0x1D9C30 Offset: 0x1D8430 VA: 0x101D9C30 || 	public void .ctor() { }
+161987: 	// RVA: 0x1D9980 Offset: 0x1D8180 VA: 0x101D9980 || 	private static void .cctor() { }
+161999: 	// RVA: 0x1323A0 Offset: 0x130BA0 VA: 0x101323A0 || 	public static void TrackPageView(bool packageName, string[] p) { }
+162002: 	// RVA: 0x1322A0 Offset: 0x130AA0 VA: 0x101322A0 || 	public static void TrackPageViewId(bool packageName, string id, string[] p) { }
+162005: 	// RVA: 0x132290 Offset: 0x130A90 VA: 0x10132290 || 	public static void DispatchPageView() { }
+162008: 	// RVA: 0x1321E0 Offset: 0x1309E0 VA: 0x101321E0 || 	public void .ctor() { }
+162013: [CompilerGeneratedAttribute] // RVA: 0x4F40 Offset: 0x4340 VA: 0x10004F40 || internal sealed class <PrivateImplementationDetails> // TypeDefIndex: 3857

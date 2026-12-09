@@ -1,0 +1,52 @@
+001502B0  cmc     
+001502B1  inc     dword ptr [ebx + 0x458908c4]
+001502B7  fdiv    qword ptr [ebx]
+001502B9  mul     byte ptr [esi + 0xf]
+001502BC  pop     ds
+001502BD  inc     esp
+001502BE  add     byte ptr [eax], al
+001502C0  mov     eax, dword ptr [0x11096e90]
+001502C5  test    byte ptr [eax + 0xbb], 2
+001502CC  je      0x101502e2
+001502CE  cmp     dword ptr [eax + 0x74], 0
+001502D2  jne     0x101502e2
+001502D4  push    eax
+001502D5  call    0x100ad560
+001502DA  mov     eax, dword ptr [0x11096e90]
+001502DF  add     esp, 4
+001502E2  mov     eax, dword ptr [eax + 0x5c]
+001502E5  mov     ecx, dword ptr [eax + 0x5ac]
+001502EB  test    ecx, ecx
+001502ED  je      0x1015cf67
+001502F3  push    esi
+001502F4  call    0x100021c0
+001502F9  mov     edi, eax
+001502FB  mov     eax, dword ptr [0x11096e90]
+00150300  mov     eax, dword ptr [eax + 0x5c]
+00150303  mov     ecx, dword ptr [eax + 0x5c0]
+00150309  test    ecx, ecx
+0015030B  je      0x1015cf67
+00150311  push    esi
+00150312  call    0x100021c0
+00150317  sub     edi, eax
+00150319  test    edi, edi
+0015031B  mov     edi, dword ptr [ebp - 0x24]
+0015031E  jle     0x10150334
+00150320  mov     eax, ebx
+00150322  inc     ebx
+00150323  test    edi, edi
+00150325  je      0x1015cf67
+0015032B  push    esi
+0015032C  push    eax
+0015032D  mov     ecx, edi
+0015032F  call    0x10002380
+00150334  inc     esi
+00150335  cmp     esi, 4
+00150338  jl      0x101502c0
+0015033A  jmp     0x101503f9
+0015033F  push    4
+00150341  push    dword ptr [0x1109d2e4]
+00150347  xor     ebx, ebx
+00150349  call    0x100acab0
+0015034E  .byte   0x83
+0015034F  .byte   0xc4

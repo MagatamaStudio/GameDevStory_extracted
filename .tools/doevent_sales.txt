@@ -1,0 +1,949 @@
+==== DoEventSales RVA 0x153800..0x154600
+00153800  call     0x100021c0   ; -> 0x21c0
+00153805  mov      esi, eax
+00153807  mov      dword ptr [ebp - 0x44], edi
+0015380A  lea      eax, [ebp - 0x44]
+0015380D  push     eax
+0015380E  push     dword ptr [0x1109d518]   ;   [int_TypeInfo]
+00153814  call     0x100add10   ; -> 0xadd10
+00153819  push     0
+0015381B  push     eax
+0015381C  push     dword ptr [0x11093338]   ;   [STR "	"]
+00153822  push     esi
+00153823  call     0x10524720   ; -> String::public static string Concat(object arg0, object arg1, object arg2) { }
+00153828  mov      ecx, dword ptr [0x11096e64]   ;   [MyFormBase_TypeInfo]
+0015382E  add      esp, 0x18
+00153831  mov      esi, eax
+00153833  test     byte ptr [ecx + 0xbb], 2
+0015383A  je       0x1015384b
+0015383C  cmp      dword ptr [ecx + 0x74], 0
+00153840  jne      0x1015384b
+00153842  push     ecx
+00153843  call     0x100ad560   ; -> 0xad560
+00153848  add      esp, 4
+0015384B  push     0
+0015384D  push     dword ptr [0x1109960c]   ;   [STR "<0>の売上が|<1>万本を達成しました!!|おめでとうございます。"]
+00153853  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+00153858  push     0
+0015385A  push     esi
+0015385B  push     eax
+0015385C  call     0x104d35d0   ; -> StringUtil::public static string Replace(string value, string args) { }
+00153861  push     0
+00153863  push     3
+00153865  push     0xe
+00153867  push     0
+00153869  push     0
+0015386B  push     eax
+0015386C  push     ebx
+0015386D  call     0x1013a310   ; -> GameForm::public void AddKaiwa(string TK, int TModori, int TWindow, int TWidth, int THeight) { }
+00153872  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153877  push     0
+00153879  mov      eax, dword ptr [eax + 0x5c]
+0015387C  mov      dword ptr [eax + 0xa20], 0
+00153886  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0015388B  mov      eax, dword ptr [eax + 0x5c]
+0015388E  push     dword ptr [eax + 0xa20]
+00153894  push     4
+00153896  push     ebx
+00153897  call     0x101635d0   ; -> GameForm::public void EventGChange(int T_Mode, int T_1) { }
+0015389C  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001538A1  add      esp, 0x40
+001538A4  mov      esi, dword ptr [ebp - 4]
+001538A7  mov      eax, dword ptr [eax + 0x5c]
+001538AA  mov      dword ptr [eax + 0x9f4], 0
+001538B4  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001538B9  mov      eax, dword ptr [eax + 0x5c]
+001538BC  mov      dword ptr [eax + 0xaf4], 0x19
+001538C6  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001538CB  test     byte ptr [eax + 0xbb], 2
+001538D2  je       0x101538e8
+001538D4  cmp      dword ptr [eax + 0x74], 0
+001538D8  jne      0x101538e8
+001538DA  push     eax
+001538DB  call     0x100ad560   ; -> 0xad560
+001538E0  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001538E5  add      esp, 4
+001538E8  mov      eax, dword ptr [eax + 0x5c]
+001538EB  mov      ecx, dword ptr [eax + 0x9e8]
+001538F1  test     ecx, ecx
+001538F3  je       0x1015cf67
+001538F9  push     esi
+001538FA  call     0x100021c0   ; -> 0x21c0
+001538FF  cmp      eax, 0x12
+00153902  jne      0x10153cdb
+00153908  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0015390E  test     byte ptr [ecx + 0xbb], 2
+00153915  je       0x1015392c
+00153917  cmp      dword ptr [ecx + 0x74], 0
+0015391B  jne      0x1015392c
+0015391D  push     ecx
+0015391E  call     0x100ad560   ; -> 0xad560
+00153923  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153929  add      esp, 4
+0015392C  mov      ecx, dword ptr [ecx + 0x5c]
+0015392F  push     0
+00153931  push     2
+00153933  push     1
+00153935  mov      eax, dword ptr [ecx + 0x9e0]
+0015393B  push     ebx
+0015393C  mov      dword ptr [ecx + 0x728], eax
+00153942  call     0x101c1600   ; -> GameForm::public void SoundPlay(int TIndex, int TSound) { }
+00153947  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0015394C  add      esp, 0x10
+0015394F  mov      eax, dword ptr [eax + 0x5c]
+00153952  cmp      dword ptr [eax + 0x9dc], 0
+00153959  mov      eax, dword ptr [0x11096e64]   ;   [MyFormBase_TypeInfo]
+0015395E  je       0x10153b4a
+00153964  test     byte ptr [eax + 0xbb], 2
+0015396B  je       0x1015397c
+0015396D  cmp      dword ptr [eax + 0x74], 0
+00153971  jne      0x1015397c
+00153973  push     eax
+00153974  call     0x100ad560   ; -> 0xad560
+00153979  add      esp, 4
+0015397C  push     0
+0015397E  push     dword ptr [0x110995ec]   ;   [STR "た、大変です!!|販売中の<0>にバグが発見されてしまいました。/重大なバグで販売は中止され|一本あたり1200円で回収することになってしま"]
+00153984  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+00153989  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0015398F  add      esp, 8
+00153992  mov      esi, eax
+00153994  test     byte ptr [ecx + 0xbb], 2
+0015399B  je       0x101539b2
+0015399D  cmp      dword ptr [ecx + 0x74], 0
+001539A1  jne      0x101539b2
+001539A3  push     ecx
+001539A4  call     0x100ad560   ; -> 0xad560
+001539A9  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001539AF  add      esp, 4
+001539B2  mov      eax, dword ptr [ecx + 0x5c]
+001539B5  mov      ecx, dword ptr [eax + 0x734]
+001539BB  test     ecx, ecx
+001539BD  je       0x1015cf67
+001539C3  push     dword ptr [eax + 0x728]
+001539C9  call     0x100021c0   ; -> 0x21c0
+001539CE  push     0
+001539D0  push     eax
+001539D1  push     esi
+001539D2  call     0x104d35d0   ; -> StringUtil::public static string Replace(string value, string args) { }
+001539D7  push     0
+001539D9  push     3
+001539DB  push     0xe
+001539DD  push     0
+001539DF  push     0
+001539E1  push     eax
+001539E2  push     ebx
+001539E3  call     0x1013a310   ; -> GameForm::public void AddKaiwa(string TK, int TModori, int TWindow, int TWidth, int THeight) { }
+001539E8  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001539ED  push     0
+001539EF  mov      eax, dword ptr [eax + 0x5c]
+001539F2  add      dword ptr [eax + 0x4bc], -8
+001539F9  push     dword ptr [0x11099a0c]   ;   [STR "<0>の販売終了"]
+001539FF  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+00153A04  mov      esi, eax
+00153A06  add      esp, 0x30
+00153A09  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153A0E  mov      edx, dword ptr [eax + 0x5c]
+00153A11  mov      ecx, dword ptr [edx + 0x734]
+00153A17  test     ecx, ecx
+00153A19  je       0x1015cf67
+00153A1F  push     dword ptr [edx + 0x728]
+00153A25  call     0x100021c0   ; -> 0x21c0
+00153A2A  push     0
+00153A2C  push     eax
+00153A2D  push     esi
+00153A2E  call     0x104d35d0   ; -> StringUtil::public static string Replace(string value, string args) { }
+00153A33  push     0
+00153A35  push     eax
+00153A36  push     ebx
+00153A37  call     0x1013b0a0   ; -> GameForm::public void AddMessage(string TText) { }
+00153A3C  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153A41  add      esp, 0x18
+00153A44  mov      eax, dword ptr [eax + 0x5c]
+00153A47  mov      ecx, dword ptr [eax + 0x738]
+00153A4D  test     ecx, ecx
+00153A4F  je       0x1015cf67
+00153A55  push     3
+00153A57  push     dword ptr [eax + 0x728]
+00153A5D  call     0x10002380   ; -> 0x2380
+00153A62  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153A67  mov      eax, dword ptr [eax + 0x5c]
+00153A6A  mov      ecx, dword ptr [eax + 0x73c]
+00153A70  test     ecx, ecx
+00153A72  je       0x1015cf67
+00153A78  push     dword ptr [eax + 0x728]
+00153A7E  call     0x100021c0   ; -> 0x21c0
+00153A83  imul     ecx, eax, 0xfffffb50
+00153A89  mov      eax, 0x68db8bad
+00153A8E  imul     ecx
+00153A90  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153A95  sar      edx, 0xc
+00153A98  mov      ecx, edx
+00153A9A  shr      ecx, 0x1f
+00153A9D  mov      eax, dword ptr [eax + 0x5c]
+00153AA0  add      ecx, edx
+00153AA2  xor      edi, edi
+00153AA4  mov      dword ptr [eax + 0xa00], ecx
+00153AAA  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153AAF  mov      eax, dword ptr [eax + 0x5c]
+00153AB2  mov      dword ptr [eax + 0xa04], 0
+00153ABC  nop      dword ptr [eax]
+00153AC0  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153AC5  test     byte ptr [eax + 0xbb], 2
+00153ACC  je       0x10153ae2
+00153ACE  cmp      dword ptr [eax + 0x74], 0
+00153AD2  jne      0x10153ae2
+00153AD4  push     eax
+00153AD5  call     0x100ad560   ; -> 0xad560
+00153ADA  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153ADF  add      esp, 4
+00153AE2  mov      eax, dword ptr [eax + 0x5c]
+00153AE5  mov      ecx, dword ptr [eax + 0x4a4]
+00153AEB  test     ecx, ecx
+00153AED  je       0x1015cf67
+00153AF3  mov      eax, 0x66666667
+00153AF8  imul     edi
+00153AFA  sar      edx, 1
+00153AFC  mov      esi, edx
+00153AFE  shr      esi, 0x1f
+00153B01  add      esi, edx
+00153B03  mov      edx, edi
+00153B05  lea      eax, [esi + esi*4]
+00153B08  sub      edx, eax
+00153B0A  push     edx
+00153B0B  call     0x100021c0   ; -> 0x21c0
+00153B10  push     0
+00153B12  push     5
+00153B14  push     dword ptr [ebp + 8]
+00153B17  mov      ebx, eax
+00153B19  call     0x101bab20   ; -> GameForm::public int Rndm(int RndInt) { }
+00153B1E  add      esp, 0xc
+00153B21  mov      ecx, eax
+00153B23  test     ebx, ebx
+00153B25  je       0x1015cf67
+00153B2B  mov      eax, 0xfffffff1
+00153B30  sub      eax, ecx
+00153B32  mov      ecx, ebx
+00153B34  push     eax
+00153B35  push     esi
+00153B36  call     0x10002380   ; -> 0x2380
+00153B3B  inc      edi
+00153B3C  cmp      edi, 0xa
+00153B3F  jl       0x10153ac0
+00153B45  jmp      0x10153c67
+00153B4A  test     byte ptr [eax + 0xbb], 2
+00153B51  je       0x10153b62
+00153B53  cmp      dword ptr [eax + 0x74], 0
+00153B57  jne      0x10153b62
+00153B59  push     eax
+00153B5A  call     0x100ad560   ; -> 0xad560
+00153B5F  add      esp, 4
+00153B62  push     0
+00153B64  push     dword ptr [0x11099600]   ;   [STR "た、大変です!!|販売中の<0>にバグが発見されてしまいました。/大したことないバグでしたが|会社の人気が下がってしまいました…"]
+00153B6A  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+00153B6F  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153B75  add      esp, 8
+00153B78  mov      esi, eax
+00153B7A  test     byte ptr [ecx + 0xbb], 2
+00153B81  je       0x10153b98
+00153B83  cmp      dword ptr [ecx + 0x74], 0
+00153B87  jne      0x10153b98
+00153B89  push     ecx
+00153B8A  call     0x100ad560   ; -> 0xad560
+00153B8F  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153B95  add      esp, 4
+00153B98  mov      eax, dword ptr [ecx + 0x5c]
+00153B9B  mov      ecx, dword ptr [eax + 0x734]
+00153BA1  test     ecx, ecx
+00153BA3  je       0x1015cf67
+00153BA9  push     dword ptr [eax + 0x728]
+00153BAF  call     0x100021c0   ; -> 0x21c0
+00153BB4  push     0
+00153BB6  push     eax
+00153BB7  push     esi
+00153BB8  call     0x104d35d0   ; -> StringUtil::public static string Replace(string value, string args) { }
+00153BBD  push     0
+00153BBF  push     3
+00153BC1  push     0xe
+00153BC3  push     0
+00153BC5  push     0
+00153BC7  push     eax
+00153BC8  push     ebx
+00153BC9  call     0x1013a310   ; -> GameForm::public void AddKaiwa(string TK, int TModori, int TWindow, int TWidth, int THeight) { }
+00153BCE  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153BD3  add      esp, 0x28
+00153BD6  mov      eax, dword ptr [eax + 0x5c]
+00153BD9  add      dword ptr [eax + 0x4bc], -5
+00153BE0  xor      edi, edi
+00153BE2  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153BE7  test     byte ptr [eax + 0xbb], 2
+00153BEE  je       0x10153c04
+00153BF0  cmp      dword ptr [eax + 0x74], 0
+00153BF4  jne      0x10153c04
+00153BF6  push     eax
+00153BF7  call     0x100ad560   ; -> 0xad560
+00153BFC  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153C01  add      esp, 4
+00153C04  mov      eax, dword ptr [eax + 0x5c]
+00153C07  mov      ecx, dword ptr [eax + 0x4a4]
+00153C0D  test     ecx, ecx
+00153C0F  je       0x1015cf67
+00153C15  mov      eax, 0x66666667
+00153C1A  imul     edi
+00153C1C  sar      edx, 1
+00153C1E  mov      esi, edx
+00153C20  shr      esi, 0x1f
+00153C23  add      esi, edx
+00153C25  mov      edx, edi
+00153C27  lea      eax, [esi + esi*4]
+00153C2A  sub      edx, eax
+00153C2C  push     edx
+00153C2D  call     0x100021c0   ; -> 0x21c0
+00153C32  push     0
+00153C34  push     3
+00153C36  push     dword ptr [ebp + 8]
+00153C39  mov      ebx, eax
+00153C3B  call     0x101bab20   ; -> GameForm::public int Rndm(int RndInt) { }
+00153C40  add      esp, 0xc
+00153C43  mov      ecx, eax
+00153C45  test     ebx, ebx
+00153C47  je       0x1015cf67
+00153C4D  mov      eax, 0xfffffff4
+00153C52  sub      eax, ecx
+00153C54  mov      ecx, ebx
+00153C56  push     eax
+00153C57  push     esi
+00153C58  call     0x10002380   ; -> 0x2380
+00153C5D  inc      edi
+00153C5E  cmp      edi, 0xa
+00153C61  jl       0x10153be2
+00153C67  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153C6C  test     byte ptr [eax + 0xbb], 2
+00153C73  je       0x10153c89
+00153C75  cmp      dword ptr [eax + 0x74], 0
+00153C79  jne      0x10153c89
+00153C7B  push     eax
+00153C7C  call     0x100ad560   ; -> 0xad560
+00153C81  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153C86  add      esp, 4
+00153C89  mov      eax, dword ptr [eax + 0x5c]
+00153C8C  mov      ebx, dword ptr [ebp + 8]
+00153C8F  push     0
+00153C91  mov      dword ptr [eax + 0xa20], 1
+00153C9B  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153CA0  mov      eax, dword ptr [eax + 0x5c]
+00153CA3  push     dword ptr [eax + 0xa20]
+00153CA9  push     4
+00153CAB  push     ebx
+00153CAC  call     0x101635d0   ; -> GameForm::public void EventGChange(int T_Mode, int T_1) { }
+00153CB1  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153CB6  add      esp, 0x10
+00153CB9  mov      esi, dword ptr [ebp - 4]
+00153CBC  mov      eax, dword ptr [eax + 0x5c]
+00153CBF  mov      dword ptr [eax + 0x9f4], 0
+00153CC9  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153CCE  mov      eax, dword ptr [eax + 0x5c]
+00153CD1  mov      dword ptr [eax + 0xaf4], 0x19
+00153CDB  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153CE0  test     byte ptr [eax + 0xbb], 2
+00153CE7  je       0x10153cfd
+00153CE9  cmp      dword ptr [eax + 0x74], 0
+00153CED  jne      0x10153cfd
+00153CEF  push     eax
+00153CF0  call     0x100ad560   ; -> 0xad560
+00153CF5  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153CFA  add      esp, 4
+00153CFD  mov      eax, dword ptr [eax + 0x5c]
+00153D00  mov      ecx, dword ptr [eax + 0x9e8]
+00153D06  test     ecx, ecx
+00153D08  je       0x1015cf67
+00153D0E  push     esi
+00153D0F  call     0x100021c0   ; -> 0x21c0
+00153D14  cmp      eax, 0x13
+00153D17  jne      0x10154513
+00153D1D  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153D23  test     byte ptr [ecx + 0xbb], 2
+00153D2A  je       0x10153d41
+00153D2C  cmp      dword ptr [ecx + 0x74], 0
+00153D30  jne      0x10153d41
+00153D32  push     ecx
+00153D33  call     0x100ad560   ; -> 0xad560
+00153D38  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153D3E  add      esp, 4
+00153D41  mov      ecx, dword ptr [ecx + 0x5c]
+00153D44  push     0
+00153D46  push     1
+00153D48  push     1
+00153D4A  mov      eax, dword ptr [ecx + 0x9e0]
+00153D50  mov      dword ptr [ecx + 0x728], eax
+00153D56  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153D5B  mov      edi, dword ptr [0x110981cc]   ;   [STR ""]
+00153D61  push     ebx
+00153D62  mov      dword ptr [ebp - 8], 0
+00153D69  mov      eax, dword ptr [eax + 0x5c]
+00153D6C  mov      dword ptr [ebp - 0x10], 0
+00153D73  mov      dword ptr [ebp - 0x18], 0
+00153D7A  mov      dword ptr [ebp - 0x14], 0
+00153D81  mov      dword ptr [ebp - 0x1c], edi
+00153D84  mov      dword ptr [eax + 0xa20], 0
+00153D8E  call     0x101c1600   ; -> GameForm::public void SoundPlay(int TIndex, int TSound) { }
+00153D93  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153D98  add      esp, 0x10
+00153D9B  mov      eax, dword ptr [eax + 0x5c]
+00153D9E  mov      ecx, dword ptr [eax + 0x748]
+00153DA4  test     ecx, ecx
+00153DA6  je       0x1015cf67
+00153DAC  push     dword ptr [eax + 0x728]
+00153DB2  call     0x100021c0   ; -> 0x21c0
+00153DB7  push     0
+00153DB9  push     0xa
+00153DBB  push     eax
+00153DBC  push     ebx
+00153DBD  call     0x10138210   ; -> GameForm::public void AddHanbaiSendenNinki(int t, int TPlus) { }
+00153DC2  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153DC8  add      esp, 0x10
+00153DCB  mov      dword ptr [ebp - 0xc], 0
+00153DD2  mov      eax, dword ptr [ecx + 0x5c]
+00153DD5  cmp      dword ptr [eax + 0x9dc], 0
+00153DDC  je       0x10154111
+00153DE2  test     byte ptr [ecx + 0xbb], 2
+00153DE9  je       0x10153e00
+00153DEB  cmp      dword ptr [ecx + 0x74], 0
+00153DEF  jne      0x10153e00
+00153DF1  push     ecx
+00153DF2  call     0x100ad560   ; -> 0xad560
+00153DF7  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153DFD  add      esp, 4
+00153E00  mov      eax, dword ptr [ecx + 0x5c]
+00153E03  cmp      dword ptr [eax + 0x9dc], 1
+00153E0A  je       0x10154078
+00153E10  test     byte ptr [ecx + 0xbb], 2
+00153E17  je       0x10153e2e
+00153E19  cmp      dword ptr [ecx + 0x74], 0
+00153E1D  jne      0x10153e2e
+00153E1F  push     ecx
+00153E20  call     0x100ad560   ; -> 0xad560
+00153E25  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153E2B  add      esp, 4
+00153E2E  mov      eax, dword ptr [ecx + 0x5c]
+00153E31  cmp      dword ptr [eax + 0x9dc], 2
+00153E38  je       0x10153fd8
+00153E3E  test     byte ptr [ecx + 0xbb], 2
+00153E45  je       0x10153e5c
+00153E47  cmp      dword ptr [ecx + 0x74], 0
+00153E4B  jne      0x10153e5c
+00153E4D  push     ecx
+00153E4E  call     0x100ad560   ; -> 0xad560
+00153E53  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153E59  add      esp, 4
+00153E5C  mov      eax, dword ptr [ecx + 0x5c]
+00153E5F  cmp      dword ptr [eax + 0x9dc], 3
+00153E66  je       0x10153f38
+00153E6C  test     byte ptr [ecx + 0xbb], 2
+00153E73  je       0x10153e8a
+00153E75  cmp      dword ptr [ecx + 0x74], 0
+00153E79  jne      0x10153e8a
+00153E7B  push     ecx
+00153E7C  call     0x100ad560   ; -> 0xad560
+00153E81  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153E87  add      esp, 4
+00153E8A  mov      eax, dword ptr [ecx + 0x5c]
+00153E8D  cmp      dword ptr [eax + 0x9dc], 4
+00153E94  jne      0x101541b8
+00153E9A  mov      eax, dword ptr [0x11096e64]   ;   [MyFormBase_TypeInfo]
+00153E9F  test     byte ptr [eax + 0xbb], 2
+00153EA6  je       0x10153eb7
+00153EA8  cmp      dword ptr [eax + 0x74], 0
+00153EAC  jne      0x10153eb7
+00153EAE  push     eax
+00153EAF  call     0x100ad560   ; -> 0xad560
+00153EB4  add      esp, 4
+00153EB7  push     0
+00153EB9  push     dword ptr [0x110995b4]   ;   [STR "販売中の<0>が|テレビ番組で紹介されました!!|売上大幅アップが期待できます"]
+00153EBF  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+00153EC4  mov      esi, eax
+00153EC6  add      esp, 8
+00153EC9  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153ECE  test     byte ptr [eax + 0xbb], 2
+00153ED5  je       0x10153eeb
+00153ED7  cmp      dword ptr [eax + 0x74], 0
+00153EDB  jne      0x10153eeb
+00153EDD  push     eax
+00153EDE  call     0x100ad560   ; -> 0xad560
+00153EE3  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153EE8  add      esp, 4
+00153EEB  mov      eax, dword ptr [eax + 0x5c]
+00153EEE  mov      ecx, dword ptr [eax + 0x734]
+00153EF4  test     ecx, ecx
+00153EF6  je       0x1015cf67
+00153EFC  push     dword ptr [eax + 0x728]
+00153F02  call     0x100021c0   ; -> 0x21c0
+00153F07  push     0
+00153F09  push     eax
+00153F0A  push     esi
+00153F0B  call     0x104d35d0   ; -> StringUtil::public static string Replace(string value, string args) { }
+00153F10  mov      dword ptr [ebp - 8], 0x11
+00153F17  mov      dword ptr [ebp - 0x10], 0x14
+00153F1E  mov      dword ptr [ebp - 0xc], 0xc8
+00153F25  mov      dword ptr [ebp - 0x18], 6
+00153F2C  mov      dword ptr [ebp - 0x14], 0x3c
+00153F33  jmp      0x101541ac
+00153F38  mov      eax, dword ptr [0x11096e64]   ;   [MyFormBase_TypeInfo]
+00153F3D  test     byte ptr [eax + 0xbb], 2
+00153F44  je       0x10153f55
+00153F46  cmp      dword ptr [eax + 0x74], 0
+00153F4A  jne      0x10153f55
+00153F4C  push     eax
+00153F4D  call     0x100ad560   ; -> 0xad560
+00153F52  add      esp, 4
+00153F55  push     0
+00153F57  push     dword ptr [0x110995c0]   ;   [STR "販売中の<0>が|大人気雑誌で紹介されました!!|売上大幅アップが期待できます"]
+00153F5D  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+00153F62  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153F68  add      esp, 8
+00153F6B  mov      esi, eax
+00153F6D  test     byte ptr [ecx + 0xbb], 2
+00153F74  je       0x10153f8b
+00153F76  cmp      dword ptr [ecx + 0x74], 0
+00153F7A  jne      0x10153f8b
+00153F7C  push     ecx
+00153F7D  call     0x100ad560   ; -> 0xad560
+00153F82  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00153F88  add      esp, 4
+00153F8B  mov      eax, dword ptr [ecx + 0x5c]
+00153F8E  mov      ecx, dword ptr [eax + 0x734]
+00153F94  test     ecx, ecx
+00153F96  je       0x1015cf67
+00153F9C  push     dword ptr [eax + 0x728]
+00153FA2  call     0x100021c0   ; -> 0x21c0
+00153FA7  push     0
+00153FA9  push     eax
+00153FAA  push     esi
+00153FAB  call     0x104d35d0   ; -> StringUtil::public static string Replace(string value, string args) { }
+00153FB0  mov      dword ptr [ebp - 8], 0xf
+00153FB7  mov      dword ptr [ebp - 0x10], 0xf
+00153FBE  mov      dword ptr [ebp - 0xc], 0x8c
+00153FC5  mov      dword ptr [ebp - 0x18], 6
+00153FCC  mov      dword ptr [ebp - 0x14], 0x32
+00153FD3  jmp      0x101541ac
+00153FD8  mov      eax, dword ptr [0x11096e64]   ;   [MyFormBase_TypeInfo]
+00153FDD  test     byte ptr [eax + 0xbb], 2
+00153FE4  je       0x10153ff5
+00153FE6  cmp      dword ptr [eax + 0x74], 0
+00153FEA  jne      0x10153ff5
+00153FEC  push     eax
+00153FED  call     0x100ad560   ; -> 0xad560
+00153FF2  add      esp, 4
+00153FF5  push     0
+00153FF7  push     dword ptr [0x110995d0]   ;   [STR "販売中の<0>が|ネット上で話題になってます!!|売上大幅アップが期待できます"]
+00153FFD  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+00154002  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154008  add      esp, 8
+0015400B  mov      esi, eax
+0015400D  test     byte ptr [ecx + 0xbb], 2
+00154014  je       0x1015402b
+00154016  cmp      dword ptr [ecx + 0x74], 0
+0015401A  jne      0x1015402b
+0015401C  push     ecx
+0015401D  call     0x100ad560   ; -> 0xad560
+00154022  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154028  add      esp, 4
+0015402B  mov      eax, dword ptr [ecx + 0x5c]
+0015402E  mov      ecx, dword ptr [eax + 0x734]
+00154034  test     ecx, ecx
+00154036  je       0x1015cf67
+0015403C  push     dword ptr [eax + 0x728]
+00154042  call     0x100021c0   ; -> 0x21c0
+00154047  push     0
+00154049  push     eax
+0015404A  push     esi
+0015404B  call     0x104d35d0   ; -> StringUtil::public static string Replace(string value, string args) { }
+00154050  mov      dword ptr [ebp - 8], 0xa
+00154057  mov      dword ptr [ebp - 0x10], 9
+0015405E  mov      dword ptr [ebp - 0xc], 0x5a
+00154065  mov      dword ptr [ebp - 0x18], 6
+0015406C  mov      dword ptr [ebp - 0x14], 0x28
+00154073  jmp      0x101541ac
+00154078  mov      eax, dword ptr [0x11096e64]   ;   [MyFormBase_TypeInfo]
+0015407D  test     byte ptr [eax + 0xbb], 2
+00154084  je       0x10154095
+00154086  cmp      dword ptr [eax + 0x74], 0
+0015408A  jne      0x10154095
+0015408C  push     eax
+0015408D  call     0x100ad560   ; -> 0xad560
+00154092  add      esp, 4
+00154095  push     0
+00154097  push     dword ptr [0x110995d4]   ;   [STR "販売中の<0>が|二流雑誌で紹介されました!!|売上アップが期待できます。"]
+0015409D  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+001540A2  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001540A8  add      esp, 8
+001540AB  mov      esi, eax
+001540AD  test     byte ptr [ecx + 0xbb], 2
+001540B4  je       0x101540cb
+001540B6  cmp      dword ptr [ecx + 0x74], 0
+001540BA  jne      0x101540cb
+001540BC  push     ecx
+001540BD  call     0x100ad560   ; -> 0xad560
+001540C2  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001540C8  add      esp, 4
+001540CB  mov      eax, dword ptr [ecx + 0x5c]
+001540CE  mov      ecx, dword ptr [eax + 0x734]
+001540D4  test     ecx, ecx
+001540D6  je       0x1015cf67
+001540DC  push     dword ptr [eax + 0x728]
+001540E2  call     0x100021c0   ; -> 0x21c0
+001540E7  push     0
+001540E9  push     eax
+001540EA  push     esi
+001540EB  call     0x104d35d0   ; -> StringUtil::public static string Replace(string value, string args) { }
+001540F0  mov      dword ptr [ebp - 8], 8
+001540F7  mov      dword ptr [ebp - 0x10], 6
+001540FE  mov      dword ptr [ebp - 0xc], 0x3c
+00154105  mov      dword ptr [ebp - 0x18], 6
+0015410C  jmp      0x101541a5
+00154111  mov      eax, dword ptr [0x11096e64]   ;   [MyFormBase_TypeInfo]
+00154116  test     byte ptr [eax + 0xbb], 2
+0015411D  je       0x1015412e
+0015411F  cmp      dword ptr [eax + 0x74], 0
+00154123  jne      0x1015412e
+00154125  push     eax
+00154126  call     0x100ad560   ; -> 0xad560
+0015412B  add      esp, 4
+0015412E  push     0
+00154130  push     dword ptr [0x110995e0]   ;   [STR "販売中の<0>が|三流雑誌で紹介されました!!|売上微増が期待できます。"]
+00154136  call     0x101db510   ; -> MyFormBase::public static string LT(string text) { }
+0015413B  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154141  add      esp, 8
+00154144  mov      esi, eax
+00154146  test     byte ptr [ecx + 0xbb], 2
+0015414D  je       0x10154164
+0015414F  cmp      dword ptr [ecx + 0x74], 0
+00154153  jne      0x10154164
+00154155  push     ecx
+00154156  call     0x100ad560   ; -> 0xad560
+0015415B  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154161  add      esp, 4
+00154164  mov      eax, dword ptr [ecx + 0x5c]
+00154167  mov      ecx, dword ptr [eax + 0x734]
+0015416D  test     ecx, ecx
+0015416F  je       0x1015cf67
+00154175  push     dword ptr [eax + 0x728]
+0015417B  call     0x100021c0   ; -> 0x21c0
+00154180  push     0
+00154182  push     eax
+00154183  push     esi
+00154184  call     0x104d35d0   ; -> StringUtil::public static string Replace(string value, string args) { }
+00154189  mov      dword ptr [ebp - 8], 5
+00154190  mov      dword ptr [ebp - 0x10], 3
+00154197  mov      dword ptr [ebp - 0xc], 0x28
+0015419E  mov      dword ptr [ebp - 0x18], 4
+001541A5  mov      dword ptr [ebp - 0x14], 0x1e
+001541AC  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001541B2  add      esp, 0xc
+001541B5  mov      dword ptr [ebp - 0x1c], eax
+001541B8  xor      esi, esi
+001541BA  xor      ebx, ebx
+001541BC  nop      dword ptr [eax]
+001541C0  test     byte ptr [ecx + 0xbb], 2
+001541C7  je       0x101541de
+001541C9  cmp      dword ptr [ecx + 0x74], 0
+001541CD  jne      0x101541de
+001541CF  push     ecx
+001541D0  call     0x100ad560   ; -> 0xad560
+001541D5  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001541DB  add      esp, 4
+001541DE  mov      eax, dword ptr [ecx + 0x5c]
+001541E1  mov      ecx, dword ptr [eax + 0x49c]
+001541E7  test     ecx, ecx
+001541E9  je       0x1015cf67
+001541EF  mov      eax, 0x66666667
+001541F4  imul     esi
+001541F6  sar      edx, 1
+001541F8  mov      eax, edx
+001541FA  shr      eax, 0x1f
+001541FD  add      eax, edx
+001541FF  lea      eax, [eax + eax*4]
+00154202  sub      esi, eax
+00154204  push     esi
+00154205  call     0x100021c0   ; -> 0x21c0
+0015420A  mov      ecx, eax
+0015420C  test     ecx, ecx
+0015420E  je       0x1015cf67
+00154214  mov      eax, 0x66666667
+00154219  imul     ebx
+0015421B  sar      edx, 1
+0015421D  mov      edi, edx
+0015421F  shr      edi, 0x1f
+00154222  add      edi, edx
+00154224  push     edi
+00154225  call     0x100021c0   ; -> 0x21c0
+0015422A  cmp      dword ptr [ebp - 0xc], eax
+0015422D  jle      0x1015428d
+0015422F  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154234  test     byte ptr [eax + 0xbb], 2
+0015423B  je       0x10154251
+0015423D  cmp      dword ptr [eax + 0x74], 0
+00154241  jne      0x10154251
+00154243  push     eax
+00154244  call     0x100ad560   ; -> 0xad560
+00154249  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0015424E  add      esp, 4
+00154251  mov      eax, dword ptr [eax + 0x5c]
+00154254  mov      ecx, dword ptr [eax + 0x4a4]
+0015425A  test     ecx, ecx
+0015425C  je       0x1015cf67
+00154262  push     esi
+00154263  call     0x100021c0   ; -> 0x21c0
+00154268  push     0
+0015426A  push     4
+0015426C  push     dword ptr [ebp + 8]
+0015426F  mov      esi, eax
+00154271  call     0x101bab20   ; -> GameForm::public int Rndm(int RndInt) { }
+00154276  add      esp, 0xc
+00154279  test     esi, esi
+0015427B  je       0x1015cf67
+00154281  add      eax, dword ptr [ebp - 8]
+00154284  mov      ecx, esi
+00154286  push     eax
+00154287  push     edi
+00154288  call     0x10002380   ; -> 0x2380
+0015428D  lea      esi, [ebx + 1]
+00154290  mov      ebx, esi
+00154292  cmp      esi, 0xa
+00154295  jge      0x101542a2
+00154297  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0015429D  jmp      0x101541c0
+001542A2  mov      eax, dword ptr [0x11096ea8]   ;   [MyConfig_TypeInfo]
+001542A7  test     byte ptr [eax + 0xbb], 2
+001542AE  je       0x101542c4
+001542B0  cmp      dword ptr [eax + 0x74], 0
+001542B4  jne      0x101542c4
+001542B6  push     eax
+001542B7  call     0x100ad560   ; -> 0xad560
+001542BC  mov      eax, dword ptr [0x11096ea8]   ;   [MyConfig_TypeInfo]
+001542C1  add      esp, 4
+001542C4  mov      eax, dword ptr [eax + 0x5c]
+001542C7  cmp      byte ptr [eax + 8], 0
+001542CB  je       0x10154404
+001542D1  push     5
+001542D3  push     dword ptr [0x1109d15c]   ;   [object[]_TypeInfo]
+001542D9  call     0x100acab0   ; -> 0xacab0
+001542DE  mov      edi, eax
+001542E0  add      esp, 8
+001542E3  test     edi, edi
+001542E5  je       0x1015cf67
+001542EB  push     dword ptr [0x110995ac]   ;   [STR "HanbaiNinkiLong が "]
+001542F1  push     edi
+001542F2  call     0x100020b0   ; -> 0x20b0
+001542F7  add      esp, 8
+001542FA  mov      ecx, edi
+001542FC  push     dword ptr [0x110995ac]   ;   [STR "HanbaiNinkiLong が "]
+00154302  push     0
+00154304  call     0x10002380   ; -> 0x2380
+00154309  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0015430E  test     byte ptr [eax + 0xbb], 2
+00154315  je       0x1015432b
+00154317  cmp      dword ptr [eax + 0x74], 0
+0015431B  jne      0x1015432b
+0015431D  push     eax
+0015431E  call     0x100ad560   ; -> 0xad560
+00154323  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154328  add      esp, 4
+0015432B  mov      eax, dword ptr [eax + 0x5c]
+0015432E  mov      ecx, dword ptr [eax + 0x748]
+00154334  mov      esi, dword ptr [eax + 0x79c]
+0015433A  test     ecx, ecx
+0015433C  je       0x1015cf67
+00154342  push     dword ptr [eax + 0x728]
+00154348  call     0x100021c0   ; -> 0x21c0
+0015434D  test     esi, esi
+0015434F  je       0x1015cf67
+00154355  push     eax
+00154356  mov      ecx, esi
+00154358  call     0x100021c0   ; -> 0x21c0
+0015435D  mov      dword ptr [ebp - 0x48], eax
+00154360  lea      eax, [ebp - 0x48]
+00154363  push     eax
+00154364  push     dword ptr [0x1109d518]   ;   [int_TypeInfo]
+0015436A  call     0x100add10   ; -> 0xadd10
+0015436F  mov      esi, eax
+00154371  push     esi
+00154372  push     edi
+00154373  call     0x100020b0   ; -> 0x20b0
+00154378  add      esp, 0x10
+0015437B  mov      ecx, edi
+0015437D  push     esi
+0015437E  push     1
+00154380  call     0x10002380   ; -> 0x2380
+00154385  push     dword ptr [0x110995a0]   ;   [STR "から "]
+0015438B  push     edi
+0015438C  call     0x100020b0   ; -> 0x20b0
+00154391  add      esp, 8
+00154394  mov      ecx, edi
+00154396  push     dword ptr [0x110995a0]   ;   [STR "から "]
+0015439C  push     2
+0015439E  call     0x10002380   ; -> 0x2380
+001543A3  mov      ebx, dword ptr [ebp - 0x10]
+001543A6  lea      eax, [ebp - 0x4c]
+001543A9  push     eax
+001543AA  push     dword ptr [0x1109d518]   ;   [int_TypeInfo]
+001543B0  mov      dword ptr [ebp - 0x4c], ebx
+001543B3  call     0x100add10   ; -> 0xadd10
+001543B8  mov      esi, eax
+001543BA  push     esi
+001543BB  push     edi
+001543BC  call     0x100020b0   ; -> 0x20b0
+001543C1  add      esp, 0x10
+001543C4  mov      ecx, edi
+001543C6  push     esi
+001543C7  push     3
+001543C9  call     0x10002380   ; -> 0x2380
+001543CE  push     dword ptr [0x11099594]   ;   [STR "アップ"]
+001543D4  push     edi
+001543D5  call     0x100020b0   ; -> 0x20b0
+001543DA  add      esp, 8
+001543DD  mov      ecx, edi
+001543DF  push     dword ptr [0x11099594]   ;   [STR "アップ"]
+001543E5  push     4
+001543E7  call     0x10002380   ; -> 0x2380
+001543EC  push     0
+001543EE  push     edi
+001543EF  call     0x105248b0   ; -> String::public static string Concat(object[] args) { }
+001543F4  push     0
+001543F6  push     eax
+001543F7  push     dword ptr [ebp + 8]
+001543FA  call     0x101b9510   ; -> GameForm::public void Print(string S) { }
+001543FF  add      esp, 0x14
+00154402  jmp      0x10154407
+00154404  mov      ebx, dword ptr [ebp - 0x10]
+00154407  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0015440C  test     byte ptr [eax + 0xbb], 2
+00154413  je       0x10154429
+00154415  cmp      dword ptr [eax + 0x74], 0
+00154419  jne      0x10154429
+0015441B  push     eax
+0015441C  call     0x100ad560   ; -> 0xad560
+00154421  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154426  add      esp, 4
+00154429  mov      eax, dword ptr [eax + 0x5c]
+0015442C  mov      ecx, dword ptr [eax + 0x748]
+00154432  mov      esi, dword ptr [eax + 0x79c]
+00154438  test     ecx, ecx
+0015443A  je       0x1015cf67
+00154440  push     dword ptr [eax + 0x728]
+00154446  call     0x100021c0   ; -> 0x21c0
+0015444B  test     esi, esi
+0015444D  je       0x1015cf67
+00154453  push     eax
+00154454  mov      ecx, esi
+00154456  call     0x10002160   ; -> 0x2160
+0015445B  mov      edx, dword ptr [ebp - 0x14]
+0015445E  add      dword ptr [eax], ebx
+00154460  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154466  mov      eax, dword ptr [ecx + 0x5c]
+00154469  cmp      dword ptr [eax + 0x4bc], edx
+0015446F  jge      0x1015449b
+00154471  test     byte ptr [ecx + 0xbb], 2
+00154478  je       0x1015448f
+0015447A  cmp      dword ptr [ecx + 0x74], 0
+0015447E  jne      0x1015448f
+00154480  push     ecx
+00154481  call     0x100ad560   ; -> 0xad560
+00154486  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+0015448C  add      esp, 4
+0015448F  mov      eax, dword ptr [ecx + 0x5c]
+00154492  mov      ecx, dword ptr [ebp - 0x18]
+00154495  add      dword ptr [eax + 0x4bc], ecx
+0015449B  mov      ebx, dword ptr [ebp + 8]
+0015449E  push     0
+001544A0  push     3
+001544A2  push     0xe
+001544A4  push     0
+001544A6  push     0
+001544A8  push     dword ptr [ebp - 0x1c]
+001544AB  push     ebx
+001544AC  call     0x1013a310   ; -> GameForm::public void AddKaiwa(string TK, int TModori, int TWindow, int TWidth, int THeight) { }
+001544B1  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001544B6  add      esp, 0x1c
+001544B9  test     byte ptr [eax + 0xbb], 2
+001544C0  je       0x101544d6
+001544C2  cmp      dword ptr [eax + 0x74], 0
+001544C6  jne      0x101544d6
+001544C8  push     eax
+001544C9  call     0x100ad560   ; -> 0xad560
+001544CE  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001544D3  add      esp, 4
+001544D6  mov      eax, dword ptr [eax + 0x5c]
+001544D9  push     0
+001544DB  push     dword ptr [eax + 0xa20]
+001544E1  push     4
+001544E3  push     ebx
+001544E4  call     0x101635d0   ; -> GameForm::public void EventGChange(int T_Mode, int T_1) { }
+001544E9  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001544EE  add      esp, 0x10
+001544F1  mov      esi, dword ptr [ebp - 4]
+001544F4  mov      eax, dword ptr [eax + 0x5c]
+001544F7  mov      dword ptr [eax + 0x9f4], 0
+00154501  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154506  mov      eax, dword ptr [eax + 0x5c]
+00154509  mov      dword ptr [eax + 0xaf4], 0x19
+00154513  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154518  test     byte ptr [eax + 0xbb], 2
+0015451F  je       0x10154535
+00154521  cmp      dword ptr [eax + 0x74], 0
+00154525  jne      0x10154535
+00154527  push     eax
+00154528  call     0x100ad560   ; -> 0xad560
+0015452D  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154532  add      esp, 4
+00154535  mov      eax, dword ptr [eax + 0x5c]
+00154538  mov      ecx, dword ptr [eax + 0x9e8]
+0015453E  test     ecx, ecx
+00154540  je       0x1015cf67
+00154546  push     esi
+00154547  call     0x100021c0   ; -> 0x21c0
+0015454C  cmp      eax, 0x14
+0015454F  jne      0x10154803
+00154555  xor      ebx, ebx
+00154557  lea      esi, [eax - 0x13]
+0015455A  nop      word ptr [eax + eax]
+00154560  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154566  test     byte ptr [ecx + 0xbb], 2
+0015456D  je       0x10154584
+0015456F  cmp      dword ptr [ecx + 0x74], 0
+00154573  jne      0x10154584
+00154575  push     ecx
+00154576  call     0x100ad560   ; -> 0xad560
+0015457B  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+00154581  add      esp, 4
+00154584  mov      eax, dword ptr [ecx + 0x5c]
+00154587  cmp      esi, dword ptr [eax + 0x4b4]
+0015458D  jge      0x10154623
+00154593  test     byte ptr [ecx + 0xbb], 2
+0015459A  je       0x101545b1
+0015459C  cmp      dword ptr [ecx + 0x74], 0
+001545A0  jne      0x101545b1
+001545A2  push     ecx
+001545A3  call     0x100ad560   ; -> 0xad560
+001545A8  mov      ecx, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001545AE  add      esp, 4
+001545B1  mov      eax, dword ptr [ecx + 0x5c]
+001545B4  mov      ecx, dword ptr [eax + 0x480]
+001545BA  test     ecx, ecx
+001545BC  je       0x1015cf67
+001545C2  push     esi
+001545C3  call     0x100021c0   ; -> 0x21c0
+001545C8  test     eax, eax
+001545CA  js       0x1015461d
+001545CC  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001545D1  test     byte ptr [eax + 0xbb], 2
+001545D8  je       0x101545ee
+001545DA  cmp      dword ptr [eax + 0x74], 0
+001545DE  jne      0x101545ee
+001545E0  push     eax
+001545E1  call     0x100ad560   ; -> 0xad560
+001545E6  mov      eax, dword ptr [0x11096e90]   ;   [GameForm_TypeInfo]
+001545EB  add      esp, 4
+001545EE  mov      eax, dword ptr [eax + 0x5c]
+001545F1  mov      ecx, dword ptr [eax + 0x480]
+001545F7  mov      edi, dword ptr [eax + 0x3fc]
+001545FD  test     ecx, ecx
