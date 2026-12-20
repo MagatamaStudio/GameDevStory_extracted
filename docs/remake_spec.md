@@ -1,7 +1,7 @@
-# ゲーム発展国++ 复刻实现规格（静态网页版，本地自用）
+# ゲーム発展国++ 复刻实现规格（静态网页版，本地学习）
 
 > 依据：本机 Steam 正版构建的 IL2CPP 静态分析（Unity 2019.4.33f1 / x86 / metadata v24.4）。
-> 仅用于本机/离线个人使用，不公开分发、不绕过 Steam DRM。
+> 仅用于离线个人使用，不绕过 Steam DRM。
 > 本文是“施工图”；公式来源与地址证据见 [development_loop.md](development_loop.md)、
 > [sales_formula.md](sales_formula.md)、[save_format.md](save_format.md)。
 >
