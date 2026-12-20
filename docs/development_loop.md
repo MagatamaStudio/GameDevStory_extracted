@@ -1,6 +1,6 @@
 # ゲーム発展国++ 开发循环（企画→開発→完成→発売〔レビュー含む〕，本地分析，仅供自用）
 
-> 本文件由本地 Steam 正版构建的 IL2CPP 代码反汇编得出，仅用于本机/离线个人使用，不公开分发、不绕过 Steam DRM。
+> 本文件由本地 Steam 正版构建的 IL2CPP 代码反汇编得出，仅用于离线个人使用，不绕过 Steam DRM。
 >
 > 主要依据：`GameForm::MainProcess`（RVA 0x16BBD0）里的开发推进段（约 0x185E00–0x1A6Dxx）、
 > `GameForm::CommonCode`（0x143C90 / 0x143CD0）的企画/レビュー/発売分支（case 0xE、0xD、0xA、0x9），
@@ -863,6 +863,3 @@ getter 形态：`mov eax,[ecx+disp]; ret`；setter：`mov [ecx+disp],eax; ret 4`
 **`Para[5]` UI 名称（无法静态确认）**
 
 - UI 文本位于 virtual-only 数据（0x1109xxxx），当前镜像无法静态解码，故「期待度/知名度」的槽位归属仍为推定；增长闸门 0x2084A8–0x2085BC 的代码逻辑已确认。
-
-
-
